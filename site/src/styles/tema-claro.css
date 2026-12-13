@@ -1,0 +1,124 @@
+/* ===== Tema claro do app (Perfil > Tema). A página inicial e as públicas já são claras. ===== */
+:root[data-tema='claro'] {
+  --noite: #ffffff;
+  --card-escuro: #f4f6f9;
+  --borda-escura: #e3e7ee;
+  --texto-escuro-2: #5b6573;
+  --app-texto: #12161c;
+}
+:root[data-tema='claro'] body::before {
+  background: #ffffff;
+}
+/* Cores claras que só funcionavam no fundo escuro: versões mais escuras pra ler no branco */
+[data-tema='claro'] .casca-item.ativo,
+[data-tema='claro'] .casca-cartao-link,
+[data-tema='claro'] .loja-planos span,
+[data-tema='claro'] .aviso-papo-icone,
+[data-tema='claro'] .casca-plano.corre,
+[data-tema='claro'] .licao-lacuna.cheia,
+[data-tema='claro'] .licao-opcao.escolhida,
+[data-tema='claro'] .licao-opcao.escolhida .licao-tecla {
+  color: #1c5cd6;
+}
+[data-tema='claro'] .casca-plano.labia {
+  color: #c4500c;
+}
+[data-tema='claro'] .casca-plano.fechador,
+[data-tema='claro'] .ranking-liga.ouro strong {
+  color: #a87400;
+}
+[data-tema='claro'] .ranking-liga.bronze strong,
+[data-tema='claro'] .ranking-linha:nth-child(3) .ranking-posicao {
+  color: #a9592a;
+}
+[data-tema='claro'] .ranking-liga.prata strong,
+[data-tema='claro'] .ranking-linha:nth-child(2) .ranking-posicao {
+  color: #6b7a8c;
+}
+[data-tema='claro'] .ranking-liga.diamante strong {
+  color: #0b7fb8;
+}
+[data-tema='claro'] .ranking-liga.lenda strong {
+  color: #b02a7c;
+}
+[data-tema='claro'] .perfil-aviso,
+[data-tema='claro'] .desce .ranking-zona,
+[data-tema='claro'] .errado .licao-feedback strong,
+[data-tema='claro'] .licao-erro {
+  color: #b42318;
+}
+[data-tema='claro'] .perfil-aviso.ok,
+[data-tema='claro'] .sobe .ranking-zona {
+  color: #13774a;
+}
+[data-tema='claro'] .pratica-item.trancado,
+[data-tema='claro'] .mapa-no.trancada .mapa-rotulo,
+[data-tema='claro'] .treino-lista ul {
+  color: #5b6573;
+}
+[data-tema='claro'] .licao-rodape.certo,
+[data-tema='claro'] .planos-aviso.ok {
+  background: #dff7ea;
+  color: #0e5a37;
+}
+[data-tema='claro'] .licao-rodape.errado {
+  background: #ffe4e6;
+}
+[data-tema='claro'] .licao-opcao:hover {
+  background: #eef1f5;
+}
+[data-tema='claro'] .licao-opcao.escolhida,
+[data-tema='claro'] .licao-lacuna.cheia {
+  background: #e3ecff;
+}
+[data-tema='claro'] .planos-aviso {
+  background: #fff3d1;
+  color: #5a3d00;
+}
+[data-tema='claro'] .mapa-no.trancada.chefao .mapa-bolinha {
+  box-shadow: 0 6px 0 #cfd5de;
+}
+
+/* Barra de vidro no tema claro: vidro leitoso, letra escura */
+[data-tema='claro'] .vidro-barra {
+  --vidro-tinta: rgb(255 255 255 / 62%);
+  --vidro-luz: rgb(255 255 255 / 95%);
+  --vidro-luz-fraca: rgb(255 255 255 / 60%);
+  --vidro-sombra: rgb(30 40 60 / 22%);
+  --vidro-ativo: #12161c;
+}
+[data-tema='claro'] .vidro-barra .casca-item {
+  color: #4a5363;
+}
+[data-tema='claro'] .vidro-barra .casca-item.ativo {
+  color: #12161c;
+}
+
+/* Amarelo e verde sobre fundo claro somem: no texto vira um tom escuro da mesma cor (ícone continua colorido) */
+[data-tema='claro'] .app-placar .placar-fogo strong,
+[data-tema='claro'] .app-placar .placar-moedas strong,
+[data-tema='claro'] .app-placar .placar-xp,
+[data-tema='claro'] .missao-premio,
+[data-tema='claro'] .conquista-texto small,
+[data-tema='claro'] .plano-card.fechador h2 {
+  color: #8a5a00;
+}
+[data-tema='claro'] .app-placar .placar-vidas strong {
+  color: #c4262e;
+}
+[data-tema='claro'] .plano-card.corre h2 {
+  color: #13774a;
+}
+[data-tema='claro'] .plano-card.labia h2 {
+  color: #b5480a;
+}
+[data-tema='claro'] .licao-opcao.certa,
+[data-tema='claro'] .licao-opcao.certa .licao-tecla {
+  background: #e3f7ec;
+  color: #13774a;
+}
+[data-tema='claro'] .licao-opcao.errada,
+[data-tema='claro'] .licao-opcao.errada .licao-tecla {
+  background: #fde7ea;
+  color: #b3202f;
+}

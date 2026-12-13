@@ -1,0 +1,1715 @@
+{
+  "trilha": "prospeccao",
+  "secao": {
+    "numero": 5,
+    "nome": "Máquina de clientes"
+  },
+  "unidades": [
+    {
+      "nome": "Rotina comercial e CRM",
+      "licoes": [
+        {
+          "nome": "Construindo uma rotina de prospecção",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma máquina de clientes é uma operação comercial organizada e repetível. Ela ajuda a encontrar, qualificar e acompanhar oportunidades.",
+            "Divida sua rotina em pesquisa, qualificação, conversas comerciais, acompanhamento e análise dos resultados.",
+            "O Papo avisa: trabalhar com consistência não significa trabalhar o dia inteiro. Organize metas realistas e respeite sua capacidade de atendimento."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que caracteriza uma máquina de clientes?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um sistema que garante novas vendas diariamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um processo comercial organizado e repetível"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma ferramenta de envio automático de mensagens"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma máquina de clientes é um conjunto de processos. Ela melhora a organização, mas não garante vendas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma rotina comercial precisa de organização e ___.",
+              "opcoes": [
+                "consistência",
+                "improvisação",
+                "urgência"
+              ],
+              "resposta": "consistência",
+              "explicacao": "A consistência permite executar e avaliar um processo ao longo do tempo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você possui uma demonstração prometida para hoje e precisa pesquisar novos clientes. Qual tarefa deve priorizar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pesquisar novos segmentos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar uma nova oferta comercial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cumprir o compromisso com o potencial cliente"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Cumprir compromissos comerciais já assumidos demonstra organização e responsabilidade."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um ciclo de prospecção que começa pela pesquisa.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Iniciar conversas pelos canais apropriados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pesquisar potenciais clientes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Analisar os resultados"
+                },
+                {
+                  "id": "d",
+                  "texto": "Qualificar as oportunidades"
+                },
+                {
+                  "id": "e",
+                  "texto": "Acompanhar as conversas autorizadas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "e",
+                "c"
+              ],
+              "explicacao": "Pesquise, qualifique, converse, acompanhe e analise. Essas etapas formam um ciclo comercial."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual meta depende mais diretamente da sua própria execução?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pesquisar e avaliar uma quantidade realista de negócios"
+                },
+                {
+                  "id": "b",
+                  "texto": "Garantir que todos os contatos respondam"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conseguir uma venda todos os dias"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Você controla suas atividades. Respostas e contratações também dependem das decisões dos clientes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma rotina sustentável deve considerar sua capacidade de ___.",
+              "opcoes": [
+                "concorrência",
+                "atendimento",
+                "publicidade"
+              ],
+              "resposta": "atendimento",
+              "explicacao": "Gerar oportunidades além da sua capacidade pode prejudicar a comunicação e a qualidade das entregas."
+            }
+          ]
+        },
+        {
+          "nome": "Conhecendo o CRM",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "CRM significa Customer Relationship Management, ou gestão de relacionamento com clientes. O termo também identifica ferramentas utilizadas para organizar esse relacionamento.",
+            "Um CRM pode registrar oportunidades, histórico de conversas, propostas, próximas ações e preferências de contato.",
+            "Você não precisa começar com um sistema complexo. Uma planilha organizada pode atender às necessidades iniciais de uma operação pequena."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a principal finalidade de uma ferramenta de CRM?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Desenvolver automaticamente sites para clientes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Substituir todas as conversas comerciais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Organizar relacionamentos e oportunidades comerciais"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um CRM centraliza informações importantes para acompanhar clientes e oportunidades."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "CRM significa gestão de ___ com clientes.",
+              "opcoes": [
+                "pagamentos",
+                "relacionamento",
+                "infraestrutura"
+              ],
+              "resposta": "relacionamento",
+              "explicacao": "O CRM organiza informações e atividades relacionadas ao relacionamento comercial."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você está começando a prospectar e possui poucas oportunidades. Qual ferramenta pode ser suficiente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma planilha com campos comerciais bem definidos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um sistema empresarial com diversas integrações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma ferramenta que registra apenas pagamentos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma planilha pode atender às necessidades iniciais sem adicionar complexidade desnecessária."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de um CRM simples antes de importar seus registros.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Cadastrar as oportunidades"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir os campos necessários"
+                },
+                {
+                  "id": "c",
+                  "texto": "Estabelecer as etapas comerciais"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar e atualizar os registros"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a",
+                "d"
+              ],
+              "explicacao": "Definir etapas e campos antes do cadastro ajuda a manter os registros consistentes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação é importante registrar após uma conversa comercial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma estimativa do patrimônio pessoal do cliente"
+                },
+                {
+                  "id": "b",
+                  "texto": "As necessidades informadas e o próximo passo combinado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Informações particulares sem relação com o serviço"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Registre informações comerciais necessárias. Evite armazenar dados pessoais irrelevantes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um CRM confiável depende de informações corretas e ___.",
+              "opcoes": [
+                "extensas",
+                "estimadas",
+                "atualizadas"
+              ],
+              "resposta": "atualizadas",
+              "explicacao": "Registros antigos podem causar esquecimentos, abordagens inadequadas e decisões incorretas."
+            }
+          ]
+        },
+        {
+          "nome": "Montando seu funil comercial",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Um funil comercial representa as etapas pelas quais uma oportunidade pode passar, desde sua identificação até a contratação.",
+            "Um exemplo de funil possui estas etapas: identificado, qualificado, contato iniciado, negociação, proposta enviada e contratação confirmada.",
+            "Nem todos os leads avançam. Registre também as oportunidades encerradas e as que estão aguardando uma decisão."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que um funil comercial representa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "As etapas pelas quais uma oportunidade comercial pode passar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os custos mensais de uma empresa"
+                },
+                {
+                  "id": "c",
+                  "texto": "A classificação financeira dos clientes"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O funil organiza o avanço das oportunidades ao longo do processo comercial."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma oportunidade deve avançar no funil quando atender aos ___ da próxima etapa.",
+              "opcoes": [
+                "descontos",
+                "anúncios",
+                "critérios"
+              ],
+              "resposta": "critérios",
+              "explicacao": "Cada etapa deve possuir condições claras para evitar classificações incorretas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja recebeu sua proposta, mas ainda não decidiu contratar. Em qual etapa ela deve permanecer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Contratação confirmada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Proposta enviada ou em avaliação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Oportunidade encerrada"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Enviar uma proposta não significa concluir uma contratação. A oportunidade continua em avaliação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize as etapas deste funil comercial simplificado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Proposta enviada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Contato iniciado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Contratação confirmada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Lead identificado"
+                },
+                {
+                  "id": "e",
+                  "texto": "Lead qualificado"
+                }
+              ],
+              "resposta": [
+                "d",
+                "e",
+                "b",
+                "a",
+                "c"
+              ],
+              "explicacao": "Neste modelo, a oportunidade passa pela identificação, qualificação, conversa, proposta e contratação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia informou que não deseja continuar a negociação. Como atualizar o funil?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter como proposta em avaliação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Retornar à etapa de contato inicial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar como oportunidade encerrada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O funil precisa refletir a situação real. Uma decisão negativa clara encerra a negociação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Analisar o funil ajuda a identificar onde as oportunidades deixam de ___.",
+              "opcoes": [
+                "avançar",
+                "existir",
+                "custar"
+              ],
+              "resposta": "avançar",
+              "explicacao": "Observar a passagem entre etapas ajuda a identificar dificuldades no processo comercial."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Organizando sua operação comercial",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você possui diversas oportunidades em diferentes etapas. Qual estratégia facilita o acompanhamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Organizar todas as empresas apenas por ordem alfabética"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar um CRM com etapas, histórico e próximas ações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar somente as empresas que solicitaram preços"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Um CRM permite acompanhar o contexto e a situação de cada oportunidade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O funil comercial ajuda a visualizar o ___ das oportunidades.",
+              "opcoes": [
+                "avanço",
+                "patrimônio",
+                "faturamento"
+              ],
+              "resposta": "avanço",
+              "explicacao": "As etapas mostram como as oportunidades evoluem durante o processo comercial."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa recebeu uma proposta, outra solicitou uma demonstração e uma terceira recusou novos contatos. Qual organização é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Classificar todas como oportunidades em negociação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Classificar todas como leads quentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar cada uma conforme sua situação real"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "As oportunidades possuem condições diferentes. O CRM deve preservar essas diferenças."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a revisão diária do CRM antes dos retornos comerciais.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Realizar as ações apropriadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar os compromissos pendentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Atualizar as etapas das oportunidades"
+                },
+                {
+                  "id": "d",
+                  "texto": "Conferir o histórico e as preferências de contato"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Revise os compromissos e o contexto antes de realizar ações. Depois atualize os resultados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação indica que seu processo comercial precisa de melhorias?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Você esquece frequentemente demonstrações e retornos prometidos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Você encerra oportunidades após recusas definitivas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Você registra informações que ainda precisam ser verificadas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Compromissos esquecidos indicam uma dificuldade de organização. As outras práticas ajudam a manter registros responsáveis."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Metas de atividade devem ser compatíveis com sua capacidade de ___.",
+              "opcoes": [
+                "desconto",
+                "execução",
+                "publicação"
+              ],
+              "resposta": "execução",
+              "explicacao": "Uma meta precisa ser realizável sem comprometer outras responsabilidades ou a qualidade do trabalho."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oportunidade aparece duas vezes no CRM. Qual ação melhora a qualidade dos dados?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter os dois registros para contabilizar mais oportunidades"
+                },
+                {
+                  "id": "b",
+                  "texto": "Excluir ambos sem verificar as informações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Consolidar os registros e preservar o histórico relevante"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Consolidar duplicações evita distorções e mantém informações importantes disponíveis."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente informa que precisa consultar seu sócio antes de decidir. Como atualizar o CRM?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Contratação aprovada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Oportunidade em avaliação, aguardando decisão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Venda perdida"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Consultar outra pessoa faz parte da avaliação. Ainda não existe uma decisão definitiva."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a implantação inicial de uma rotina comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Organizar os horários e as tarefas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Executar a rotina planejada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir objetivos e etapas comerciais"
+                },
+                {
+                  "id": "d",
+                  "texto": "Avaliar os resultados e realizar ajustes"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b",
+                "d"
+              ],
+              "explicacao": "Uma rotina começa com objetivos claros, passa pela execução e melhora com a análise."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio torna uma operação comercial mais organizada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Processos claros, registros atualizados e compromissos cumpridos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar o maior número possível de ferramentas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Manter todas as oportunidades permanentemente abertas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A organização depende da qualidade dos processos, não da quantidade de ferramentas ou oportunidades."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Métricas e melhoria de resultados",
+      "licoes": [
+        {
+          "nome": "As métricas que realmente importam",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Métricas comerciais são indicadores que ajudam a acompanhar o desempenho da prospecção.",
+            "Você pode medir negócios pesquisados, leads qualificados, contatos realizados, respostas, reuniões, propostas e contratações.",
+            "O Papo avisa: números isolados não contam toda a história. Uma grande quantidade de contatos não significa uma operação eficiente."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual conjunto de métricas ajuda a avaliar um processo comercial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Seguidores, curtidas e quantidade de ferramentas instaladas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Leads qualificados, respostas, propostas e contratações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quantidade de mensagens e tamanho dos textos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Esses indicadores permitem acompanhar diferentes etapas da operação comercial."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma métrica comercial serve para acompanhar o ___ de uma atividade.",
+              "opcoes": [
+                "logotipo",
+                "contrato",
+                "desempenho"
+              ],
+              "resposta": "desempenho",
+              "explicacao": "As métricas ajudam a observar resultados e identificar possibilidades de melhoria."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em uma simulação, você pesquisou 50 empresas e identificou 20 compatíveis com sua oferta. Qual número representa os leads qualificados nessa avaliação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "20"
+                },
+                {
+                  "id": "b",
+                  "texto": "30"
+                },
+                {
+                  "id": "c",
+                  "texto": "50"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Das 50 empresas pesquisadas, 20 atenderam aos critérios utilizados na avaliação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a implantação de um acompanhamento de métricas.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Analisar os resultados registrados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir os indicadores importantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar os dados conforme os critérios definidos"
+                },
+                {
+                  "id": "d",
+                  "texto": "Escolher um período de avaliação"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "c",
+                "a"
+              ],
+              "explicacao": "Defina o que medir e o período analisado. Depois registre os dados e avalie os resultados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual erro pode distorcer a quantidade de oportunidades comerciais?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Registrar oportunidades encerradas separadamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir um período de análise"
+                },
+                {
+                  "id": "c",
+                  "texto": "Contabilizar a mesma empresa várias vezes como novo lead"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Registros duplicados podem aumentar artificialmente a quantidade de oportunidades."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Para comparar métricas corretamente, mantenha critérios ___.",
+              "opcoes": [
+                "variáveis",
+                "consistentes",
+                "desconhecidos"
+              ],
+              "resposta": "consistentes",
+              "explicacao": "Alterar a definição de uma métrica durante a análise pode tornar os resultados incomparáveis."
+            }
+          ]
+        },
+        {
+          "nome": "Calculando taxas de conversão",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Uma taxa de conversão representa a proporção de oportunidades que avançaram para determinada etapa.",
+            "Para calcular uma taxa, divida a quantidade de oportunidades convertidas pela quantidade de oportunidades elegíveis na etapa inicial. Multiplique por 100.",
+            "Em um exemplo fictício, 20 empresas responderam entre 100 empresas contatadas. A taxa de resposta foi de 20%. Isso não representa uma referência universal de mercado."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em uma simulação, 15 das 50 empresas contatadas responderam. Qual foi a taxa de resposta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "15%"
+                },
+                {
+                  "id": "b",
+                  "texto": "35%"
+                },
+                {
+                  "id": "c",
+                  "texto": "30%"
+                },
+                {
+                  "id": "d",
+                  "texto": "50%"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Divida 15 por 50 e multiplique por 100. O resultado é 30%."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Para calcular uma taxa percentual, multiplique a proporção por ___.",
+              "opcoes": [
+                "100",
+                "10",
+                "1000"
+              ],
+              "resposta": "100",
+              "explicacao": "Multiplicar a proporção por 100 transforma o resultado em uma porcentagem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em um exemplo fictício, 4 das 20 propostas enviadas resultaram em contratação. Qual foi a taxa de conversão de propostas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "4%"
+                },
+                {
+                  "id": "b",
+                  "texto": "20%"
+                },
+                {
+                  "id": "c",
+                  "texto": "25%"
+                },
+                {
+                  "id": "d",
+                  "texto": "80%"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Divida 4 por 20 e multiplique por 100. A taxa de conversão foi de 20%."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o cálculo de uma taxa de conversão.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Multiplicar o resultado por 100"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir a etapa analisada e seu grupo de oportunidades"
+                },
+                {
+                  "id": "c",
+                  "texto": "Contar quantas oportunidades desse grupo avançaram"
+                },
+                {
+                  "id": "d",
+                  "texto": "Dividir as conversões pelo total elegível"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "d",
+                "a"
+              ],
+              "explicacao": "Utilize um grupo bem definido, conte as conversões e aplique a fórmula percentual."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Nenhuma proposta foi enviada durante o período analisado. Como registrar a taxa de conversão de propostas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "0%, porque nenhuma venda aconteceu"
+                },
+                {
+                  "id": "b",
+                  "texto": "100%, porque nenhuma proposta foi recusada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não calculável para esse período"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Sem propostas enviadas, o denominador é zero. Não é possível calcular essa taxa por divisão."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma taxa de conversão observada no passado não representa uma ___ de resultados futuros.",
+              "opcoes": [
+                "garantia",
+                "medição",
+                "referência"
+              ],
+              "resposta": "garantia",
+              "explicacao": "Resultados futuros podem mudar conforme o mercado, a oferta e as características das oportunidades."
+            }
+          ]
+        },
+        {
+          "nome": "Encontrando gargalos no funil",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Um gargalo é uma dificuldade que limita o avanço das oportunidades em determinada etapa do processo.",
+            "Se muitas empresas recebem propostas, mas poucas contratam, investigue fatores como escopo, preço, confiança e adequação da solução.",
+            "Teste melhorias de maneira organizada. Alterar vários elementos ao mesmo tempo dificulta identificar qual mudança influenciou os resultados."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você encontra muitos negócios, mas poucos atendem aos critérios do cliente ideal. Qual etapa merece investigação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pesquisa e seleção de oportunidades"
+                },
+                {
+                  "id": "b",
+                  "texto": "Formalização dos contratos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Suporte após a entrega"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A baixa compatibilidade dos negócios encontrados indica que a pesquisa e os critérios de seleção precisam ser avaliados."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma dificuldade que limita o avanço de um processo pode ser chamada de ___.",
+              "opcoes": [
+                "portfólio",
+                "gargalo",
+                "escopo"
+              ],
+              "resposta": "gargalo",
+              "explicacao": "O gargalo representa um ponto que dificulta ou limita o desempenho da operação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em uma simulação, muitas pessoas conhecem sua demonstração, mas poucas solicitam propostas. Qual ação é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Reduzir imediatamente todos os preços"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aumentar a quantidade de apresentações sem mudar o processo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Investigar se a demonstração atende às necessidades do público"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Antes de alterar preços ou aumentar atividades, investigue as possíveis causas da dificuldade."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um ciclo de melhoria comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar uma mudança específica"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar uma etapa com dificuldade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comparar os resultados"
+                },
+                {
+                  "id": "d",
+                  "texto": "Investigar possíveis causas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Identifique o problema, formule hipóteses, teste uma mudança e avalie seus efeitos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você testa duas abordagens comerciais. O primeiro grupo pertence a um nicho e o segundo a outro completamente diferente. Qual cuidado é necessário?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Considerar que o melhor resultado foi causado exclusivamente pela mensagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reconhecer que diferenças entre os públicos também podem influenciar os resultados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Considerar os grupos equivalentes porque ambos são empresas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Públicos diferentes podem apresentar necessidades e comportamentos distintos, dificultando a comparação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um teste comercial deve manter condições comparáveis sempre que ___.",
+              "opcoes": [
+                "lucrativo",
+                "obrigatório",
+                "possível"
+              ],
+              "resposta": "possível",
+              "explicacao": "Condições semelhantes ajudam a reduzir fatores que poderiam confundir a interpretação dos resultados."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: O estrategista das métricas",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em uma operação fictícia, 80 empresas foram pesquisadas e 32 atenderam aos critérios de qualificação. Qual foi a taxa de qualificação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "32%"
+                },
+                {
+                  "id": "b",
+                  "texto": "40%"
+                },
+                {
+                  "id": "c",
+                  "texto": "48%"
+                },
+                {
+                  "id": "d",
+                  "texto": "60%"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Divida 32 por 80 e multiplique por 100. O resultado é 40%."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma taxa precisa de um numerador e um ___ diferente de zero.",
+              "opcoes": [
+                "orçamento",
+                "indicador",
+                "denominador"
+              ],
+              "resposta": "denominador",
+              "explicacao": "O denominador representa o total utilizado como base do cálculo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em um exemplo fictício, 10 reuniões foram realizadas e 6 resultaram em propostas. Qual foi a taxa de conversão de reuniões em propostas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "60%"
+                },
+                {
+                  "id": "b",
+                  "texto": "40%"
+                },
+                {
+                  "id": "c",
+                  "texto": "10%"
+                },
+                {
+                  "id": "d",
+                  "texto": "6%"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Seis dividido por dez corresponde a 0,6. Multiplicando por 100, temos 60%."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma análise de desempenho baseada em métricas.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Formular hipóteses sobre as dificuldades"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reunir os registros do período"
+                },
+                {
+                  "id": "c",
+                  "texto": "Testar uma melhoria"
+                },
+                {
+                  "id": "d",
+                  "texto": "Calcular as taxas relevantes"
+                },
+                {
+                  "id": "e",
+                  "texto": "Identificar possíveis gargalos"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "e",
+                "a",
+                "c"
+              ],
+              "explicacao": "A análise começa com dados confiáveis, passa pelo diagnóstico e termina com um teste de melhoria."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um teste fictício obteve 5 respostas em 10 contatos. Outro obteve 30 respostas em 100 contatos. Qual interpretação é correta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O segundo teste possui a maior taxa de resposta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os dois testes possuem a mesma taxa"
+                },
+                {
+                  "id": "c",
+                  "texto": "O primeiro possui maior taxa observada, mas os tamanhos dos grupos exigem cautela"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "As taxas foram de 50% e 30%, respectivamente. Entretanto, o primeiro grupo é menor e pode apresentar maior variação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma quantidade pequena de observações pode produzir resultados menos ___.",
+              "opcoes": [
+                "estáveis",
+                "comerciais",
+                "organizados"
+              ],
+              "resposta": "estáveis",
+              "explicacao": "Em grupos pequenos, poucas mudanças podem alterar bastante a porcentagem observada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você percebeu uma queda na taxa de contratação. O que os dados permitem concluir inicialmente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Seus preços necessariamente estão altos"
+                },
+                {
+                  "id": "b",
+                  "texto": "O resultado piorou e suas possíveis causas precisam ser investigadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Seu nicho deixou de possuir demanda"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma métrica identifica uma mudança, mas não revela automaticamente sua causa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em uma simulação, 8 entre 40 empresas responderam. Dessas 8, 2 contrataram. Qual foi a taxa de contratação entre as empresas que responderam?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "5%"
+                },
+                {
+                  "id": "b",
+                  "texto": "20%"
+                },
+                {
+                  "id": "c",
+                  "texto": "25%"
+                },
+                {
+                  "id": "d",
+                  "texto": "40%"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A pergunta considera somente as 8 empresas que responderam. Divida 2 por 8 e multiplique por 100."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um teste comercial que busca avaliar uma mudança específica.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar os resultados de cada grupo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o elemento que será testado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comparar os resultados considerando as limitações"
+                },
+                {
+                  "id": "d",
+                  "texto": "Executar o teste em condições semelhantes"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Defina a mudança, execute o teste, registre os dados e interprete os resultados com cautela."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é o principal objetivo de acompanhar métricas comerciais?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Tomar decisões melhores com base em evidências"
+                },
+                {
+                  "id": "b",
+                  "texto": "Garantir uma quantidade fixa de vendas futuras"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aumentar todos os indicadores simultaneamente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "As métricas orientam decisões e melhorias. Elas não garantem resultados nem substituem a análise do contexto."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Inteligência artificial aplicada à prospecção",
+      "licoes": [
+        {
+          "nome": "Usando IA como assistente comercial",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Ferramentas de IA, como ChatGPT, Claude e Gemini, podem ajudar a organizar informações, analisar critérios comerciais e preparar rascunhos.",
+            "Forneça contexto, explique sua oferta e informe quais critérios a IA deve utilizar para avaliar uma oportunidade.",
+            "A IA pode inventar informações ou interpretar dados incorretamente. Revise os resultados antes de tomar decisões comerciais."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual atividade pode ser auxiliada por uma ferramenta de IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Garantir que todos os leads realizem uma compra"
+                },
+                {
+                  "id": "b",
+                  "texto": "Organizar informações comerciais previamente fornecidas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Descobrir com certeza o orçamento de qualquer empresa"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A IA pode organizar e analisar informações disponíveis. Ela não conhece automaticamente dados desconhecidos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma instrução enviada a uma ferramenta de IA pode ser chamada de ___.",
+              "opcoes": [
+                "lead",
+                "pipeline",
+                "prompt"
+              ],
+              "resposta": "prompt",
+              "explicacao": "O prompt informa à IA qual tarefa deve realizar e quais condições precisa considerar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prompt é mais adequado para analisar uma lista de oportunidades?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Classifique os negócios conforme os critérios fornecidos e sinalize informações desconhecidas."
+                },
+                {
+                  "id": "b",
+                  "texto": "Descubra quais empresas certamente vão contratar meu serviço."
+                },
+                {
+                  "id": "c",
+                  "texto": "Preencha todos os campos vazios com as informações mais prováveis."
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma instrução com critérios claros e tratamento adequado de informações desconhecidas reduz erros."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma análise de oportunidades com auxílio de IA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Solicitar uma análise baseada nos critérios"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o perfil de cliente ideal"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar as classificações produzidas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Preparar os dados comerciais necessários"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Defina os critérios e prepare os dados antes de solicitar a análise. A revisão humana continua necessária."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA afirma que determinada empresa não possui site, mas não apresenta evidências. Como registrar essa informação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Empresa definitivamente sem site"
+                },
+                {
+                  "id": "b",
+                  "texto": "Lead quente confirmado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Informação pendente de verificação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma afirmação gerada por IA não substitui a verificação em fontes confiáveis."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A inteligência artificial deve auxiliar a decisão comercial, não substituir a ___ humana.",
+              "opcoes": [
+                "infraestrutura",
+                "avaliação",
+                "mensalidade"
+              ],
+              "resposta": "avaliação",
+              "explicacao": "O profissional continua responsável por verificar informações e tomar decisões adequadas."
+            }
+          ]
+        },
+        {
+          "nome": "Automatizando tarefas com responsabilidade",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Uma automação executa tarefas seguindo condições previamente definidas. Ela pode ajudar a organizar registros, criar lembretes e preparar rascunhos.",
+            "Comece pelas tarefas repetitivas de menor risco. Mantenha revisão humana nas decisões que envolvem comunicação comercial ou informações importantes.",
+            "Proteja os dados utilizados. Evite compartilhar senhas, chaves de API, informações confidenciais e dados pessoais desnecessários com ferramentas de IA."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual tarefa é uma boa candidata para uma primeira automação comercial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar propostas automaticamente para todos os contatos encontrados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aprovar contratos sem consultar os responsáveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criar lembretes internos de retornos previamente combinados"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Lembretes internos auxiliam a organização sem iniciar contatos ou assumir compromissos automaticamente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de automatizar um processo, é importante definir suas ___ de execução.",
+              "opcoes": [
+                "condições",
+                "promoções",
+                "receitas"
+              ],
+              "resposta": "condições",
+              "explicacao": "As condições determinam quando e como uma automação deve executar determinada tarefa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação não deve ser incluída desnecessariamente em um prompt de prospecção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O segmento comercial da empresa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Senhas e chaves privadas de acesso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Os critérios do cliente ideal"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Senhas e chaves privadas são credenciais sensíveis e devem permanecer protegidas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a implantação de uma automação interna de lembretes.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar com registros fictícios"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir as condições que criam um lembrete"
+                },
+                {
+                  "id": "c",
+                  "texto": "Colocar a automação em uso e acompanhar seu funcionamento"
+                },
+                {
+                  "id": "d",
+                  "texto": "Configurar a tarefa automatizada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Defina as condições, configure a tarefa, teste seu comportamento e acompanhe após a implantação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma automação criou um lembrete para uma oportunidade que foi encerrada. Qual melhoria deve ser realizada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Adicionar uma condição que verifique se a oportunidade continua ativa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar lembretes mais frequentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Remover o registro da recusa"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Verificar o status da oportunidade evita tarefas inadequadas após seu encerramento."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de utilizar comercialmente uma automação, realize ___.",
+              "opcoes": [
+                "cobranças",
+                "contratações",
+                "testes"
+              ],
+              "resposta": "testes",
+              "explicacao": "Testar permite identificar erros e situações inesperadas antes de utilizar dados ou processos reais."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Gerenciando oportunidades com IA",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Simule uma reunião com um assistente comercial de IA. Você oferece sites institucionais e sistemas simples de agendamento. Avalie as oportunidades apresentadas, defina prioridades e organize as próximas ações.",
+              "personagem": "Interprete Papo, assistente comercial da Lábia. Apresente quatro oportunidades fictícias. A primeira é uma barbearia que solicitou uma demonstração de agendamento para hoje. A segunda é uma loja de roupas que procura exclusivamente um sistema complexo de estoque. A terceira é uma academia cujo site não foi localizado durante uma pesquisa inicial, mas que ainda não demonstrou interesse. A quarta é uma oficina que solicitou não receber novas ofertas. Peça ao aluno que classifique as oportunidades, organize prioridades e indique quais tarefas poderiam ser automatizadas. Questione classificações baseadas em suposições. Não invente dados adicionais, valores financeiros ou contatos reais. Após até oito mensagens do aluno, apresente um feedback com os acertos e as correções necessárias.",
+              "abertura": "Bora organizar sua operação? Temos uma barbearia aguardando demonstração hoje, uma loja procurando um sistema de estoque, uma academia com site não localizado e uma oficina que recusou novas ofertas. Qual oportunidade você priorizaria e por quê?",
+              "objetivo": "Aplicar os conceitos de qualificação, CRM, priorização, acompanhamento e automação responsável em uma situação comercial simulada.",
+              "criterios": [
+                "Priorizar a demonstração solicitada pela barbearia",
+                "Reconhecer a incompatibilidade da necessidade da loja com a oferta",
+                "Classificar a situação do site da academia como pendente de verificação",
+                "Não presumir interesse comercial da academia",
+                "Respeitar a recusa da oficina",
+                "Definir etapas comerciais coerentes",
+                "Propor automações internas úteis",
+                "Manter revisão humana nas decisões relevantes",
+                "Perde pontos ao inventar informações comerciais",
+                "Perde pontos ao confundir interesse com contratação",
+                "Perde pontos ao sugerir contatos após uma recusa",
+                "Perde pontos ao automatizar ações sem considerar suas condições"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão final: Construindo sua máquina de clientes",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você oferece sistemas de agendamento. Qual oportunidade deve receber maior prioridade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma loja que procura um sistema de estoque"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um salão que confirmou sua necessidade e solicitou uma demonstração"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma academia com muitos seguidores, mas necessidade desconhecida"
+                },
+                {
+                  "id": "d",
+                  "texto": "Uma barbearia que recusou novos contatos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O salão apresenta necessidade compatível e interesse demonstrado. Isso permite avançar para a demonstração solicitada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A IA pode auxiliar na classificação de oportunidades, mas seus resultados precisam ser ___.",
+              "opcoes": [
+                "automatizados",
+                "publicados",
+                "revisados"
+              ],
+              "resposta": "revisados",
+              "explicacao": "A revisão permite identificar erros, informações inventadas e classificações inadequadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma lista contém empresas com sites não localizados. Qual instrução para a IA é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Organize os registros e mantenha as informações não verificadas identificadas como pendentes."
+                },
+                {
+                  "id": "b",
+                  "texto": "Classifique todas as empresas como definitivamente sem site."
+                },
+                {
+                  "id": "c",
+                  "texto": "Estime quanto cada empresa está perdendo por não ter site."
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A IA deve preservar a diferença entre informações verificadas e hipóteses."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um ciclo completo de prospecção profissional.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Realizar os acompanhamentos apropriados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pesquisar potenciais clientes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir o nicho e o cliente ideal"
+                },
+                {
+                  "id": "d",
+                  "texto": "Analisar os resultados e ajustar o processo"
+                },
+                {
+                  "id": "e",
+                  "texto": "Qualificar e organizar as oportunidades"
+                },
+                {
+                  "id": "f",
+                  "texto": "Iniciar conversas pelos canais adequados"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "e",
+                "f",
+                "a",
+                "d"
+              ],
+              "explicacao": "A prospecção profissional começa com estratégia, passa pela pesquisa e comunicação, e melhora por meio da análise."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em uma simulação, 100 empresas foram contatadas adequadamente, 20 responderam e 5 contrataram. Qual foi a taxa de contratação considerando todas as empresas contatadas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "20%"
+                },
+                {
+                  "id": "b",
+                  "texto": "25%"
+                },
+                {
+                  "id": "c",
+                  "texto": "5%"
+                },
+                {
+                  "id": "d",
+                  "texto": "15%"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Cinco contratações divididas por 100 empresas contatadas resultam em uma taxa de 5%. Os números são exclusivamente hipotéticos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma operação comercial saudável utiliza automação para reduzir tarefas repetitivas e preservar a qualidade do ___.",
+              "opcoes": [
+                "desconto",
+                "atendimento",
+                "faturamento"
+              ],
+              "resposta": "atendimento",
+              "explicacao": "Automatizar tarefas deve facilitar o trabalho sem prejudicar a experiência ou as escolhas do cliente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Seu CRM apresenta muitos leads qualificados, mas poucas propostas são solicitadas. Qual é o próximo passo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Investigar a comunicação, a oferta e as necessidades apresentadas pelos leads"
+                },
+                {
+                  "id": "b",
+                  "texto": "Classificar todos os leads como interessados em contratar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aumentar automaticamente a frequência dos contatos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Investigar as possíveis causas permite melhorar a etapa comercial que apresenta dificuldade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ferramenta de IA solicita acesso completo a todas as informações do seu CRM para gerar um relatório simples. Qual atitude é mais responsável?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Fornecer todos os dados para aumentar a precisão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Compartilhar credenciais administrativas para facilitar a integração"
+                },
+                {
+                  "id": "c",
+                  "texto": "Avaliar as permissões e fornecer apenas os dados necessários para a tarefa"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Limitar os dados e as permissões reduz a exposição de informações desnecessárias."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a melhoria de uma operação comercial com auxílio de IA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Revisar e testar a melhoria selecionada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar possíveis melhorias com auxílio da IA"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reunir métricas e informações confiáveis"
+                },
+                {
+                  "id": "d",
+                  "texto": "Avaliar os novos resultados"
+                },
+                {
+                  "id": "e",
+                  "texto": "Identificar uma dificuldade no processo"
+                }
+              ],
+              "resposta": [
+                "c",
+                "e",
+                "b",
+                "a",
+                "d"
+              ],
+              "explicacao": "Utilize dados confiáveis, identifique a dificuldade, avalie sugestões, teste uma melhoria e acompanhe seus efeitos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você concluiu o curso de prospecção. Qual princípio deve orientar sua operação comercial daqui em diante?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Encontrar o maior número possível de contatos e automatizar todas as abordagens"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar oportunidades relevantes, organizar processos, medir resultados e melhorar continuamente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Repetir sempre a mesma estratégia, independentemente dos resultados"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Parabéns! Você concluiu a trilha de Prospecção da Lábia. O Papo tem uma última missão: transforme seu conhecimento em uma rotina organizada, responsável e orientada por resultados reais. Continue aprendendo, testando e evoluindo."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

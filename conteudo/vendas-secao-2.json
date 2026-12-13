@@ -1,0 +1,1449 @@
+{
+  "trilha": "vendas",
+  "secao": {
+    "numero": 2,
+    "nome": "Conversa"
+  },
+  "unidades": [
+    {
+      "nome": "Como abrir uma conversa",
+      "licoes": [
+        {
+          "nome": "A primeira impressão",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Os primeiros momentos de uma conversa ajudam o cliente a decidir se vale a pena continuar ouvindo você.",
+            "Apresente-se, explique o motivo do contato e demonstre interesse pelo negócio. Não comece despejando uma oferta.",
+            "O Papo avisa: você está conversando com uma pessoa, não com uma carteira ambulante."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a melhor maneira de iniciar uma conversa comercial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar todos os planos disponíveis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentar-se e explicar o motivo do contato"
+                },
+                {
+                  "id": "c",
+                  "texto": "Perguntar quanto o cliente pode gastar"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma apresentação clara cria contexto. Falar de planos ou orçamento cedo demais pode tornar a conversa desconfortável."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma boa primeira impressão começa com clareza e ___.",
+              "opcoes": [
+                "urgência",
+                "insistência",
+                "respeito"
+              ],
+              "resposta": "respeito",
+              "explicacao": "Respeitar o tempo e a atenção do cliente ajuda a construir uma conversa saudável."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você vai conversar com o dono de uma academia. O que deve fazer antes?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conhecer informações básicas sobre a academia"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar uma proposta definitiva"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolher o plano mais completo para oferecer"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Conhecer o negócio permite iniciar uma conversa relevante sem presumir necessidades."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma abertura comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Explicar o motivo do contato"
+                },
+                {
+                  "id": "b",
+                  "texto": "Fazer uma pergunta relevante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cumprimentar e se apresentar"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "Primeiro identifique-se, depois contextualize a conversa e abra espaço para o cliente participar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cliente informa que está ocupado. Qual é a melhor resposta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Prometer que a apresentação será rápida e continuar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar imediatamente uma proposta completa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Perguntar se existe um momento melhor para conversar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Respeitar a disponibilidade demonstra profissionalismo e evita pressionar o cliente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de apresentar uma oferta, estabeleça o ___ da conversa.",
+              "opcoes": [
+                "contexto",
+                "desconto",
+                "contrato"
+              ],
+              "resposta": "contexto",
+              "explicacao": "O contexto ajuda o cliente a entender quem você é e por que está entrando em contato."
+            }
+          ]
+        },
+        {
+          "nome": "Criando conexão com o cliente",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Criar conexão é demonstrar interesse verdadeiro pelo cliente e pela realidade do negócio dele.",
+            "Adapte sua linguagem. Um dono de pizzaria pode entender melhor uma explicação sobre pedidos do que sobre APIs e integrações.",
+            "Não invente afinidades ou elogios. Uma observação verdadeira sobre o negócio vale mais que uma simpatia forçada."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual atitude ajuda a criar conexão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar muitos termos técnicos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Demonstrar interesse verdadeiro pelo negócio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Concordar com tudo que o cliente diz"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Interesse verdadeiro ajuda a construir confiança. Concordar com tudo ou usar linguagem complexa não garante conexão."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Adapte sua ___ ao nível de conhecimento do cliente.",
+              "opcoes": [
+                "linguagem",
+                "identidade",
+                "experiência"
+              ],
+              "resposta": "linguagem",
+              "explicacao": "Uma comunicação adequada facilita o entendimento sem exigir conhecimento técnico."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Como explicar uma automação para um dono de salão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ela utiliza diferentes endpoints"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ela possui uma arquitetura assíncrona"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ela pode ajudar a organizar agendamentos automaticamente"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa opção relaciona a tecnologia à rotina do salão, tornando a explicação mais fácil."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma conversa que busca criar conexão.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Escutar a resposta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conhecer o negócio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Fazer uma pergunta contextualizada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Adaptar a conversa"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Conheça o contexto, pergunte, escute e adapte sua comunicação ao que descobriu."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você encontrou uma loja com um catálogo bem organizado. Como iniciar uma conversa relevante?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Comentar sobre o catálogo e perguntar como os pedidos funcionam"
+                },
+                {
+                  "id": "b",
+                  "texto": "Afirmar que a loja precisa substituir o catálogo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Elogiar genericamente e enviar uma oferta"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma observação verdadeira seguida de uma pergunta demonstra preparação e interesse."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Criar conexão não significa fingir uma ___.",
+              "opcoes": [
+                "necessidade",
+                "afinidade",
+                "solução"
+              ],
+              "resposta": "afinidade",
+              "explicacao": "Não é necessário inventar interesses em comum. Seja educado e genuíno."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Começando do jeito certo",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Inicie uma conversa comercial com a proprietária de um salão de beleza. Apresente-se e descubra se ela está disponível para conversar.",
+              "personagem": "Interprete Camila, proprietária de um salão fictício. Ela é educada, objetiva e está trabalhando. Recebe contatos comerciais com frequência e prefere conversas claras. Possui um Instagram ativo e organiza os agendamentos pelo WhatsApp. Responda naturalmente conforme o aluno conduzir a conversa. Não ensine durante a simulação. Após até seis mensagens do aluno, encerre e apresente um feedback curto.",
+              "abertura": "Oi, tudo bem? Em que posso ajudar?",
+              "objetivo": "Apresentar-se, explicar o motivo do contato, demonstrar interesse pelo salão e obter abertura para continuar a conversa.",
+              "criterios": [
+                "Apresentar-se com clareza",
+                "Explicar o motivo do contato",
+                "Demonstrar interesse verdadeiro pelo negócio",
+                "Utilizar linguagem simples e natural",
+                "Respeitar a disponibilidade da cliente",
+                "Fazer uma pergunta relevante",
+                "Perde pontos ao enviar uma oferta sem contextualização",
+                "Perde pontos ao inventar informações sobre o salão",
+                "Perde pontos ao insistir após uma recusa"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: A primeira conversa",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual abertura demonstra maior preparação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Olá, trabalho com tecnologia. Quer conhecer meus planos?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Olá, vi o catálogo da sua loja. Trabalho com soluções digitais e gostaria de entender como vocês recebem pedidos."
+                },
+                {
+                  "id": "c",
+                  "texto": "Olá, tenho uma solução moderna para qualquer empresa."
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Essa abordagem apresenta contexto, identifica o serviço e abre espaço para uma conversa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma abordagem personalizada considera o ___ do negócio.",
+              "opcoes": [
+                "contexto",
+                "desconto",
+                "contrato"
+              ],
+              "resposta": "contexto",
+              "explicacao": "Conhecer a realidade do negócio permite iniciar conversas mais relevantes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cliente responde que está atendendo naquele momento. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar uma apresentação para ele analisar imediatamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Continuar com uma pergunta rápida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Respeitar o momento e perguntar se prefere conversar depois"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O cliente informou que está ocupado. Respeitar essa condição é mais importante que avançar na apresentação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a abertura de uma conversa profissional.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Explicar o motivo do contato"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escutar a resposta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar-se"
+                },
+                {
+                  "id": "d",
+                  "texto": "Fazer uma pergunta contextualizada"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "d",
+                "b"
+              ],
+              "explicacao": "Uma abertura organizada facilita a compreensão e permite que o cliente participe."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um comerciante não conhece termos de programação. Como você deve explicar seu serviço?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Relacionando a solução às atividades do negócio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentando toda a arquitetura técnica"
+                },
+                {
+                  "id": "c",
+                  "texto": "Evitando explicar como a solução funciona"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Explicações práticas tornam a tecnologia compreensível sem esconder informações importantes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma conversa comercial deve começar com interesse ___ pelo cliente.",
+              "opcoes": [
+                "imediato",
+                "genuíno",
+                "financeiro"
+              ],
+              "resposta": "genuíno",
+              "explicacao": "O interesse genuíno permite conhecer a realidade do cliente em vez de pensar apenas na contratação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você percebe que uma oficina não possui site. Qual afirmação é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sua oficina está perdendo clientes por não ter site"
+                },
+                {
+                  "id": "b",
+                  "texto": "Seu atendimento precisa ser modernizado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gostaria de entender como seus clientes encontram informações sobre a oficina"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa opção investiga o cenário sem inventar problemas ou resultados negativos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual comportamento prejudica a conexão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Inventar afinidades para parecer próximo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Adaptar a linguagem ao cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Demonstrar curiosidade sobre o negócio"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma conexão baseada em informações falsas pode comprometer a confiança."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize sua preparação antes do contato.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Preparar uma pergunta relevante"
+                },
+                {
+                  "id": "b",
+                  "texto": "Iniciar a conversa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pesquisar o negócio"
+                },
+                {
+                  "id": "d",
+                  "texto": "Identificar informações úteis"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "A preparação permite transformar informações públicas do negócio em uma abordagem contextualizada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é o principal objetivo da primeira conversa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar o maior número possível de benefícios"
+                },
+                {
+                  "id": "b",
+                  "texto": "Estabelecer uma comunicação e conhecer o cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conseguir um compromisso financeiro"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A primeira conversa estabelece uma base para compreender se existe uma oportunidade comercial adequada."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Fazendo as perguntas certas",
+      "licoes": [
+        {
+          "nome": "Perguntas abertas e fechadas",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Perguntas abertas incentivam respostas detalhadas. Por exemplo: como vocês organizam os agendamentos atualmente?",
+            "Perguntas fechadas costumam buscar uma informação específica. Por exemplo: vocês utilizam algum sistema de agendamento?",
+            "Use perguntas abertas para descobrir informações e fechadas para confirmar detalhes."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual destas perguntas é aberta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Vocês possuem um site?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como vocês recebem os pedidos atualmente?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Vocês atendem pelo WhatsApp?"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Essa pergunta permite uma resposta detalhada sobre o funcionamento do negócio."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Perguntas ___ ajudam a descobrir informações que ainda não conhecemos.",
+              "opcoes": [
+                "fechadas",
+                "retóricas",
+                "abertas"
+              ],
+              "resposta": "abertas",
+              "explicacao": "Perguntas abertas permitem que o cliente explique sua realidade com mais detalhes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual pergunta fechada ajuda a confirmar uma informação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Vocês aceitam agendamentos online?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como funciona a rotina de atendimento?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quais dificuldades vocês encontram diariamente?"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa pergunta busca confirmar uma informação específica."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma investigação simples.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar detalhes específicos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Fazer uma pergunta aberta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escutar a explicação do cliente"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Primeiro explore o assunto, depois escute e confirme os detalhes importantes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você quer entender como uma pizzaria recebe pedidos. Qual pergunta é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Vocês precisam de automação?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Vocês querem trocar o sistema atual?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Como funciona o processo desde o pedido até a entrega?"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa pergunta permite conhecer todo o processo antes de sugerir mudanças."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Perguntas fechadas são úteis para ___ informações específicas.",
+              "opcoes": [
+                "confirmar",
+                "inventar",
+                "substituir"
+              ],
+              "resposta": "confirmar",
+              "explicacao": "Elas ajudam a verificar detalhes sem precisar reiniciar toda a investigação."
+            }
+          ]
+        },
+        {
+          "nome": "Escuta ativa",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Escutar ativamente significa prestar atenção para compreender, e não apenas esperar sua vez de falar.",
+            "Se o cliente diz que perde muito tempo respondendo mensagens, explore essa informação antes de apresentar sua solução.",
+            "O Papo avisa: a melhor resposta muitas vezes nasce daquilo que o próprio cliente acabou de contar."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual comportamento representa escuta ativa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Preparar sua apresentação enquanto o cliente fala"
+                },
+                {
+                  "id": "b",
+                  "texto": "Interromper para apresentar uma solução"
+                },
+                {
+                  "id": "c",
+                  "texto": "Prestar atenção e fazer perguntas relacionadas à resposta"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Escuta ativa envolve compreender a resposta e aprofundar informações relevantes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Escutar ativamente significa tentar ___ o cliente.",
+              "opcoes": [
+                "convencer",
+                "compreender",
+                "impressionar"
+              ],
+              "resposta": "compreender",
+              "explicacao": "O objetivo da escuta é conhecer a perspectiva do cliente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cliente afirma que recebe mensagens demais. Qual resposta demonstra escuta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Quais tipos de mensagens mais ocupam seu tempo?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Então você precisa contratar minha automação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Meu sistema possui várias integrações"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa resposta aprofunda o problema relatado sem presumir uma solução."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma sequência de escuta ativa.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar se entendeu corretamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Fazer uma pergunta complementar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escutar a resposta completa"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "Escute, confirme seu entendimento e aprofunde a informação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual frase ajuda a confirmar seu entendimento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Então você certamente precisa de um site"
+                },
+                {
+                  "id": "b",
+                  "texto": "Se entendi certo, seu maior desafio é organizar os horários. É isso?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Eu já sei exatamente como resolver tudo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Resumir o que ouviu permite que o cliente confirme ou corrija sua interpretação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de responder, evite ___ o cliente.",
+              "opcoes": [
+                "entender",
+                "consultar",
+                "interromper"
+              ],
+              "resposta": "interromper",
+              "explicacao": "Interrupções podem impedir que informações importantes sejam compartilhadas."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Pergunte antes de oferecer",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Converse com o proprietário de uma pizzaria. Utilize perguntas abertas, fechadas e escuta ativa para entender o funcionamento do negócio.",
+              "personagem": "Interprete Rafael, proprietário de uma pizzaria fictícia. Os pedidos chegam pelo telefone e WhatsApp. Nos horários movimentados, a equipe precisa dividir a atenção entre atendimento e cozinha. Alguns pedidos precisam ser confirmados novamente por falta de organização. Rafael não sabe se precisa de um site ou automação. Revele informações somente quando forem perguntadas. Não ofereça sugestões ao aluno durante a conversa. Após até sete mensagens do aluno, encerre e apresente um feedback curto.",
+              "abertura": "A gente recebe bastante pedido pelo WhatsApp. Funciona, mas tem dias que fica complicado.",
+              "objetivo": "Compreender os canais de atendimento, descobrir as dificuldades operacionais e confirmar as informações antes de recomendar qualquer solução.",
+              "criterios": [
+                "Fazer pelo menos duas perguntas abertas relevantes",
+                "Utilizar perguntas fechadas para confirmar detalhes",
+                "Demonstrar escuta ativa",
+                "Aprofundar informações fornecidas pelo cliente",
+                "Resumir o cenário para confirmar o entendimento",
+                "Evitar perguntas que induzam respostas",
+                "Perde pontos ao recomendar uma solução sem investigar",
+                "Perde pontos ao ignorar informações já compartilhadas",
+                "Perde pontos ao prometer resultados sem evidências"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: O mestre das perguntas",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual pergunta permite investigar o atendimento de uma clínica?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Como funciona o agendamento dos pacientes?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Vocês querem contratar uma automação?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Vocês precisam de um site novo?"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa pergunta explora o funcionamento atual sem presumir qual solução é necessária."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Perguntas abertas exploram. Perguntas fechadas ___.",
+              "opcoes": [
+                "pressionam",
+                "confirmam",
+                "substituem"
+              ],
+              "resposta": "confirmam",
+              "explicacao": "Os dois formatos se complementam durante uma investigação comercial."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cliente afirma que esquece alguns agendamentos. Qual pergunta aprofunda o assunto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Você prefere um plano mensal?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Você gostaria de um site moderno?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Em quais situações esses esquecimentos costumam acontecer?"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Investigar as situações ajuda a descobrir a origem e o contexto do problema."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma investigação comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Aprofundar dificuldades"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar o entendimento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conhecer o processo atual"
+                },
+                {
+                  "id": "d",
+                  "texto": "Escutar o relato"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "Conhecer o processo e escutar o relato permite aprofundar dificuldades antes de confirmar conclusões."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual destas perguntas induz o cliente a concordar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Como funciona seu atendimento?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Você concorda que seu atendimento está ultrapassado?"
+                },
+                {
+                  "id": "c",
+                  "texto": "O que funciona bem no atendimento atual?"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Essa pergunta apresenta uma conclusão pronta e pode influenciar a resposta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Resumir a resposta do cliente ajuda a verificar seu ___.",
+              "opcoes": [
+                "orçamento",
+                "entendimento",
+                "contrato"
+              ],
+              "resposta": "entendimento",
+              "explicacao": "A confirmação permite corrigir interpretações antes de avançar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cliente responde de maneira vaga. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir um exemplo concreto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Completar a resposta com suas próprias suposições"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ignorar a informação e apresentar o produto"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Exemplos concretos ajudam a transformar respostas vagas em informações úteis."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual comportamento demonstra uma escuta ruim?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar uma informação importante"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir detalhes sobre uma dificuldade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Repetir uma pergunta que o cliente já respondeu claramente"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Repetir perguntas já respondidas pode demonstrar falta de atenção e tornar a conversa cansativa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a exploração de uma dificuldade relatada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar o cenário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Solicitar um exemplo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escutar a dificuldade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Investigar quando acontece"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a"
+              ],
+              "explicacao": "Exemplos e informações sobre frequência ajudam a compreender melhor a dificuldade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é o principal objetivo de fazer boas perguntas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conduzir o cliente até uma resposta específica"
+                },
+                {
+                  "id": "b",
+                  "texto": "Compreender a realidade do negócio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Demonstrar superioridade técnica"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Boas perguntas ajudam a identificar necessidades reais e avaliar possíveis soluções."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Descobrindo a dor do cliente",
+      "licoes": [
+        {
+          "nome": "O problema por trás do problema",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Dor do cliente é uma dificuldade real que afeta sua rotina, seus objetivos ou os resultados do negócio.",
+            "Uma barbearia pode dizer que precisa de um site. Mas a necessidade verdadeira talvez seja organizar os agendamentos.",
+            "Não confunda o pedido inicial com o problema principal. Investigue o motivo por trás da solicitação."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia afirma que precisa de um chatbot. O que você deve descobrir primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qual ferramenta será utilizada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Qual problema motivou essa necessidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Qual plano será contratado"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A ferramenta é uma possível solução. Primeiro descubra qual dificuldade precisa ser resolvida."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A dor representa uma ___ real enfrentada pelo cliente.",
+              "opcoes": [
+                "dificuldade",
+                "funcionalidade",
+                "proposta"
+              ],
+              "resposta": "dificuldade",
+              "explicacao": "A dor é um problema ou obstáculo presente na realidade do negócio."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja deseja um catálogo digital porque recebe muitas perguntas sobre produtos. Qual é a necessidade principal?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar um design mais moderno"
+                },
+                {
+                  "id": "b",
+                  "texto": "Contratar uma hospedagem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Facilitar o acesso às informações dos produtos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O catálogo é uma possível solução para facilitar o acesso às informações."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a descoberta de uma necessidade.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Identificar o problema principal"
+                },
+                {
+                  "id": "b",
+                  "texto": "Investigar o motivo da solicitação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escutar o pedido inicial"
+                },
+                {
+                  "id": "d",
+                  "texto": "Avaliar soluções possíveis"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a",
+                "d"
+              ],
+              "explicacao": "O pedido inicial ajuda a começar a investigação, mas não determina automaticamente a melhor solução."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina reclama que recebe poucas mensagens. Qual atitude é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Investigar como os clientes encontram a oficina"
+                },
+                {
+                  "id": "b",
+                  "texto": "Prometer que um novo site resolverá o problema"
+                },
+                {
+                  "id": "c",
+                  "texto": "Oferecer um chatbot imediatamente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "É necessário compreender a origem da dificuldade antes de escolher uma solução."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma solução deve ser escolhida depois de compreender a ___ do problema.",
+              "opcoes": [
+                "aparência",
+                "divulgação",
+                "causa"
+              ],
+              "resposta": "causa",
+              "explicacao": "Entender a causa ajuda a evitar soluções que tratam apenas os sintomas."
+            }
+          ]
+        },
+        {
+          "nome": "Entendendo o impacto da dor",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Depois de descobrir um problema, investigue seu impacto. Ele consome tempo, gera retrabalho ou dificulta o atendimento?",
+            "Pergunte com que frequência acontece e como o negócio lida com a situação atualmente.",
+            "Não invente prejuízos para aumentar o interesse do cliente. Utilize informações reais e deixe claras as estimativas."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual pergunta investiga o impacto de uma dificuldade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qual tecnologia vocês preferem?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como esse problema afeta o atendimento diariamente?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Você deseja contratar uma solução hoje?"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Essa pergunta busca compreender as consequências práticas da dificuldade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A frequência indica quantas vezes um problema costuma ___.",
+              "opcoes": [
+                "acontecer",
+                "melhorar",
+                "desaparecer"
+              ],
+              "resposta": "acontecer",
+              "explicacao": "Conhecer a frequência ajuda a entender se a dificuldade é ocasional ou recorrente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria precisa conferir pedidos manualmente várias vezes. Qual impacto vale investigar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A aparência do logotipo"
+                },
+                {
+                  "id": "b",
+                  "texto": "A quantidade de páginas do site"
+                },
+                {
+                  "id": "c",
+                  "texto": "O tempo gasto e os possíveis erros nos pedidos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Tempo e erros estão diretamente relacionados ao retrabalho informado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a avaliação de uma dificuldade.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Entender sua frequência"
+                },
+                {
+                  "id": "b",
+                  "texto": "Investigar suas consequências"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar o problema"
+                },
+                {
+                  "id": "d",
+                  "texto": "Confirmar sua prioridade"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b",
+                "d"
+              ],
+              "explicacao": "Conhecer o problema, sua frequência e suas consequências ajuda a avaliar sua importância."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cliente não sabe quanto tempo perde com tarefas manuais. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sugerir que observe e registre o tempo gasto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Informar uma média sem possuir dados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Afirmar que a automação eliminará todo o desperdício"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Registrar informações reais permite avaliar melhor o impacto sem criar estimativas enganosas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Estimativas comerciais devem ser identificadas como ___, e não como resultados garantidos.",
+              "opcoes": [
+                "contratos",
+                "certezas",
+                "estimativas"
+              ],
+              "resposta": "estimativas",
+              "explicacao": "Deixar claro quando um número é estimado evita expectativas incorretas."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: O diagnóstico comercial",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Realize um diagnóstico comercial com a proprietária de uma loja de roupas. Descubra o problema principal, seu impacto e qual solução pode fazer sentido.",
+              "personagem": "Interprete Juliana, proprietária de uma loja de roupas fictícia. Ela acredita que precisa de um novo site, mas ainda não sabe exatamente por quê. Atualmente divulga produtos no Instagram e atende pelo WhatsApp. Sua maior dificuldade é responder repetidamente sobre tamanhos, disponibilidade e preços. Também precisa atualizar o estoque manualmente. Ela prefere começar com uma solução simples, pois possui outras prioridades financeiras. Revele essas informações naturalmente conforme o aluno fizer perguntas. Não invente valores financeiros ou estatísticas. Não oriente o aluno durante a simulação. Após até oito mensagens do aluno, encerre e forneça um feedback curto.",
+              "abertura": "Estou pensando em fazer um site para minha loja, mas ainda não sei direito o que colocar nele.",
+              "objetivo": "Investigar a motivação inicial, identificar a necessidade de organizar informações dos produtos, compreender o impacto no atendimento e recomendar uma solução proporcional ao problema.",
+              "criterios": [
+                "Investigar o motivo da solicitação inicial",
+                "Identificar o problema principal",
+                "Descobrir como a loja atende atualmente",
+                "Investigar as consequências da dificuldade",
+                "Compreender as prioridades da cliente",
+                "Confirmar o diagnóstico antes de sugerir uma solução",
+                "Apresentar uma possibilidade compatível com as necessidades identificadas",
+                "Perde pontos ao oferecer um sistema complexo sem necessidade",
+                "Perde pontos ao inventar prejuízos ou resultados",
+                "Perde pontos ao pressionar a cliente para contratar"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Detetive de problemas",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia pede um aplicativo, mas sua dificuldade é organizar horários. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Desenvolver o aplicativo sem investigar alternativas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Avaliar qual solução atende melhor à necessidade de agendamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Oferecer um sistema completo de gestão financeira"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A necessidade é organizar horários. Um aplicativo pode ser uma solução, mas não necessariamente a mais adequada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O ___ comercial ajuda a compreender necessidades antes de oferecer soluções.",
+              "opcoes": [
+                "desconto",
+                "contrato",
+                "diagnóstico"
+              ],
+              "resposta": "diagnóstico",
+              "explicacao": "O diagnóstico organiza as informações sobre problemas, consequências e prioridades."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica informa que seus pacientes esquecem consultas. Qual informação vale investigar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Como os pacientes recebem confirmações e lembretes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Qual linguagem de programação a clínica prefere"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quantas páginas o novo site deverá ter"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O processo de confirmação e lembretes está diretamente relacionado à dificuldade relatada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um diagnóstico comercial completo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Investigar as consequências"
+                },
+                {
+                  "id": "b",
+                  "texto": "Avaliar soluções possíveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conhecer o processo atual"
+                },
+                {
+                  "id": "d",
+                  "texto": "Identificar a dificuldade"
+                },
+                {
+                  "id": "e",
+                  "texto": "Confirmar o diagnóstico"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "e",
+                "b"
+              ],
+              "explicacao": "A solução deve ser avaliada depois de compreender e confirmar o problema."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cliente quer saber quanto dinheiro está perdendo, mas você não possui dados. Qual resposta é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar uma estimativa como se fosse um dado confirmado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Garantir que o prejuízo supera o valor da solução"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar que será necessário coletar informações para estimar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Sem informações suficientes, não é possível calcular um prejuízo com confiança."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Conhecer a frequência e as consequências ajuda a entender o ___ do problema.",
+              "opcoes": [
+                "impacto",
+                "design",
+                "contrato"
+              ],
+              "resposta": "impacto",
+              "explicacao": "Essas informações ajudam a avaliar como a dificuldade afeta o negócio."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja sofre com perguntas repetidas sobre produtos. Qual possibilidade está mais alinhada ao problema?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma nova identidade visual"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um catálogo digital atualizado e organizado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um sistema de contratação de funcionários"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Um catálogo pode facilitar o acesso às informações que os clientes procuram."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cliente relata várias dificuldades, mas considera apenas uma urgente. Qual deve ser sua prioridade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Oferecer a solução mais cara"
+                },
+                {
+                  "id": "b",
+                  "texto": "Tentar resolver todas as dificuldades ao mesmo tempo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Investigar primeiro a dificuldade considerada prioritária"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A prioridade informada pelo cliente ajuda a definir uma solução proporcional ao momento do negócio."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma recomendação baseada em diagnóstico.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Explicar o benefício possível"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar a necessidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar uma solução adequada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Verificar se a recomendação faz sentido para o cliente"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Uma recomendação precisa relacionar a necessidade à solução e permitir que o cliente avalie sua adequação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual frase resume uma boa conversa comercial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Crie conexão, faça perguntas, escute e compreenda antes de oferecer"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresente seu produto e conduza todas as respostas até a contratação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Descubra o orçamento e ofereça o plano mais completo possível"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma conversa profissional utiliza comunicação e investigação para encontrar soluções adequadas às necessidades reais."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

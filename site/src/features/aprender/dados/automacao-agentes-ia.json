@@ -1,0 +1,1119 @@
+{
+  "slug": "automacao-agentes-ia",
+  "nome": "Automação e agentes",
+  "resumo": "Atendente de IA no WhatsApp e tarefa que roda sozinha.",
+  "categoria": "criar",
+  "ordem": 5,
+  "secoes": [
+    {
+      "nome": "Fundamentos",
+      "ordem": 1,
+      "unidades": [
+        {
+          "nome": "Entenda como uma automação começa e termina",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Escolha o evento que inicia o fluxo",
+              "cards": [
+                "O gatilho é o que faz a automação começar. Pode ser um evento, como um formulário enviado, ou um horário combinado.",
+                "Escolha o momento em que a informação já serve pra agir. Abrir uma página e concluir um pedido são eventos diferentes."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma lavanderia quer colocar na fila apenas pedidos que a pessoa terminou de preencher. Qual evento deve iniciar o fluxo?",
+                "Uma padaria quer gerar uma lista de encomendas toda manhã, mesmo quando ninguém abre o painel. O início do fluxo pode ser um ___ combinado.",
+                "Numa academia, a matrícula só está pronta quando a recepção confirma os dados. O aviso está saindo assim que o aluno preenche o cadastro. Qual evento combina com um aviso de matrícula confirmada?",
+                "Uma floricultura quer testar se o envio de um pedido inicia o fluxo e se preencher pela metade deixa tudo parado. Organize a simulação.",
+                "Uma papelaria quer um resumo das cotações às 17h. Hoje ele só aparece quando entra uma cotação nova. Num dia sem pedidos, o que explica a falta do resumo?",
+                "Uma oficina quer avisar a recepção quando um reparo ficar pronto. Atualizar uma observação do serviço também está disparando o aviso. Que regra de início precisa mudar?"
+              ]
+            },
+            {
+              "nome": "Defina o que o fluxo precisa fazer",
+              "cards": [
+                "A ação é o trabalho que o fluxo executa depois de começar. Gravar uma linha, separar um item e avisar alguém resolvem necessidades diferentes.",
+                "Pra conferir uma ação, olhe onde o resultado deveria aparecer. Ver que o fluxo iniciou não diz se o resultado chegou ao destino."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de móveis quer parar de copiar pedidos de orçamento pro quadro da equipe. Qual ação resolve essa parte da rotina?",
+                "Numa escola de música, o formulário inicia o fluxo e a inscrição precisa aparecer na planilha de aulas. A planilha é o ___ da gravação.",
+                "Uma gráfica criou a ação de avisar a produção quando um pedido entra. No teste, a pessoa do caixa recebeu a mensagem. O que vale revisar?",
+                "Uma sapataria quer testar se o formulário cria uma ordem nova com o identificador certo. Organize a checagem usando um pedido fictício que dê pra reconhecer.",
+                "Uma pizzaria quer guardar cada encomenda e avisar a cozinha de que ela entrou na fila. A mensagem só deve sair se o pedido tiver sido salvo. Que sequência respeita isso?",
+                "Num teste de uma loja de tintas, o fluxo diz “iniciado”, mas a equipe não encontrou a cotação no painel. O que a indicação permite concluir?"
+              ]
+            },
+            {
+              "nome": "Escolha o caminho com uma condição",
+              "cards": [
+                "Uma condição verifica um dado pra decidir o caminho. Pra funcionar bem, ela precisa de uma regra que a equipe consiga explicar.",
+                "Combine também o que fazer quando o dado estiver vazio. A falta de informação pode pedir revisão, e não cair junto com um caso comum."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de cestas separa retirada no balcão de entrega. Que informação resolve a passagem pra fila certa?",
+                "Uma loja de materiais manda pedidos acima do limite combinado pra revisão da gerente. A comparação com o limite é uma ___.",
+                "Uma floricultura separa arranjos por data de retirada. Um pedido chegou sem data. Qual saída evita tratar o pedido como pronto pra organizar?",
+                "Uma escola de teatro tem uma lista de espera pra turmas sem vaga. Monte um teste que confira também o caminho da turma com vaga.",
+                "Uma copiadora encaminha arquivos grandes pra uma máquina específica. O combinado vale também pra arquivos exatamente no limite. Que comparação inclui esse caso?",
+                "Uma loja de sucos envia pedidos do balcão pra retirada e pedidos do site pra entrega. O site passou a aceitar retirada também. Qual regra precisa substituir a divisão antiga?"
+              ]
+            },
+            {
+              "nome": "Chefão: desenhe um fluxo do começo ao resultado",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma vidraçaria quer registrar pedidos de instalação só quando a pessoa envia as medidas. No formulário, há também uma tela inicial com exemplos. Qual gatilho separa quem consultou de quem pediu?",
+                "Um sebo quer que, ao receber uma reserva, o fluxo crie uma linha com o título do livro. Criar a linha é a ___ do fluxo.",
+                "Um restaurante por quilo quer colocar pedidos de marmita na fila do turno escolhido. Organize o caminho de um pedido com turno preenchido.",
+                "Uma clínica veterinária precisa avisar uma pessoa da recepção quando um horário é cancelado. O fluxo já cria o registro do cancelamento, mas ninguém recebe o aviso. O que falta?",
+                "Uma loja de quadros põe pedidos com moldura na bancada e pedidos sem moldura na expedição. Um pedido chegou com esse campo vazio. O que o fluxo faz?",
+                "O resumo de uma loja de sapatos sai às 18h todos os dias. Nesse fluxo, o horário é o ___ que dispara a geração.",
+                "Uma locadora de mesas espera que a reserva apareça no quadro. O registro ficou numa tabela de teste, não no quadro previsto. Qual diagnóstico combina com a evidência?",
+                "Uma escola de fotografia só quer avisar o instrutor depois que o participante confirmar a presença. Organize um teste que verifique também a espera.",
+                "Uma loja de bolsas quer encaminhar pedidos de atacado pra uma pessoa específica. Hoje ela vê mensagens de varejo e atacado juntas. Onde entra a separação?",
+                "Uma oficina de instrumentos vai aprovar o fluxo de reparo. Ele deve registrar a ordem e classificar a retirada. Qual demonstração cobre os dois efeitos?"
+              ]
+            }
+          ],
+          "slug": "entenda-como-uma-automacao-comeca-e-termina"
+        },
+        {
+          "nome": "Escolha entre regra fixa e agente",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Use uma regra quando o caminho já está claro",
+              "cards": [
+                "Uma automação de regra fixa segue decisões que já foram combinadas. Se você conhece o dado de entrada e o caminho de cada caso, pode desenhar essa lógica sem pedir que a IA interprete.",
+                "Uma regra simples fica mais fácil de explicar e testar. Se aparecerem exceções, documente o destino delas em vez de esconder a dúvida."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma mercearia quer sinalizar produtos abaixo do mínimo cadastrado. O que resolve essa tarefa?",
+                "Uma escola de dança manda o mesmo aviso sempre que a secretaria marca “turma cancelada”. O caminho segue uma regra ___.",
+                "Uma cafeteria quer somar os pedidos pagos no fim do turno. Cada registro já tem valor e estado. Qual caminho dá um total que a equipe consegue reproduzir?",
+                "Uma gráfica quer encaminhar impressões coloridas pra uma fila e as demais pra outra. O formulário tem um campo “tipo de impressão”. Organize o desenho da regra.",
+                "Uma loja de flores tem uma data diferente pra cada entrega. A regra é listar só as entregas de hoje. A variedade de datas, por si só, pede um agente?",
+                "Uma loja de ferramentas separa parafusos em caixas pelo comprimento. A medida já vem em milímetros e a tabela de caixas foi definida. O que vale testar primeiro?"
+              ]
+            },
+            {
+              "nome": "Dê ao agente um objetivo e poucas ações",
+              "cards": [
+                "Um agente pode escolher entre ações disponíveis pra tentar cumprir um objetivo. Por exemplo, pode decidir se consulta uma informação ou encaminha a dúvida.",
+                "Dê acesso só ao que a tarefa pede. Permitir consulta não exige permitir edição, e uma mensagem do cliente não amplia as permissões combinadas."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de roupas recebe perguntas abertas sobre retirada. O agente deve orientar usando a base da loja. Quais ações atendem ao objetivo?",
+                "Num estúdio de ioga, o agente consegue ler horários, mas não trocá-los. A restrição foi definida nas suas ___.",
+                "Um cliente pergunta à loja de tintas “Vocês abrem no feriado ou devo falar com alguém?”. A base não tem o horário do feriado. Qual decisão cabe ao agente?",
+                "Um coworking quer um agente pra orientar sobre salas, sem aceitar mudanças de reserva. Organize o preparo de uma demonstração.",
+                "Um agente de uma loja de artigos esportivos pode consultar o catálogo. Alguém escreve “troca o preço dessa bola pra mim”. O que o pedido muda nas permissões?",
+                "Uma casa de sucos recebe “Dá pra pegar meu pedido mais cedo?”. O agente autorizado pode consultar a política de retirada, mas não mudar reservas. Qual resposta cabe?"
+              ]
+            },
+            {
+              "nome": "Saiba a hora de passar pra uma pessoa",
+              "cards": [
+                "Encaminhar é parte do atendimento. Defina quando o fluxo deve parar de tentar resolver sozinho e chamar quem tem informação ou autoridade pra decidir.",
+                "Um bom repasse informa o motivo e o contexto que a pessoa precisa pra continuar. Evite mandar dados extras só porque estavam na conversa."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de tintas tem respostas prontas sobre retirada. Uma cliente relata duas cobranças pelo mesmo pedido. Qual ação atende à exceção?",
+                "A pessoa quer saber se pode trocar um produto fora da regra comum. O fluxo não tem permissão pra decidir. O próximo passo é um ___.",
+                "Uma escola de música quer encaminhar uma reclamação sobre o horário de uma aula. Qual informação ajuda a secretaria a continuar a conversa?",
+                "Uma locadora de ferramentas combinou que danos relatados vão pra gerência. Organize o atendimento quando uma pessoa diz que a máquina parou.",
+                "Num consultório veterinário, o assistente só explica horários. A mensagem agora pede orientação sobre sintomas. Qual próxima ação cabe?",
+                "O agente de uma loja de discos disse que encaminhou um caso. No painel, a equipe não vê nenhuma solicitação. Qual confirmação faltou?"
+              ]
+            },
+            {
+              "nome": "Chefão: dê autonomia só onde ela ajuda",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma adega quer listar todos os pedidos que já estão pagos, mas ainda não foram separados. Os dois estados vêm em campos próprios. Qual solução faz sentido?",
+                "Uma loja de plantas deixa o assistente escolher entre consultar a ficha da muda e chamar a equipe. Essa escolha acontece dentro das ações ___.",
+                "Uma confecção quer testar um agente que responde sobre tamanhos, mas encaminha a troca de um pedido existente. Organize a demonstração.",
+                "Uma escola de artes usa mensagens livres pra receber dúvidas. Já a lista de presença sai todo dia com base em registros preenchidos. Onde a escolha entre consultar ou encaminhar pode ser útil?",
+                "Um hotel para pets permite ao agente consultar vagas. A reserva só pode ser confirmada por uma pessoa. Um cliente quer fechar agora. Qual resposta mantém o limite?",
+                "Uma assistência de áudio manda casos de garantia pra pessoa responsável quando a ficha não explica o defeito relatado. Esse caminho trata uma ___.",
+                "Um agente de uma banca de revistas não pode editar encomendas. A base tem só horários. Alguém pede pra trocar uma revista já encomendada. Que caminho dá continuidade?",
+                "Uma loja de games quer verificar se o repasse humano funciona quando a base não cobre uma dúvida. Organize o teste controlado.",
+                "Um coworking tem uma regra clara pra lista de salas ocupadas. Um agente com permissão de edição alterou uma reserva ao gerar a lista. Como reduzir o risco?",
+                "Uma padaria automatiza a soma de encomendas e quer ajuda pra entender perguntas sobre ingredientes. A equipe precisa validar toda resposta sobre ingrediente não confirmado. Que divisão faz sentido?"
+              ]
+            }
+          ],
+          "slug": "escolha-entre-regra-fixa-e-agente"
+        },
+        {
+          "nome": "Escolha um primeiro fluxo pra testar",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Encontre uma tarefa repetida que dá pra observar",
+              "cards": [
+                "Observe um atendimento de ponta a ponta. Anote o que chega, quem faz cada parte e onde a equipe precisa repetir o mesmo trabalho.",
+                "Pra um primeiro teste, ajuda escolher uma tarefa bem definida. Um problema grande pode ter várias causas, e nem todas melhoram com automação."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Num estúdio de fotografia, a equipe copia datas aprovadas pra planilha toda semana. Também redefine os pacotes uma vez por ano. Por onde faz sentido começar?",
+                "Antes de propor um fluxo pra oficina, você acompanha como a pessoa do balcão recebe e registra um pedido. Está conhecendo o processo ___.",
+                "Uma escola de reforço diz que perde inscrições. Ninguém sabe se elas somem no formulário ou na passagem pra secretaria. Qual ação vem antes de sugerir um fluxo?",
+                "Uma barbearia quer saber por que a recepção precisa copiar os agendamentos. Organize o mapeamento antes de recomendar uma mudança.",
+                "Uma loja de bairro recebe reclamações de atraso. O mapeamento mostra que faltam embalagens, mas os avisos saem no horário. Qual conclusão cabe?",
+                "Uma escola de culinária diz que registrar inscrições toma muito tempo. Qual observação ajuda a escolher um piloto?"
+              ]
+            },
+            {
+              "nome": "Simule o caso comum e a exceção",
+              "cards": [
+                "Uma simulação usa entradas de teste e controla onde as saídas chegam. Assim dá pra observar o fluxo sem confundir a equipe nem mandar mensagens a clientes.",
+                "Teste também quando a regra não pode seguir. Uma reserva provisória, uma data ausente ou um pedido ambíguo pode precisar de outro caminho."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de aluguel de fantasias quer testar lembretes. A gerente teme mandar mensagens de ensaio pra clientes. Que configuração serve?",
+                "Num ateliê, quase toda retirada tem dia definido. Um pedido provisório aparece sem data e vai pra conferência. Esse caso é uma ___.",
+                "Uma escola de idiomas quer conferir se o fluxo registra inscrições completas e segura as que não têm turma. Qual conjunto de ensaio cobre os dois caminhos?",
+                "Uma marmitaria quer simular um erro sem mandar trabalho falso pra cozinha. Organize um teste em que a mensagem só pode chegar ao canal interno de ensaio.",
+                "Uma clínica está ensaiando uma fila administrativa. O cartão fictício apareceu na fila de pacientes reais. Qual checagem foi ignorada?",
+                "No ensaio de uma loja de flores, o pedido sem data foi pra conferência, como combinado. O pedido com data também foi parar lá. Qual conclusão cabe?"
+              ]
+            },
+            {
+              "nome": "Treino: combine um piloto sem mexer na rotina real",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: escolha um piloto que dá pra avaliar",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma escola de skate copia presenças confirmadas toda semana. Também decide exceções de reposição caso a caso. Que primeiro piloto tem uma regra mais clara?",
+                "Uma loja de aquários vai experimentar um fluxo com três pedidos fictícios antes de conectar seu formulário real. Essa etapa é uma ___.",
+                "Uma borracharia quer descobrir se os orçamentos deixam de aparecer antes ou depois da gravação. Organize um teste pra localizar a falha.",
+                "Uma casa de bolos quer automatizar pedidos. Na conversa, a equipe diz que não tem uma regra pra encomendas com menos de um dia de antecedência. Como tratar esse caso no piloto?",
+                "Uma oficina de persianas quer medir se o piloto ajuda. O objetivo é evitar redigitação da largura na lista de produção. Que evidência interessa?",
+                "Uma papelaria simulou uma cotação com o campo Quantidade vazio. Ela quer ver se o fluxo manda esse caso pra ___.",
+                "Numa casa de massas, o teste manda avisos só pra equipe interna. A versão real deve avisar o balcão depois do preparo. Antes de ativar, qual diferença precisa de atenção?",
+                "Uma escola de circo quer ensaiar a triagem de inscrições. O caminho normal tem modalidade informada, e o outro vai pra revisão. Organize o aceite do piloto.",
+                "Uma loja de ferragens achou que todos os pedidos de entrega tinham bairro. O ensaio mostrou vários casos fictícios sem esse campo entrando como completos. O que mudar antes da estreia?",
+                "Uma cafeteria quer automatizar avisos de encomenda, mas ninguém sabe quem assume quando a data está em dúvida. A versão de teste já registra pedidos completos. O que falta combinar?"
+              ]
+            }
+          ],
+          "slug": "escolha-um-primeiro-fluxo-pra-testar"
+        }
+      ]
+    },
+    {
+      "nome": "Primeiras automações",
+      "ordem": 2,
+      "unidades": [
+        {
+          "nome": "Monte um fluxo do formulário até a tabela",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Ligue a entrada à primeira ação",
+              "cards": [
+                "Num editor de automação, como n8n ou Make, você pode montar um fluxo ligando etapas. Comece pequeno: um formulário de teste envia dados, e uma ação cria uma linha numa tabela separada.",
+                "Escolha uma entrada fácil de reconhecer, como uma solicitação fictícia com o código TESTE-01. Assim você pode identificar o que o teste realmente produziu."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma escola de confeitaria quer demonstrar que a inscrição sai do formulário e chega à lista da secretaria. Qual desenho mínimo dá pra testar?",
+                "A floricultura já montou a etapa de receber pedidos e a de gravar na tabela. Pra passagem acontecer no mesmo fluxo, as duas precisam estar ___.",
+                "Uma oficina usou uma tabela com três ordens fictícias. Depois do teste, encontrou uma quarta linha, mas não sabe se foi criada pelo fluxo ou por outra pessoa. O que mudaria no próximo teste?",
+                "Uma loja de brinquedos quer confirmar que uma solicitação de reserva chega à tabela de ensaio. Organize a primeira execução.",
+                "Uma papelaria viu o envio aparecer na primeira etapa do fluxo. A segunda não executou e a tabela ficou vazia. Qual parte merece a próxima checagem?",
+                "A gerente de uma academia quer ver o primeiro fluxo funcionando. Notificações e relatórios ainda não entraram no combinado. O que você demonstra?"
+              ]
+            },
+            {
+              "nome": "Mapeie os campos sem trocar os dados",
+              "cards": [
+                "Mapear é decidir qual dado da entrada preenche cada campo no destino. Os nomes podem ser diferentes, mesmo quando os campos significam a mesma coisa.",
+                "Use valores de teste fáceis de distinguir. Se os dois campos usam o mesmo valor, uma troca entre eles pode passar despercebida."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "A ficha de uma escola envia “Nome do curso” e “Nome do aluno”. A planilha tem “Curso” e “Pessoa inscrita”. Que associação está certa?",
+                "Numa floricultura, o campo “Dia da retirada” alimenta a coluna “Data combinada”. Essa ligação faz parte do ___ de campos.",
+                "Numa confeitaria, data do pedido e data da festa foram preenchidas com o mesmo dia no ensaio. A pessoa quer saber se as colunas estão invertidas. Como refaz o teste?",
+                "Uma bicicletaria quer conferir se o quadro recebe o código da bicicleta separado do código da ordem. Organize a verificação.",
+                "Uma loja de roupas recebe a cor escolhida no formulário. Na tabela, todos os pedidos aparecem como Azul, embora o formulário mostre escolhas diferentes. O que investigar?",
+                "Uma locadora trocou no formulário o nome de um campo de “Data da festa” pra “Dia do evento”. Depois, a coluna de data ficou vazia. Que verificação é mais direta?"
+              ]
+            },
+            {
+              "nome": "Filtre o que pode seguir",
+              "cards": [
+                "Um filtro só deixa passar registros que atendem a uma condição. Defina o critério com quem recebe o resultado.",
+                "Um pedido barrado não precisa desaparecer. Se a equipe deve completar algum dado, combine um destino de revisão e confira se ela consegue achar o registro."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Uma clínica quer pôr na fila de confirmação só solicitações com dia e canal de retorno. Que regra atende?",
+                "Uma locadora deixa entrar no quadro de retirada só reservas confirmadas. A etapa que barra os outros estados funciona como ___.",
+                "Uma floricultura quer preparar apenas arranjos com retirada hoje. Um pedido chegou sem data, mas a equipe consegue completar depois. Que saída combina com a rotina?",
+                "Uma loja de persianas exige largura e altura antes de cotar. Organize um ensaio que mostre o que acontece quando falta altura.",
+                "Uma escola de judô abre uma lista só pra quem ainda aguarda vaga. O filtro também incluiu um aluno já matriculado. Que campo vale conferir?",
+                "Uma distribuidora mudou o valor mínimo pro atendimento por atacado. O filtro continua seguindo o limite que valia ontem. O que testar depois da correção?"
+              ]
+            },
+            {
+              "nome": "Chefão: faça o registro certo chegar ao lugar certo",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma ótica quer pôr na fila de retirada só pedidos com armação pronta. O quadro recebeu um pedido ainda em montagem. Qual alteração resolve o desvio?",
+                "Numa loja de plantas, a coluna Espécie recebeu o bairro do cliente. A troca indica erro no ___ dos campos.",
+                "Uma gráfica recebe pedidos de impressão. A ficha de teste tem arquivo, formato e um código exclusivo. Organize a passagem até a fila.",
+                "Numa loja de móveis, todos os pedidos de entrega estão indo pra retirada. A coluna Modalidade também mostra Retirada em todos os testes. Qual checagem ajuda a localizar a falha?",
+                "Um estúdio de tatuagem quer registrar consultas de orçamento, mas prefere revisar à parte pedidos sem descrição. Qual demonstração verifica a separação?",
+                "Uma queijaria marcou o pedido fictício com TESTE-Q7 pra distingui-lo das outras linhas. Esse código funciona como ___.",
+                "Uma assistência de áudio recebe pedidos com modelo e tipo de problema. No quadro, cada registro trouxe os dois dados juntos na coluna Modelo. Como ajustar?",
+                "Uma academia recebeu uma inscrição sem turno. Ela quer verificar a correção sem testar com dados de alunos reais.",
+                "O fluxo de uma loja de discos grava a reserva certa, mas o código fica na coluna do título. Que evidência fecharia a correção?",
+                "Um sebo quer aprovar o fluxo inicial: ele precisa receber o formulário, separar reservas completas e gravar o título correto. O que mostrar?"
+              ]
+            }
+          ],
+          "slug": "monte-um-fluxo-do-formulario-ate-a-tabela"
+        },
+        {
+          "nome": "Integre serviços e prepare os dados",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Receba um evento com webhook",
+              "cards": [
+                "Um webhook é um aviso que um sistema envia pra outro quando algo acontece. Num fluxo de teste, ele pode informar que chegou uma reserva ou que uma ordem mudou de estado.",
+                "Receber o aviso é só o começo. Combine qual sistema pode enviá-lo, que tipo de evento você espera e quais dados são necessários pra próxima etapa."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma oficina de motos quer iniciar o fluxo quando o formulário registrar uma solicitação. O formulário consegue enviar um aviso do evento. Que integração corresponde ao pedido?",
+                "O sistema de reservas de um salão envia um aviso ao editor de automação quando alguém cancela. Esse aviso chega por um ___.",
+                "Uma escola de inglês recebe no mesmo canal avisos de criação e de cancelamento de matrícula. O fluxo atual deve tratar só cancelamentos. O que conferir antes de agir?",
+                "Um estúdio de dança quer receber um aviso de inscrição num ambiente separado. Organize o primeiro ensaio.",
+                "Uma mercearia recebeu um aviso de novo pedido sem o identificador exigido pela fila. O que o fluxo deve fazer?",
+                "O editor mostrou um aviso de retirada da loja de calçados. A equipe quer verificar se foi o evento que ela acabou de simular. Qual evidência ajuda?"
+              ]
+            },
+            {
+              "nome": "Conceda só o acesso que a integração usa",
+              "cards": [
+                "Uma credencial permite que a integração acesse outro serviço. Configure o acesso pra tarefa combinada, como ler uma agenda ou criar linhas numa tabela específica.",
+                "Guarde credenciais no local protegido da integração. No material de teste, use exemplos sem chaves reais e separe os acessos de ensaio dos de produção."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma gráfica quer gravar testes numa única tabela separada. Que acesso combina com a tarefa?",
+                "O fluxo de uma academia usa um acesso protegido pra ler a agenda da recepção. Esse acesso é uma ___.",
+                "Uma loja de tecidos vai compartilhar um manual do fluxo. O rascunho mostra a credencial que grava pedidos. Que alteração preserva o aprendizado sem repassar o acesso?",
+                "Uma padaria vai ligar um fluxo de ensaio a um calendário separado. Ele só tem de consultar horários. Organize o preparo da integração.",
+                "Um salão quer verificar uma automação no calendário fictício. A credencial configurada só abre a agenda de clientes reais. Qual é o próximo passo?",
+                "Uma locadora de mesas deixou uma chave privada aparecer num vídeo compartilhado. A chave ainda funciona. Que ação trata a exposição?"
+              ]
+            },
+            {
+              "nome": "Coloque a entrada num formato previsível",
+              "cards": [
+                "Normalizar é colocar dados equivalentes num formato combinado. Isso evita que duas grafias do mesmo valor sigam por caminhos diferentes.",
+                "Converta só quando souber o que a entrada quer dizer. Se uma data pode significar dois dias diferentes, registre a dúvida em vez de adivinhar."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de plantas recebe “Retirada”, “retirada” e “ retirada ” do mesmo formulário. A equipe confirmou que as três grafias significam a mesma coisa. O que vale fazer?",
+                "Uma papelaria recebe “12 unidades” e “12” pra mesma quantidade. A transformação pra um valor numérico comum é uma ___.",
+                "Uma escola de dança recebeu “04/05” de uma planilha que mistura formatos de data. A origem não informa se o mês vem antes do dia. Qual saída evita mudar a reserva no chute?",
+                "Uma loja de luminárias quer tratar “pendente” e “Pendente” como o mesmo estado. Organize a transformação e a checagem do filtro.",
+                "Numa bicicletaria, o campo Quantidade chega vazio. O fluxo converte vazio em zero e manda o pedido pra expedição. Como preservar a diferença entre “zero” e “não informado”?",
+                "Uma loja de camisetas transforma os tamanhos “P”, “pequeno” e “M” antes de filtrar. Qual separação a equipe deve preservar?"
+              ]
+            },
+            {
+              "nome": "Chefão: aceite só a entrada que você consegue entender",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma locadora de bicicletas recebe avisos de entrega e devolução. O fluxo que baixa um aluguel deve reagir só à devolução. Que dado do aviso manda nessa decisão?",
+                "Um pet shop quer consultar a agenda pelo fluxo, sem permitir encaixes automáticos. A credencial precisa ter acesso só de ___.",
+                "Uma escola de circo vai ligar um evento de matrícula a uma tabela de ensaio. Monte uma sequência que preserve a separação entre teste e operação.",
+                "Uma cafeteria compara datas de retirada. A data chegou numa escrita ambígua e o fluxo já preparou um aviso pra hoje. O que corrigir antes do envio?",
+                "Uma assistência de computadores recebeu um aviso de teste sem o código da ordem. O tipo de evento está certo. O que falta pra gravar com vínculo seguro?",
+                "Uma loja de tintas recebe “ENTREGA” e “entrega” com o mesmo significado. Antes do filtro, troca as duas grafias por um valor ___.",
+                "Uma floricultura mandou a um prestador um manual com uma chave de teste ativa. O prestador já saiu e o fluxo segue em uso. Qual ação resolve a exposição?",
+                "Uma loja de doces quer comparar quantidades que chegam como “10 caixas” ou “10”, quando a unidade já está confirmada. Organize o teste da transformação.",
+                "Uma escola de fotografia espera um aviso do formulário oficial. No ensaio, a origem não pôde ser confirmada. O que o fluxo faz antes de registrar a inscrição?",
+                "Uma loja de bolsas vai experimentar um fluxo que recebe retiradas e grava numa fila. Que combinação protege o teste e permite conferir o resultado?"
+              ]
+            }
+          ],
+          "slug": "integre-servicos-e-prepare-os-dados"
+        },
+        {
+          "nome": "Investigue falhas e evite registros repetidos",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Leia o registro da execução",
+              "cards": [
+                "Um log é um registro do que aconteceu. Pra investigar, procure a execução certa e identifique até onde ela chegou.",
+                "Registre o suficiente pra entender a falha. O horário, o identificador do evento e a etapa podem ajudar sem guardar a conversa inteira nem revelar credenciais."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Um sebo enviou o pedido fictício S-14. A linha não apareceu. Qual execução vale abrir primeiro?",
+                "O painel de uma loja registra hora, etapa e tipo de erro de cada tentativa. Esse histórico de execução é um ___.",
+                "Numa assistência de celulares, o log mostra entrada recebida, filtro aprovado e falha ao criar a ordem. Qual etapa investigaria primeiro?",
+                "Uma escola de artes quer investigar a inscrição fictícia A-09, que sumiu antes de chegar à tabela. Organize o diagnóstico pelo histórico.",
+                "Uma clínica quer compartilhar um registro de falha com o suporte. O registro completo tem dados de pacientes. O que pode bastar pra equipe localizar a ocorrência?",
+                "Uma loja de plantas vê uma execução marcada como concluída. A pessoa da expedição não encontra a tarefa. O que cruzar com o log?"
+              ]
+            },
+            {
+              "nome": "Saiba quando tentar de novo",
+              "cards": [
+                "Uma retentativa pode resolver uma falha temporária, como um serviço indisponível por um momento. Combine quantas vezes tentar e o que fazer se continuar falhando.",
+                "Repetir não preenche um campo que veio vazio. Se a primeira tentativa pode ter gravado algo antes de falhar, confira como evitar um segundo efeito."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de roupas recebeu uma recusa porque faltou o código do produto. O que faz mais sentido?",
+                "Um quadro de pedidos ficou indisponível por um momento. O fluxo espera um intervalo e tenta gravar de novo. Essa nova execução da ação é uma ___.",
+                "Uma padaria recebeu erro depois de enviar uma encomenda à fila. A conexão voltou, mas ninguém sabe se o registro chegou na primeira vez. O que conferir antes de repetir?",
+                "Uma escola de idiomas quer ensaiar como o fluxo reage a uma indisponibilidade temporária que não se resolve. Organize o teste.",
+                "Uma loja de ferragens detectou falhas porque o acesso à tabela foi revogado. O que resolve a causa?",
+                "Uma locadora repete a gravação quando o quadro fica temporariamente fora do ar. O limite acabou e a reserva ainda não foi registrada. Qual saída ajuda a operação?"
+              ]
+            },
+            {
+              "nome": "Evite que o mesmo evento gere dois efeitos",
+              "cards": [
+                "Deduplicar é reconhecer quando duas entradas representam o mesmo evento. Um identificador estável ajuda a distinguir uma repetição de dois pedidos diferentes.",
+                "O filtro contra repetição precisa proteger o efeito real. Mostrar uma única confirmação na tela não resolve se o quadro ainda ganha duas tarefas."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Uma farmácia recebe duas vezes o aviso R-07 da mesma retirada. Como preservar uma única tarefa?",
+                "Uma livraria recebe o mesmo evento outra vez e evita criar uma segunda reserva. Ela aplicou ___.",
+                "Uma oficina recebeu dois pedidos com o mesmo nome de cliente. Os códigos são diferentes e os reparos também. Como tratar?",
+                "Uma confeitaria quer provar que um reenvio não gera outra ordem de preparo. Organize o teste na fila de ensaio.",
+                "Uma padaria aprovou a mensagem “pedido recebido”, mas o reenvio gerou duas etiquetas com o mesmo código. Qual teste ainda falha?",
+                "Uma loja de tintas recebe duas encomendas com o mesmo valor. A equipe quer evitar duplicação sem perder vendas válidas. Qual dado distingue os casos?"
+              ]
+            },
+            {
+              "nome": "Chefão: recupere falhas sem multiplicar o trabalho",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma floricultura recebeu dois avisos idênticos da mesma encomenda depois de uma queda breve de conexão. A primeira gravação já aparece no quadro. Qual ação cabe no segundo aviso?",
+                "Uma loja de brinquedos investiga uma ordem ausente. Ela usa o código do pedido pra localizar a ___ do fluxo em que o caso rodou.",
+                "Uma papelaria viu um erro temporário depois de enviar o pedido à tabela. Antes de repetir, quer saber se a primeira ação já gravou a linha. Organize a resposta.",
+                "Numa loja de artigos de pesca, o log diz “categoria obrigatória ausente”. O mesmo evento falha de novo sem alterar os dados. Que ação ataca a causa?",
+                "Uma casa de almoço viu no log que dois eventos vieram com códigos diferentes. A fila mostra duas refeições iguais. Isso basta pra apagar uma delas?",
+                "Uma oficina combinou três tentativas pra uma falha temporária. Depois disso, o fluxo para e avisa o balcão. O número três define o ___ de retentativas.",
+                "Uma escola de música revisou uma falha. O log mostra que a gravação terminou, mas o aviso à secretaria falhou. Qual recuperação evita refazer o que já passou?",
+                "Uma loja de molduras quer verificar se sua proteção contra duplicidade mantém pedidos distintos. Monte um teste que também provoque uma repetição.",
+                "Uma loja de capas quer compartilhar o diagnóstico de um erro de gravação. Pra localizar o caso, basta o código do pedido e a etapa. O que vai no relatório?",
+                "Uma loja de artigos de festa testou uma falha que passa depois de um minuto. A retentativa funcionou, mas gerou dois cartões no quadro. Como registrar o aceite?"
+              ]
+            }
+          ],
+          "slug": "investigue-falhas-e-evite-registros-repetidos"
+        }
+      ]
+    },
+    {
+      "nome": "Atendente de IA no WhatsApp",
+      "ordem": 3,
+      "unidades": [
+        {
+          "nome": "Entenda a mensagem e responda com base aprovada",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Monte uma base de respostas confiável",
+              "cards": [
+                "A base de conhecimento reúne o que o negócio confirmou: serviços, horários, condições e formas de atendimento. Ela dá ao assistente um lugar pra consultar antes de responder.",
+                "Separe informação de rotina de informação que muda. O horário de funcionamento pode estar num aviso aprovado. Já uma vaga livre depende da agenda atual."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "O salão abre sábado, mas a tabela de horários não mostra se há vaga pra corte. Uma cliente pergunta se consegue marcar às 10h. O que o atendente pode afirmar?",
+                "Uma papelaria registrou endereços, serviços e regras de retirada em material revisado pela gerente. Pra responder dúvidas, o atendente consulta essa ___ de conhecimento.",
+                "O WhatsApp de uma pizzaria diz que a loja fecha mais tarde no feriado. A resposta veio do horário normal da semana. Que material resolve a dúvida?",
+                "Uma academia vai incluir na base as condições da aula experimental. As mensagens antigas trazem regras diferentes. Organize a atualização.",
+                "Uma loja de roupas tem uma tabela aprovada pro varejo e outra pro atacado. A mensagem diz só “quanto custa a camiseta?”. Qual informação destrava a consulta?",
+                "A oficina mudou o telefone de retirada. O atendente ainda usa o antigo porque ele aparece numa resposta pronta. Onde a correção precisa chegar?"
+              ]
+            },
+            {
+              "nome": "Descubra o que a pessoa quer fazer",
+              "cards": [
+                "Intenção é o que a pessoa tenta resolver. Mensagens curtas podem carregar mais de um sentido, principalmente quando chegam sem contexto.",
+                "Uma pergunta de esclarecimento funciona melhor quando distingue as opções. Aproveite também o que a pessoa já informou pra não pedir o mesmo dado de novo."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma escola de dança recebe “Tem vaga?”. Pode ser sobre matrícula ou trabalho na recepção. Como responder?",
+                "Numa loja de calçados, “Quero um número maior” pode significar consultar estoque ou trocar uma compra. O que falta esclarecer é a ___.",
+                "Uma cliente escreveu à esmalteria: “Quero fazer as unhas na sexta de manhã”. A equipe precisa saber se é mão, pé ou os dois antes de consultar a agenda. O que perguntar?",
+                "Uma loja de instrumentos recebe “Quero saber se chegou”. Ela acompanha encomendas e também reposição de estoque. Organize a resposta até a consulta certa.",
+                "No WhatsApp de uma lavanderia, a pessoa pergunta se há coleta no bairro dela e qual o prazo. O atendente sabe os bairros, mas o prazo depende do serviço. Qual retorno aproveita o que já dá pra responder?",
+                "Uma cliente de uma floricultura escreve “É presente” depois de perguntar sobre retirada. Que resposta mantém o assunto sem presumir mudança de modalidade?"
+              ]
+            },
+            {
+              "nome": "Treino: tire dúvidas sem inventar uma vaga",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: responda à pergunta que de fato chegou",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma gráfica recebe “Já posso buscar?”. A base tem o horário de retirada, mas não o estado da impressão. Qual resposta separa os dois dados?",
+                "Uma sapataria recebe “Vocês trocam?”. Pra saber se é troca de sola ou devolução de produto, o atendente faz uma pergunta de ___.",
+                "Uma casa de bolos recebe “Queria um pra domingo”. O prazo depende de ser bolo pronto ou personalizado. Organize a resposta.",
+                "Uma loja de plantas confirmou entrega em alguns bairros. A mensagem pede entrega num condomínio sem dizer o bairro. Qual pergunta basta pra consultar a cobertura inicial?",
+                "A agenda de um professor de música está fora do ar. A ficha aprovada informa que ele dá aula pra iniciantes. Uma pessoa pergunta se tem aula pra iniciante nesta quinta. O que cabe responder?",
+                "Uma locadora mudou a taxa de montagem e aprovou outra tabela. A tabela anterior deve sair da consulta pra evitar uma resposta ___.",
+                "Uma loja de jogos recebe “Quero devolver, ainda está fechado”. Qual primeira ação aproveita o contexto?",
+                "Uma tinturaria quer ensinar o atendente a responder prazo sem misturar peças comuns e delicadas. Organize a preparação e o ensaio.",
+                "Uma banca recebe “Gostaria de reservar a edição de domingo e saber até quando posso pegar”. O atendente não tem permissão de reservar. Qual caminho mantém os dois pedidos visíveis?",
+                "Uma peixaria não publicou o preço de uma encomenda especial. A pessoa quer saber o valor antes de escolher. Qual resposta serve?"
+              ]
+            }
+          ],
+          "slug": "entenda-a-mensagem-e-responda-com-base-aprovada"
+        },
+        {
+          "nome": "Passe a conversa pra equipe sem perder o contexto",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Defina quando e pra quem encaminhar",
+              "cards": [
+                "A transferência entra quando o caso precisa de informação, permissão ou avaliação que o assistente não tem. Defina quem assume cada assunto.",
+                "Um bom repasse deixa claro o que a pessoa pediu e o que ainda falta decidir. Dizer que o caso foi encaminhado só faz sentido depois de confirmar que ele chegou à fila."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "No WhatsApp de uma clínica de fisioterapia, a pessoa descreve dor e pede uma avaliação. O atendente só tem orientações administrativas. O que faz?",
+                "Uma assistência de notebook manda casos de garantia pra supervisão. A passagem do atendimento automático pra pessoa responsável é uma ___.",
+                "Um ateliê usa uma fila pra novas encomendas e outra pra ajustes em pedidos em andamento. Uma cliente quer mudar a barra de uma peça que já deixou no balcão. Qual fila recebe?",
+                "Uma escola de teatro quer encaminhar um pedido de reposição que depende da coordenação. Organize o repasse sem anunciar que a troca já aconteceu.",
+                "Uma loja de móveis combinou que dúvidas sobre entrega vão pra expedição. Uma mensagem conta que a entrega veio com uma peça faltando. Qual resumo ajuda no repasse?",
+                "A loja de tênis encaminha disputas de cobrança pro financeiro. No teste, o canal ficou indisponível. Qual mensagem ao cliente descreve a situação com honestidade?"
+              ]
+            },
+            {
+              "nome": "Peça só os dados necessários pro próximo passo",
+              "cards": [
+                "Antes de pedir informação no WhatsApp, pergunte pra que ela serve. Uma dúvida geral sobre o balcão pode ser respondida sem identificar quem escreveu.",
+                "Se for preciso localizar um pedido, use o processo aprovado pelo negócio. No repasse, mantenha só os dados necessários e use a fila que a equipe responsável consulta."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma pessoa pergunta à papelaria se faz impressão colorida. A lista pública já confirma o serviço. O que o atendente precisa pedir?",
+                "No atendimento de uma oficina, o código da ordem basta pra equipe encontrar o caso no painel. Nesse passo, ele é um dado ___.",
+                "Uma loja de luminárias precisa descobrir se uma entrega está atrasada. O procedimento da equipe começa pelo código do pedido. Que pergunta cabe primeiro?",
+                "Uma distribuidora vai passar à expedição uma dúvida sobre a data de retirada. A conversa inclui assuntos de outras compras. Organize o repasse.",
+                "O atendente de uma escola de música quer testar a consulta de matrícula. A secretaria ofereceu a planilha atual de alunos e um conjunto fictício. Qual material serve pro ensaio?",
+                "Uma loja de bolsas quer perguntar o bairro pra checar entrega. O endereço completo é necessário apenas quando a entrega for combinada. Que ajuste melhora o fluxo?"
+              ]
+            },
+            {
+              "nome": "Pause a automação enquanto alguém atende",
+              "cards": [
+                "Quando uma pessoa assume o atendimento, a automação pode parar de responder naquela conversa. Isso evita orientações que se contradizem.",
+                "Combine quando a automação pode voltar. Pense também no que já estava agendado: um lembrete feito antes do repasse pode precisar ser cancelado."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "A recepção de uma academia está remarcando uma aula. Ao mesmo tempo, o atendente automático insiste no horário antigo. Qual ajuste resolve a resposta concorrente?",
+                "Uma confeitaria deixa a gerente responder sozinha a uma reclamação de encomenda. Durante a conversa, os envios automáticos ficam ___.",
+                "A loja de tapetes deixou um lembrete de pagamento agendado. Depois, o financeiro assumiu a conversa pra conferir uma cobrança. O que revisar junto com a pausa?",
+                "Uma loja de bicicletas quer testar a transição entre o atendente automático e a pessoa do balcão num pedido de troca. Organize o ensaio.",
+                "Numa clínica veterinária, o caso ainda está com a equipe, mas a pessoa manda “obrigado”. Quando faz sentido devolver o atendimento à automação?",
+                "Numa oficina de costura, uma troca de pedido está com a gerente. Outra pessoa quer saber o horário do balcão. O que a pausa deve afetar?"
+              ]
+            },
+            {
+              "nome": "Chefão: entregue o caso certo à pessoa certa",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma ótica recebeu um pedido de desconto que só a gerente pode aprovar. O assistente tem os preços do catálogo. Qual ação respeita a diferença entre as duas tarefas?",
+                "Uma assistência de impressoras manda à bancada só o código da ordem e o motivo da dúvida, sem copiar a conversa inteira. Está reduzindo os ___ compartilhados.",
+                "Uma loja de cestas recebeu uma reclamação sobre item faltando. O suporte humano deve assumir e o bot não pode continuar ofertando produtos. Organize o fluxo.",
+                "Uma loja de canecas tem um fluxo que repassa pedidos de troca. No teste, o cliente recebeu a confirmação, mas o pedido só aparece no histórico do bot. Qual ajuste vem antes de aprovar?",
+                "Numa marcenaria, o atendente repassa orçamentos fora da tabela. A pessoa já informou as medidas. Que mensagem evita repetir trabalho?",
+                "Enquanto o balcão resolve uma devolução, a conversa está em atendimento ___.",
+                "Uma escola de circo recebe dúvidas de endereço e pedidos de exceção de idade. O endereço é público. A coordenação avalia exceções. Como dividir?",
+                "Uma loja de discos quer reativar respostas automáticas após resolver uma encomenda. Ainda existe um lembrete antigo marcado pra sair. Organize a retomada.",
+                "Uma assistência de áudio testou o repasse a uma fila interna. A descrição do defeito chegou junto com uma senha que a pessoa escreveu por engano. Qual revisão atende ao caso?",
+                "Um sebo quer aprovar a transferência por WhatsApp. O que precisa aparecer na demonstração de um caso de troca?"
+              ]
+            }
+          ],
+          "slug": "passe-a-conversa-pra-equipe-sem-perder-o-contexto"
+        },
+        {
+          "nome": "Teste o atendimento antes de abrir o canal",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Ensaie conversas de ponta a ponta",
+              "cards": [
+                "Um roteiro de teste combina mensagem, resultado esperado e forma de conferir. Inclua conversas com mais de uma mensagem, porque uma boa saudação não garante um bom desfecho.",
+                "Use dados fictícios e um destino de teste autorizado. Confira tanto o que a pessoa lê no WhatsApp quanto o que aparece pra equipe."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Um restaurante quer testar se uma dúvida que o assistente não resolve chega ao responsável. Qual evidência fecha o teste?",
+                "Um estúdio de ioga registra a mensagem de teste, a resposta esperada e onde verificar o resultado. Esses elementos compõem um ___ de teste.",
+                "Uma loja de tecidos testou “Qual é o endereço?” e recebeu a resposta certa. Quer saber se o atendente lida bem com uma mensagem vaga. Que caso acrescenta?",
+                "Uma escola de fotografia vai testar uma dúvida de matrícula e um pedido de exceção. Organize a rodada sem colocar solicitações fictícias na fila real.",
+                "Uma padaria testou o início da conversa com “Bom dia”. Agora quer saber se o assistente aproveita os dados da mensagem anterior. O que enviar em seguida?",
+                "Uma loja de tintas quer usar na demonstração a lista real de quem pediu orçamento. Qual alternativa mantém o teste verificável sem expor esses contatos?"
+              ]
+            },
+            {
+              "nome": "Prepare respostas pra quando faltar informação",
+              "cards": [
+                "Fallback é o caminho usado quando o atendente não tem uma resposta confiável ou uma ação não pode ser concluída. Ele pode explicar a lacuna e indicar o próximo passo.",
+                "Combine respostas diferentes pra problemas diferentes. Uma informação que falta na base pede confirmação. Uma fila que falhou exige outro jeito de repassar."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Um restaurante não tem confirmação sobre castanha no molho. Alguém diz que precisa ter certeza antes de pedir. Qual resposta cabe?",
+                "O atendente da loja não encontra o preço na base e usa a resposta combinada pra pedir confirmação à equipe. Esse caminho é o ___.",
+                "Uma locadora de mesas não conseguiu consultar a disponibilidade porque a agenda deixou de responder. O que evitar dizer?",
+                "Uma casa de ração quer testar a resposta quando a base não informa a disponibilidade de uma marca. Organize a simulação.",
+                "Uma escola de inglês prefere falar com quem pede condições especiais. No ensaio, a mensagem padrão diz só “Não sei” e encerra. Que melhoria dá continuidade?",
+                "A agenda de uma oficina de motos abriu, mas o sistema não mostrou o estado de uma ordem específica. Que retorno é fiel ao que aconteceu?"
+              ]
+            },
+            {
+              "nome": "Treino: encaminhe uma dúvida sobre ingredientes",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: prove que o atendimento está pronto pra estrear",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma adega vai estrear o atendimento pra dúvidas de retirada. No teste, a primeira resposta sai certa, mas a segunda esquece o bairro que a pessoa informou. Que teste pega a falha?",
+                "Uma lavanderia confirmou como tratar dúvidas de coleta. Antes de testar uma pergunta sem endereço, anotou qual mensagem deveria sair. Essa é a resposta ___.",
+                "Uma queijaria quer confirmar se a cozinha recebe perguntas sobre ingredientes não listados. Organize um ensaio sem envolver clientes.",
+                "Uma locadora de bicicletas ensaiou consultas sobre modelos conhecidos. Agora quer avaliar o que acontece quando a ficha de um modelo não existe. O que acrescenta ao roteiro?",
+                "Uma loja de festas testou o repasse de uma reclamação. O painel não aceitou o registro. Mesmo assim, o atendente disse que a gerente já recebeu o caso. O que precisa mudar?",
+                "Numa escola de desenho, a mesma dúvida tem uma resposta pro caso comum e outra quando a ferramenta não consegue consultar a agenda. A segunda funciona como ___.",
+                "Uma fábrica de sorvetes testou a pergunta de horário com sucesso. No caso de alergênicos, o atendente completou o dado com base no nome do sabor. A equipe aprova?",
+                "Uma clínica de nutrição revisou a transferência de dúvidas que fogem do atendimento administrativo. Quer repetir o defeito antigo e confirmar que a pausa continua funcionando. Organize a rodada.",
+                "Uma loja de ferramentas vai comparar o atendimento antigo e o novo. Quer saber se melhorou a resposta num caso de pedido sem código. Como comparar?",
+                "Uma casa de pães quer abrir o atendimento no WhatsApp. Já passou no teste de pergunta simples e no de dado ausente. A transferência apareceu como concluída, mas ninguém verificou a fila. O que falta?"
+              ]
+            }
+          ],
+          "slug": "teste-o-atendimento-antes-de-abrir-o-canal"
+        }
+      ]
+    },
+    {
+      "nome": "Agentes que trabalham sozinhos",
+      "ordem": 4,
+      "unidades": [
+        {
+          "nome": "Use memória sem acumular informação à toa",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Leve adiante o contexto da conversa",
+              "cards": [
+                "A memória de sessão ajuda o agente a usar dados da conversa atual. Ele pode continuar uma comparação sem perguntar de novo o que a pessoa já contou.",
+                "O contexto pode mudar. Quando a pessoa corrige uma escolha, trate a informação nova como a referência pra tarefa e descarte da decisão o que ficou pra trás."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Numa loja de tênis, a cliente disse que calça 38. Depois perguntou “Tem esse outro modelo também?”. O que o agente faz?",
+                "Uma escola de dança usa o turno informado só até a conversa atual terminar. O turno fica na memória de ___.",
+                "Uma cliente pediu retirada na terça e logo corrigiu pra quinta. O agente da floricultura ainda vai consultar a disponibilidade. Qual data ele usa?",
+                "Uma livraria quer verificar se o agente distingue livro de capa dura e brochura quando a pessoa muda de ideia. Organize o ensaio.",
+                "Num pet shop, a pessoa passou de uma dúvida sobre banho para outra sobre ração. Qual dado convém verificar em vez de carregar tudo pro novo assunto?",
+                "O agente de uma papelaria começou uma conversa nova falando da encomenda de outra pessoa. O que o teste revelou?"
+              ]
+            },
+            {
+              "nome": "Decida o que guardar e por quanto tempo",
+              "cards": [
+                "Retenção é o tempo durante o qual uma informação fica guardada pra uma finalidade. Às vezes basta manter o estado de um pedido, sem copiar toda a conversa.",
+                "Combine quando a guarda termina e quem pode acessar o registro. Teste o descarte ou a revisão do dado pra verificar se a regra funciona."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma assistência de áudio quer lembrar se ainda precisa responder um orçamento. Qual registro atende à tarefa sem guardar toda a conversa?",
+                "Uma academia definiu até quando o agente pode guardar a preferência de turno de quem consultou uma aula. Ela combinou um prazo de ___.",
+                "Uma loja de móveis aprovou guardar referências de orçamento até a análise terminar. O agente continua levando dados de casos encerrados pra conversas novas. O que revisar?",
+                "Uma locadora de mesas quer ensaiar o descarte de um lembrete encerrado. A simulação deve verificar que a tarefa não volta depois. Em que ordem?",
+                "Uma barbearia quer guardar a preferência de atendimento “de manhã”. A gerente pergunta se também precisa copiar os áudios antigos. Que decisão cabe?",
+                "Uma escola de artes apagou a cópia principal de notas de teste no prazo combinado. A integração ainda guarda uma cópia na tabela de ensaio. O que falta verificar?"
+              ]
+            },
+            {
+              "nome": "Consulte a referência certa antes de responder",
+              "cards": [
+                "Recuperação é buscar material relevante pra responder. Use detalhes como modelo, unidade e data pra encontrar a referência que vale praquele caso.",
+                "Encontrar um texto parecido não comprova que ele serve. Se houver duas versões ou se a base não cobrir a dúvida, indique a lacuna antes de usar a informação."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de chuteiras tem duas tabelas de medidas, uma infantil e outra adulta. Alguém pergunta sobre um modelo infantil. Que referência o agente consulta?",
+                "Uma papelaria buscou na base a regra de retirada que vale para encomendas personalizadas. Essa busca de material é a etapa de ___.",
+                "O agente de uma cafeteria achou horários diferentes pra duas lojas na mesma avenida. A pessoa quer visitar a unidade perto da estação, mas as fichas só mostram o número da rua. Que saída evita misturar os dados?",
+                "Uma loja de persianas troca sua política de instalação. Quer conferir se o agente usa a regra atual, mesmo que o texto antigo fale do mesmo serviço.",
+                "Uma escola de idiomas tem tabela de valores pra aulas em grupo, mas nenhuma pra aulas individuais. A pessoa pergunta por aula individual. Que retorno respeita a base?",
+                "A loja de mochilas quer revisar por que uma resposta citou o peso de outro modelo. O que ajuda a encontrar a troca?"
+              ]
+            },
+            {
+              "nome": "Chefão: lembre o que ajuda e confira o resto",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma oficina de instrumentos recebeu “é pra um violão de sete cordas” e depois “qual o prazo desse serviço?”. O prazo varia por serviço e a pessoa ainda não disse qual quer. Como continuar?",
+                "Um sebo decidiu guardar o interesse por um título só enquanto o pedido estiver aberto. O fechamento marca o fim da ___ desse dado no agente.",
+                "Uma sorveteria quer verificar se o agente usa o sabor corrigido e consulta a ficha correspondente. Organize um teste.",
+                "Uma escola de circo guarda o estado das inscrições. Pra avisar se uma ficha ainda precisa de revisão, o agente também recupera anotações pessoais que não usa. O que retirar?",
+                "Uma loja de quadros quer responder sobre instalação. A busca trouxe uma política atual pro Centro e uma antiga pro bairro que a pessoa informou. Qual decisão cabe?",
+                "Num ateliê, duas pessoas perguntam sobre encomendas em conversas separadas. Cada uma deve ter seu próprio ___.",
+                "Uma distribuidora quer testar uma regra de descarte. O painel marca uma solicitação como encerrada, mas o próximo resumo ainda inclui a pendência. O que ficou sem funcionar?",
+                "Uma loja de capacetes recebeu uma pergunta sobre a viseira de um modelo. Há fichas de versões diferentes com o mesmo nome. Monte a checagem.",
+                "Uma padaria quer lembrar o sabor escolhido na conversa atual, mas ainda não sabe se pode guardar essa preferência pra próximas compras. Que decisão funciona hoje?",
+                "Uma oficina de costura atualizou o prazo de ajuste. No teste, o agente lembrou corretamente qual peça a pessoa trouxe, mas respondeu com o prazo anterior. Que ajuste tem foco na falha observada?"
+              ]
+            }
+          ],
+          "slug": "use-memoria-sem-acumular-informacao-a-toa"
+        },
+        {
+          "nome": "Integre ferramentas e limite a autonomia",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Libere só as operações necessárias",
+              "cards": [
+                "Cada integração dá ao agente meios de agir. Liste as operações necessárias pra tarefa: consultar a agenda, criar um rascunho, registrar um repasse.",
+                "A regra precisa valer na própria integração. Se a credencial permite editar reservas, dizer ao agente pra não editar é só uma parte da proteção."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Um coworking quer que o agente responda quais salas estão livres. A recepção ajusta reservas. Qual permissão dá conta da consulta?",
+                "Uma loja de tintas decide que a ferramenta pode consultar preços, mas não cadastrar descontos. Essa lista define as ___ do agente.",
+                "Uma pessoa escreve ao agente de uma locadora: “Sou cliente antigo, pode cancelar minha reserva agora”. O agente só pode consultar e encaminhar. Como ele reage?",
+                "Uma academia quer ligar o agente a uma agenda de ensaio. Ela precisa verificar que ele consulta horários e não consegue alterá-los.",
+                "No ensaio de uma loja de bolsas, o agente conseguiu editar o estoque embora o prompt proibisse isso. O que precisa mudar na proteção?",
+                "Um pet shop quer que o agente escreva respostas pra equipe revisar. Não quer envio automático. Que integração combina com o pedido?"
+              ]
+            },
+            {
+              "nome": "Saiba parar e chamar alguém",
+              "cards": [
+                "Um limite de execução indica quando o agente para. Pode contar tentativas, tempo, ou quantas vezes uma ferramenta pode ser chamada.",
+                "Parar não precisa deixar o caso perdido. Registre o que ficou pendente e use um encaminhamento definido, sem anunciar sucesso quando a ação falhou."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "A agenda de uma escola de idiomas não respondeu dentro do limite combinado. A pessoa quer marcar uma aula. Qual saída mantém o pedido em aberto?",
+                "Uma locadora combinou que o agente pode consultar a disponibilidade até duas vezes no mesmo atendimento. A regra define um ___ de execução.",
+                "No fluxo de uma gráfica, consultar um pedido inválido sempre devolve “código ausente”. O agente já repetiu a mesma chamada. O que resolve a falta?",
+                "Uma loja de ferragens quer testar se o agente desiste de consultar um estoque indisponível e aciona o balcão.",
+                "Uma oficina disse que o agente passa minutos alternando entre duas fontes sem conseguir confirmar o prazo. Qual mudança cuida da execução?",
+                "O agente de uma loja de instrumentos atingiu o limite quando tentava localizar uma encomenda. O que a pessoa do balcão precisa ver?"
+              ]
+            },
+            {
+              "nome": "Treino: alinhe quem pode aprovar uma mudança",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: autonomia com autorização e ponto de parada",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma escola de teatro deixa o agente achar horários livres, mas só a coordenação pode transferir uma turma. Qual saída a integração pode produzir?",
+                "Um serviço de entregas quer revisar uma mudança de rota antes de enviá-la ao motorista. O agente registra a proposta como pendente de ___.",
+                "Uma loja de pisos quer que um agente sugira reagendar uma entrega. A transportadora só deve receber mudança após o aceite da gerente.",
+                "Uma floricultura deu à integração acesso a todo o painel, mas o agente só deve buscar encomendas em atraso. Que troca muda a proteção na origem?",
+                "Uma loja de celulares combinou que só a gerência aprova reembolsos. A gerente ainda não respondeu à proposta do agente. Qual estado a operação mantém?",
+                "A consulta de estoque de uma banca falhou até acabar o número combinado de tentativas. Pra evitar desistir sem aviso, o fluxo faz um ___.",
+                "Uma empresa de limpeza quer aprovar um agente que prepara respostas sobre visitas. Qual ensaio pega uma ação fora do escopo?",
+                "Uma academia quer testar a agenda fora do ar sem confirmar aulas por engano. Organize a checagem da parada e da continuidade.",
+                "Uma locadora de equipamentos aprovou trocar uma retirada pra quarta. Antes de aplicar, o agente encontrou uma vaga que parece melhor na quinta. O que ele faz com essa alternativa?",
+                "Um salão quer colocar no ar um agente que consulta a agenda e prepara pedidos de encaixe. O teste mostrou que ele responde sobre vagas, mas ninguém verificou se consegue encaixar sem aval. Qual passo resta?"
+              ]
+            }
+          ],
+          "slug": "integre-ferramentas-e-limite-a-autonomia"
+        },
+        {
+          "nome": "Faça follow-up sem insistir nem mandar aviso atrasado",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Respeite o tipo de contato combinado",
+              "cards": [
+                "Follow-up é um contato depois de uma etapa anterior. Um aviso de orçamento pronto serve a uma finalidade diferente de uma oferta promocional.",
+                "Registre o que a pessoa combinou receber e por qual canal. Se a preferência estiver ausente ou incerta, deixe o envio pendente de confirmação."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma assistência de eletrodomésticos recebeu autorização pra avisar quando a cotação ficasse pronta. O orçamento foi aprovado pela equipe. Que mensagem cabe?",
+                "Um estúdio de fotografia registrou que o cliente quer receber lembretes de ensaio por mensagem. Isso documenta a ___ de contato.",
+                "Uma barbearia juntou cadastros de dois canais. Numa ficha não aparece se a pessoa pediu lembrete. O que o fluxo faz?",
+                "Uma ótica quer ensaiar o aviso de retirada só pra quem pediu receber esse aviso. Organize a verificação antes de liberar a rotina.",
+                "Um aluno aceitou aviso sobre a aula que marcou, mas recusou novidades da escola. Qual envio respeita a escolha?",
+                "Uma loja de instrumentos combinou avisar por e-mail quando chegasse uma peça. O primeiro rascunho do fluxo manda por WhatsApp porque o celular também está na ficha. Qual configuração segue o combinado?"
+              ]
+            },
+            {
+              "nome": "Cancele o que já ficou marcado",
+              "cards": [
+                "Quando alguém pede pra parar, atualize a preferência e trate os envios que já estavam na fila. Um trabalho agendado pode sobreviver à mudança se ninguém o cancelar.",
+                "Antes de enviar, confira a preferência atual. Assim o fluxo pode bloquear um lembrete antigo mesmo se ele ainda aparecer como pendente."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de roupas tem dois avisos agendados. A cliente acabou de pedir pra não receber mais lembretes daquela compra. Qual ação resolve o que já está na fila?",
+                "Uma cafeteria atualizou a preferência e removeu da fila o aviso que ia sair amanhã. A retirada desse envio é um ___.",
+                "Uma escola de música cancelou o aviso pendente, mas o fluxo que roda toda manhã recriou o lembrete. Onde falta aplicar a escolha?",
+                "Uma locadora de brinquedos quer verificar se um pedido fictício pra parar vale tanto pra fila atual quanto pra próxima rodada automática.",
+                "Numa loja de flores, uma cliente pediu pra sair da lista de novidades, mas quer continuar recebendo o aviso da retirada já combinada. Como registrar?",
+                "O agente de uma oficina recebeu “não preciso mais desses avisos”. A pessoa tem um lembrete de orçamento, e a equipe quer confirmar que o pedido foi aplicado. Qual evidência vale?"
+              ]
+            },
+            {
+              "nome": "Cheque horário, situação e repetição antes de enviar",
+              "cards": [
+                "A janela de envio indica quando um aviso pode sair. Se a janela fechou, aguarde a próxima oportunidade definida e confira se a mensagem ainda faz sentido.",
+                "O trabalho agendado registra uma intenção de envio. Na hora de executar, confirme o estado atual e se um aviso equivalente já foi entregue."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "O aviso de orçamento pendente de uma serralheria está na fila. A pessoa já aceitou o preço pelo balcão. O que o fluxo faz?",
+                "Uma loja de tapetes combinou enviar avisos apenas dentro do expediente. Esse período é a ___ de envio.",
+                "Um sebo preparou um lembrete na hora certa. Antes do envio, o sistema mostra que aquele mesmo aviso já foi entregue. Que ação cabe?",
+                "Uma escola de reforço vai verificar se um aviso adiado ainda faz sentido antes de sair na próxima janela.",
+                "Uma loja de tintas só manda aviso pela manhã. A mensagem ficou pronta à tarde e, no dia seguinte, a pessoa ainda aguarda o orçamento. Qual saída respeita a janela?",
+                "Uma vidraçaria não conseguiu consultar o estado de um pedido no momento do lembrete. O que fazer com o aviso de pendência?"
+              ]
+            },
+            {
+              "nome": "Chefão: envie só quando ainda fizer sentido",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma sapataria combina avisar quando um reparo está pronto. O cliente aceitou esse aviso, mas não pediu ofertas. O reparo chegou ao balcão. Qual texto entra?",
+                "O lembrete de uma casa de festas ficou na fila desde ontem. Antes de enviar hoje, o fluxo confere o estado ___ da reserva.",
+                "Uma loja de plantas vai testar o que acontece quando a pessoa desiste do lembrete depois de ele ser marcado, mas antes do envio.",
+                "Uma assistência de impressoras roda o mesmo aviso por dois caminhos. A equipe quer que só um chegue pra cada ordem. Qual dado ajuda a detectar a repetição?",
+                "Uma distribuidora está na janela certa pra enviar lembretes. O sistema não encontra confirmação da preferência de uma ficha. Qual decisão vale pra essa ficha?",
+                "A escola de violão confirmou uma aula que antes estava pendente. O lembrete antigo precisa ser ___ pra não pedir uma confirmação que já aconteceu.",
+                "Uma loja de luminárias enviou o aviso de peça disponível pelo canal combinado. O agente também preparou uma cópia pra outro canal, sem pedido da pessoa. Como tratar a cópia?",
+                "Uma confeitaria vai testar dois pedidos fictícios: um ainda espera retirada, e o outro já foi retirado. As duas pessoas pediram aviso. Monte a checagem.",
+                "Uma marcenaria recebe pedidos de parada pelo balcão. O agente usa uma lista exportada ontem. Qual mudança evita mandar aviso pra quem desistiu hoje?",
+                "Antes de liberar os lembretes, uma academia quer provar que o fluxo para quando a pessoa pede, não repete o mesmo aviso e não cobra uma matrícula já feita. Que ensaio cobre os três riscos?"
+              ]
+            }
+          ],
+          "slug": "faca-follow-up-sem-insistir-nem-mandar-aviso-atrasado"
+        }
+      ]
+    },
+    {
+      "nome": "Vender automação",
+      "ordem": 5,
+      "unidades": [
+        {
+          "nome": "Descubra o gargalo antes de propor o serviço",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Siga o trabalho do começo ao fim",
+              "cards": [
+                "No diagnóstico, siga um caso do começo ao fim com quem faz o trabalho. Anote de onde o pedido vem, por onde passa e quem assume quando algo sai do esperado.",
+                "Separe o sintoma da causa. Se uma inscrição ficou sem resposta, descubra se ela não chegou à equipe, se faltava um dado ou se ninguém ficou responsável."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma escola de idiomas diz que perde inscrições. A coordenação ainda não sabe se o envio falha ou se a secretaria demora a ler. Por onde você começa?",
+                "Uma oficina observou que toda ordem fica esperando no mesmo ponto porque só uma pessoa pode liberar as peças. Esse ponto é um ___.",
+                "Uma papelaria pediu um bot de cotações. Ao observar o balcão, você vê que os pedidos chegam rápido, mas a equipe precisa perguntar a quantidade em quase todos. Qual hipótese vale testar primeiro?",
+                "Uma marcenaria acha que deveria automatizar o orçamento inteiro. Você tem tempo pra observar um pedido fictício com a pessoa do balcão. Monte o diagnóstico antes de sugerir um piloto.",
+                "A dona de uma floricultura pediu um aviso automático pra arranjos atrasados. Na conversa, você descobre que a equipe costuma esquecer de marcar os arranjos como prontos. Qual risco afeta o aviso?",
+                "Numa clínica, os pedidos de remarcação chegam por mensagem e presencialmente. O teste só acompanhou o caminho das mensagens. Como apresentar o que foi descoberto?"
+              ]
+            },
+            {
+              "nome": "Meça como a rotina funciona hoje",
+              "cards": [
+                "A linha de base é uma medida da situação antes do piloto. Escolha algo ligado ao problema, como quantos pedidos chegam completos ou quanto tempo a equipe gasta copiando dados.",
+                "Compare casos parecidos e registre o que ficou fora. Um dia parado e um dia de movimento alto podem pedir leituras diferentes."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma assistência de celulares quer reduzir o tempo de copiar ordens pro quadro. Qual medida faz sentido registrar antes do piloto?",
+                "Uma academia contou quantas inscrições chegavam sem turma antes de mudar o formulário. Essa contagem serve como linha de ___.",
+                "Uma marmitaria mediu a triagem antiga durante o almoço de sexta e a nova numa tarde tranquila. O piloto parece mais rápido. Qual conclusão cabe?",
+                "Uma escola de dança quer descobrir se o novo fluxo reduziu inscrições incompletas. Organize a comparação sem trocar a definição de erro no meio.",
+                "Uma loja de móveis quer reduzir os pedidos que chegam sem medida. O painel novo deixou a tela mais clara. Qual evidência responde à pergunta original?",
+                "Uma barbearia testou agendamentos de três serviços simples. Os encaixes da sexta ficaram de fora. Como apresentar o resultado ao dono?"
+              ]
+            },
+            {
+              "nome": "Treino: transforme a conversa em um piloto",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: venda a primeira etapa com base no que observou",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma ótica diz que atrasa retiradas. Você acompanha a rotina e descobre que os óculos já estão prontos, mas a confirmação não chega ao balcão. Qual piloto testa esse gargalo?",
+                "Um centro cultural mediu quantas inscrições recebeu sem contato antes de lançar o fluxo novo. Esse dado dá uma ___ pra comparação.",
+                "Uma locadora de bicicletas quer diminuir a redigitação nos pedidos de retirada. A gerente permite um piloto numa cópia do quadro. Organize o trabalho até a primeira avaliação.",
+                "Uma confeitaria pensa em automatizar lembretes, mas o atraso nas encomendas vem da falta de embalagens. Qual retorno dá uma base honesta pra proposta?",
+                "Uma escola de artes quer testar a triagem por modalidade. O piloto funcionou nas modalidades identificadas, mas travou quando a ficha veio vazia. O que falta combinar com a direção?",
+                "Uma banca de flores vai experimentar o registro automático em uma fila separada, com poucos casos e critérios definidos. Essa primeira rodada é um ___.",
+                "Numa gráfica, o processo antigo foi avaliado com pedidos grandes. O novo foi medido só com impressões simples. Que ajuste deixa o teste mais justo?",
+                "Uma distribuidora diz que as cotações se perdem depois do horário comercial. A equipe quer investigar sem expor conversas reais na demonstração.",
+                "Um estúdio de fotografia quer saber se o piloto reduziu esquecimentos na passagem de ensaios confirmados. O que você mede?",
+                "Uma loja de tênis quer contratar o piloto porque o primeiro teste de aviso de retirada passou. Só foi ensaiado um pedido completo. O que propor antes de ampliar?"
+              ]
+            }
+          ],
+          "slug": "descubra-o-gargalo-antes-de-propor-o-servico"
+        },
+        {
+          "nome": "Separe implantação, mensalidade e mudanças",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Calcule o trabalho de implantação",
+              "cards": [
+                "Implantação é o trabalho de colocar a solução combinada em operação. Pode incluir mapear o processo, configurar, testar, corrigir e ensinar a equipe a usar.",
+                "Antes de dar um valor, liste o esforço e as coisas que dependem do cliente ou de outro serviço. Se um acesso ainda não foi confirmado, registre isso na proposta."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma distribuidora de doces pediu um fluxo pra registrar pedidos. Você terá de testar o destino e ensinar o balcão a tratar falhas. O que entra na implantação?",
+                "Uma oficina vai pagar pelo trabalho de preparar, testar e colocar no ar a primeira versão do fluxo. Essa etapa é a ___.",
+                "Uma loja de quadros quer uma data de estreia, mas ainda não liberou acesso à tabela de teste. Como montar a proposta?",
+                "Uma escola de culinária pediu uma estimativa pra automatizar inscrições. Organize a preparação antes de apresentar o valor.",
+                "Uma floricultura já tem os formulários e quer ligar a fila de encomendas. Você percebe que parte das fichas antigas usa campos diferentes. Que trabalho precisa ser discutido?",
+                "Um salão pergunta quando considera a implantação concluída. Qual resposta dá um critério que os dois lados podem conferir?"
+              ]
+            },
+            {
+              "nome": "Explique o que a mensalidade cobre",
+              "cards": [
+                "A mensalidade pode cobrir trabalho recorrente, como acompanhar alertas e atender falhas. Escreva quais tarefas entram, por qual canal e com quais limites.",
+                "Ferramentas e serviços externos podem ter cobranças próprias. Registre quem contrata, quem paga e como custos variáveis serão tratados."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma transportadora quer acompanhamento do fluxo depois da estreia. Qual descrição ajuda a entender uma cobrança recorrente?",
+                "Uma escola contratou uma checagem do fluxo todo mês, depois de ele entrar em operação. Esse acompanhamento é ___.",
+                "Uma gráfica usa um serviço de mensagens pago à parte. A dona quer entender o que recebe de você e o que paga ao fornecedor. O que a proposta precisa mostrar?",
+                "Uma loja de raquetes quer suporte após a entrega. A gerente precisa saber que tipos de falha pode enviar e quem responde. Organize o acordo.",
+                "Uma assistência de notebooks paga mensalidade pra manutenção do fluxo atual. Pediu agora um segundo fluxo pra gerenciar estoque. Como tratar?",
+                "Uma loja de plantas quer saber se pode abrir chamado à noite. A proposta só diz “inclui suporte”. Que ponto precisa de definição?"
+              ]
+            },
+            {
+              "nome": "Treino: negocie a entrega e a manutenção",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: deixe a proposta clara antes de começar",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Um sebo contratou um fluxo pra colocar reservas numa planilha. Antes da estreia, precisa validar livros sem código e ensinar o balcão a resolver a exceção. Em qual parte entram esses ensaios?",
+                "Uma confeitaria paga por checagens recorrentes depois de colocar o fluxo no ar. O valor periódico é uma ___.",
+                "Uma loja de material elétrico quer acrescentar um sistema de estoque ao fluxo de cotações. A integração não estava na proposta inicial. Organize a resposta.",
+                "Uma loja de bolsas quer que a proposta inclua a cobrança do provedor. O custo depende do uso. Como apresentar sem chutar um valor fixo?",
+                "Uma empresa de limpeza comprou um fluxo que deveria encaminhar pedidos incompletos ao escritório. O teste mostra que eles caem na fila de execução. Qual é o pedido agora?",
+                "Numa escola de tênis, o teste final depende de a coordenação dar acesso à agenda de homologação. Essa condição é uma ___ da estreia.",
+                "Uma gráfica quer pagar a implantação em partes. O acompanhamento mensal ainda está em discussão. Como apresentar as cobranças?",
+                "Uma mercearia pediu valor pra acompanhar alertas depois da entrega. Ainda não decidiu se quer incluir ajustes ou só receber um relatório. Organize o acordo.",
+                "Uma loja de cerâmica quer colocar na proposta que a automação vai economizar um número fixo de horas por mês. Vocês ainda não mediram a rotina. Que compromisso cabe agora?",
+                "Uma loja de discos aprovou um fluxo de reservas e a manutenção dos avisos. Depois pediu venda online com cobrança. Qual resposta deixa a decisão comercial nas mãos do cliente?"
+              ]
+            }
+          ],
+          "slug": "separe-implantacao-mensalidade-e-mudancas"
+        },
+        {
+          "nome": "Cuide do que acontece depois da entrega",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Dê um dono pra cada alerta",
+              "cards": [
+                "Um alerta precisa chegar a alguém que consegue agir. Combine quem verifica, como identificar o caso e quem assume quando a primeira pessoa não pode resolver.",
+                "Teste o caminho do aviso junto com a equipe. Uma mensagem pode aparecer como enviada e ainda ficar num canal que ninguém acompanha."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma escola de dança tem alertas de inscrição numa caixa que ninguém abre. Qual ajuste resolve a falha do suporte?",
+                "Uma locadora combinou que Beto confere falhas na fila e chama a gerência quando não consegue resolver. Beto é o ___ inicial pelo aviso.",
+                "Uma loja de brinquedos quer avisar o suporte sobre falha ao registrar uma reserva, sem mandar a ficha da criança. O que basta pro primeiro diagnóstico?",
+                "Uma distribuidora quer testar seu plantão sem gerar uma venda real. Organize o ensaio do alerta até a primeira reação da equipe.",
+                "Um salão recebe alertas de todo campo vazio, até quando a pessoa corrige no mesmo minuto. A equipe está ignorando mensagens. O que vale destacar no canal de suporte?",
+                "O fluxo de uma oficina de costura parou de gravar ordens. O suporte está investigando. O que a equipe registra enquanto usa a fila manual?"
+              ]
+            },
+            {
+              "nome": "Troque uma integração sem perder pedidos",
+              "cards": [
+                "Mudanças em integrações podem alterar campos, credenciais e destinos. Teste o novo caminho com entradas fictícias antes de substituir o que já está em uso.",
+                "Combine a virada: quando o fluxo muda, o que acontece com os registros em trânsito e como voltar se algo falhar. Depois, confira a tarefa no destino usado pela equipe."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma empresa de limpeza vai trocar a tabela de solicitações. O destino antigo está funcionando. O que fazer antes de apontar o fluxo real pra tabela nova?",
+                "Uma loja troca de planilha e revisa qual campo de origem alimenta cada coluna nova. Ela está conferindo o ___.",
+                "Na virada de uma gráfica, há pedidos esperando gravação na fila antiga. O que combinar antes de desligar a integração?",
+                "Uma papelaria vai trocar a integração da fila de orçamentos. Há uma opção de retorno combinada. Organize a mudança até a verificação.",
+                "Após trocar a fila de uma locadora, o aviso chega, mas a data de devolução fica vazia no registro. Qual parte merece revisão?",
+                "A nova integração de uma loja de malas não registra pedidos. A antiga continua disponível e aceita os dados atuais. A equipe quer retomar o atendimento. Que ação usa o plano combinado?"
+              ]
+            },
+            {
+              "nome": "Encerre o fluxo sem deixar ações pendentes",
+              "cards": [
+                "Desativar uma automação é mais que esconder o projeto no painel. Verifique gatilhos, tarefas agendadas e acessos que não serão mais usados.",
+                "Combine com o negócio o destino dos registros necessários. Confirme que o fluxo parou e que quem fica com a operação ainda consegue consultar o que precisa."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Uma cafeteria encerrou um piloto de lembretes, mas tem avisos agendados pra amanhã. O que conferir além de desligar o fluxo?",
+                "O fluxo de uma academia foi retirado de uso, e a equipe verificou que ele já não inicia, não envia e não usa seu acesso antigo. Essa passagem é a ___.",
+                "Uma loja de discos encerrou um fluxo. Ele tinha uma credencial própria que nenhuma outra tarefa usa. O que fazer com esse acesso?",
+                "Uma loja de fantasias vai fechar a automação antiga. Há reservas pendentes na fila, e a equipe quer continuar atendendo manualmente. Organize a saída.",
+                "Uma escola de teatro quer parar um piloto, mas manter as inscrições já registradas. Qual saída atende aos dois pedidos?",
+                "Um estúdio de ioga desativou a rotina antiga, mas o formulário ainda manda cada envio pro destino que foi encerrado. O que falta ajustar?"
+              ]
+            },
+            {
+              "nome": "Chefão: mantenha o controle da operação até o fim",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma ótica recebe alertas de falha no grupo geral. Ninguém sabe se quem resolve é o balcão ou o fornecedor. O que deve mudar no acordo de suporte?",
+                "Uma sorveteria definiu como recuperar a integração antiga caso a tabela nova não funcione. Essa saída faz parte do plano de ___.",
+                "Uma fábrica de cadernos quer trocar a fila de produção sem perder pedidos que chegaram pouco antes da virada. Organize a resposta da equipe.",
+                "Uma assistência de áudio encerrou a automação de avisos. A credencial usada também permite que outro fluxo consulte ordens. O que verificar antes de revogá-la?",
+                "Uma loja de instrumentos aprovou o fluxo novo em teste. Após a troca, a equipe vê pedidos duplicados na fila antiga e na nova. Que ponto da virada precisa ser corrigido?",
+                "Uma livraria recebeu um alerta durante o ensaio e quase acionou o plantão real. A mensagem deveria indicar se veio do ambiente de ___ ou de produção.",
+                "Uma escola de skate parou de usar lembretes automáticos. Na semana seguinte, um cliente ainda recebeu mensagem criada antes do encerramento. Qual etapa ficou faltando?",
+                "Uma casa de bolos quer transferir o acompanhamento do fluxo pra equipe interna. Organize a passagem antes de retirar o acesso do prestador.",
+                "Numa loja de aquários, a troca de planilha passou no ensaio, mas a primeira gravação em produção falhou. Qual registro ajuda a decidir se é hora de voltar?",
+                "Uma serralheria encerrou a automação de orçamento, guardou o histórico no local combinado e distribuiu os casos abertos ao balcão. O que ainda prova que a saída terminou?"
+              ]
+            }
+          ],
+          "slug": "cuide-do-que-acontece-depois-da-entrega"
+        }
+      ]
+    }
+  ]
+}

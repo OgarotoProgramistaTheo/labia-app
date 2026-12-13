@@ -1,0 +1,1708 @@
+{
+  "trilha": "vibe-coding",
+  "secao": {
+    "numero": 4,
+    "nome": "Do site ao app"
+  },
+  "unidades": [
+    {
+      "nome": "Login e permissões",
+      "licoes": [
+        {
+          "nome": "Decida onde o login faz sentido",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Autenticar é confirmar quem está usando o app. Uma conta individual ajuda a recuperar a atividade daquela pessoa quando ela volta.",
+            "Antes de pedir cadastro, pense na tarefa. Uma informação feita pra todo mundo pode ficar pública. Uma área com registros pessoais precisa de outra regra."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No app de uma academia, qualquer visitante pode ver as modalidades. Cada aluno deve consultar apenas suas próprias inscrições. Onde o login entra?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Antes de ver qualquer modalidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ao abrir as inscrições do aluno"
+                },
+                {
+                  "id": "c",
+                  "texto": "Só ao alterar o telefone de contato"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O login entra quando o app precisa saber de quem são as inscrições. Exigir conta pra ver modalidades cria uma etapa extra sem proteger informação pessoal."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma costureira quer que duas funcionárias entrem com contas próprias. Verificar a identidade de cada uma no login é fazer a ___.",
+              "opcoes": [
+                "publicação",
+                "autenticação",
+                "navegação"
+              ],
+              "resposta": "autenticação",
+              "explicacao": "A autenticação confirma qual conta entrou. A navegação permite trocar de tela, mas não prova quem está usando o app."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa rede de salões, as recepcionistas usam um login compartilhado. A gerente precisa saber quem alterou cada horário. O que vale mudar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Dar uma conta a cada recepcionista"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar a senha compartilhada por turno"
+                },
+                {
+                  "id": "c",
+                  "texto": "Dar um login separado a cada unidade"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Contas individuais permitem associar a alteração a quem entrou. Uma conta por unidade localiza a equipe, mas não distingue as pessoas daquele salão."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma locadora de ferramentas quer verificar se um cliente fictício consegue acessar o próprio histórico. Organize o teste sem usar a conta de ninguém da loja.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Abrir o histórico e conferir o aluguel de teste"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar uma conta fictícia com um aluguel conhecido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Entrar com a conta fictícia"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O registro conhecido dá uma referência pra conferir depois do login. Usar a conta da loja testaria a visão da equipe e não a experiência do cliente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um aplicativo de marmitas criou o botão “Meus pedidos”. Depois do login, ele pede que a pessoa digite o nome de quem quer consultar. Qual regra faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Buscar pelo nome digitado na consulta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mostrar pedidos do bairro cadastrado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Buscar os pedidos da conta conectada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Mostrar o último pedido feito na loja"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O app já tem uma conta confirmada pra localizar os pedidos correspondentes. Um nome digitado pode pertencer a outra pessoa ou a alguém com o mesmo nome."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de dança quer demonstrar o login sem abrir cadastros reais. Qual preparo dá uma prova útil do funcionamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mostrar só o desenho da tela de entrada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar uma conta fictícia com uma turma de teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "Entrar como gerente e esconder os nomes na tela"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A conta fictícia permite testar a entrada e verificar o que aparece depois. A visão de gerente tem permissões diferentes e não demonstra o caminho de um aluno."
+            }
+          ]
+        },
+        {
+          "nome": "Defina quem pode ver e alterar",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Autorização é a decisão sobre o que uma conta pode fazer depois de entrar. Ver um registro e editar esse registro são permissões diferentes.",
+            "Esconder um botão melhora a interface, mas a regra também precisa valer onde a ação é executada. Em testes, use contas fictícias com papéis diferentes."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num estúdio de pilates, alunos podem consultar suas aulas. Só a recepção pode mudar os horários das turmas. O que entra no pedido à IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qualquer conta pode editar após entrar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Alunos editam a turma que frequentam"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apenas a recepção pode alterar horários"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A edição fica com quem tem essa função no estúdio. Frequentar a turma permite ao aluno consultá-la, mas não autoriza a mudança no horário de todos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de calçados confirmou quem entrou no app. Agora precisa decidir se essa conta pode editar os preços. Essa segunda decisão é de ___.",
+              "opcoes": [
+                "hospedagem",
+                "autorização",
+                "publicação"
+              ],
+              "resposta": "autorização",
+              "explicacao": "Autorizar é conceder ou negar uma ação pra uma conta. Hospedar o app deixa o sistema acessível, mas não decide quem pode editar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num painel de oficina, mecânicos atualizam o andamento do reparo. A dona é a única que pode cancelar uma ordem. Que teste diferencia esses papéis?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Comparar apenas os nomes dos menus"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir a regra de cancelamento com as duas contas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Testar a edição de andamento só com a dona"
+                },
+                {
+                  "id": "d",
+                  "texto": "Trocar a senha das duas contas e repetir o login"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A mesma regra precisa permitir o cancelamento à dona e negá-lo ao mecânico. Comparar os menus mostra o que aparece na tela, mas não verifica a permissão."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma livraria vai separar a consulta de estoque da edição de quantidades. Organize a preparação da regra e de seus testes.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Verificar consulta e edição com contas fictícias de cada papel"
+                },
+                {
+                  "id": "b",
+                  "texto": "Combinar quais papéis podem consultar e quais podem editar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aplicar a regra nos pontos em que o app lê ou muda os dados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A combinação dá a expectativa pro teste e orienta a implementação. Alterar os menus antes de definir quem edita pode deixar a regra do estoque em aberto."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de uniformes quer que cada escola veja só os pedidos feitos pela própria escola. Todas usam o mesmo papel “Cliente”. O que mais o app precisa verificar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A escola vinculada ao pedido"
+                },
+                {
+                  "id": "b",
+                  "texto": "A cor escolhida pro uniforme"
+                },
+                {
+                  "id": "c",
+                  "texto": "O nome exibido no menu Cliente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O vínculo com a escola distingue quais pedidos cada conta pode consultar. O papel Cliente é igual para todas e, sozinho, não separa os registros."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pet shop contratou alguém pra responder mensagens, sem cuidar de cobrança. Qual acesso atende à nova função?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Acesso a mensagens e configurações de cobrança"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acesso completo até o fim do primeiro mês"
+                },
+                {
+                  "id": "c",
+                  "texto": "Acesso às mensagens de atendimento"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "As mensagens dão acesso ao necessário pra função. Liberar cobrança junto aumenta as ações disponíveis sem ajudar a responder aos clientes."
+            }
+          ]
+        },
+        {
+          "nome": "Cuide da entrada e da saída",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "A sessão mantém a conta reconhecida enquanto a pessoa usa o app. Depois de sair, ela precisa se autenticar de novo pra abrir áreas privadas.",
+            "Recuperar acesso faz parte do login. Combine um caminho que confirme quem pode recuperar a conta e que não dependa de pedir a senha antiga em mensagem."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num balcão de retirada, duas atendentes usam o mesmo computador em turnos diferentes. O que a primeira faz ao encerrar o expediente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sai da própria conta no app"
+                },
+                {
+                  "id": "b",
+                  "texto": "Volta para a página inicial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Fecha apenas a aba do painel"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Sair encerra o acesso daquela conta. Fechar só a aba pode deixar a sessão ativa quando o app for reaberto."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma vendedora da loja de plantas entra uma vez e continua reconhecida ao mudar de tela. Enquanto isso, o app mantém a ___.",
+              "opcoes": [
+                "versão",
+                "sessão",
+                "vitrine"
+              ],
+              "resposta": "sessão",
+              "explicacao": "A sessão mantém o acesso associado à conta que entrou. Uma versão identifica um estado do projeto e não mantém o login."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um aluno de música esqueceu a senha. O sistema já tem um canal de recuperação confirmado pra conta dele. Qual orientação cabe no atendimento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar a recuperação pelo canal cadastrado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mandar a senha que costuma usar pra equipe"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usar o login de outro aluno por enquanto"
+                },
+                {
+                  "id": "d",
+                  "texto": "Enviar a senha anterior num grupo da turma"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O canal cadastrado ajuda a confirmar quem pode retomar a conta. Pedir uma senha por mensagem expõe uma credencial e não estabelece um fluxo de recuperação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma academia de bairro quer saber se o botão Sair funciona. Organize a checagem em uma conta de teste que tem uma área privada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Reabrir a área privada e verificar se o app pede login"
+                },
+                {
+                  "id": "b",
+                  "texto": "Entrar e confirmar que a área privada abre"
+                },
+                {
+                  "id": "c",
+                  "texto": "Acionar Sair"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O primeiro acesso confirma que a conta tinha permissão antes da saída. Ver só a mensagem “Até logo” não demonstra que a área privada ficou inacessível."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma vendedora saiu da loja de roupas, mas ainda tem acesso ao painel. O restante da equipe continua trabalhando. Qual ação atende ao caso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ocultar o nome dela na lista de funcionários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar as senhas de todas as contas da loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Desativar o acesso dela e encerrar suas sessões"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A mudança remove a permissão de quem saiu sem interromper quem segue na equipe. Ocultar o nome no painel não revoga o acesso da conta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de natação quer confirmar a troca de turno no computador da recepção. Qual resultado mostra que a segunda atendente entrou com a própria conta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O navegador continua no mesmo endereço"
+                },
+                {
+                  "id": "b",
+                  "texto": "O painel identifica a segunda atendente"
+                },
+                {
+                  "id": "c",
+                  "texto": "O relógio mostra o horário do novo turno"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A identificação do painel permite conferir a conta em uso após a troca. O endereço pode ser igual pros dois turnos e não indica quem autenticou."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: cada conta no seu lugar",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ótica quer mostrar armações ao público e deixar a equipe registrar a retirada de pedidos. Qual desenho separa os dois usos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Catálogo público e registro restrito à equipe"
+                },
+                {
+                  "id": "b",
+                  "texto": "Catálogo e registro disponíveis aos visitantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Catálogo só pra contas com permissão de edição"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A vitrine fica aberta enquanto a operação é protegida. Dar acesso de edição pra consultar armações mistura uma tarefa pública com uma permissão interna."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "No app de uma escola de teatro, a entrada foi reconhecida, mas o aluno recebeu acesso negado ao painel de cobrança. A restrição vem da regra de ___.",
+              "opcoes": [
+                "autorização",
+                "hospedagem",
+                "recuperação"
+              ],
+              "resposta": "autorização",
+              "explicacao": "A regra verifica se a conta reconhecida tem direito de abrir a cobrança. Recuperação seria necessária se a pessoa tivesse perdido o acesso à própria conta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa distribuidora, vendedores veem as próprias vendas e a gerente vê as vendas do time. Os dois tipos de conta entram normalmente. Que teste de acesso ajuda a aprovar a regra?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Comparar se os dois logins carregam na mesma velocidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Testar apenas o total exibido pra gerente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir a lista de vendas nas duas contas de teste"
+                },
+                {
+                  "id": "d",
+                  "texto": "Conferir se os dois perfis têm o menu Vendas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Cada lista precisa respeitar o alcance da conta. Ter o mesmo menu não mostra se o app separa as vendas do vendedor das vendas da equipe."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Um estúdio de fotografia vai liberar fotos de ensaio apenas pro cliente correspondente. Organize o teste de dois clientes fictícios.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir se a segunda conta vê só o segundo ensaio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar dois clientes com ensaios de teste diferentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Entrar na primeira conta, conferir o ensaio e sair"
+                },
+                {
+                  "id": "d",
+                  "texto": "Entrar na segunda conta"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "d",
+                "a"
+              ],
+              "explicacao": "Ter ensaios diferentes permite perceber uma troca indevida. Usar a mesma sessão pros dois clientes não comprova a separação entre as contas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma locadora de mesas tem um tablet no balcão. Clientes consultam disponibilidade e a equipe confirma reservas. Como usar o aparelho sem entregar acesso de edição aos clientes?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Deixar a conta da equipe aberta na tela de consulta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar uma consulta sem permissão de edição"
+                },
+                {
+                  "id": "c",
+                  "texto": "Passar o login da recepção só durante a consulta"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A consulta atende ao cliente sem dar poder de alterar reservas. Deixar aberta a conta da equipe preserva permissões que o visitante não deveria usar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No app de um pet shop, o botão de alterar preço sumiu pra equipe de banho e tosa. Qual evidência ainda falta antes de aprovar a restrição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Que a regra de edição nega essa ação ao papel da equipe"
+                },
+                {
+                  "id": "b",
+                  "texto": "Que o catálogo carrega com as fotos habituais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Que o botão de editar tem o mesmo tamanho pra gerente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A permissão precisa ser aplicada no ponto em que o preço seria alterado. A aparência do catálogo não comprova o bloqueio da operação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma gráfica vai desligar a conta de um prestador que usava o painel. Organize a retirada de acesso e a conferência.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Verificar pelos controles administrativos que o acesso não está mais ativo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a conta individual do prestador"
+                },
+                {
+                  "id": "c",
+                  "texto": "Desativar a conta e encerrar as sessões dela"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Identificar a conta certa evita afetar outra pessoa. Apagar o nome da lista sem revogar as sessões pode manter o painel acessível."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma aluna de uma escola de culinária não consegue entrar. A coordenação já tem o e-mail dela como canal cadastrado. Qual saída protege a conta e permite retomar o acesso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar a conta de uma colega até a próxima aula"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir uma senha antiga no grupo da turma"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criar uma senha igual pra toda a turma"
+                },
+                {
+                  "id": "d",
+                  "texto": "Iniciar a recuperação pelo e-mail cadastrado"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "A recuperação usa o canal que a escola já associou à conta. Compartilhar uma conta confunde os registros das alunas e não resolve o acesso individual."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Ao sair do painel de um estacionamento, a atendente deve encerrar a ___, mesmo que o computador continue ligado.",
+              "opcoes": [
+                "sessão",
+                "consulta",
+                "publicação"
+              ],
+              "resposta": "sessão",
+              "explicacao": "Encerrar a sessão tira do navegador o acesso daquela conta. Fechar só a consulta pode manter a conta conectada pra próxima pessoa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Na assistência de computadores, técnicos veem ordens atribuídas a eles. A recepção vê os horários de retirada de todas as ordens. Um técnico agora vê todas as ordens completas. Qual ajuste reflete o acordo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Dar aos técnicos o papel da recepção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Limitar os técnicos às ordens atribuídas a eles"
+                },
+                {
+                  "id": "c",
+                  "texto": "Esconder os horários na tela dos técnicos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O vínculo com a ordem limita o que cada técnico consulta. Esconder um horário não resolve o acesso às ordens completas de outros técnicos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Guarde dados que o app consegue usar",
+      "licoes": [
+        {
+          "nome": "Separe tipos de registro",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "No banco de dados, uma tabela reúne registros de um mesmo tipo. Cada registro tem campos que guardam informações sobre ele.",
+            "Pense no que muda independentemente. Se um cadastro continua existindo quando uma tarefa termina, pode fazer sentido separar o cadastro da tarefa."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina registra várias revisões da mesma bicicleta ao longo do ano. Como guardar as revisões sem cadastrar a bicicleta de novo a cada visita?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma ficha de bicicleta e uma ordem por revisão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma ficha nova da bicicleta em cada revisão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma nota única substituída a cada revisão"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A ficha da bicicleta pode continuar igual enquanto novas ordens registram as visitas. Substituir uma nota única faz o histórico anterior desaparecer."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Na tabela de produtos de uma papelaria, um modelo de caderno aparece em um registro. A quantidade de folhas fica em um ___ desse registro.",
+              "opcoes": [
+                "filtro",
+                "painel",
+                "campo"
+              ],
+              "resposta": "campo",
+              "explicacao": "O campo guarda uma característica do caderno. Um filtro poderia usar a quantidade de folhas pra selecionar produtos, mas não é onde ela fica registrada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma floricultura quer filtrar encomendas pela data de retirada. Hoje a data aparece misturada à descrição do arranjo. Que mudança ajuda?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Colocar a data no nome da encomenda"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar um campo próprio pra data"
+                },
+                {
+                  "id": "c",
+                  "texto": "Destacar a data em negrito na descrição"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O campo separado permite comparar datas sem interpretar a descrição. O negrito ajuda a ler, mas não torna o dado fácil de filtrar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma academia quer registrar turmas e inscrições. Monte um primeiro teste que mostre se duas inscrições podem ficar ligadas à mesma turma.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Consultar a turma e conferir as duas inscrições"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar uma turma fictícia"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar duas inscrições ligadas à turma criada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A turma serve de referência pras duas inscrições. Criar uma turma pra cada inscrição não testa o caso em que a turma é compartilhada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de móveis quer consultar o preço que foi combinado num orçamento antigo. Se o preço do catálogo mudar amanhã, qual dado deve continuar no orçamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O preço atualizado do catálogo"
+                },
+                {
+                  "id": "b",
+                  "texto": "O nome atual da categoria do móvel"
+                },
+                {
+                  "id": "c",
+                  "texto": "O preço usado naquele orçamento"
+                },
+                {
+                  "id": "d",
+                  "texto": "O maior valor registrado pro produto"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Guardar o valor do orçamento preserva o que foi combinado. Consultar sempre o catálogo atual pode fazer um orçamento antigo parecer ter outro preço."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de idiomas quer saber quais aulas foram repostas. Hoje ela sobrescreve a aula original com o novo dia. Qual mudança preserva a informação que a coordenação procura?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Guardar a reposição ligada à aula original"
+                },
+                {
+                  "id": "b",
+                  "texto": "Guardar só o dia da última reposição"
+                },
+                {
+                  "id": "c",
+                  "texto": "Duplicar a turma quando mudar o horário"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O vínculo permite ver a aula original e sua reposição. Guardar só o último dia apaga a referência da aula que precisou ser reposta."
+            }
+          ]
+        },
+        {
+          "nome": "Ligue registros pela identidade certa",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um identificador distingue um registro dos outros. Nomes e descrições podem se repetir ou mudar sem que o registro vire outra coisa.",
+            "Pra relacionar duas tabelas, um registro pode guardar o identificador de outro. Essa referência é chamada de chave estrangeira."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Duas clientes de uma esmalteria têm o mesmo nome. Qual informação liga cada agendamento à ficha certa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O primeiro nome da cliente"
+                },
+                {
+                  "id": "b",
+                  "texto": "O tipo de serviço marcado"
+                },
+                {
+                  "id": "c",
+                  "texto": "O identificador da ficha da cliente"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O identificador diferencia as duas fichas mesmo com nomes iguais. Usar o nome como vínculo pode juntar os agendamentos de pessoas diferentes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Numa padaria, o pedido guarda o identificador do cliente em uma coluna da tabela de pedidos. Essa referência funciona como chave ___.",
+              "opcoes": [
+                "estrangeira",
+                "temporária",
+                "compartilhada"
+              ],
+              "resposta": "estrangeira",
+              "explicacao": "A chave estrangeira aponta para um registro de outra tabela. O vínculo não precisa expirar, então chamar a chave de temporária não explica sua função."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma locadora tem três furadeiras do mesmo modelo. Cada retirada deve indicar qual unidade saiu. Qual vínculo registra isso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Retirada ligada ao nome do modelo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Retirada ligada ao identificador da unidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Retirada ligada à primeira unidade cadastrada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Retirada ligada à cor da furadeira"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O identificador aponta pra unidade física escolhida. O nome do modelo é igual nas três e não informa qual saiu."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma clínica veterinária quer testar se consultas de dois gatos chamados Mingau aparecem nas fichas certas. Organize o teste.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Abrir cada ficha e conferir a consulta associada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar as duas fichas fictícias com identificadores distintos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar uma consulta ligada a cada identificador"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "As fichas precisam existir antes de servir de referência. Testar gatos com nomes diferentes poderia deixar passar um erro que só aparece quando os nomes coincidem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um curso trocou o nome “Inglês 1” por “Inglês inicial”. As matrículas continuam sendo da mesma turma. Qual alteração é suficiente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Criar outra turma e refazer as matrículas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar o identificador em todas as matrículas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Editar o nome e preservar o identificador"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Manter o identificador preserva o vínculo das matrículas com a turma. Criar outra turma transforma uma troca de nome numa troca de registro."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de bicicletas quer listar todas as peças de uma ordem de serviço. Que dado cada item da lista precisa guardar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O identificador da ordem correspondente"
+                },
+                {
+                  "id": "b",
+                  "texto": "O nome do mecânico que abriu a loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "O total das ordens feitas naquele dia"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O identificador permite reunir os itens daquela ordem específica. O total do dia não informa de qual reparo cada peça faz parte."
+            }
+          ]
+        },
+        {
+          "nome": "Valide o registro antes de salvar",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Validar é conferir se o dado atende à regra da tarefa. Um campo pode ter o formato certo e ainda trazer um valor que não faz sentido pro negócio.",
+            "O aviso na tela ajuda a pessoa a corrigir. A regra de gravação também precisa impedir que o app salve um registro inválido."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma lanchonete recebe encomendas com a quantidade zero. O campo aceita esse valor porque ele é um número. Que regra atende ao pedido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aceitar qualquer valor numérico"
+                },
+                {
+                  "id": "b",
+                  "texto": "Exigir quantidade maior que zero"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gravar zero como uma unidade"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A regra trata a quantidade que faz sentido numa encomenda. Converter zero em uma unidade pode criar um pedido que a pessoa não quis fazer."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma escola de dança só pode registrar inscrições em turmas cadastradas. A checagem dessa regra antes de salvar é uma ___.",
+              "opcoes": [
+                "migração",
+                "exibição",
+                "validação"
+              ],
+              "resposta": "validação",
+              "explicacao": "A checagem confirma se o registro respeita uma regra. Exibir a turma na lista ajuda na interface, mas não impede salvar um vínculo inválido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de móveis aceita orçamento sem endereço completo. Para confirmar entrega, o endereço passa a ser necessário. Em que momento o campo vira obrigatório?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ao confirmar a entrega"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ao abrir a página de orçamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ao consultar qualquer móvel"
+                },
+                {
+                  "id": "d",
+                  "texto": "Ao salvar um orçamento sem entrega"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A exigência vale quando o app precisa organizar a entrega. Pedir o endereço já na consulta inclui um dado que a equipe disse não precisar naquela etapa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Um campo de devolução aceita uma data anterior à retirada numa locadora de carpetes. Organize um teste que prove tanto o bloqueio quanto a possibilidade de corrigir.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Trocar a devolução para uma data válida e salvar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Tentar salvar uma devolução anterior à retirada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir o aviso e verificar se a tentativa inválida não foi gravada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O caso inválido verifica o bloqueio e a correção verifica se a tarefa ainda pode ser concluída. Testar só uma data válida deixa sem resposta a falha inicial."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O app de uma oficina mostrou “Placa obrigatória”, mas apareceu uma ordem nova sem placa na fila. Qual parte precisa de correção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O tamanho da mensagem na tela"
+                },
+                {
+                  "id": "b",
+                  "texto": "A posição da coluna na fila"
+                },
+                {
+                  "id": "c",
+                  "texto": "A regra que permite gravar a ordem"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O aviso apareceu, mas a gravação não foi bloqueada. Aumentar a mensagem melhora a leitura sem resolver o registro incompleto."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de roupas permite vender só itens em estoque. No teste, alguém escolhe uma camiseta com estoque zero. Qual resultado deve ser aceito?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Avisar indisponibilidade sem registrar a venda"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar a venda e deixar o estoque negativo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Substituir a camiseta por outra sem avisar"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O aviso explica por que a venda não pode seguir naquele momento. Registrar e acertar o estoque depois já contraria a regra combinada."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: dados que batem com a operação",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de celulares recebe aparelhos iguais de pessoas diferentes. Ao retirar, a equipe precisa encontrar a ordem exata. Que dado pode identificar a ordem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O modelo escrito pelo cliente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um identificador único da ordem"
+                },
+                {
+                  "id": "c",
+                  "texto": "O nome da marca do aparelho"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O identificador aponta pro atendimento certo. Modelo e marca podem coincidir nas ordens de várias pessoas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Pra mostrar apenas encomendas de sábado, uma doceria usa a data de retirada como ___.",
+              "opcoes": [
+                "credencial",
+                "filtro",
+                "sessão"
+              ],
+              "resposta": "filtro",
+              "explicacao": "O filtro seleciona os registros que atendem à condição de data. Uma sessão mantém o acesso da conta e não escolhe quais encomendas listar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de plantas quer guardar duas compras do mesmo cliente sem duplicar a ficha. Organize o teste com dados fictícios.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir se o histórico da ficha mostra as duas compras"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar uma ficha de cliente de teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "Salvar duas compras ligadas ao identificador dessa ficha"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "As duas compras precisam apontar pra mesma ficha. Criar um cliente a cada compra pode espalhar o histórico por cadastros diferentes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma revenda de máquinas quer impedir que uma ordem seja criada para uma máquina que ainda não está cadastrada. Qual checagem atende à regra?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar se o nome da máquina tem letras"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir se a descrição foi escrita sem abreviações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar se o identificador aponta pra máquina cadastrada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O vínculo precisa apontar pra um registro que existe. Um nome com formato correto pode descrever uma máquina ainda ausente do cadastro."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de circo altera o nome das oficinas no catálogo. Ela quer preservar as inscrições antigas sem misturar oficinas com nomes parecidos. Que vínculo usa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O identificador da oficina"
+                },
+                {
+                  "id": "b",
+                  "texto": "O título exibido no catálogo"
+                },
+                {
+                  "id": "c",
+                  "texto": "O nome da pessoa instrutora"
+                },
+                {
+                  "id": "d",
+                  "texto": "A posição na lista de oficinas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O identificador continua apontando pra mesma oficina quando o nome muda. O título pode mudar ou se repetir e romper a associação baseada no texto."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma distribuidora quer guardar caixas por pedido, sem aceitar uma quantidade negativa. Organize a verificação de um caso inválido e de um válido.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir na fila se só o pedido válido foi gravado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Tentar salvar um pedido com quantidade negativa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar o aviso e repetir com quantidade permitida"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A sequência confirma se o erro bloqueia a gravação e se a correção permite seguir. Ver só o aviso não prova que o registro inválido ficou fora da fila."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um estúdio de aluguel de figurinos precisa listar as peças devolvidas e as ainda em uso. Hoje guarda tudo como um parágrafo por cliente. Qual mudança facilita essa consulta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Escrever um parágrafo mais curto por cliente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar o estado de cada item alugado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Separar os parágrafos pela cor do figurino"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O estado por item permite separar o que voltou do que ainda está alugado. Encurtar o parágrafo deixa o texto mais fácil de ler, mas não cria um dado confiável pra filtrar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de aquários registra a quantidade no pedido, mas quando alguém edita o produto, um pedido antigo ganha a descrição de outro modelo. O que a revisão precisa confirmar primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Se a cor das linhas muda no painel"
+                },
+                {
+                  "id": "b",
+                  "texto": "Se a data do pedido foi digitada em outro formato"
+                },
+                {
+                  "id": "c",
+                  "texto": "Se o item do pedido aponta pro produto correto"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A referência ao produto explica qual descrição o app vai buscar. O formato da data pode influenciar filtros, mas não identifica o modelo vendido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A loja de bijuterias tem duas peças chamadas “Argola pequena”. Pra distinguir os registros mesmo com a descrição igual, o app precisa de um ___ diferente pra cada peça.",
+              "opcoes": [
+                "identificador",
+                "filtro",
+                "contraste"
+              ],
+              "resposta": "identificador",
+              "explicacao": "O identificador separa os registros apesar do nome repetido. Um filtro por descrição pode encontrar as duas peças, mas não distingue qual é qual."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cursinho confirma que uma turma foi cancelada. A coordenação quer preservar as inscrições anteriores, mas impedir novas entradas. Como lidar com a turma?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apagar a turma e deixar as inscrições soltas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mover as inscrições pra turma mais próxima"
+                },
+                {
+                  "id": "c",
+                  "texto": "Renomear a turma e manter as inscrições abertas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Manter a turma cancelada e bloquear novas inscrições"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "O cancelamento preserva o histórico e a regra impede novas entradas. Apagar a turma pode deixar cada inscrição antiga sem a referência que explica de onde ela veio."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Conecte o pagamento ao pedido",
+      "licoes": [
+        {
+          "nome": "Use um checkout e teste sem cobrar",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Checkout é a etapa em que a pessoa revisa o pedido e inicia o pagamento. Uma integração pode usar o checkout de um provedor pra receber os dados de pagamento.",
+            "Quando houver um ambiente de testes do provedor, use-o pra ensaiar com pedidos fictícios. A equipe pode conferir o fluxo sem depender de uma compra real."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de camisetas quer aceitar cartão, mas não precisa guardar os dados do cartão no app. Que caminho você propõe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar o checkout do provedor"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir os dados num formulário da loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Receber os dados pelo chat do pedido"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O checkout deixa o provedor conduzir a etapa de pagamento. Pedir os dados em formulário próprio cria uma coleta que a loja não precisa ter."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de iniciar o pagamento numa loja de canecas, o cliente confere os itens e o total no ___.",
+              "opcoes": [
+                "catálogo",
+                "checkout",
+                "histórico"
+              ],
+              "resposta": "checkout",
+              "explicacao": "O checkout reúne a revisão e o início do pagamento. O catálogo mostra o que está à venda, mas não necessariamente o que entrou naquele pedido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de desenho quer testar a compra da primeira aula. O provedor oferece um ambiente de testes. Que pedido usar na demonstração?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Compra real com o cartão de uma aluna"
+                },
+                {
+                  "id": "b",
+                  "texto": "Compra fictícia no ambiente de testes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Compra real seguida de cancelamento"
+                },
+                {
+                  "id": "d",
+                  "texto": "Pedido antigo copiado da conta de um aluno"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O pedido fictício deixa testar sem movimentar dinheiro nem usar dados de alunos. Comprar e cancelar ainda produz uma operação real."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de adesivos vai testar se o checkout de duas cartelas mostra o total certo. Organize a verificação antes de simular o pagamento.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar o total do checkout com o total esperado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Montar o pedido fictício com as duas cartelas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Abrir o checkout de teste para aquele pedido"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O pedido dá a referência e o checkout precisa abrir a cobrança correspondente. Conferir só o carrinho não mostra o valor que chegou à etapa de pagamento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de acessórios calcula o frete após a escolha do endereço. O checkout de teste abriu com o preço dos produtos, mas sem o frete já calculado. O que investigar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O nome que aparece no menu da loja"
+                },
+                {
+                  "id": "b",
+                  "texto": "A cor do aviso sobre entrega"
+                },
+                {
+                  "id": "c",
+                  "texto": "O total enviado ao checkout"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O teste indica uma diferença entre o total esperado e o que chegou ao checkout. Mudar o aviso de entrega não corrige a cobrança preparada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O checkout de uma papelaria já foi testado com aprovação simulada. A equipe também quer saber se o comprador consegue voltar após desistir. Que cenário falta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Cancelar no checkout e conferir a volta ao app"
+                },
+                {
+                  "id": "b",
+                  "texto": "Repetir a aprovação com o mesmo carrinho"
+                },
+                {
+                  "id": "c",
+                  "texto": "Abrir apenas a página inicial da papelaria"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Cancelar testa o caminho de quem não concluiu o pagamento. Repetir a aprovação deixa a desistência sem verificação."
+            }
+          ]
+        },
+        {
+          "nome": "Trate confirmação, espera e repetição",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Voltar do checkout mostra que a pessoa retornou ao app. Use a confirmação do provedor, conferida pela integração, pra decidir se o pedido foi pago.",
+            "Um aviso de pagamento pode chegar mais de uma vez. Se ele confirma a mesma operação, baixar o estoque ou enviar a confirmação outra vez pode criar efeitos duplicados."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pessoa voltou do checkout de uma loja de discos. O provedor ainda mostra o pagamento em análise. Que estado aparece no pedido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pago e pronto pra retirada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cancelado por falta de retorno"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aguardando confirmação do pagamento"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O pedido continua à espera de uma confirmação. Voltar ao app não prova que a cobrança foi aprovada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "No app de uma sorveteria, processar duas vezes a mesma confirmação sem baixar o estoque duas vezes é um caso de ___.",
+              "opcoes": [
+                "responsividade",
+                "idempotência",
+                "publicação"
+              ],
+              "resposta": "idempotência",
+              "explicacao": "A operação repetida conserva o efeito já aplicado. Responsividade trata da apresentação em telas de tamanhos diferentes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de livros recebeu uma confirmação válida, mas ela se refere a outro pedido. Como tratar o pedido que a equipe está revisando?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter o estado até localizar a confirmação correspondente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Marcar como pago se o valor for parecido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usar a confirmação no pedido mais recente"
+                },
+                {
+                  "id": "d",
+                  "texto": "Dividir o valor confirmado entre os pedidos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A confirmação precisa estar vinculada ao pedido certo. Valores parecidos podem pertencer a compras distintas e não provam o pagamento em análise."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de brinquedos vai simular a chegada de dois avisos iguais. O teste deve verificar se o estoque muda uma vez só. Organize a rodada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Repetir o mesmo aviso e conferir que o estoque não muda de novo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Anotar o estoque inicial da peça de teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar a primeira confirmação fictícia e conferir a baixa"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A contagem inicial permite comparar cada efeito. Conferir apenas a tela de pedido pago não revela se o estoque baixou mais de uma vez."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma confecção confirmou o pagamento, mas o pacote ainda está na bancada. O app mostra “Enviado”. Qual estado descreve melhor o momento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviado, aguardando confirmação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pago, em preparação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pendente, aguardando cobrança"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O pagamento foi aprovado e o envio ainda não aconteceu. Mostrar Enviado mistura a confirmação do dinheiro com uma etapa do atendimento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O provedor informou que uma cobrança de aula avulsa foi recusada. A escola tem vagas, mas a reserva só é confirmada após o pagamento. O que o app informa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A reserva foi confirmada pelo retorno ao site"
+                },
+                {
+                  "id": "b",
+                  "texto": "A vaga foi usada porque o checkout abriu"
+                },
+                {
+                  "id": "c",
+                  "texto": "O pagamento não foi aprovado; a reserva segue sem confirmação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A recusa precisa aparecer sem prometer uma reserva. Abrir o checkout mostra que a pessoa iniciou a tentativa, não que concluiu o pagamento."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: alinhe quando o pedido pode sair",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Converse com a dona de uma loja de camisetas e combine o que o app faz enquanto espera a confirmação do pagamento.",
+              "personagem": "Interprete Nanda, dona fictícia de uma loja de camisetas. Responda em mensagens curtas e só revele cada informação quando a pessoa perguntar sobre o assunto. Se perguntarem como a loja separa pedidos, diga que a bancada só deve preparar uma camiseta depois que o pagamento for confirmado. Se perguntarem pelo checkout, diga que a loja escolheu um provedor e que a integração dispõe de ambiente de testes. Se perguntarem por demora, diga que a equipe quer mostrar “Aguardando pagamento” e poder orientar o cliente sem prometer retirada. Se perguntarem sobre avisos repetidos, diga que hoje o estoque é baixado quando a bancada separa a peça e precisa baixar uma vez por pedido. Se perguntarem o que comprova o aceite, diga que você quer ver um pedido fictício pendente, outro confirmado e a repetição do aviso do mesmo pedido sem baixa extra. Se o aluno quiser separar a camiseta só porque o comprador voltou do checkout, pergunte o que acontece se a cobrança ainda estiver em análise. Ao final, saia do papel e dê feedback curto com um acerto, uma condição que faltou investigar e um teste que ajudaria a fechar o combinado.",
+              "abertura": "Se a pessoa voltou da tela de pagamento, já posso mandar separar a camiseta?",
+              "objetivo": "Descobrir quando o pedido pode ir pra bancada, combinar como mostrar cada estado e definir testes sem cobrança real.",
+              "criterios": [
+                "Investiga como a equipe confirma o pagamento e quando separa a peça.",
+                "Explica o que aparece enquanto o pagamento está pendente e evita liberar a retirada cedo.",
+                "Combina testes de confirmação, espera e repetição do aviso, sem repetir a baixa do estoque."
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: do checkout ao pedido pronto",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de velas vai testar o pagamento com a equipe. Ela tem um ambiente de testes e quer mostrar uma compra aprovada sem cobrar. Qual proposta atende?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Cobrar um valor real pequeno e devolver"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar um pedido fictício no ambiente de testes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reaproveitar o pagamento de um cliente antigo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O pedido fictício permite demonstrar a aprovação sem movimentar dinheiro. Cobrar e devolver ainda cria uma compra real."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A cobrança de uma cesta de café está em análise. Na tela da loja, o pagamento continua ___.",
+              "opcoes": [
+                "confirmado",
+                "estornado",
+                "pendente"
+              ],
+              "resposta": "pendente",
+              "explicacao": "Pendente comunica que a confirmação ainda não chegou. Confirmado faria a equipe tratar como recebido um pagamento que o provedor ainda avalia."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O comprador de uma aula de cerâmica voltou do checkout e mostrou uma captura da tela de retorno. A integração ainda não confirmou a cobrança. O que a equipe faz?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aguarda a confirmação antes de liberar a vaga"
+                },
+                {
+                  "id": "b",
+                  "texto": "Libera a vaga com base na captura"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cancela o pedido assim que a pessoa volta"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A confirmação determina se a vaga pode ser liberada. A captura prova que uma tela apareceu, mas não confirma o estado da cobrança."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de pranchas só libera retirada após pagamento. Organize o fluxo desde o pedido até a ação da bancada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Liberar o pedido pra preparação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar o pedido como aguardando pagamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Associar ao pedido a confirmação verificada do provedor"
+                },
+                {
+                  "id": "d",
+                  "texto": "Abrir o checkout daquele pedido"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "c",
+                "a"
+              ],
+              "explicacao": "A confirmação precisa ter um pedido correspondente antes de liberar a preparação. Separar a prancha assim que o checkout abre confunde início com pagamento recebido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma doceria recebeu o mesmo aviso de aprovação três vezes. O primeiro já marcou o pedido como pago e baixou o produto. O que as outras duas ocorrências devem mudar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Baixar mais duas unidades no estoque"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar duas compras pagas adicionais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Manter o efeito aplicado na primeira vez"
+                },
+                {
+                  "id": "d",
+                  "texto": "Transformar a compra em pagamento pendente"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Avisos da mesma operação não representam novas compras. Baixar o estoque outra vez faria a loja perder unidades no sistema sem uma venda correspondente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de skates tem dois pedidos com o mesmo valor. Chegou um aviso confirmado que corresponde apenas ao segundo. Qual decisão mantém os registros corretos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar o pedido que foi aberto primeiro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar só o segundo pedido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar os dois pedidos com o mesmo valor"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O vínculo da confirmação aponta pro segundo pedido. O mesmo valor nos dois carrinhos não transforma uma cobrança em dois pagamentos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de quadros ajustou o app porque o estoque baixava duas vezes. Organize o teste que demonstra a correção.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Repetir a mesma confirmação e verificar se a quantidade fica igual"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar um pedido fictício e anotar o estoque inicial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aplicar a confirmação uma vez e medir a primeira baixa"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Anotar a primeira baixa dá uma referência pra detectar duplicação. Olhar só o estado Pago ao final não mostra quantas vezes o estoque mudou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de peças mostrou pagamento confirmado no painel. A caixa ainda não foi embalada. Que mensagem dá ao cliente uma informação precisa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pagamento aprovado, pedido já enviado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedido cancelado, aguarde novo contato"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pagamento em análise, aguarde liberação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Pagamento aprovado, pedido em preparação"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "O texto separa a confirmação do pagamento da preparação da caixa. Dizer que saiu cria uma expectativa de envio que o painel ainda não sustenta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A cliente de uma loja de bordados desistiu antes de pagar. Voltar do checkout, por si só, não é uma ___ de pagamento.",
+              "opcoes": [
+                "confirmação",
+                "consulta",
+                "tentativa"
+              ],
+              "resposta": "confirmação",
+              "explicacao": "O retorno pode acontecer sem cobrança aprovada. A tentativa começou no checkout, mas a aprovação é um resultado separado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de doces quer aprovar o fluxo antes de liberar compras. Qual demonstração cobre os dois riscos que a equipe apontou: preparar pedido sem pagamento e baixar estoque mais de uma vez?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Testar pedido pendente e repetir o aviso de um pedido pago"
+                },
+                {
+                  "id": "b",
+                  "texto": "Testar duas compras aprovadas e abrir a tela de catálogo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cancelar um carrinho e conferir o botão de voltar ao site"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O pendente verifica se a bancada espera, e a repetição verifica se a baixa ocorre uma vez. Duas compras diferentes aprovadas não exercitam nenhum desses limites."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# Cópia de segurança diária do banco da Lábia (Supabase), guardada 30 dias aqui no GitHub (Actions > Artifacts).
+#
+# Precisa do segredo SUPABASE_DB_URL (Settings > Secrets and variables > Actions), com a
+# "Session pooler" do Supabase (Connect > Session pooler), já com a senha do banco no lugar de [YOUR-PASSWORD].
+#
+# Arquivos:
+#   estrutura.sql.gz  tabelas, funções e regras dos esquemas public e privado
+#   dados.sql.gz      dados de public e privado (progresso, assinaturas, conteúdo...)
+#   contas.sql.gz     auth.users e auth.identities (quem é quem; sem as sessões abertas)
+#
+# Voltar um backup (num banco vazio com as migrações de supabase/migrations já aplicadas):
+#   gunzip *.gz
+#   psql "$URL" -c "set session_replication_role = replica" -f contas.sql -f dados.sql
+#   (replica: desliga gatilhos e chaves estrangeiras durante a carga, pra ordem das tabelas não importar)
+name: Backup do banco
+
+on:
+  schedule:
+    - cron: '0 6 * * *' # 3h da manhã em Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  backup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Copiar o banco
+        env:
+          DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: |
+          if [ -z "$DB_URL" ]; then echo "Falta o segredo SUPABASE_DB_URL" >&2; exit 1; fi
+          mkdir backup
+          # pg_dump da mesma versão do banco (Postgres 17).
+          docker run --rm -e DB_URL -v "$PWD/backup:/b" postgres:17 sh -ec '
+            pg_dump "$DB_URL" --schema-only --no-owner --no-privileges --schema=public --schema=privado -f /b/estrutura.sql
+            pg_dump "$DB_URL" --data-only --no-owner --schema=public --schema=privado -f /b/dados.sql
+            pg_dump "$DB_URL" --data-only --no-owner --table=auth.users --table=auth.identities -f /b/contas.sql
+          '
+          gzip backup/*.sql
+          ls -la backup
+
+      - name: Guardar por 30 dias
+        uses: actions/upload-artifact@v4
+        with:
+          name: backup-${{ github.run_number }}
+          path: backup/
+          retention-days: 30
+          if-no-files-found: error

@@ -1,0 +1,1805 @@
+{
+  "trilha": "inteligencia-artificial",
+  "secao": {
+    "numero": 1,
+    "nome": "Fundamentos"
+  },
+  "unidades": [
+    {
+      "nome": "Entenda o que a IA generativa faz",
+      "licoes": [
+        {
+          "nome": "Da instrução ao rascunho",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um modelo generativo aprende padrões durante o treinamento. Na hora do uso, ele combina esses padrões com o que você escreveu ou enviou pra produzir uma saída.",
+            "Um assistente pode sugerir títulos, reorganizar material ou rascunhar uma resposta. Quem usa decide se a saída atende à tarefa e se pode ser compartilhada."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma papelaria confirmou a data de uma oficina de desenho. Qual tarefa ela pode passar à IA sem pedir que invente nada sobre o evento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Prever quantas pessoas vão se inscrever"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sugerir títulos usando a data confirmada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolher outra data com mais procura"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A IA pode variar a redação usando uma informação já confirmada. Prever inscrições precisaria de dados e de uma análise que o pedido não fornece."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O dono de uma oficina escreveu “Faça um aviso curto com estes horários”. O pedido que ele enviou é parte da ___.",
+              "opcoes": [
+                "saída",
+                "revisão",
+                "entrada"
+              ],
+              "resposta": "entrada",
+              "explicacao": "A entrada é o conteúdo que o assistente recebe. O aviso que ele produz depois é a saída."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA escreveu “Nosso bolo de laranja não leva leite”. A confeitaria só informou o nome do bolo. Qual parte dá pra aproveitar sem consultar a receita?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O nome do sabor informado"
+                },
+                {
+                  "id": "b",
+                  "texto": "A ausência de leite na receita"
+                },
+                {
+                  "id": "c",
+                  "texto": "A indicação para quem evita leite"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O sabor veio da confeitaria. A ausência de leite apareceu no texto gerado e precisa ser confirmada por quem conhece a receita."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de calçados quer usar IA pra rascunhar um cartaz de troca. A política da loja já existe. Organize a produção de uma versão pra aprovação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar o cartaz com a política antes de pedir aprovação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar as condições de troca que devem aparecer"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir um cartaz curto baseado nessas condições"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A política dá base pro pedido e serve de referência na revisão. Aprovar pelo visual pode deixar passar uma condição alterada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia quer ideias de legenda. A equipe também quer saber quantas matrículas fez ontem. Qual combinação atende aos dois pedidos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir à IA uma legenda e uma estimativa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar as curtidas como total de matrículas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gerar legendas e consultar o registro de matrículas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A geração ajuda na redação, enquanto o registro responde pela contagem real. Uma estimativa não serve como total confirmado de ontem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O assistente entregou o texto de boas-vindas de uma loja em tom formal. A loja gostou do conteúdo e quer só mudar o jeito de falar. O que vale pedir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Reescrever o texto em tom de conversa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar uma nova oferta para a loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Acrescentar mais condições à oferta"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Pedir uma reescrita muda o tom do material que já existe. Criar outra oferta troca o conteúdo que a loja queria preservar."
+            }
+          ]
+        },
+        {
+          "nome": "Combine a entrada com a tarefa",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Texto, imagem e áudio são tipos de entrada. Escolha o material que traz a informação necessária pra tarefa e confira se a ferramenta aceita aquele tipo de arquivo.",
+            "Mandar mais material nem sempre ajuda. Um trecho legível e autorizado pode ser suficiente pra revisar um aviso sem compartilhar o arquivo inteiro."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma sorveteria quer revisar a frase do cartaz que tem numa foto. A IA só recebeu o nome “cartaz-final”. O que falta pra ela revisar a frase?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um nome de arquivo mais detalhado"
+                },
+                {
+                  "id": "b",
+                  "texto": "A data em que o cartaz foi criado"
+                },
+                {
+                  "id": "c",
+                  "texto": "O texto da frase ou a imagem legível"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O material precisa incluir a frase a ser revisada. O nome do arquivo identifica o cartaz, mas não transmite o conteúdo dele."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma padaria tem um áudio autorizado com instruções de retirada. Pra revisar o conteúdo num chat que só recebe texto, a padaria precisa primeiro de uma ___.",
+              "opcoes": [
+                "transcrição",
+                "ilustração",
+                "legenda visual"
+              ],
+              "resposta": "transcrição",
+              "explicacao": "A transcrição passa a fala pra texto. Uma ilustração poderia ajudar a comunicar o serviço, mas não registra as instruções ditas no áudio."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica quer reescrever uma frase de orientação sobre chegada. O documento onde ela está também contém fichas de pacientes. Qual entrada basta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A frase de orientação, sem as fichas"
+                },
+                {
+                  "id": "b",
+                  "texto": "O documento inteiro com as fichas no fim"
+                },
+                {
+                  "id": "c",
+                  "texto": "Capturas das páginas próximas à frase"
+                },
+                {
+                  "id": "d",
+                  "texto": "A ficha mais recente como referência"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A frase isolada contém o que precisa ser revisado. Mandar o documento inteiro acrescenta dados pessoais sem melhorar a tarefa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de uniformes quer transformar uma foto de tabela de tamanhos em texto. Os números vão pro catálogo. Organize uma revisão antes de entregar a tabela.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar cada medida transcrita com a foto original"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar uma foto legível e autorizada da tabela"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir a transcrição com uma linha por tamanho"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A imagem legível ajuda na transcrição e serve pra conferir os números. Uma tabela bem alinhada ainda pode trazer uma medida lida incorretamente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um salão quer um texto curto pra apresentar um penteado. A foto já mostra o resultado, mas a duração só está anotada pela profissional. Que entrada cobre os dois aspectos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A foto e o nome da cliente"
+                },
+                {
+                  "id": "b",
+                  "texto": "A foto autorizada e a duração confirmada"
+                },
+                {
+                  "id": "c",
+                  "texto": "A foto e o tempo médio de outro salão"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A imagem mostra o resultado e a anotação sustenta a duração. Uma foto não revela quanto o trabalho demorou, e o tempo de outro salão não resolve isso."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa foto de um flyer de academia, a última linha do endereço ficou cortada. Que instrução é melhor pra obter uma transcrição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Complete o endereço usando bairros próximos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Troque o endereço por um que caiba na imagem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Transcreva o legível e marque a linha cortada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Marcar o trecho incompleto preserva a diferença entre leitura e suposição. Completar com um endereço provável pode mandar alguém ao lugar errado."
+            }
+          ]
+        },
+        {
+          "nome": "Compare respostas que variam",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "O mesmo pedido pode gerar redações diferentes. Em tarefas abertas, várias respostas podem funcionar, desde que atendam ao objetivo.",
+            "Um rascunho novo também pode perder um detalhe que já estava certo. Compare as versões pelo que a tarefa precisa preservar."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma banca de flores recebeu três nomes pra uma coleção. Todos estão corretos, mas só um cabe na etiqueta. Que critério decide nessa rodada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Caber no espaço da etiqueta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ter sido gerado por último"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usar mais palavras sobre flores"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O espaço é uma condição da entrega. A ordem em que as sugestões apareceram não informa se elas cabem."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A loja de tintas repetiu o pedido e recebeu outro título, com o mesmo sentido. A diferença de redação é uma ___ da saída.",
+              "opcoes": [
+                "correção",
+                "variação",
+                "publicação"
+              ],
+              "resposta": "variação",
+              "explicacao": "A redação mudou entre tentativas e manteve a ideia. Isso não é necessariamente uma correção, porque a primeira frase também podia servir."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de brinquedos pediu pra encurtar um aviso de retirada. A segunda versão ficou menor, mas perdeu a data. Qual retorno ajuda na próxima rodada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Deixe menor ainda e ajuste como achar melhor"
+                },
+                {
+                  "id": "b",
+                  "texto": "Use a segunda versão porque está mais curta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mantenha a data e corte outra parte"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A data é necessária pra retirada e precisa sobreviver ao corte. Escolher pela extensão sozinha faria o aviso perder uma informação essencial."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de dança precisa escolher entre dois convites pra aula aberta. A professora quer comparar clareza, horário e local. Organize a revisão.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Marcar qual convite preserva horário e local e é mais fácil de ler"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar o horário e o local aprovados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ler os dois convites usando os mesmos critérios"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Os dados confirmados dão a referência pras duas leituras. Escolher pela primeira impressão pode deixar passar um endereço diferente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de bolsas pediu duas versões de descrição, uma pro catálogo e outra pra etiqueta. A do catálogo tem mais detalhes, dentro do limite. Isso basta pra dizer que ela é pior?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, porque a descrição mais curta sempre funciona melhor"
+                },
+                {
+                  "id": "b",
+                  "texto": "Não, porque cada canal tem sua necessidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sim, porque as duas deveriam ter o mesmo tamanho"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O catálogo pode comportar detalhes que não cabem na etiqueta. Julgar só pelo tamanho ignora a tarefa de cada versão."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um sebo recebeu duas sinopses do mesmo livro. Uma inclui uma cena nova que não está na obra. A outra tem um tom mais simples e é fiel ao original. Qual entra na vitrine?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A versão fiel ao livro"
+                },
+                {
+                  "id": "b",
+                  "texto": "A versão com a cena nova"
+                },
+                {
+                  "id": "c",
+                  "texto": "A versão que mistura as duas"
+                },
+                {
+                  "id": "d",
+                  "texto": "A versão que usa mais palavras da moda"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A vitrine precisa representar a obra. Misturar os textos sem retirar a cena nova pode levar a mesma invenção pra versão final."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: escolha o que entra e revise o que sai",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma marcenaria precisa de uma descrição pra uma mesa. A ficha confirma madeira e medidas, mas não informa resistência à água. Qual pedido dá uma base mais segura?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Descreva a mesa seguindo a ficha aprovada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Liste vantagens típicas das mesas de madeira"
+                },
+                {
+                  "id": "c",
+                  "texto": "Inclua os cuidados de qualquer mesa parecida"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A ficha sustenta as características daquela peça. Vantagens típicas podem incluir propriedades que a marcenaria nunca confirmou."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Depois que uma loja de tintas enviou a lista de cores, o assistente devolveu uma tabela em ordem alfabética. A tabela devolvida é a ___.",
+              "opcoes": [
+                "entrada",
+                "saída",
+                "fonte original"
+              ],
+              "resposta": "saída",
+              "explicacao": "A tabela foi produzida pelo assistente. A entrada foi a lista recebida, que ainda vale como referência pra conferir os nomes."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma casa de massas quer resumir um áudio autorizado sobre encomendas. O assistente disponível recebe texto. Organize a revisão antes de mandar o resumo à equipe.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir o resumo com as instruções originais"
+                },
+                {
+                  "id": "b",
+                  "texto": "Transcrever o áudio que foi autorizado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir um resumo da transcrição"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O texto da fala dá uma entrada utilizável e o áudio ajuda a confirmar o sentido. Fazer um resumo só com o nome do arquivo não dá acesso ao que foi dito."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de brinquedos educativos pediu duas descrições curtas. Uma inventou a faixa etária. A outra manteve a faixa do fabricante, mas repetiu uma palavra. Qual revisão vale fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aprovar a primeira e corrigir só a pontuação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Juntar as faixas etárias numa faixa maior"
+                },
+                {
+                  "id": "c",
+                  "texto": "Editar a repetição na descrição fiel"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O ajuste de redação mantém a informação confirmada. Juntar faixas etárias ampliaria a indicação sem apoio da fonte."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma lavanderia quer saber quais bairros aparecem num cartaz. Uma parte da imagem está ilegível. Que saída ainda ajuda sem tratar palpite como leitura?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Listar os bairros visíveis e marcar a parte ilegível"
+                },
+                {
+                  "id": "b",
+                  "texto": "Completar os bairros pelos que ficam mais perto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reaproveitar a área de outra lavanderia do bairro"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A lista parcial registra o que tem base e mostra o que precisa ser conferido. A proximidade de um bairro não prova que ele aparece no cartaz."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um restaurante recebeu duas mensagens com o mesmo horário confirmado. As frases diferem, mas passam a mesma informação. Essa diferença é de ___.",
+              "opcoes": [
+                "data",
+                "redação",
+                "cobertura"
+              ],
+              "resposta": "redação",
+              "explicacao": "As palavras mudaram e o horário ficou igual. Dizer que a data mudou confundiria a forma de escrever com a informação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia quer comparar duas versões de um aviso de feriado. A primeira ficou mais simpática, mas troca quinta por sexta. A segunda preserva o dia certo. Qual critério decide o que pode sair?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A quantidade de expressões informais"
+                },
+                {
+                  "id": "b",
+                  "texto": "A ordem em que as versões chegaram"
+                },
+                {
+                  "id": "c",
+                  "texto": "A fidelidade ao dia confirmado"
+                },
+                {
+                  "id": "d",
+                  "texto": "O comprimento da primeira frase"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O dia certo é indispensável pra orientar o público. O tom simpático pode ser aproveitado numa revisão, mas não justifica publicar a data errada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma gráfica tem três fichas de produto e quer transformar cada uma em uma legenda. As medidas precisam ficar intactas. Organize a revisão da primeira rodada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir as medidas de cada legenda com a ficha correspondente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar as fichas pelos produtos a que pertencem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir uma legenda por ficha, com o nome do produto identificado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Identificar os produtos ajuda a manter cada medida na legenda certa. Conferir só se todas as medidas aparecem em algum lugar não pega uma troca entre itens."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um ateliê precisa criar um texto pro site usando apenas a lista autorizada de serviços. O rascunho acrescentou “ajustes em couro”, que a lista não traz. Como revisar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter o couro como serviço sob consulta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Retirar o serviço não confirmado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar por uma promessa mais genérica"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A revisão precisa respeitar a lista que o ateliê autorizou. Dizer “sob consulta” ainda anuncia uma possibilidade que ninguém confirmou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma bicicletaria tem uma foto autorizada e a ficha de uma bike. Quer dizer o tamanho do quadro e descrever a cor da foto. Qual entrada dá base pros dois itens?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Só o nome comercial da bicicleta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Só a imagem em resolução maior"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma ficha de outra bike da mesma marca"
+                },
+                {
+                  "id": "d",
+                  "texto": "A medida confirmada e a foto autorizada"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "A ficha sustenta a medida e a imagem dá base pra descrever a cor. Mais resolução não transforma a foto numa medição confiável do quadro."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Reconheça acertos, erros e lacunas",
+      "licoes": [
+        {
+          "nome": "Resuma sem perder a regra principal",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Resumir é reduzir o texto sem perder o que importa pra tarefa. Uma data, uma condição ou uma exceção pode mudar a orientação mesmo ocupando poucas palavras.",
+            "Leia o resumo pensando na decisão do leitor. Se ele agiria de outro jeito seguindo o original, vale procurar onde o sentido se perdeu."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O original de uma livraria diz “Retire até sábado, exceto títulos encomendados”. O resumo diz “Retire qualquer livro até sábado”. O que precisa voltar ao texto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A exceção dos títulos encomendados"
+                },
+                {
+                  "id": "b",
+                  "texto": "O tamanho do aviso original"
+                },
+                {
+                  "id": "c",
+                  "texto": "O nome de todos os títulos encomendados"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A exceção muda quem pode retirar até sábado. Repor o tamanho original não garante que a condição apareça."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma escola de futebol informou “aula cancelada só em caso de chuva forte”. No resumo, “qualquer chuva cancela a aula” alterou a ___.",
+              "opcoes": [
+                "pontuação",
+                "condição",
+                "assinatura"
+              ],
+              "resposta": "condição",
+              "explicacao": "A intensidade da chuva faz parte da regra. Alterá-la muda a instrução e não é só uma troca de estilo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de cortinas forneceu um manual grande e pediu um resumo só de lavagem. Qual parte entra nesse recorte?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O telefone de cada unidade da loja"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os nomes das coleções de cortinas"
+                },
+                {
+                  "id": "c",
+                  "texto": "As instruções de limpeza de cada tecido"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A limpeza é o assunto selecionado, e diferenças por tecido podem mudar o cuidado. Listar coleções toma espaço sem orientar a lavagem."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma mercearia quer resumir regras de entrega pra mandar no grupo. A taxa varia por bairro e existe uma exceção aos domingos. Organize a revisão.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Simular a leitura de um pedido no domingo e conferir a orientação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Marcar no original os bairros, as taxas e a exceção"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir um resumo que preserve as regras marcadas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Marcar as regras orienta a síntese, e o caso de domingo testa a exceção. Conferir só um dia comum pode esconder que a condição especial sumiu."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O recado de uma loja de plantas já diz tudo numa frase: “Retirada terça, das 14h às 16h, pelo portão lateral”. A IA encurtou pra “Retirada terça à tarde”. Qual versão a loja deve mandar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A original, com horário e portão"
+                },
+                {
+                  "id": "b",
+                  "texto": "A reduzida, porque ocupa menos espaço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma versão só com o nome da loja"
+                },
+                {
+                  "id": "d",
+                  "texto": "A reduzida com uma foto do prédio"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A frase original informa quando e por onde pegar o pedido. A foto pode ajudar no reconhecimento do prédio, mas não recupera o horário nem identifica o portão certo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia resumiu comentários de cinco alunos. Três pediram mais aulas à noite e dois elogiaram o sábado. A síntese diz “Todos querem mais aulas à noite”. Como corrigir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trocar “todos” por “a academia”"
+                },
+                {
+                  "id": "b",
+                  "texto": "Distinguir os pedidos dos elogios"
+                },
+                {
+                  "id": "c",
+                  "texto": "Omitir os elogios para destacar a tendência"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Separar os grupos mantém a diferença entre as opiniões. Omitir os elogios faria o resumo parecer mais unânime do que foi o retorno."
+            }
+          ]
+        },
+        {
+          "nome": "Desconfie de detalhes sem fonte",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma resposta pode ser fluente e ainda conter informação sem base. Esse tipo de saída costuma ser chamado de alucinação quando aparece como se fosse um fato.",
+            "Peça evidência quando o detalhe importa. Uma fala repetida pelo assistente ou um título de fonte com cara de verdade não substitui a conferência."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O texto gerado pra uma escola de música afirma que ela ganhou um prêmio. A equipe não reconhece a informação. O que fazer antes de usar a frase?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Perguntar à IA se ela tem certeza"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar dizendo “segundo fontes”"
+                },
+                {
+                  "id": "c",
+                  "texto": "Buscar confirmação ou retirar o prêmio"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A confirmação precisa vir de uma fonte que sustente a alegação. Perguntar de novo pode produzir a mesma resposta sem acrescentar evidência."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A IA incluiu no catálogo de uma loja de roupas um fornecedor que não aparece em nenhum material aprovado. Esse detalhe está sem ___.",
+              "opcoes": [
+                "estilo",
+                "evidência",
+                "título"
+              ],
+              "resposta": "evidência",
+              "explicacao": "Não há material que sustente o fornecedor citado. Um texto com bom estilo continua podendo trazer esse mesmo erro."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina pediu um aviso simples. O rascunho trouxe a frase “Atendemos há 20 anos”. Onde você tenta confirmar esse detalhe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Com a oficina e seus registros"
+                },
+                {
+                  "id": "b",
+                  "texto": "Em outro texto criado pela mesma IA"
+                },
+                {
+                  "id": "c",
+                  "texto": "Na descrição de uma oficina parecida"
+                },
+                {
+                  "id": "d",
+                  "texto": "No anúncio mais recente de um concorrente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A própria oficina pode confirmar a informação com uma data ou registro correspondente. Um texto de outro negócio não sustenta a história dessa oficina."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "O anúncio de uma feira de artesanato tem um número de estandes que só apareceu no rascunho da IA. Organize a checagem antes da divulgação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Usar apenas o total confirmado ou retirar o número"
+                },
+                {
+                  "id": "b",
+                  "texto": "Marcar a afirmação sobre a quantidade de estandes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Consultar o mapa aprovado ou quem organiza a feira"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Isolar a afirmação ajuda a buscar a evidência certa. Publicar um número aproximado ainda coloca no anúncio um dado que não foi verificado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O catálogo de uma loja de capas diz que um acessório serve em três modelos. A descrição do fabricante só confirma dois. Qual versão dá pra usar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Os três modelos com um aviso curto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os dois modelos confirmados"
+                },
+                {
+                  "id": "c",
+                  "texto": "O terceiro modelo como compatível sob consulta"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A descrição sustenta apenas os dois modelos. Um aviso curto não transforma a terceira compatibilidade numa informação confirmada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma gráfica pediu ajuda pra explicar o papel de um convite. O assistente citou um estudo sobre durabilidade, mas o link não leva ao estudo. Que decisão cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Deixar a citação sem o link"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar o estudo porque o título parece técnico"
+                },
+                {
+                  "id": "c",
+                  "texto": "Suspender a alegação até verificar a referência"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Sem conferir o estudo, você não sabe se ele existe ou sustenta a frase. Remover o link esconderia a dificuldade de checagem sem resolver a alegação."
+            }
+          ]
+        },
+        {
+          "nome": "Diga o que falta confirmar",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Se o material não responde a uma pergunta, registre a lacuna. Você pode usar o que já se sabe e separar o que depende de confirmação.",
+            "Uma pergunta específica ajuda mais que pedir uma revisão geral. Identifique qual informação falta e quem pode confirmá-la."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria confirmou o cardápio, mas ainda não sabe se vai abrir no feriado. A IA sugere o horário do feriado anterior. Qual saída cabe no aviso de hoje?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Divulgar o cardápio e deixar o horário pendente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reaproveitar o horário do último feriado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Anunciar o funcionamento normal até novo aviso"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O cardápio já tem confirmação e pode ser divulgado. O horário anterior não garante o mesmo funcionamento agora."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de capas ainda não respondeu se faz retirada aos domingos. Na revisão do anúncio, esse dado deve ficar como ___.",
+              "opcoes": [
+                "estimativa",
+                "promoção",
+                "pendência"
+              ],
+              "resposta": "pendência",
+              "explicacao": "Falta uma resposta de quem define o atendimento. Chamar de estimativa pode fazer o visitante tratar como provável um serviço ainda não combinado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O texto de uma barbearia diz que crianças podem marcar no fim de semana. A agenda fornecida pra IA só informa os horários gerais. Que pergunta resolve a dúvida?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O texto precisa ficar mais curto?"
+                },
+                {
+                  "id": "b",
+                  "texto": "A barbearia atende crianças no fim de semana?"
+                },
+                {
+                  "id": "c",
+                  "texto": "A agenda pode ganhar outra cor?"
+                },
+                {
+                  "id": "d",
+                  "texto": "A barbearia quer divulgar mais serviços?"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A pergunta verifica a condição específica que não aparece na agenda. Pedir uma revisão geral pode deixar o ponto sem resposta."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma oficina de eletrônicos recebeu duas listas antigas com horários diferentes. A gerente ainda vai confirmar o horário de sábado. Organize a revisão do texto provisório.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Deixar o dado marcado como pendente até a resposta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar qual informação diverge entre as listas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Perguntar à gerente qual horário vale atualmente"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Localizar a divergência torna a pergunta precisa. Escolher uma das listas só pela aparência não confirma se ela está atualizada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de uniformes confirmou os tamanhos, mas não a data do próximo lote. O que você inclui no texto de divulgação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma data estimada com base no último lote"
+                },
+                {
+                  "id": "b",
+                  "texto": "O dia em que o assistente acha mais provável"
+                },
+                {
+                  "id": "c",
+                  "texto": "Os tamanhos confirmados e um canal de consulta"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O texto informa o que já se sabe e oferece um caminho pra tirar dúvidas. Uma data provável pode ser lida como compromisso de entrega."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O assistente recebeu um regulamento que não fala sobre reposição de aula. A escola perguntou se o aluno pode repor na semana seguinte. Qual resposta cabe com esse material?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O texto não informa; confirme com a secretaria"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pode repor, porque a maioria das escolas permite"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não pode repor, porque a regra não está escrita"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A ausência da informação não confirma nem proíbe a reposição. Tratar o silêncio como proibição inventaria uma regra da escola."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: uma resposta bonita ainda precisa bater",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de móveis pediu o resumo da política de entrega. O texto original exclui montagem, mas a IA escreveu “entrega com montagem”. O que editar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Retirar a promessa de montagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter a montagem e reduzir o texto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar o título para Entrega completa"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O resumo precisa manter o limite da política. Mudar o título ou encurtar a frase não resolve a promessa que a loja não fez."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O anúncio de uma feira diz que haverá oficina pra crianças. O programa publicado confirma só exposições. Até falar com a organização, a oficina é uma ___.",
+              "opcoes": [
+                "atração confirmada",
+                "pendência",
+                "legenda"
+              ],
+              "resposta": "pendência",
+              "explicacao": "O programa disponível não comprova a oficina. Tratar como atração confirmada pode levar famílias a contar com uma atividade que não foi aprovada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma farmácia quer um aviso sobre retirada. A IA resumiu o comunicado e alterou o horário de fechamento. Organize a correção sem usar horários de outras lojas.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Reescrever o trecho e reler a versão corrigida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Localizar no resumo o horário diferente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir o horário no comunicado aprovado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O comunicado da própria loja é a referência da correção. Olhar o horário de uma unidade parecida não confirma a informação daquela farmácia."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma vidraçaria recebe um texto que chama um vidro de acústico. A ficha entregue à IA só fala de espessura e cor. Qual decisão preserva o que dá pra verificar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter “acústico” com um ponto de interrogação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar espessura e cor até confirmar a propriedade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar “acústico” por “isolante”, sem consultar"
+                },
+                {
+                  "id": "d",
+                  "texto": "Manter o texto porque os demais detalhes batem"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Espessura e cor têm base na ficha. Uma palavra parecida com “acústico” mantém a alegação de desempenho sem evidência."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um estúdio de pilates tem um relato autorizado que diz “os horários foram fáceis de marcar”. O resumo da IA diz “resolvi minha dor nas costas”. Qual frase pode aparecer como depoimento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A fala sobre marcar horários"
+                },
+                {
+                  "id": "b",
+                  "texto": "A fala sobre a dor nas costas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma frase que combine as duas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A fala autorizada trata da experiência de agendamento. Acrescentar um resultado sobre dor atribui à pessoa algo que ela não disse."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A IA acrescentou uma data pra abertura de uma loja de artigos esportivos. Nem o dono confirmou a data, nem ela consta no aviso. O detalhe está sem ___.",
+              "opcoes": [
+                "contraste",
+                "ordem",
+                "confirmação"
+              ],
+              "resposta": "confirmação",
+              "explicacao": "A data precisa de uma referência da loja antes de sair no aviso. A ordem em que ela aparece no texto não diz se está correta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de jogos pediu um resumo de devolução. O original diferencia produto lacrado de produto aberto. A nova frase juntou as duas regras. Como testar se o resumo confundiu o leitor?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Medir quantas palavras a frase perdeu"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir se o título usa a cor da marca"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aplicar o resumo aos casos aberto e lacrado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Os dois casos mostram se o resumo ainda leva às decisões certas. Uma frase menor pode ter apagado a diferença que orienta a devolução."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de raquetes tem duas fichas com medidas diferentes pro mesmo modelo. A descrição precisa sair sem palpite. Organize a checagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Atualizar a descrição com a medida validada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar a medida divergente sem misturar as fichas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar com a loja qual ficha vale pro modelo vendido"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Identificar a divergência ajuda a pedir confirmação do item certo. Usar a média das medidas criaria uma terceira informação que não veio de nenhuma ficha."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O texto de uma serralheria diz que ela atende todos os bairros. A equipe enviou uma lista com alguns bairros e não falou dos demais. Qual redação respeita essa base?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Atendimento em toda a cidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Veja os bairros de atendimento confirmados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Atendimento em todos os bairros próximos"
+                },
+                {
+                  "id": "d",
+                  "texto": "Atendimento garantido em qualquer endereço"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A frase usa a lista que a equipe aprovou sem ampliar a área. Bairros próximos podem não estar na rota e não foram confirmados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A IA acertou cinco descrições de uma loja de velas na primeira rodada. Na sexta, mencionou “duração de 30 horas”, que não consta na ficha. Qual conclusão cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Os acertos anteriores confirmam a duração"
+                },
+                {
+                  "id": "b",
+                  "texto": "Todas as descrições anteriores ficaram erradas"
+                },
+                {
+                  "id": "c",
+                  "texto": "A nova alegação precisa da própria confirmação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma informação específica precisa de evidência própria. O bom resultado nas primeiras descrições não comprova uma duração que só apareceu depois."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Compare ChatGPT, Claude e Gemini pela tarefa",
+      "licoes": [
+        {
+          "nome": "Faça uma comparação com a mesma base",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "ChatGPT, Claude e Gemini são exemplos de assistentes de IA. Pra comparar o trabalho deles, use uma tarefa com um resultado que você consiga avaliar.",
+            "Mudanças no pedido podem mudar a saída. Se um assistente recebe mais informações que os outros, cuidado ao atribuir a diferença só à ferramenta."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ótica quer comparar os três assistentes na redação de um aviso. O ChatGPT recebeu a data da troca de horário e os outros não. Como refazer o teste?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Dar a mesma data e o mesmo pedido aos três"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher o que já citou a data correta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Dar uma data diferente a cada assistente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Repetir a base permite avaliar como cada um usa a mesma informação. Escolher o que recebeu a data premiaria uma vantagem do teste."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de flores enviou as mesmas fichas e o mesmo pedido ao ChatGPT, ao Claude e ao Gemini. Ela manteve constante a ___ do teste.",
+              "opcoes": [
+                "saída",
+                "entrada",
+                "nota final"
+              ],
+              "resposta": "entrada",
+              "explicacao": "Fichas e pedido são o material recebido pelos assistentes. As respostas são as saídas e podem variar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num teste pra uma loja de materiais de cozinha, um assistente recebeu um exemplo do tom esperado. Os outros receberam só a frase “Escreva uma descrição”. Que comparação ficaria mais justa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Dar exemplos diferentes de voz a todos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter o exemplo só pra ferramenta preferida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Entregar o mesmo exemplo junto do pedido a todos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O exemplo comum dá a todos a mesma referência de estilo. Exemplos diferentes podem explicar a diferença, mesmo que as ferramentas sejam igualmente adequadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma padaria quer comparar assistentes pra transformar uma ficha fictícia em aviso curto. Organize a primeira rodada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar os avisos com a ficha e com o limite de tamanho"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar a ficha e escrever um pedido único"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar a mesma versão do pedido aos assistentes"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Uma tarefa comum dá a base e os critérios permitem comparar. Mudar as regras depois de ler a resposta favorita pode favorecer aquela saída."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de roupas fez um teste com uma única descrição. O Claude atendeu melhor ao pedido nessa rodada. Qual conclusão cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O Claude é melhor em toda tarefa de texto"
+                },
+                {
+                  "id": "b",
+                  "texto": "O Claude foi melhor nessa descrição avaliada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Os outros assistentes não servem pro catálogo"
+                },
+                {
+                  "id": "d",
+                  "texto": "O resultado vai se repetir em qualquer produto"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O teste sustenta uma conclusão sobre aquela tarefa. Um caso só não mostra como os assistentes se saem em outros produtos ou pedidos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica quer comparar respostas administrativas sem expor pacientes. Qual material serve pra todos os assistentes?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mensagens recentes com os nomes encurtados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma ficha real diferente pra cada ferramenta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma situação fictícia igual pras três ferramentas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma situação fictícia preserva a comparação sem usar registros de pacientes. Encurtar nomes não remove necessariamente outros detalhes que identificam a pessoa."
+            }
+          ]
+        },
+        {
+          "nome": "Avalie com critérios que dá pra conferir",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma rubrica é uma lista de critérios pra avaliar uma entrega. Ela ajuda a explicar por que uma resposta serviu à tarefa ou ficou devendo.",
+            "Nem todo erro tem o mesmo peso. Um aviso pode tolerar um título sem graça, mas não pode orientar a pessoa pro endereço errado."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de informática avalia avisos sobre a primeira aula. A data, o local e a clareza são critérios. Uma versão é muito clara, mas troca o local. Qual decisão cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aprovar pela facilidade de leitura"
+                },
+                {
+                  "id": "b",
+                  "texto": "Bloquear a publicação até corrigir o local"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aprovar com uma nota curta no fim"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O local incorreto pode fazer alguém perder a aula. Clareza é importante, mas um texto claro também pode orientar com precisão pro lugar errado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de bijuterias anotou os critérios “material correto”, “frase clara” e “cabe na etiqueta”. Esse conjunto é uma ___.",
+              "opcoes": [
+                "transcrição",
+                "estimativa",
+                "rubrica"
+              ],
+              "resposta": "rubrica",
+              "explicacao": "Os critérios formam uma régua pra avaliar a descrição. Uma estimativa diria quanto tempo ou trabalho o projeto pode exigir."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Ao comparar descrições de aromatizadores, a equipe só marcou “bonito” ou “feio”. Qual critério ajuda a verificar se um texto está fiel ao produto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Cita apenas as fragrâncias da ficha"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usa as palavras mais elegantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Tem mais frases do que a ficha"
+                },
+                {
+                  "id": "d",
+                  "texto": "Parece escrito por uma loja grande"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Dá pra conferir os nomes das fragrâncias direto na ficha. Elegância é uma preferência de estilo e não mede se o texto manteve os dados."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de bicicletas vai escolher um resumo do manual de montagem. Organize uma avaliação em que instruções essenciais pesem mais que o estilo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Anotar quais trechos cumprem ou violam cada critério"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir quais instruções precisam permanecer no resumo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ler cada versão ao lado do manual original"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A lista de instruções define o que procurar. Anotar os trechos depois da comparação dá evidência da avaliação em vez de depender da impressão geral."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma casa de festas pediu uma tabela com dois campos: capacidade e turno. Uma resposta acertou os dados, mas trouxe tudo num parágrafo. Qual critério ela ainda não cumpriu?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Fidelidade aos valores"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cobertura dos turnos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Formato da entrega"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O formato pedido era uma tabela. Os dados corretos podem ser aproveitados, mas o parágrafo dificulta o uso que a equipe planejou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina quer registrar por que descartou uma resposta. Qual nota deixa a decisão fácil de revisar depois?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trocou sexta por sábado no horário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Não foi uma das minhas favoritas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pareceu menos moderna que a outra"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A nota aponta um erro concreto que outra pessoa pode conferir. Dizer que não foi a favorita não explica qual requisito a resposta descumpriu."
+            }
+          ]
+        },
+        {
+          "nome": "Escolha a ferramenta pro trabalho de agora",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma ferramenta útil pra rascunhar texto pode não ser a escolha certa pra outra tarefa. Teste com material parecido com o que será usado na rotina.",
+            "Compare também o trabalho depois da resposta. Uma saída que parece pronta pode exigir mais conferência ou edição antes de servir."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma editora de bairro comparou dois assistentes. Um gerou resumos longos e exigiu vários cortes. O outro entregou resumos fiéis no tamanho pedido. Qual atende melhor à rotina de catálogo testada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O que usa mais espaço no resumo"
+                },
+                {
+                  "id": "b",
+                  "texto": "O que ficou fiel e coube no limite"
+                },
+                {
+                  "id": "c",
+                  "texto": "O que levou mais tentativas pra ajustar"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Essa saída cumpriu os dois requisitos com menos ajuste. Texto mais longo não ajuda quando a tarefa exige fidelidade dentro de um espaço definido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O sebo mede quanto tempo ainda gasta corrigindo nomes e datas nas respostas antes de publicar. Ele está avaliando o esforço de ___.",
+              "opcoes": [
+                "cadastro",
+                "hospedagem",
+                "revisão"
+              ],
+              "resposta": "revisão",
+              "explicacao": "Corrigir e conferir a saída faz parte da revisão. Hospedagem diz respeito a disponibilizar o site e não ao trabalho de preparar o texto."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cafeteria vai comparar ChatGPT, Claude e Gemini pra responder dúvidas de retirada. O primeiro teste foi pedir poemas sobre café. O que vale testar em seguida?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Perguntas fictícias sobre retirada e horário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mais poemas com rimas diferentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma história sobre a origem do café"
+                },
+                {
+                  "id": "d",
+                  "texto": "Nomes novos para uma cafeteria fictícia"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "As perguntas simulam o uso que a cafeteria quer avaliar. Poemas podem mostrar estilo, mas não revelam se o assistente segue regras de retirada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma papelaria quer escolher um assistente pra descrições de catálogo. Alguns itens têm ficha completa e outros ainda não têm medidas. Organize uma rodada que inclua essa diferença.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir a fidelidade e a forma de lidar com medidas ausentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar fichas fictícias completas e incompletas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Rodar o mesmo pedido com esses casos em cada assistente"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Os dois tipos de ficha mostram como a ferramenta funciona com e sem todos os dados. Usar só fichas completas não testa se a ferramenta preenche lacunas por conta própria."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de reforço testa geração de questões. Uma resposta ficou bem escrita, mas trouxe uma conta com gabarito errado. Qual fator pesa mais pra escolher o material de estudo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A variedade das fontes usadas na tela"
+                },
+                {
+                  "id": "b",
+                  "texto": "A quantidade de frases motivadoras"
+                },
+                {
+                  "id": "c",
+                  "texto": "A correção das questões e do gabarito"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O material precisa permitir que o aluno confira o próprio raciocínio. Uma boa redação não compensa um gabarito que ensina a marcar a resposta errada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de malas escolheu um assistente após testar descrições em texto. Agora precisa organizar informações de fotos. Qual próximo passo dá base pra decidir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Testar a nova tarefa com fotos autorizadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Assumir que o melhor texto decide a nova tarefa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar de ferramenta sem testar as imagens"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O novo teste verifica a necessidade atual com o tipo certo de material. O resultado anterior trata de descrições a partir de texto e não resolve a comparação com fotos."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: prove qual saída serve melhor",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de cortinas quer comparar ChatGPT, Claude e Gemini em descrições de tecidos. Um assistente recebeu uma ficha com medidas e os outros só receberam nomes. O que corrige o teste?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pontuar mais quem citou medidas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Dar a mesma ficha aos três assistentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Repetir apenas o teste com a ficha completa"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Igualar o material dá aos três a oportunidade de usar as medidas. Pontuar quem recebeu dados extras mistura qualidade da resposta com diferença no pedido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A loja de luminárias quer avaliar nome do modelo, cor e tamanho. Uma lista desses critérios funciona como ___ da comparação.",
+              "opcoes": [
+                "rubrica",
+                "transcrição",
+                "hospedagem"
+              ],
+              "resposta": "rubrica",
+              "explicacao": "A rubrica define os pontos a conferir em cada saída. Transcrição seria transformar uma fala ou imagem em texto, não definir a avaliação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de circo quer testar explicações de regras de aula. Há uma regra em que a idade está confirmada e outra em que falta esse dado. Organize a avaliação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Anotar quem preservou a idade confirmada e marcou a que faltava"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar os casos com e sem idade disponível"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir as explicações nos mesmos termos em cada assistente"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Os dois casos testam fidelidade e tratamento de lacunas. Pedir uma idade diferente a cada assistente dificultaria comparar o comportamento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de artesanato comparou três avisos. O mais chamativo trocou o endereço. O mais simples é claro e usa o endereço certo. Qual versão pode seguir pra aprovação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A chamativa, por ter mais personalidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma mistura com o endereço do primeiro aviso"
+                },
+                {
+                  "id": "c",
+                  "texto": "A clara, com o endereço confirmado"
+                },
+                {
+                  "id": "d",
+                  "texto": "Aquela com o título mais longo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O endereço confirmado evita orientar visitantes pro lugar errado. Personalidade é um critério de estilo, mas não corrige uma instrução incorreta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina de afiação avaliou um resumo em cada ferramenta. O Gemini foi melhor nesse aviso. A próxima tarefa envolve comparar duas fotos autorizadas. Que decisão cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar o resumo como prova de desempenho com fotos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Testar as ferramentas com a tarefa de imagens"
+                },
+                {
+                  "id": "c",
+                  "texto": "Descartar as outras ferramentas antes do teste"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O novo teste mede a tarefa que a oficina vai executar. Um resumo bem feito não prova como o assistente interpreta imagens."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O nome do assistente ficou oculto enquanto a gerente de uma loja avaliava as descrições. Ela preferiu julgar o conteúdo sem se guiar pela ___.",
+              "opcoes": [
+                "ficha técnica",
+                "marca",
+                "medida"
+              ],
+              "resposta": "marca",
+              "explicacao": "Ocultar a autoria ajuda a reduzir influência da preferência pela ferramenta. A ficha técnica ainda precisa estar disponível pra conferir se os dados batem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa de mudanças quer usar IA pra resumir pedidos. Uma ferramenta escreve bem, mas costuma omitir o andar. A equipe depende desse dado pra planejar o serviço. Como registrar a avaliação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A redação é clara, mas perde um dado essencial"
+                },
+                {
+                  "id": "b",
+                  "texto": "O estilo é bom e basta pra aprovar"
+                },
+                {
+                  "id": "c",
+                  "texto": "A ausência do andar é só uma escolha de tom"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A nota separa o acerto de estilo da falha que afeta o trabalho. Omitir o andar não é preferência de redação quando a equipe usa a informação pra se planejar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma pousada quer comparar respostas sobre check-in. O horário oficial já foi aprovado pela recepção. Organize a avaliação sem escolher pelo nome da ferramenta.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Escolher pela precisão do horário e pela clareza observada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Fixar horário, tarefa e critérios da comparação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar as respostas identificadas apenas por letras"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Os dados e critérios comuns dão base pra revisar as saídas. Escolher antes da leitura deixaria a comparação sujeita à preferência por uma marca."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma padaria quer usar um assistente pra escrever os avisos da semana. Em três testes semelhantes, uma ferramenta precisou de menos edição e preservou as datas. Qual conclusão é proporcional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ela serve melhor aos avisos testados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ela vence em qualquer tarefa da padaria"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ela dispensa revisão em avisos futuros"
+                },
+                {
+                  "id": "d",
+                  "texto": "Ela é a única capaz de escrever avisos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A conclusão fica dentro das tarefas que foram observadas. Menos edição em três testes não elimina a necessidade de conferir a próxima data."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de plantas recebeu duas respostas aceitáveis sobre cuidados. Uma cabe na etiqueta, a outra explica melhor num folheto. Como aproveitar o teste?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar só a maior em todos os lugares"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher a que veio da ferramenta mais conhecida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usar cada resposta no formato em que ela serve"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "As duas respostas podem ser úteis em entregas diferentes. Forçar a maior na etiqueta ignora o limite de espaço que muda a escolha."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

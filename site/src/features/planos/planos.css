@@ -1,0 +1,164 @@
+/* ===== Planos: cartões com relevo, como as peças da lição ===== */
+.app-planos {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 14px;
+  border: 2px solid var(--amarelo-sombra);
+  border-bottom-width: 4px;
+  border-radius: var(--r-controle);
+  background: var(--amarelo);
+  color: #4a3200;
+  font: 700 0.9375rem var(--display);
+  text-decoration: none;
+}
+.app-planos:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 2px;
+}
+.planos-fala {
+  margin: 0;
+  font-weight: 600;
+  line-height: 1.45;
+}
+.planos-aviso {
+  margin: 0 0 16px;
+  padding: 12px 14px;
+  border: 2px solid var(--amarelo-sombra);
+  border-radius: var(--r-card);
+  background: #2e2610;
+  color: #ffe3a3;
+  line-height: 1.45;
+}
+.planos-aviso.ok {
+  border-color: #22a065;
+  background: #123524;
+  color: #b6f5d4;
+}
+.planos-periodo {
+  display: flex;
+  gap: 4px;
+  width: fit-content;
+  margin: 0 auto 20px;
+  padding: 4px;
+  border: 2px solid var(--borda-escura);
+  border-radius: 999px;
+}
+.planos-periodo label {
+  min-height: 40px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 20px;
+  border-radius: 999px;
+  color: var(--texto-escuro-2);
+  font: 700 0.9375rem var(--display);
+  cursor: pointer;
+}
+.planos-periodo label.ativo {
+  background: var(--azul-sombra);
+  color: #fff;
+}
+.planos-periodo input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.planos-periodo label:has(input:focus-visible) {
+  outline: 3px solid var(--amarelo);
+  outline-offset: 2px;
+}
+.planos-gerenciar {
+  display: grid;
+  gap: 10px;
+  margin: 0 0 20px;
+  padding: 18px;
+  border: 2px solid var(--borda-escura);
+  border-bottom-width: 5px;
+  border-radius: var(--r-painel);
+  background: var(--card-escuro);
+}
+.planos-gerenciar p {
+  margin: 0;
+  font-weight: 600;
+}
+.planos-lista {
+  list-style: none;
+  display: grid;
+  gap: 14px;
+  margin: 0 0 16px;
+  padding: 0;
+}
+@media (min-width: 720px) {
+  .planos-lista {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.plano-card {
+  --cor: var(--texto-escuro-2);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+  border: 2px solid var(--borda-escura);
+  border-top: 6px solid var(--cor);
+  border-bottom-width: 5px;
+  border-radius: var(--r-painel);
+  background: var(--card-escuro);
+}
+.plano-card.corre {
+  --cor: var(--verde);
+}
+.plano-card.labia {
+  --cor: var(--laranja);
+}
+.plano-card.fechador {
+  --cor: var(--amarelo);
+}
+.plano-card.meu {
+  border-color: var(--cor);
+}
+.plano-card h2 {
+  margin: 0;
+  color: var(--cor);
+  font: 700 1.375rem/1.1 var(--display);
+}
+.plano-selo {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--cor);
+  color: var(--noite);
+  font: 700 0.8125rem var(--display);
+}
+.plano-preco {
+  margin: 0;
+  color: var(--texto-escuro-2);
+}
+.plano-preco strong {
+  color: var(--app-texto);
+  font: 700 1.75rem/1 var(--display);
+}
+.plano-equivale {
+  margin: -4px 0 0;
+  color: var(--texto-escuro-2);
+  font-size: 0.875rem;
+}
+.plano-itens {
+  list-style: disc;
+  flex: 1;
+  margin: 4px 0 8px;
+  padding-left: 20px;
+  line-height: 1.6;
+}
+.plano-card .btn {
+  width: 100%;
+}
+.planos-nota {
+  color: var(--texto-escuro-2);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  text-align: center;
+}

@@ -1,0 +1,1814 @@
+{
+  "trilha": "automacao-agentes-ia",
+  "secao": {
+    "numero": 2,
+    "nome": "Primeiras automações"
+  },
+  "unidades": [
+    {
+      "nome": "Monte um fluxo do formulário até a tabela",
+      "licoes": [
+        {
+          "nome": "Ligue a entrada à primeira ação",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Num editor de automação, como n8n ou Make, você pode montar um fluxo ligando etapas. Comece pequeno: um formulário de teste envia dados, e uma ação cria uma linha numa tabela separada.",
+            "Escolha uma entrada fácil de reconhecer, como uma solicitação fictícia com o código TESTE-01. Assim você pode identificar o que o teste realmente produziu."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de confeitaria quer demonstrar que a inscrição sai do formulário e chega à lista da secretaria. Qual desenho mínimo dá pra testar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Abrir o formulário e mostrar a lista"
+                },
+                {
+                  "id": "b",
+                  "texto": "Receber o envio e gravar uma linha"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gerar um resumo e avisar a direção"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Receber e gravar cobre o caminho que a escola quer verificar. Mostrar o formulário e a lista lado a lado não comprova que um alimenta o outro."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A floricultura já montou a etapa de receber pedidos e a de gravar na tabela. Pra passagem acontecer no mesmo fluxo, as duas precisam estar ___.",
+              "opcoes": [
+                "conectadas",
+                "renomeadas",
+                "duplicadas"
+              ],
+              "resposta": "conectadas",
+              "explicacao": "A conexão permite que o resultado da primeira etapa siga pra segunda. Dar nomes claros ajuda na leitura, mas não cria essa passagem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina usou uma tabela com três ordens fictícias. Depois do teste, encontrou uma quarta linha, mas não sabe se foi criada pelo fluxo ou por outra pessoa. O que mudaria no próximo teste?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usaria o nome real de um cliente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aumentaria o número de ordens antigas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviaria um código exclusivo do teste"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O código permite ligar a entrada à linha que apareceu. Aumentar a quantidade de ordens dificulta a comparação e não identifica a origem da linha."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de brinquedos quer confirmar que uma solicitação de reserva chega à tabela de ensaio. Organize a primeira execução.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Enviar uma reserva fictícia pelo formulário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Procurar na tabela a linha com o código da reserva"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ligar a entrada do formulário à gravação na tabela de ensaio"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "A gravação precisa estar ligada antes do envio que será testado. Procurar uma linha antes de gerar a reserva pode confundir um registro antigo com o resultado novo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma papelaria viu o envio aparecer na primeira etapa do fluxo. A segunda não executou e a tabela ficou vazia. Qual parte merece a próxima checagem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A passagem da entrada pra gravação"
+                },
+                {
+                  "id": "b",
+                  "texto": "O texto de abertura do formulário"
+                },
+                {
+                  "id": "c",
+                  "texto": "A coluna usada pra ordenar a tabela"
+                },
+                {
+                  "id": "d",
+                  "texto": "O nome da aba que exibiu o envio"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A entrada já apareceu, então vale descobrir por que o fluxo não chegou à gravação. Mudar a ordem da tabela não executa uma etapa que ficou parada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A gerente de uma academia quer ver o primeiro fluxo funcionando. Notificações e relatórios ainda não entraram no combinado. O que você demonstra?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A lista de ferramentas que o fluxo poderia usar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um cadastro de teste chegando à tabela"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um relatório montado com registros antigos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O cadastro chegando à tabela demonstra o fluxo inicial de ponta a ponta. Um relatório com dados anteriores não prova que o envio novo foi recebido e gravado."
+            }
+          ]
+        },
+        {
+          "nome": "Mapeie os campos sem trocar os dados",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Mapear é decidir qual dado da entrada preenche cada campo no destino. Os nomes podem ser diferentes, mesmo quando os campos significam a mesma coisa.",
+            "Use valores de teste fáceis de distinguir. Se os dois campos usam o mesmo valor, uma troca entre eles pode passar despercebida."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A ficha de uma escola envia “Nome do curso” e “Nome do aluno”. A planilha tem “Curso” e “Pessoa inscrita”. Que associação está certa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Nome do curso na coluna Curso"
+                },
+                {
+                  "id": "b",
+                  "texto": "Nome do aluno na coluna Curso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Os dois nomes na coluna Curso"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A coluna Curso deve guardar o curso escolhido. Juntar os dois nomes impede que a equipe consulte o curso como um campo separado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Numa floricultura, o campo “Dia da retirada” alimenta a coluna “Data combinada”. Essa ligação faz parte do ___ de campos.",
+              "opcoes": [
+                "agendamento",
+                "monitoramento",
+                "mapeamento"
+              ],
+              "resposta": "mapeamento",
+              "explicacao": "O mapeamento liga a informação de origem ao lugar certo no destino. Monitorar seria observar se a operação está funcionando ao longo do uso."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa confeitaria, data do pedido e data da festa foram preenchidas com o mesmo dia no ensaio. A pessoa quer saber se as colunas estão invertidas. Como refaz o teste?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mantém as datas e troca os títulos das colunas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usa datas diferentes nos dois campos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Preenche apenas o nome do cliente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Datas diferentes deixam visível em qual coluna cada valor caiu. Trocar títulos pode esconder a inversão sem corrigir a associação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma bicicletaria quer conferir se o quadro recebe o código da bicicleta separado do código da ordem. Organize a verificação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar os dois códigos gravados com os enviados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar uma ordem fictícia com códigos distintos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar no quadro a coluna de cada código"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "Saber o significado das colunas permite conferir a chegada. Se os códigos de teste forem iguais, você pode deixar passar uma troca entre os campos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de roupas recebe a cor escolhida no formulário. Na tabela, todos os pedidos aparecem como Azul, embora o formulário mostre escolhas diferentes. O que investigar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Se a coluna está usando um valor fixo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Se o título do formulário contém a cor"
+                },
+                {
+                  "id": "c",
+                  "texto": "Se a tabela ordena as cores por nome"
+                },
+                {
+                  "id": "d",
+                  "texto": "Se o catálogo tem fotos suficientes"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Um valor fixo explicaria por que a gravação ignora escolhas diferentes. Ordenar as linhas muda a posição dos pedidos, mas não troca a cor gravada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma locadora trocou no formulário o nome de um campo de “Data da festa” pra “Dia do evento”. Depois, a coluna de data ficou vazia. Que verificação é mais direta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Se as datas antigas continuam em ordem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Se o mapa usa o campo novo como origem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Se o formulário precisa de mais perguntas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A gravação precisa ler o campo que a entrada realmente traz. Organizar datas antigas não recupera o valor que deixou de chegar."
+            }
+          ]
+        },
+        {
+          "nome": "Filtre o que pode seguir",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um filtro só deixa passar registros que atendem a uma condição. Defina o critério com quem recebe o resultado.",
+            "Um pedido barrado não precisa desaparecer. Se a equipe deve completar algum dado, combine um destino de revisão e confira se ela consegue achar o registro."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica quer pôr na fila de confirmação só solicitações com dia e canal de retorno. Que regra atende?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Dia preenchido ou canal informado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Solicitação feita hoje, mesmo incompleta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Dia e canal de retorno preenchidos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Os dois dados são necessários pra equipe confirmar. Usar “ou” deixa passar casos em que ainda falta um dos campos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma locadora deixa entrar no quadro de retirada só reservas confirmadas. A etapa que barra os outros estados funciona como ___.",
+              "opcoes": [
+                "notificação",
+                "filtro",
+                "destino"
+              ],
+              "resposta": "filtro",
+              "explicacao": "O filtro decide o que pode passar pela condição. O quadro de retirada é o destino da gravação, depois dessa escolha."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma floricultura quer preparar apenas arranjos com retirada hoje. Um pedido chegou sem data, mas a equipe consegue completar depois. Que saída combina com a rotina?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Encaminhar a pedido de conferência"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mandar pra bancada como retirada hoje"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gravar com a data de amanhã"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A conferência mantém o pedido visível sem inventar data. Mandar pra bancada pode iniciar o preparo de um arranjo fora do prazo combinado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de persianas exige largura e altura antes de cotar. Organize um ensaio que mostre o que acontece quando falta altura.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Rodar um pedido completo e outro sem altura"
+                },
+                {
+                  "id": "b",
+                  "texto": "Checar se só o completo entrou na fila de cotação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir o destino esperado pras duas situações"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "O destino esperado dá um critério claro pro teste. Enviar só um pedido completo não comprova que o filtro barra a entrada incompleta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de judô abre uma lista só pra quem ainda aguarda vaga. O filtro também incluiu um aluno já matriculado. Que campo vale conferir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O primeiro nome na ficha"
+                },
+                {
+                  "id": "b",
+                  "texto": "O estado atual da inscrição"
+                },
+                {
+                  "id": "c",
+                  "texto": "A ordem de chegada dos formulários"
+                },
+                {
+                  "id": "d",
+                  "texto": "A cor do cartão de cadastro"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O estado distingue quem espera de quem já tem vaga. A ordem de chegada diz quem chegou primeiro, não quem já foi matriculado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma distribuidora mudou o valor mínimo pro atendimento por atacado. O filtro continua seguindo o limite que valia ontem. O que testar depois da correção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedidos com nomes parecidos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Só pedidos bem acima do limite antigo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedidos dos dois lados do limite novo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Casos perto do limite novo mostram se a regra mudou no ponto certo. Valores bem acima dos dois limites podem passar mesmo com a regra antiga."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: faça o registro certo chegar ao lugar certo",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ótica quer pôr na fila de retirada só pedidos com armação pronta. O quadro recebeu um pedido ainda em montagem. Qual alteração resolve o desvio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Filtrar pelo estado Pronto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ordenar as armações pelo modelo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gravar todo pedido assim que abrir"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O estado Pronto corresponde à entrada na fila de retirada. Ordenar pelo modelo só reorganiza a fila, sem tirar dela os pedidos em montagem."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Numa loja de plantas, a coluna Espécie recebeu o bairro do cliente. A troca indica erro no ___ dos campos.",
+              "opcoes": [
+                "limite",
+                "mapeamento",
+                "horário"
+              ],
+              "resposta": "mapeamento",
+              "explicacao": "O valor foi associado à coluna errada. Alterar o horário de execução deixaria o bairro entrando no lugar da espécie."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma gráfica recebe pedidos de impressão. A ficha de teste tem arquivo, formato e um código exclusivo. Organize a passagem até a fila.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir o código e o formato na fila de teste"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar a ficha fictícia"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar se a ficha atende aos campos exigidos"
+                },
+                {
+                  "id": "d",
+                  "texto": "Gravar os campos nas colunas correspondentes"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "d",
+                "a"
+              ],
+              "explicacao": "A ficha chega, passa pela condição e só então gera o registro. Gravar antes da checagem pode colocar na fila trabalhos que a equipe não consegue imprimir."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa loja de móveis, todos os pedidos de entrega estão indo pra retirada. A coluna Modalidade também mostra Retirada em todos os testes. Qual checagem ajuda a localizar a falha?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Comparar a cor das duas filas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apagar a coluna Modalidade do quadro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Seguir o valor de modalidade entre as etapas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Trocar o título da fila de retirada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Observar onde o valor muda separa uma troca no mapeamento de uma condição aplicada ao dado errado. Trocar o título só muda como a fila é chamada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um estúdio de tatuagem quer registrar consultas de orçamento, mas prefere revisar à parte pedidos sem descrição. Qual demonstração verifica a separação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar dois pedidos completos à mesma fila"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar um completo e outro sem descrição"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar o assunto de um pedido antigo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Os dois casos exercitam a entrada normal e a revisão. Dois pedidos completos podem passar mesmo que o fluxo trate mal as descrições ausentes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma queijaria marcou o pedido fictício com TESTE-Q7 pra distingui-lo das outras linhas. Esse código funciona como ___.",
+              "opcoes": [
+                "identificador",
+                "gatilho",
+                "permissão"
+              ],
+              "resposta": "identificador",
+              "explicacao": "O código permite localizar o registro exato. O gatilho é o evento que inicia o fluxo, mesmo quando a entrada leva um código junto."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de áudio recebe pedidos com modelo e tipo de problema. No quadro, cada registro trouxe os dois dados juntos na coluna Modelo. Como ajustar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar um campo de destino pra cada dado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reduzir o tamanho da coluna Modelo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Filtrar todos os pedidos sem áudio"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Separar as colunas permite consultar modelo e problema de forma independente. Diminuir a coluna não muda onde os dados foram gravados."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma academia recebeu uma inscrição sem turno. Ela quer verificar a correção sem testar com dados de alunos reais.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir se o caso incompleto caiu na revisão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar a entrada pelo formulário de ensaio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Preparar uma inscrição fictícia sem turno"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "Preparar a lacuna antes do envio garante que o teste cobre o defeito. Consultar só inscrições válidas não mostra o caminho de revisão."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O fluxo de uma loja de discos grava a reserva certa, mas o código fica na coluna do título. Que evidência fecharia a correção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O editor mostra a etapa com nome novo"
+                },
+                {
+                  "id": "b",
+                  "texto": "A tabela tem uma linha a mais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Título e código aparecem nas colunas previstas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A checagem precisa confirmar o conteúdo de cada coluna. Contar linhas só mostra que alguma reserva foi gravada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um sebo quer aprovar o fluxo inicial: ele precisa receber o formulário, separar reservas completas e gravar o título correto. O que mostrar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O diagrama com os nomes das etapas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Dois envios de teste e seus destinos conferidos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma linha antiga e a aparência do formulário"
+                },
+                {
+                  "id": "d",
+                  "texto": "O aviso de início dos envios no editor"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A demonstração acompanha um envio completo e outro incompleto até o resultado. O diagrama mostra a intenção do fluxo, mas não o que ele fez com os dados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Integre serviços e prepare os dados",
+      "licoes": [
+        {
+          "nome": "Receba um evento com webhook",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um webhook é um aviso que um sistema envia pra outro quando algo acontece. Num fluxo de teste, ele pode informar que chegou uma reserva ou que uma ordem mudou de estado.",
+            "Receber o aviso é só o começo. Combine qual sistema pode enviá-lo, que tipo de evento você espera e quais dados são necessários pra próxima etapa."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina de motos quer iniciar o fluxo quando o formulário registrar uma solicitação. O formulário consegue enviar um aviso do evento. Que integração corresponde ao pedido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Receber o aviso após o envio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Abrir o painel em um horário fixo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Recontar as ordens ao fechar a loja"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Receber o aviso inicia o fluxo quando a solicitação acontece. Uma conferência no fechamento pode até achar registros novos, mas não reage a cada envio no momento certo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O sistema de reservas de um salão envia um aviso ao editor de automação quando alguém cancela. Esse aviso chega por um ___.",
+              "opcoes": [
+                "backup",
+                "webhook",
+                "relatório"
+              ],
+              "resposta": "webhook",
+              "explicacao": "O webhook comunica o evento de um sistema a outro. Um relatório pode listar cancelamentos depois, mas não é a entrada descrita no caso."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de inglês recebe no mesmo canal avisos de criação e de cancelamento de matrícula. O fluxo atual deve tratar só cancelamentos. O que conferir antes de agir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O tamanho do nome da pessoa inscrita"
+                },
+                {
+                  "id": "b",
+                  "texto": "O título da planilha de turmas"
+                },
+                {
+                  "id": "c",
+                  "texto": "O tipo de evento que chegou"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O tipo informa se houve cancelamento ou criação. O nome da pessoa pode ser igual nos dois avisos e não define a mudança a aplicar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Um estúdio de dança quer receber um aviso de inscrição num ambiente separado. Organize o primeiro ensaio.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir se o evento recebido contém a turma esperada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar o fluxo de teste pra receber o aviso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar uma inscrição fictícia pelo sistema de origem"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A entrada precisa estar pronta pra receber o aviso antes do envio. Conferir só que o formulário mostrou sucesso não revela quais dados chegaram ao fluxo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma mercearia recebeu um aviso de novo pedido sem o identificador exigido pela fila. O que o fluxo deve fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Copiar o identificador do último pedido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sinalizar o evento incompleto pra revisão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar o pedido mesmo sem o vínculo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Registrar o último pedido mais uma vez"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O evento não traz o dado necessário pra vincular o pedido. Reaproveitar um identificador pode confundir ou alterar uma compra diferente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O editor mostrou um aviso de retirada da loja de calçados. A equipe quer verificar se foi o evento que ela acabou de simular. Qual evidência ajuda?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O aviso traz o código desse teste"
+                },
+                {
+                  "id": "b",
+                  "texto": "O nome do fluxo aparece no menu"
+                },
+                {
+                  "id": "c",
+                  "texto": "A tabela já tinha retiradas antigas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O código liga o aviso à retirada simulada. Encontrar registros antigos só mostra que o fluxo já foi usado em outro momento."
+            }
+          ]
+        },
+        {
+          "nome": "Conceda só o acesso que a integração usa",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma credencial permite que a integração acesse outro serviço. Configure o acesso pra tarefa combinada, como ler uma agenda ou criar linhas numa tabela específica.",
+            "Guarde credenciais no local protegido da integração. No material de teste, use exemplos sem chaves reais e separe os acessos de ensaio dos de produção."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma gráfica quer gravar testes numa única tabela separada. Que acesso combina com a tarefa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Administrar todas as tabelas da gráfica"
+                },
+                {
+                  "id": "b",
+                  "texto": "Gravar só na tabela de ensaio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gerenciar as contas dos atendentes"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A gravação limitada atende ao teste. Administrar tudo autoriza mudanças que o fluxo não precisa fazer."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O fluxo de uma academia usa um acesso protegido pra ler a agenda da recepção. Esse acesso é uma ___.",
+              "opcoes": [
+                "regra de data",
+                "fila de saída",
+                "credencial"
+              ],
+              "resposta": "credencial",
+              "explicacao": "A credencial permite consultar o serviço. Uma regra de data ajuda a escolher o que ler, mas não concede permissão."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de tecidos vai compartilhar um manual do fluxo. O rascunho mostra a credencial que grava pedidos. Que alteração preserva o aprendizado sem repassar o acesso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar um valor fictício no exemplo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Diminuir a imagem que mostra a chave"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar apenas o título do manual"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O exemplo inventado mostra onde configurar sem funcionar como acesso real. Diminuir a imagem não deixa a credencial inválida nem necessariamente ilegível."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma padaria vai ligar um fluxo de ensaio a um calendário separado. Ele só tem de consultar horários. Organize o preparo da integração.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir a consulta a um horário fictício"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar o acesso de consulta ao calendário de ensaio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Configurar o acesso no local protegido da integração"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Primeiro o acesso recebe o alcance certo, depois o fluxo usa esse acesso pra testar. Liberar edição por conveniência daria ao ensaio mais poder do que precisa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um salão quer verificar uma automação no calendário fictício. A credencial configurada só abre a agenda de clientes reais. Qual é o próximo passo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Rodar de madrugada na agenda real"
+                },
+                {
+                  "id": "b",
+                  "texto": "Rodar com nomes inventados na agenda real"
+                },
+                {
+                  "id": "c",
+                  "texto": "Configurar acesso à agenda de teste"
+                },
+                {
+                  "id": "d",
+                  "texto": "Compartilhar o acesso real com a equipe de teste"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A credencial de ensaio precisa alcançar o recurso separado. Nomes fictícios não impedem que o fluxo consulte ou altere o ambiente real se estiver conectado a ele."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma locadora de mesas deixou uma chave privada aparecer num vídeo compartilhado. A chave ainda funciona. Que ação trata a exposição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mudar o título público do vídeo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Revogar a chave e atualizar a integração"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cortar a cena só nas próximas gravações"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Revogar invalida a chave já exposta e permite substituir o acesso do fluxo. Cortar a cena no futuro não protege contra cópias do vídeo anterior."
+            }
+          ]
+        },
+        {
+          "nome": "Coloque a entrada num formato previsível",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Normalizar é colocar dados equivalentes num formato combinado. Isso evita que duas grafias do mesmo valor sigam por caminhos diferentes.",
+            "Converta só quando souber o que a entrada quer dizer. Se uma data pode significar dois dias diferentes, registre a dúvida em vez de adivinhar."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de plantas recebe “Retirada”, “retirada” e “ retirada ” do mesmo formulário. A equipe confirmou que as três grafias significam a mesma coisa. O que vale fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Tratar cada grafia como uma modalidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar um valor padrão pra essas grafias"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mandar cada grafia pra uma fila diferente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O valor padrão preserva o significado e facilita a comparação. Criar filas por grafia separaria pedidos que deveriam receber o mesmo atendimento."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma papelaria recebe “12 unidades” e “12” pra mesma quantidade. A transformação pra um valor numérico comum é uma ___.",
+              "opcoes": [
+                "normalização",
+                "publicação",
+                "autorização"
+              ],
+              "resposta": "normalização",
+              "explicacao": "A transformação mantém a quantidade e deixa o formato consistente. Autorização controla quem pode fazer algo e não converte o valor."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de dança recebeu “04/05” de uma planilha que mistura formatos de data. A origem não informa se o mês vem antes do dia. Qual saída evita mudar a reserva no chute?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar a ordem da planilha mais antiga"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher a data mais próxima de hoje"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir confirmação antes de converter"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A mesma escrita pode representar dois dias, então falta evidência pra escolher. A data mais próxima não revela o que a pessoa quis marcar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de luminárias quer tratar “pendente” e “Pendente” como o mesmo estado. Organize a transformação e a checagem do filtro.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir se as duas grafias seguem pelo mesmo caminho"
+                },
+                {
+                  "id": "b",
+                  "texto": "Combinar qual valor representa o estado pendente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Converter as grafias conhecidas pro valor escolhido"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O padrão dá uma referência pra transformação e o teste confirma seu efeito no caminho. Mudar o título da fila não muda os valores comparados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa bicicletaria, o campo Quantidade chega vazio. O fluxo converte vazio em zero e manda o pedido pra expedição. Como preservar a diferença entre “zero” e “não informado”?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Tratar o vazio como dado pendente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar o zero por uma unidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Manter a conversão pra qualquer pedido"
+                },
+                {
+                  "id": "d",
+                  "texto": "Ocultar a coluna quando aparecer zero"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O valor ausente precisa aparecer como ausência, não como número. Trocar por uma unidade inventa uma decisão de compra."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de camisetas transforma os tamanhos “P”, “pequeno” e “M” antes de filtrar. Qual separação a equipe deve preservar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Tratar todo tamanho curto como P"
+                },
+                {
+                  "id": "b",
+                  "texto": "Unir P e pequeno, mantendo M separado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Colocar P e M no mesmo tamanho padrão"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "P e pequeno têm o mesmo significado nessa tabela. Unir M ao mesmo grupo apagaria uma diferença que afeta a escolha da peça."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: aceite só a entrada que você consegue entender",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma locadora de bicicletas recebe avisos de entrega e devolução. O fluxo que baixa um aluguel deve reagir só à devolução. Que dado do aviso manda nessa decisão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A hora em que o editor foi aberto"
+                },
+                {
+                  "id": "b",
+                  "texto": "O nome do modelo da bicicleta"
+                },
+                {
+                  "id": "c",
+                  "texto": "O tipo de evento recebido"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O tipo indica se o aviso relata entrega ou devolução. A mesma bicicleta pode aparecer nos dois eventos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um pet shop quer consultar a agenda pelo fluxo, sem permitir encaixes automáticos. A credencial precisa ter acesso só de ___.",
+              "opcoes": [
+                "edição",
+                "consulta",
+                "administração"
+              ],
+              "resposta": "consulta",
+              "explicacao": "Consultar dá acesso aos horários sem autorizar mudanças. Editar permitiria encaixes ou alterações que não fazem parte da tarefa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de circo vai ligar um evento de matrícula a uma tabela de ensaio. Monte uma sequência que preserve a separação entre teste e operação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Disparar uma matrícula fictícia"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir se os campos esperados chegaram à tabela separada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Configurar o fluxo com acesso apenas ao destino de teste"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "Isolar o destino antes do envio protege a tabela real. Ver os dados no editor não basta pra confirmar onde a matrícula foi gravada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cafeteria compara datas de retirada. A data chegou numa escrita ambígua e o fluxo já preparou um aviso pra hoje. O que corrigir antes do envio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Segurar o aviso até confirmar a data"
+                },
+                {
+                  "id": "b",
+                  "texto": "Substituir a data pela do pagamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar sem explicitar dia ou horário"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Confirmar a data evita avisar no dia errado. Usar o dia do pagamento mistura duas etapas do pedido que não precisam cair na mesma data."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de computadores recebeu um aviso de teste sem o código da ordem. O tipo de evento está certo. O que falta pra gravar com vínculo seguro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A cor do cartão de atendimento"
+                },
+                {
+                  "id": "b",
+                  "texto": "O nome curto do fluxo"
+                },
+                {
+                  "id": "c",
+                  "texto": "O código da ordem correspondente"
+                },
+                {
+                  "id": "d",
+                  "texto": "O título da tabela principal"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O código liga o evento à ordem certa. Saber o tipo de evento diz o que aconteceu, mas não informa a qual ordem aconteceu."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de tintas recebe “ENTREGA” e “entrega” com o mesmo significado. Antes do filtro, troca as duas grafias por um valor ___.",
+              "opcoes": [
+                "estimado",
+                "desconhecido",
+                "padronizado"
+              ],
+              "resposta": "padronizado",
+              "explicacao": "O padrão facilita tratar formas equivalentes do mesmo jeito. Estimar mudaria um dado que a loja já conhece."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma floricultura mandou a um prestador um manual com uma chave de teste ativa. O prestador já saiu e o fluxo segue em uso. Qual ação resolve a exposição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter a chave porque só vale pra teste"
+                },
+                {
+                  "id": "b",
+                  "texto": "Substituir a chave exposta por uma protegida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Renomear o manual sem trocar a chave"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Revogar a chave antiga e configurar outra trata o acesso que saiu do controle. O ambiente ser de teste reduz o alcance, mas não invalida a credencial que circulou."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de doces quer comparar quantidades que chegam como “10 caixas” ou “10”, quando a unidade já está confirmada. Organize o teste da transformação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar o resultado das duas entradas na condição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Combinar o número de caixas como formato de trabalho"
+                },
+                {
+                  "id": "c",
+                  "texto": "Converter as duas formas de entrada no teste"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A unidade conhecida permite converter sem trocar o significado. Comparar antes de padronizar pode tratar duas escritas equivalentes como quantidades diferentes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de fotografia espera um aviso do formulário oficial. No ensaio, a origem não pôde ser confirmada. O que o fluxo faz antes de registrar a inscrição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aceita se o nome da turma parecer certo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Completa os dados e grava mesmo assim"
+                },
+                {
+                  "id": "c",
+                  "texto": "Segura o evento e verifica a origem"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma origem confirmada faz parte do acordo pra aceitar o evento. Um nome de turma válido pode aparecer num aviso que não veio do formulário esperado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de bolsas vai experimentar um fluxo que recebe retiradas e grava numa fila. Que combinação protege o teste e permite conferir o resultado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Evento fictício e acesso limitado à fila de ensaio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Evento real e acesso total à fila da loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Evento ficcional com gravação na fila de clientes"
+                },
+                {
+                  "id": "d",
+                  "texto": "Evento sem identificador e acesso à cobrança"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O caso fictício evita usar uma retirada real, e o acesso separado impede gravação no lugar indevido. Inventar só o evento não protege a fila de clientes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Investigue falhas e evite registros repetidos",
+      "licoes": [
+        {
+          "nome": "Leia o registro da execução",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um log é um registro do que aconteceu. Pra investigar, procure a execução certa e identifique até onde ela chegou.",
+            "Registre o suficiente pra entender a falha. O horário, o identificador do evento e a etapa podem ajudar sem guardar a conversa inteira nem revelar credenciais."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um sebo enviou o pedido fictício S-14. A linha não apareceu. Qual execução vale abrir primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A última que terminou com sucesso"
+                },
+                {
+                  "id": "b",
+                  "texto": "A que recebeu o evento S-14"
+                },
+                {
+                  "id": "c",
+                  "texto": "A primeira do dia, sem olhar o código"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O código aponta pro caso investigado. Uma execução bem-sucedida recente pode pertencer a outro pedido e não explicar a linha ausente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O painel de uma loja registra hora, etapa e tipo de erro de cada tentativa. Esse histórico de execução é um ___.",
+              "opcoes": [
+                "checkout",
+                "gatilho",
+                "log"
+              ],
+              "resposta": "log",
+              "explicacao": "O log reúne o que ocorreu durante as execuções. O gatilho inicia o fluxo e pode até aparecer no histórico, mas não é o histórico inteiro."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa assistência de celulares, o log mostra entrada recebida, filtro aprovado e falha ao criar a ordem. Qual etapa investigaria primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A gravação da ordem"
+                },
+                {
+                  "id": "b",
+                  "texto": "A leitura do código no formulário"
+                },
+                {
+                  "id": "c",
+                  "texto": "A condição já aprovada pelo filtro"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A execução avançou pela entrada e pelo filtro. Rever primeiro o que passou não explica por que a gravação devolveu falha."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de artes quer investigar a inscrição fictícia A-09, que sumiu antes de chegar à tabela. Organize o diagnóstico pelo histórico.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Anotar o ponto da falha e preparar um novo ensaio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Localizar a execução pelo código A-09"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comparar a última etapa concluída com a etapa seguinte"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Localizar a execução certa vem antes de interpretar as etapas. Rodar de novo sem observar a primeira tentativa pode repetir o erro sem dizer onde ele ocorreu."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica quer compartilhar um registro de falha com o suporte. O registro completo tem dados de pacientes. O que pode bastar pra equipe localizar a ocorrência?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O cadastro inteiro de quem tentou enviar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma cópia da agenda de pacientes"
+                },
+                {
+                  "id": "c",
+                  "texto": "A etapa, o horário e o código do erro"
+                },
+                {
+                  "id": "d",
+                  "texto": "A captura completa de todas as respostas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Esses dados ajudam a localizar o erro sem expor a ficha. Uma captura completa mistura o diagnóstico com detalhes de atendimento que o suporte pode não precisar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de plantas vê uma execução marcada como concluída. A pessoa da expedição não encontra a tarefa. O que cruzar com o log?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A fila de destino e o código do teste"
+                },
+                {
+                  "id": "b",
+                  "texto": "O logo da planilha e a foto da planta"
+                },
+                {
+                  "id": "c",
+                  "texto": "O total de visitas ao catálogo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A busca no destino mostra se a tarefa foi gravada onde a expedição trabalha. Um estado de execução concluída pode incluir uma gravação em outro lugar."
+            }
+          ]
+        },
+        {
+          "nome": "Saiba quando tentar de novo",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma retentativa pode resolver uma falha temporária, como um serviço indisponível por um momento. Combine quantas vezes tentar e o que fazer se continuar falhando.",
+            "Repetir não preenche um campo que veio vazio. Se a primeira tentativa pode ter gravado algo antes de falhar, confira como evitar um segundo efeito."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de roupas recebeu uma recusa porque faltou o código do produto. O que faz mais sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Repetir a mesma entrada imediatamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir correção do dado ausente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aumentar o número de tentativas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O pedido precisa ter o código antes de passar. Repetir sem alterar a entrada preserva o mesmo motivo da recusa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um quadro de pedidos ficou indisponível por um momento. O fluxo espera um intervalo e tenta gravar de novo. Essa nova execução da ação é uma ___.",
+              "opcoes": [
+                "permissão",
+                "publicação",
+                "retentativa"
+              ],
+              "resposta": "retentativa",
+              "explicacao": "A retentativa repete uma ação depois de uma falha. Publicar disponibiliza uma versão do fluxo, mas não reenvia por si só aquele pedido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma padaria recebeu erro depois de enviar uma encomenda à fila. A conexão voltou, mas ninguém sabe se o registro chegou na primeira vez. O que conferir antes de repetir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Se a encomenda já existe pelo código"
+                },
+                {
+                  "id": "b",
+                  "texto": "Se o título do formulário foi alterado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Se a encomenda pode ganhar outro código"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A busca pelo código evita criar de novo uma encomenda que pode já existir. Gerar outro código esconderia a ligação entre as duas tentativas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de idiomas quer ensaiar como o fluxo reage a uma indisponibilidade temporária que não se resolve. Organize o teste.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir se o fluxo parou e sinalizou a falha"
+                },
+                {
+                  "id": "b",
+                  "texto": "Simular a indisponibilidade durante as tentativas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir o limite de tentativas e quem recebe a falha final"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "O limite e o responsável definem o que deve acontecer no ensaio. Tentar indefinidamente pode prender a tarefa sem avisar quem deveria assumir."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de ferragens detectou falhas porque o acesso à tabela foi revogado. O que resolve a causa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir mais tentativas por minuto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Renomear a etapa que grava os pedidos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar o acesso autorizado à tabela"
+                },
+                {
+                  "id": "d",
+                  "texto": "Repetir até o turno da equipe acabar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O fluxo precisa da permissão correta pra gravar. Aumentar as tentativas não recupera um acesso revogado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma locadora repete a gravação quando o quadro fica temporariamente fora do ar. O limite acabou e a reserva ainda não foi registrada. Qual saída ajuda a operação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Marcar como entregue pra encerrar a fila"
+                },
+                {
+                  "id": "b",
+                  "texto": "Avisar quem pode conferir a reserva pendente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apagar a reserva pra liberar as próximas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O aviso permite que alguém preserve o pedido e investigue a falha. Marcar como entregue ocultaria uma tarefa que ainda precisa ser registrada."
+            }
+          ]
+        },
+        {
+          "nome": "Evite que o mesmo evento gere dois efeitos",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Deduplicar é reconhecer quando duas entradas representam o mesmo evento. Um identificador estável ajuda a distinguir uma repetição de dois pedidos diferentes.",
+            "O filtro contra repetição precisa proteger o efeito real. Mostrar uma única confirmação na tela não resolve se o quadro ainda ganha duas tarefas."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma farmácia recebe duas vezes o aviso R-07 da mesma retirada. Como preservar uma única tarefa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Reconhecer R-07 como já processado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar uma tarefa com outro código"
+                },
+                {
+                  "id": "c",
+                  "texto": "Excluir todas as retiradas do dia"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O identificador repetido liga os avisos à mesma retirada. Criar outro código esconde a repetição e dá à equipe duas tarefas pelo mesmo pedido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma livraria recebe o mesmo evento outra vez e evita criar uma segunda reserva. Ela aplicou ___.",
+              "opcoes": [
+                "normalização",
+                "deduplicação",
+                "publicação"
+              ],
+              "resposta": "deduplicação",
+              "explicacao": "A deduplicação identifica a repetição e evita o efeito extra. Normalizar arruma o formato do dado, mas não garante que uma reserva só seja criada uma vez."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina recebeu dois pedidos com o mesmo nome de cliente. Os códigos são diferentes e os reparos também. Como tratar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Excluir o pedido que chegou depois"
+                },
+                {
+                  "id": "b",
+                  "texto": "Juntar ambos pelo nome do cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Manter os dois pedidos distintos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Os códigos e serviços mostram que são dois trabalhos. Deduplicar pelo nome poderia apagar um reparo legítimo da mesma pessoa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma confeitaria quer provar que um reenvio não gera outra ordem de preparo. Organize o teste na fila de ensaio.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Repetir o evento com o mesmo código"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir que a fila continua com uma única ordem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar um evento fictício e conferir a primeira ordem"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "A primeira execução dá a referência pra comparar o reenvio. Ver só a última ordem não mostra se uma segunda ficou em outra linha."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma padaria aprovou a mensagem “pedido recebido”, mas o reenvio gerou duas etiquetas com o mesmo código. Qual teste ainda falha?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A leitura do nome da padaria"
+                },
+                {
+                  "id": "b",
+                  "texto": "A emissão única da etiqueta"
+                },
+                {
+                  "id": "c",
+                  "texto": "A existência da mensagem de sucesso"
+                },
+                {
+                  "id": "d",
+                  "texto": "A abertura inicial do formulário"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A duplicação está no efeito que a cozinha usa. A mensagem correta ao cliente pode aparecer mesmo quando a produção recebe duas etiquetas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de tintas recebe duas encomendas com o mesmo valor. A equipe quer evitar duplicação sem perder vendas válidas. Qual dado distingue os casos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O identificador de cada encomenda"
+                },
+                {
+                  "id": "b",
+                  "texto": "O preço total da compra"
+                },
+                {
+                  "id": "c",
+                  "texto": "O horário de fechamento da loja"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O identificador foi feito pra separar registros. O mesmo valor pode aparecer em duas compras legítimas."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: recupere falhas sem multiplicar o trabalho",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma floricultura recebeu dois avisos idênticos da mesma encomenda depois de uma queda breve de conexão. A primeira gravação já aparece no quadro. Qual ação cabe no segundo aviso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Criar uma ordem com código novo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter a ordem já registrada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apagar o pedido e aguardar outro envio"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O quadro já contém o efeito daquele evento. Criar outro código pode levar a equipe a preparar o mesmo arranjo duas vezes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de brinquedos investiga uma ordem ausente. Ela usa o código do pedido pra localizar a ___ do fluxo em que o caso rodou.",
+              "opcoes": [
+                "permissão",
+                "publicação",
+                "execução"
+              ],
+              "resposta": "execução",
+              "explicacao": "A execução registra aquela passagem do evento pelas etapas. A publicação identifica o fluxo em uso, mas pode servir a muitos pedidos diferentes."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma papelaria viu um erro temporário depois de enviar o pedido à tabela. Antes de repetir, quer saber se a primeira ação já gravou a linha. Organize a resposta.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Repetir de forma controlada se a linha estiver ausente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Procurar o código na tabela de destino"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar a execução e o código do pedido"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "Identificar o caso permite buscar a linha certa antes de decidir se repete. Repetir logo após o erro pode duplicar uma gravação que ocorreu antes da falha."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa loja de artigos de pesca, o log diz “categoria obrigatória ausente”. O mesmo evento falha de novo sem alterar os dados. Que ação ataca a causa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Encaminhar o registro pra completar a categoria"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aumentar o limite de tentativas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar cópias do evento em paralelo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A categoria precisa ser preenchida pra passar pela regra. Mais tentativas com a mesma entrada repetem a recusa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma casa de almoço viu no log que dois eventos vieram com códigos diferentes. A fila mostra duas refeições iguais. Isso basta pra apagar uma delas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, porque o prato aparece repetido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, se chegaram no mesmo minuto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não, podem ser dois pedidos válidos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Dois clientes podem comprar a mesma refeição ao mesmo tempo. Coincidência no prato ou no horário não identifica um reenvio do mesmo evento."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma oficina combinou três tentativas pra uma falha temporária. Depois disso, o fluxo para e avisa o balcão. O número três define o ___ de retentativas.",
+              "opcoes": [
+                "destino",
+                "limite",
+                "intervalo"
+              ],
+              "resposta": "limite",
+              "explicacao": "O limite determina quantas vezes repetir. O intervalo seria o tempo entre uma tentativa e a próxima."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de música revisou uma falha. O log mostra que a gravação terminou, mas o aviso à secretaria falhou. Qual recuperação evita refazer o que já passou?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Criar outra inscrição e outro aviso"
+                },
+                {
+                  "id": "b",
+                  "texto": "Recuperar o aviso usando o registro existente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apagar a inscrição antes de conferir o aviso"
+                },
+                {
+                  "id": "d",
+                  "texto": "Mandar todas as inscrições do dia de novo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O registro está pronto e a parte pendente é o aviso. Refazer a inscrição pode duplicar a matrícula sem resolver a mensagem à secretaria."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de molduras quer verificar se sua proteção contra duplicidade mantém pedidos distintos. Monte um teste que também provoque uma repetição.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Reenviar um dos eventos mantendo o código original"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir se ficaram exatamente as duas ordens esperadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar dois pedidos fictícios com códigos diferentes"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "Os dois pedidos mostram que eventos legítimos podem coexistir, e o reenvio testa a proteção. Testar só a repetição deixaria sem resposta se o fluxo descarta pedidos válidos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de capas quer compartilhar o diagnóstico de um erro de gravação. Pra localizar o caso, basta o código do pedido e a etapa. O que vai no relatório?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "As conversas completas dos compradores"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os dados da conta usada pra gravar"
+                },
+                {
+                  "id": "c",
+                  "texto": "O código do pedido e a etapa da falha"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essas referências orientam a busca sem repassar dados que não ajudam. Dados de acesso ou conversas inteiras aumentam a exposição sem melhorar o diagnóstico."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de artigos de festa testou uma falha que passa depois de um minuto. A retentativa funcionou, mas gerou dois cartões no quadro. Como registrar o aceite?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A recuperação passou, mas a duplicação precisa de correção"
+                },
+                {
+                  "id": "b",
+                  "texto": "O fluxo passou porque o quadro voltou a responder"
+                },
+                {
+                  "id": "c",
+                  "texto": "As tentativas devem aumentar até sumir a duplicação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Os cartões repetidos confirmam que o caso foi resolvido"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O serviço voltou, mas o efeito indevido continua. Aprovar só pela recuperação ignoraria trabalho duplicado no quadro da equipe."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

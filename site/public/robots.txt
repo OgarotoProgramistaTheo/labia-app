@@ -1,0 +1,17 @@
+# Lábia: tudo público pode ser lido, inclusive por IAs de busca. A área logada e a API não.
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /trilhas
+Disallow: /trilha/
+Disallow: /licao/
+Disallow: /praticar
+Disallow: /perfil
+Disallow: /ranking
+Disallow: /loja
+Disallow: /planos
+Disallow: /entrar
+Disallow: /cadastro
+Disallow: /c/
+
+Sitemap: https://labia.labia-app.workers.dev/sitemap.xml

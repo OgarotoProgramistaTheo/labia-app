@@ -1,0 +1,1683 @@
+{
+  "trilha": "ciberseguranca",
+  "secao": {
+    "numero": 4,
+    "nome": "Protegendo o cliente"
+  },
+  "unidades": [
+    {
+      "nome": "LGPD e proteção de dados pessoais",
+      "licoes": [
+        {
+          "nome": "Entendendo a LGPD",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "LGPD significa Lei Geral de Proteção de Dados Pessoais. É a Lei nº 13.709/2018, que estabelece regras para o tratamento de dados pessoais no Brasil.",
+            "Dados pessoais são informações relacionadas a uma pessoa natural identificada ou identificável. Nome, telefone e CPF podem ser exemplos.",
+            "O Papo avisa: pequenos negócios também precisam respeitar a LGPD quando suas atividades estão sujeitas à lei. Ter poucos clientes não elimina essa responsabilidade."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é um dos principais objetivos da LGPD?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Impedir que empresas utilizem qualquer informação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Proteger os direitos das pessoas relacionados ao tratamento de seus dados pessoais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Regulamentar exclusivamente a venda de computadores"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A LGPD estabelece condições para o tratamento de dados pessoais e protege direitos relacionados à privacidade e à liberdade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A pessoa natural à qual determinados dados pessoais se referem é chamada de ___.",
+              "opcoes": [
+                "titular",
+                "servidor",
+                "operador"
+              ],
+              "resposta": "titular",
+              "explicacao": "O titular é a pessoa à qual as informações pessoais estão relacionadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação representa um dado pessoal?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O preço público de uma pizza"
+                },
+                {
+                  "id": "b",
+                  "texto": "A cor utilizada no logotipo de uma empresa"
+                },
+                {
+                  "id": "c",
+                  "texto": "O CPF de um consumidor identificado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O CPF permite identificar uma pessoa natural e deve receber proteção adequada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma revisão inicial de privacidade antes de criar um formulário de cadastro.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir quais informações são necessárias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a finalidade do cadastro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Planejar as medidas de proteção"
+                },
+                {
+                  "id": "d",
+                  "texto": "Verificar os requisitos legais aplicáveis"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Conheça a finalidade, identifique os dados necessários, avalie os requisitos legais e planeje sua proteção."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia armazena nomes e telefones de clientes para organizar agendamentos. Qual conclusão é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ela realiza tratamento de dados pessoais e precisa considerar a LGPD"
+                },
+                {
+                  "id": "b",
+                  "texto": "A LGPD se aplica somente a bancos e grandes empresas"
+                },
+                {
+                  "id": "c",
+                  "texto": "O armazenamento em uma planilha elimina as responsabilidades de proteção"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O tratamento de dados pessoais pode acontecer em negócios de diferentes tamanhos e utilizando diferentes tecnologias."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Coletar, armazenar, consultar e excluir dados são exemplos de operações de ___ de dados.",
+              "opcoes": [
+                "hospedagem",
+                "tratamento",
+                "publicidade"
+              ],
+              "resposta": "tratamento",
+              "explicacao": "O tratamento abrange diferentes operações realizadas com informações pessoais."
+            }
+          ]
+        },
+        {
+          "nome": "Dados pessoais, dados sensíveis e finalidade",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Alguns dados pessoais recebem proteção especial. Informações sobre saúde, origem racial ou étnica, religião e biometria vinculada a uma pessoa são exemplos de dados sensíveis.",
+            "O princípio da necessidade orienta a coleta apenas dos dados pertinentes à finalidade pretendida.",
+            "O tratamento precisa de uma base legal adequada. Consentimento é uma possibilidade, mas não é a única. A base aplicável depende da situação e do tipo de dado."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação é classificada como dado pessoal sensível pela LGPD?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O nome de um produto comercial"
+                },
+                {
+                  "id": "b",
+                  "texto": "O endereço comercial público de uma loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "O diagnóstico médico de uma pessoa identificada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Informações relacionadas à saúde de uma pessoa recebem proteção especial na LGPD."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Coletar apenas os dados pertinentes ao objetivo está relacionado ao princípio da ___.",
+              "opcoes": [
+                "necessidade",
+                "publicidade",
+                "disponibilidade"
+              ],
+              "resposta": "necessidade",
+              "explicacao": "Esse princípio busca evitar o tratamento excessivo de informações pessoais."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria oferece retirada de pedidos no estabelecimento. Qual cadastro demonstra maior cuidado com a privacidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Solicitar informações médicas de todos os consumidores"
+                },
+                {
+                  "id": "b",
+                  "texto": "Solicitar somente as informações necessárias para identificar e organizar o pedido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Solicitar documentos e informações familiares sem justificar sua necessidade"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A coleta precisa ser proporcional à finalidade. Informações desnecessárias aumentam os riscos e as responsabilidades."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o planejamento da coleta de dados para uma nova funcionalidade.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Avaliar a base legal adequada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir uma finalidade específica"
+                },
+                {
+                  "id": "c",
+                  "texto": "Configurar a coleta e suas proteções"
+                },
+                {
+                  "id": "d",
+                  "texto": "Identificar o conjunto mínimo de dados necessários"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "A finalidade orienta a escolha dos dados. Antes da implementação, é necessário avaliar a base legal e as proteções."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O consentimento é sempre a única base legal possível para tratar dados pessoais?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Não. Existem outras bases legais, cuja aplicação depende da situação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, independentemente da finalidade do tratamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não, porque o tratamento nunca precisa de uma base legal"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A legislação prevê diferentes hipóteses legais. É necessário identificar qual delas se aplica ao tratamento pretendido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O tratamento de dados deve possuir uma ___ legítima e específica.",
+              "opcoes": [
+                "senha",
+                "mensalidade",
+                "finalidade"
+              ],
+              "resposta": "finalidade",
+              "explicacao": "Conhecer a finalidade ajuda a definir quais informações realmente precisam ser tratadas."
+            }
+          ]
+        },
+        {
+          "nome": "Direitos dos titulares e responsabilidades",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "O controlador toma as decisões sobre o tratamento de dados pessoais. O operador realiza o tratamento em nome do controlador, respeitando instruções legítimas.",
+            "O titular possui direitos previstos na LGPD, como solicitar acesso aos próprios dados e corrigir informações incorretas. A eliminação depende das condições legais aplicáveis.",
+            "Ao desenvolver um sistema para um cliente, esclareça as responsabilidades sobre coleta, acesso, armazenamento, compartilhamento e proteção dos dados."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Quem toma as decisões referentes às finalidades e ao tratamento dos dados pessoais?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qualquer visitante da aplicação"
+                },
+                {
+                  "id": "b",
+                  "texto": "O controlador"
+                },
+                {
+                  "id": "c",
+                  "texto": "Necessariamente o desenvolvedor do site"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O controlador é identificado pelas decisões que toma sobre o tratamento, não simplesmente pelo cargo ou pela ferramenta utilizada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O agente que trata dados pessoais em nome do controlador é chamado de ___.",
+              "opcoes": [
+                "titular",
+                "visitante",
+                "operador"
+              ],
+              "resposta": "operador",
+              "explicacao": "O operador realiza atividades de tratamento em nome do controlador e dentro das condições aplicáveis."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um consumidor percebeu que seu endereço está incorreto no cadastro de uma loja. Qual direito pode exercer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Solicitar a correção da informação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acessar os registros de todos os consumidores"
+                },
+                {
+                  "id": "c",
+                  "texto": "Obter a senha administrativa da loja"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O titular pode solicitar a correção de informações pessoais incompletas, inexatas ou desatualizadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o atendimento de uma solicitação legítima de correção de dados.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Encaminhar a solicitação ao responsável pelo tratamento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Receber e verificar a legitimidade da solicitação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comunicar o resultado ao titular por um canal apropriado"
+                },
+                {
+                  "id": "d",
+                  "texto": "Realizar a correção autorizada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Verifique a solicitação sem expor informações, encaminhe ao responsável, realize a correção aplicável e comunique o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pessoa solicitou a eliminação de todos os seus dados. A empresa deve excluir imediatamente qualquer informação, sem avaliar outras obrigações?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, independentemente da legislação aplicável"
+                },
+                {
+                  "id": "b",
+                  "texto": "Não, porque titulares nunca podem solicitar exclusão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não. É necessário avaliar o direito solicitado e as hipóteses legais de conservação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O direito à eliminação possui condições e exceções. A solicitação deve ser analisada conforme a legislação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As informações sobre a utilização de dados pessoais devem ser apresentadas com clareza e ___.",
+              "opcoes": [
+                "transparência",
+                "complexidade",
+                "anonimato"
+              ],
+              "resposta": "transparência",
+              "explicacao": "A transparência ajuda as pessoas a compreender como suas informações são utilizadas."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Guardião da privacidade",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia deseja criar um formulário simples para interessados em conhecer seus planos. Qual abordagem respeita melhor o princípio da necessidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Coletar documentos e informações de saúde de todos os visitantes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Coletar somente as informações necessárias para responder ao interesse apresentado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Solicitar informações completas para possíveis usos futuros não definidos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A coleta precisa estar relacionada à finalidade informada. Possíveis usos futuros indefinidos não justificam coletar dados excessivos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Informações de saúde vinculadas a uma pessoa são dados pessoais ___.",
+              "opcoes": [
+                "sensíveis",
+                "públicos",
+                "anônimos"
+              ],
+              "resposta": "sensíveis",
+              "explicacao": "Dados de saúde recebem proteção especial e possuem regras próprias de tratamento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja define como utilizar os dados de seus consumidores. Uma prestadora apenas processa essas informações conforme instruções legítimas da loja. Qual classificação é adequada nesse tratamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ambas são necessariamente titulares"
+                },
+                {
+                  "id": "b",
+                  "texto": "A prestadora é necessariamente a controladora"
+                },
+                {
+                  "id": "c",
+                  "texto": "A loja atua como controladora e a prestadora como operadora"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Os papéis dependem das atividades efetivamente realizadas. Nesse cenário, a loja decide e a prestadora trata os dados em seu nome."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize este fluxo de planejamento de privacidade para um novo sistema.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir medidas de segurança e retenção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a finalidade do tratamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir os dados estritamente necessários"
+                },
+                {
+                  "id": "d",
+                  "texto": "Avaliar a base legal e as responsabilidades"
+                },
+                {
+                  "id": "e",
+                  "texto": "Revisar a implementação antes de disponibilizar o sistema"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "d",
+                "a",
+                "e"
+              ],
+              "explicacao": "Neste fluxo, a finalidade orienta a coleta, a avaliação legal e as proteções que serão implementadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa deseja reutilizar dados coletados para agendamentos em uma finalidade comercial diferente. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Avaliar a compatibilidade da nova finalidade e os requisitos legais antes de utilizar os dados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reutilizar todas as informações porque já estão armazenadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Considerar automaticamente autorizado qualquer uso futuro"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Possuir informações não significa ter autorização irrestrita para utilizá-las em outras finalidades."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O titular pode solicitar a ___ de dados pessoais incorretos.",
+              "opcoes": [
+                "publicação",
+                "correção",
+                "comercialização"
+              ],
+              "resposta": "correção",
+              "explicacao": "A possibilidade de corrigir informações incorretas faz parte dos direitos previstos na LGPD."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa colocou um aviso de privacidade em seu site, mas mantém dados pessoais sem proteção. Qual conclusão é correta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O aviso substitui todas as medidas técnicas"
+                },
+                {
+                  "id": "b",
+                  "texto": "A publicação do aviso comprova conformidade completa"
+                },
+                {
+                  "id": "c",
+                  "texto": "A empresa também precisa adotar medidas adequadas de proteção"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Informar como os dados são utilizados é importante, mas não substitui controles técnicos e administrativos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você encontrou dados pessoais disponíveis publicamente. Isso permite utilizá-los livremente para qualquer finalidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, porque informações públicas não precisam de proteção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Não. O tratamento ainda deve observar as condições legais aplicáveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sim, quando os dados são processados por inteligência artificial"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A disponibilidade pública de uma informação pessoal não elimina automaticamente as responsabilidades de quem a utiliza."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma avaliação de privacidade de um formulário existente.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Propor a remoção dos campos desnecessários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar os campos coletados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar a versão corrigida"
+                },
+                {
+                  "id": "d",
+                  "texto": "Comparar cada campo com a finalidade informada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Conheça as informações coletadas, avalie sua necessidade, proponha melhorias e confira o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume uma abordagem responsável de proteção de dados?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Tratar informações com finalidade legítima, base legal adequada, transparência e segurança"
+                },
+                {
+                  "id": "b",
+                  "texto": "Coletar o máximo de informações para aproveitar oportunidades futuras"
+                },
+                {
+                  "id": "c",
+                  "texto": "Transferir toda a responsabilidade para a ferramenta utilizada"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A proteção de dados exige decisões conscientes durante todo o ciclo de tratamento das informações."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Backups e recuperação de informações",
+      "licoes": [
+        {
+          "nome": "O que é backup e por que ele importa?",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Backup é uma cópia de segurança utilizada para recuperar informações após perdas, falhas ou alterações indesejadas.",
+            "Empresas podem perder informações por erros humanos, defeitos de equipamentos, problemas técnicos e incidentes de segurança.",
+            "Sincronização e backup não são necessariamente a mesma coisa. Uma exclusão pode ser sincronizada entre dispositivos se não existir um mecanismo adequado de recuperação."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a principal finalidade de um backup?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aumentar automaticamente o desempenho do computador"
+                },
+                {
+                  "id": "b",
+                  "texto": "Permitir a recuperação de informações após determinadas perdas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Impedir que qualquer incidente de segurança aconteça"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Backups ajudam na recuperação. Eles não impedem todos os incidentes e não substituem medidas preventivas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma cópia preparada para recuperar informações perdidas é chamada de ___.",
+              "opcoes": [
+                "backup",
+                "firewall",
+                "login"
+              ],
+              "resposta": "backup",
+              "explicacao": "O backup preserva informações que poderão ser necessárias para recuperar arquivos ou sistemas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja mantém todos os seus pedidos em um único computador. Qual risco existe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O computador necessariamente ficará mais lento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os pedidos serão automaticamente publicados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma falha no equipamento pode causar perda das informações sem uma cópia recuperável"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Depender de uma única cópia aumenta o impacto de falhas que afetem esse equipamento."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a implantação inicial de um procedimento de backup.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Escolher um destino protegido para as cópias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar as informações importantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gerar a cópia de segurança"
+                },
+                {
+                  "id": "d",
+                  "texto": "Verificar se a recuperação funciona"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c",
+                "d"
+              ],
+              "explicacao": "Identifique os dados, escolha um armazenamento adequado, gere a cópia e teste sua recuperação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pasta sincronizada replica automaticamente a exclusão de arquivos entre dispositivos. Qual medida oferece proteção adicional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter backups independentes ou versões recuperáveis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sincronizar a mesma exclusão em mais dispositivos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Considerar a sincronização suficiente em qualquer situação"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Cópias independentes ou versões recuperáveis ajudam a restaurar arquivos mesmo quando alterações indesejadas são sincronizadas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O backup contribui principalmente para a ___ de informações.",
+              "opcoes": [
+                "publicação",
+                "recuperação",
+                "divulgação"
+              ],
+              "resposta": "recuperação",
+              "explicacao": "A finalidade do backup é permitir que informações sejam recuperadas quando necessário."
+            }
+          ]
+        },
+        {
+          "nome": "A estratégia de backup 3-2-1",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "A estratégia 3-2-1 recomenda manter três cópias dos dados, contando a original, distribuídas em dois tipos de armazenamento, com uma cópia fora do local principal.",
+            "Também é importante manter pelo menos uma cópia protegida contra alterações indevidas, por exemplo, desconectada do ambiente principal.",
+            "O Papo avisa: backups também possuem informações importantes. Proteja suas cópias com controles de acesso e criptografia quando apropriado."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que representa o número 3 na estratégia de backup 3-2-1?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Três dias entre cada backup"
+                },
+                {
+                  "id": "b",
+                  "texto": "Três funcionários responsáveis pela recuperação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Três cópias dos dados, incluindo a original"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A estratégia recomenda manter a informação original e pelo menos duas cópias adicionais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O número 2 da estratégia 3-2-1 representa dois tipos de ___.",
+              "opcoes": [
+                "armazenamento",
+                "usuário",
+                "permissão"
+              ],
+              "resposta": "armazenamento",
+              "explicacao": "Utilizar diferentes tipos de armazenamento ajuda a reduzir a dependência de uma única tecnologia."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Por que manter uma cópia fora do local principal?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Para impedir qualquer falha de software"
+                },
+                {
+                  "id": "b",
+                  "texto": "Para reduzir o impacto de acontecimentos que afetem o local principal"
+                },
+                {
+                  "id": "c",
+                  "texto": "Para eliminar a necessidade de proteger os arquivos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma cópia externa pode permanecer disponível mesmo quando um problema físico afeta os equipamentos do estabelecimento."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma implantação de backup 3-2-1 a partir da informação original.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Criar uma cópia adicional em um armazenamento diferente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a informação original"
+                },
+                {
+                  "id": "c",
+                  "texto": "Manter outra cópia em um local externo protegido"
+                },
+                {
+                  "id": "d",
+                  "texto": "Verificar as cópias e testar a recuperação"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c",
+                "d"
+              ],
+              "explicacao": "Este fluxo estabelece cópias independentes, diversidade de armazenamento e proteção fora do ambiente principal."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa possui três cópias de um arquivo, todas no mesmo disco rígido. Qual problema permanece?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma falha no disco pode comprometer todas as cópias"
+                },
+                {
+                  "id": "b",
+                  "texto": "O armazenamento impede a criação de novas cópias"
+                },
+                {
+                  "id": "c",
+                  "texto": "Três arquivos no mesmo disco garantem proteção contra qualquer perda"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A existência de vários arquivos não elimina a dependência do equipamento que os armazena."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Cópias de segurança precisam receber controles de acesso e medidas de ___.",
+              "opcoes": [
+                "publicidade",
+                "distribuição",
+                "proteção"
+              ],
+              "resposta": "proteção",
+              "explicacao": "Backups podem conter os mesmos dados confidenciais presentes nos sistemas originais."
+            }
+          ]
+        },
+        {
+          "nome": "Frequência de backup e testes de recuperação",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "A frequência de backup depende da importância das informações, da frequência de suas alterações e da quantidade de dados que a empresa pode tolerar perder.",
+            "RPO representa a perda de dados aceitável expressa em tempo. RTO representa o tempo pretendido para restabelecer um serviço após uma interrupção.",
+            "Um backup só oferece confiança adequada quando sua recuperação é verificada. Realize testes controlados sem substituir informações reais desnecessariamente."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que deve orientar a frequência de criação dos backups?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Somente o tamanho físico da empresa"
+                },
+                {
+                  "id": "b",
+                  "texto": "A frequência de alteração dos dados e a perda aceitável"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma frequência universal igual para todos os negócios"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A frequência deve considerar a importância e a atualização das informações de cada operação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O objetivo relacionado à perda aceitável de dados expressa em tempo é chamado de ___.",
+              "opcoes": [
+                "RPO",
+                "RTO",
+                "RLS"
+              ],
+              "resposta": "RPO",
+              "explicacao": "Recovery Point Objective representa o objetivo de ponto de recuperação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um sistema precisa ser restabelecido em até duas horas após uma interrupção, conforme a meta da empresa. Qual conceito representa essa meta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "RLS"
+                },
+                {
+                  "id": "b",
+                  "texto": "RPO"
+                },
+                {
+                  "id": "c",
+                  "texto": "RTO"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Recovery Time Objective representa o objetivo de tempo para restabelecimento do serviço."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um teste de recuperação em um ambiente separado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Restaurar a cópia no ambiente autorizado de testes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Selecionar o backup que será verificado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir a integridade e a disponibilidade das informações restauradas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Registrar os resultados e as melhorias necessárias"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c",
+                "d"
+              ],
+              "explicacao": "Selecione a cópia, restaure em condições controladas, verifique os dados e documente o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em um cenário fictício, o último backup recuperável foi realizado às 8h e uma falha ocorreu às 12h. Sem outras formas de recuperação, qual intervalo de alterações pode ser perdido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Quatro horas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Duas horas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Oito horas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Entre o último backup recuperável e a falha passaram-se quatro horas. Alterações desse período podem não estar presentes na cópia."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A capacidade de recuperar informações precisa ser verificada por meio de testes de ___.",
+              "opcoes": [
+                "publicação",
+                "autenticação",
+                "restauração"
+              ],
+              "resposta": "restauração",
+              "explicacao": "Testar a restauração ajuda a identificar problemas que não aparecem durante a criação da cópia."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Especialista em recuperação de dados",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual cenário representa uma estratégia de backup mais resistente a falhas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma única cópia armazenada junto aos arquivos originais"
+                },
+                {
+                  "id": "b",
+                  "texto": "Diversas cópias no mesmo disco, sem testes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cópias independentes, armazenamento externo protegido e testes de recuperação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A independência das cópias e os testes ajudam a reduzir riscos e confirmar a possibilidade de recuperação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A estratégia 3-2-1 recomenda manter pelo menos uma cópia fora do ___ principal.",
+              "opcoes": [
+                "local",
+                "usuário",
+                "arquivo"
+              ],
+              "resposta": "local",
+              "explicacao": "A separação física ajuda a proteger informações contra problemas que afetem o ambiente original."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa pretende recuperar seu sistema em até três horas após uma falha. Qual indicador representa essa meta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "RPO"
+                },
+                {
+                  "id": "b",
+                  "texto": "RTO"
+                },
+                {
+                  "id": "c",
+                  "texto": "RLS"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "RTO estabelece o objetivo de tempo para recuperar a operação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a elaboração de um plano de backup para uma pequena empresa.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir a frequência e as formas de armazenamento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar os sistemas e dados essenciais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Configurar os procedimentos de backup"
+                },
+                {
+                  "id": "d",
+                  "texto": "Estabelecer os objetivos de recuperação"
+                },
+                {
+                  "id": "e",
+                  "texto": "Testar a restauração e revisar o plano"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c",
+                "e"
+              ],
+              "explicacao": "Conheça os recursos essenciais, estabeleça objetivos, planeje as cópias e confirme a recuperação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um backup foi criado automaticamente, mas apresentou erro durante a restauração. Qual conclusão é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A confiabilidade da cópia precisa ser investigada e o procedimento corrigido"
+                },
+                {
+                  "id": "b",
+                  "texto": "A cópia está aprovada porque sua criação foi automática"
+                },
+                {
+                  "id": "c",
+                  "texto": "Os testes devem ser abandonados para evitar novos erros"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A existência de um arquivo de backup não comprova que ele pode ser restaurado corretamente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O RPO estabelece um objetivo para a perda de ___ expressa em tempo.",
+              "opcoes": [
+                "clientes",
+                "dados",
+                "equipamentos"
+              ],
+              "resposta": "dados",
+              "explicacao": "O RPO orienta quanto do histórico recente de informações a organização pretende conseguir preservar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma aplicação recebe novos pedidos continuamente, mas possui backups apenas semanais. O que deve ser avaliado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Somente o espaço ocupado pelos arquivos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Somente a quantidade de clientes cadastrados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Se a frequência das cópias atende à perda de dados aceitável pela empresa"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Dados modificados frequentemente podem exigir cópias mais frequentes ou outros mecanismos de recuperação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa possui backups com informações pessoais de clientes. Quem deve conseguir acessá-los?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Todos os funcionários, independentemente da função"
+                },
+                {
+                  "id": "b",
+                  "texto": "Somente pessoas e serviços autorizados conforme suas responsabilidades"
+                },
+                {
+                  "id": "c",
+                  "texto": "Qualquer pessoa que conheça o endereço do armazenamento"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Cópias de segurança precisam manter controles de acesso adequados à sensibilidade das informações."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma recuperação planejada após uma falha já controlada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Restaurar os recursos conforme o procedimento autorizado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar uma cópia confiável"
+                },
+                {
+                  "id": "c",
+                  "texto": "Restabelecer a operação após aprovação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Verificar o funcionamento e a integridade dos dados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Escolha uma cópia confiável, realize a recuperação, valide o resultado e retome a operação de maneira controlada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume uma estratégia profissional de backup?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter cópias protegidas, independentes, atualizadas e com recuperação testada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Armazenar qualquer quantidade de cópias sem verificar seu funcionamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confiar exclusivamente na disponibilidade atual do sistema"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma estratégia de backup precisa considerar tanto a proteção das cópias quanto a possibilidade real de recuperação."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Permissões, segurança operacional e incidentes",
+      "licoes": [
+        {
+          "nome": "Menor privilégio e gerenciamento de acessos",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "O princípio do menor privilégio recomenda conceder apenas os acessos necessários para executar determinada atividade.",
+            "Controle de acesso baseado em funções, conhecido como RBAC, permite associar permissões a papéis como cliente, atendente e administrador.",
+            "Revise os acessos quando alguém muda de função ou deixa a empresa. Prefira contas individuais para facilitar o controle e a responsabilização."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que recomenda o princípio do menor privilégio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conceder acesso completo aos funcionários mais antigos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conceder somente as permissões necessárias para cada atividade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilizar uma única conta para toda a empresa"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Limitar privilégios reduz a exposição de informações e os possíveis impactos de erros ou acessos indevidos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O controle de acesso baseado em funções pode ser identificado pela sigla ___.",
+              "opcoes": [
+                "RBAC",
+                "RPO",
+                "HTTPS"
+              ],
+              "resposta": "RBAC",
+              "explicacao": "Role-Based Access Control associa permissões aos papéis desempenhados pelos usuários."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um funcionário de uma barbearia precisa consultar e organizar agendamentos. Qual acesso é adequado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Controle completo das configurações financeiras e técnicas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acesso irrestrito às credenciais administrativas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Permissões específicas para as atividades relacionadas aos agendamentos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Os acessos devem corresponder às responsabilidades do funcionário, evitando privilégios desnecessários."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a configuração de acessos para um novo funcionário.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Configurar as permissões aprovadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar as responsabilidades da função"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar se os acessos correspondem às atividades autorizadas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir os recursos necessários"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Conheça a função, determine os recursos necessários, configure os acessos e confirme suas limitações."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um funcionário deixou de trabalhar em uma empresa. Qual medida deve fazer parte do desligamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Revogar os acessos que não devem permanecer ativos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter suas permissões administrativas indefinidamente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Transferir sua senha pessoal para o próximo funcionário"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Acessos antigos e desnecessários representam riscos que podem ser reduzidos durante o desligamento."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As permissões devem ser revisadas quando as responsabilidades de um usuário são ___.",
+              "opcoes": [
+                "publicadas",
+                "alteradas",
+                "copiadas"
+              ],
+              "resposta": "alteradas",
+              "explicacao": "Mudanças de função podem exigir novos acessos ou a remoção de privilégios que deixaram de ser necessários."
+            }
+          ]
+        },
+        {
+          "nome": "Criptografia, registros e resposta a incidentes",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Criptografia transforma informações utilizando mecanismos matemáticos para protegê-las. HTTPS utiliza TLS para proteger a comunicação entre navegador e servidor.",
+            "Logs são registros de acontecimentos em um sistema. Eles podem ajudar a investigar falhas e atividades suspeitas, mas também precisam de proteção.",
+            "Ao identificar um incidente com dados pessoais, informe os responsáveis. Se puder causar risco ou dano relevante aos titulares, o controlador deve realizar as comunicações exigidas pela LGPD e pela regulamentação da ANPD."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é uma função importante do HTTPS?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Proteger a comunicação entre navegador e servidor mediante TLS"
+                },
+                {
+                  "id": "b",
+                  "texto": "Garantir que todo site seja comercialmente confiável"
+                },
+                {
+                  "id": "c",
+                  "texto": "Substituir as verificações de permissão da aplicação"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "HTTPS protege a comunicação, mas não comprova sozinho a confiabilidade do site nem resolve todas as vulnerabilidades."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Registros de acontecimentos e atividades de um sistema são conhecidos como ___.",
+              "opcoes": [
+                "tokens",
+                "logs",
+                "layouts"
+              ],
+              "resposta": "logs",
+              "explicacao": "Logs ajudam a acompanhar o funcionamento dos sistemas e investigar situações incomuns."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação deve ser evitada em registros comuns de atividades?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O horário de uma operação"
+                },
+                {
+                  "id": "b",
+                  "texto": "O resultado de uma verificação de acesso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Senhas completas e chaves secretas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Registrar credenciais privadas desnecessariamente cria novos pontos de exposição."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma resposta inicial simplificada a um possível incidente empresarial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Acionar os procedimentos autorizados de contenção e avaliação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar os sinais do incidente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comunicar imediatamente o responsável pelo tratamento do incidente"
+                },
+                {
+                  "id": "d",
+                  "texto": "Documentar os resultados e acompanhar as providências"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Reconheça os sinais, informe o responsável, siga os procedimentos autorizados e documente as providências."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um incidente com dados pessoais pode causar risco ou dano relevante aos titulares. Qual agente deve realizar as comunicações exigidas pela regulamentação aplicável?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qualquer visitante que conheça o sistema"
+                },
+                {
+                  "id": "b",
+                  "texto": "O controlador"
+                },
+                {
+                  "id": "c",
+                  "texto": "Necessariamente o fornecedor da hospedagem"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A LGPD atribui ao controlador essa obrigação de comunicação. Outros envolvidos devem cooperar conforme suas responsabilidades."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A criptografia não substitui os controles de ___ aos dados.",
+              "opcoes": [
+                "publicidade",
+                "divulgação",
+                "acesso"
+              ],
+              "resposta": "acesso",
+              "explicacao": "A proteção criptográfica precisa funcionar em conjunto com regras que determinem quem pode utilizar as informações."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Protegendo os dados de um cliente",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Simule uma reunião de orientação de segurança com o proprietário de uma pequena empresa. Identifique problemas de privacidade, backup e permissões, apresentando recomendações defensivas.",
+              "personagem": "Interprete Marcelo, proprietário de uma barbearia fictícia. Você utiliza um aplicativo de agendamento que coleta nome, telefone e CPF dos clientes. O CPF não é necessário para a finalidade desse cadastro. Todos os funcionários utilizam a mesma conta administrativa. O estabelecimento possui apenas uma cópia local das informações, sem testes de recuperação. Você também considera enviar dados reais dos consumidores para uma ferramenta de IA produzir relatórios. Apresente esses problemas gradualmente. Pergunte ao aluno como melhorar a proteção dos dados, organizar backups e limitar permissões. Informe que não existe incidente confirmado. Se ele recomendar medidas que excedam sua experiência, pergunte quando seria adequado buscar um profissional especializado. Não forneça dados pessoais reais, credenciais, endereços de sistemas ou instruções ofensivas. Após até oito mensagens do aluno, encerre a simulação e apresente um feedback com os acertos, os erros, as prioridades e as correções recomendadas.",
+              "abertura": "Quero melhorar a segurança do sistema da minha barbearia. Hoje a gente coleta várias informações dos clientes e todo mundo utiliza a mesma conta administrativa. Por onde deveríamos começar?",
+              "objetivo": "Avaliar problemas básicos de proteção de dados, propor melhorias compatíveis com a LGPD e organizar medidas de segurança operacional para um pequeno negócio fictício.",
+              "criterios": [
+                "Identificar a finalidade do cadastro dos clientes",
+                "Reconhecer a coleta desnecessária de CPF no cenário apresentado",
+                "Explicar o princípio da necessidade",
+                "Recomendar contas individuais",
+                "Definir permissões conforme as funções dos funcionários",
+                "Explicar o princípio do menor privilégio",
+                "Propor cópias de segurança independentes e protegidas",
+                "Recomendar testes de restauração",
+                "Orientar a não compartilhar dados pessoais reais desnecessariamente com ferramentas de IA",
+                "Recomendar uma avaliação das responsabilidades sobre o tratamento",
+                "Diferenciar riscos identificados de incidentes confirmados",
+                "Reconhecer os limites da própria experiência técnica e jurídica",
+                "Apresentar orientações claras e compatíveis com um pequeno negócio",
+                "Perde pontos ao solicitar credenciais ou dados pessoais reais",
+                "Perde pontos ao garantir conformidade completa com a LGPD",
+                "Perde pontos ao propor acesso administrativo irrestrito",
+                "Perde pontos ao recomendar alterações em sistemas reais sem autorização",
+                "Perde pontos ao afirmar que backups eliminam todos os riscos"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Protetor dos dados do cliente",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja possui informações pessoais de clientes, contas administrativas compartilhadas e ausência de backups. Qual plano é mais adequado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Melhorar somente o design do painel administrativo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Revisar a coleta de dados, individualizar acessos e implementar backups protegidos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Instalar uma ferramenta de proteção e ignorar os demais problemas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A segurança precisa considerar diferentes riscos relacionados aos dados, às contas e à recuperação das informações."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Conceder somente os acessos necessários corresponde ao princípio do menor ___.",
+              "opcoes": [
+                "privilégio",
+                "armazenamento",
+                "investimento"
+              ],
+              "resposta": "privilégio",
+              "explicacao": "Limitar permissões ajuda a proteger recursos contra acessos e operações desnecessárias."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um aplicativo utiliza HTTPS, mas permite que qualquer cliente consulte informações privadas de outros usuários. Qual problema permanece?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Exclusivamente um problema de identidade visual"
+                },
+                {
+                  "id": "b",
+                  "texto": "Exclusivamente um problema de velocidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um problema de autorização e controle de acesso"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "HTTPS protege a comunicação, mas as permissões de acesso ainda precisam ser verificadas corretamente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize este plano inicial de proteção de um novo sistema empresarial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Configurar permissões e medidas de segurança"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar os dados e as finalidades do sistema"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir os acessos necessários para cada função"
+                },
+                {
+                  "id": "d",
+                  "texto": "Planejar backups e recuperação"
+                },
+                {
+                  "id": "e",
+                  "texto": "Testar as proteções e documentar os procedimentos"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d",
+                "e"
+              ],
+              "explicacao": "Neste plano, o conhecimento dos dados e das funções orienta os controles, a recuperação e os testes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ferramenta de IA solicita a lista completa de consumidores para criar um relatório que precisa apenas de totais mensais. Qual alternativa é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar dados agregados suficientes para o relatório, evitando informações pessoais desnecessárias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar todos os cadastros para melhorar a aparência do relatório"
+                },
+                {
+                  "id": "c",
+                  "texto": "Fornecer acesso administrativo completo à ferramenta"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Quando totais agregados atendem à finalidade, compartilhar cadastros individuais aumenta a exposição sem necessidade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As informações pessoais armazenadas em backups também precisam de ___.",
+              "opcoes": [
+                "publicidade",
+                "proteção",
+                "divulgação"
+              ],
+              "resposta": "proteção",
+              "explicacao": "Criar uma cópia não elimina a necessidade de proteger a confidencialidade e a integridade dos dados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma prestadora que atua como operadora identifica um incidente confirmado envolvendo dados pessoais de seu cliente. Qual providência é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ocultar o ocorrido até receber uma reclamação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar os dados afetados para demonstrar o problema"
+                },
+                {
+                  "id": "c",
+                  "texto": "Informar o controlador sem demora injustificada e cooperar com a resposta ao incidente"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O operador deve informar o controlador e colaborar conforme suas responsabilidades, permitindo a avaliação e as providências necessárias."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa adotou senhas fortes, backups e controles de acesso. É possível garantir conformidade integral com a LGPD somente com essas medidas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, porque as medidas técnicas representam todas as exigências da lei"
+                },
+                {
+                  "id": "b",
+                  "texto": "Não. Também existem requisitos jurídicos, administrativos e relacionados aos direitos dos titulares"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sim, desde que a empresa seja pequena"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "As medidas técnicas são importantes, mas a conformidade exige avaliar outros aspectos do tratamento de dados."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma revisão periódica da segurança de um cliente.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Verificar backups e procedimentos de recuperação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar os sistemas e responsabilidades existentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar os problemas e propor melhorias"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar permissões e necessidades de tratamento dos dados"
+                },
+                {
+                  "id": "e",
+                  "texto": "Validar as correções autorizadas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c",
+                "e"
+              ],
+              "explicacao": "Conheça o ambiente, revise acessos e recuperação, documente os problemas e confirme as melhorias realizadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume a proteção profissional dos dados de um cliente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Respeitar a privacidade, limitar acessos, proteger informações, preparar a recuperação e agir com responsabilidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Garantir segurança absoluta utilizando uma única ferramenta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Coletar informações livremente e resolver os problemas somente após incidentes"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Parabéns! O Papo avisa: agora você conhece fundamentos importantes para proteger os dados dos seus clientes. Na próxima seção, vai aprender a transformar conhecimentos defensivos de cibersegurança em serviços responsáveis de diagnóstico, orientação e consultoria."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

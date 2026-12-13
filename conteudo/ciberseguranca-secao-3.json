@@ -1,0 +1,1690 @@
+{
+  "trilha": "ciberseguranca",
+  "secao": {
+    "numero": 3,
+    "nome": "Segurança pra quem cria com IA"
+  },
+  "unidades": [
+    {
+      "nome": "Chaves de API e proteção de credenciais",
+      "licoes": [
+        {
+          "nome": "Entendendo as chaves de API",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma API permite que diferentes sistemas se comuniquem. Uma chave de API pode identificar uma aplicação e permitir determinadas operações.",
+            "Dependendo das permissões, uma chave secreta pode permitir acesso a informações, utilização de serviços e consumo de recursos cobrados.",
+            "O Papo avisa: nem toda chave de API é secreta. Confira a documentação para distinguir chaves publicáveis de credenciais privadas."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é uma possível função de uma chave de API?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Definir a aparência de uma aplicação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar uma aplicação e permitir operações conforme suas permissões"
+                },
+                {
+                  "id": "c",
+                  "texto": "Substituir todas as medidas de segurança"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma chave pode identificar uma aplicação e permitir o acesso a determinados recursos de um serviço."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma API permite a comunicação entre diferentes ___.",
+              "opcoes": [
+                "sistemas",
+                "logotipos",
+                "imagens"
+              ],
+              "resposta": "sistemas",
+              "explicacao": "APIs estabelecem formas de comunicação entre aplicações e serviços."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual pode ser uma consequência da exposição de uma chave secreta de um serviço de IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A melhoria automática das respostas da IA"
+                },
+                {
+                  "id": "b",
+                  "texto": "A redução obrigatória dos custos do serviço"
+                },
+                {
+                  "id": "c",
+                  "texto": "A utilização não autorizada dos recursos associados à chave"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Dependendo das permissões, uma credencial exposta pode permitir operações não autorizadas e gerar custos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a preparação de uma integração que utiliza uma chave secreta.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Configurar o armazenamento protegido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar as necessidades da integração"
+                },
+                {
+                  "id": "c",
+                  "texto": "Consultar a documentação sobre permissões e credenciais"
+                },
+                {
+                  "id": "d",
+                  "texto": "Testar a integração autorizada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Conheça a necessidade e as regras do serviço antes de configurar e testar a integração."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Como descobrir se uma chave pode ser utilizada publicamente no frontend?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Consultar a documentação oficial e verificar suas permissões"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar somente o comprimento da chave"
+                },
+                {
+                  "id": "c",
+                  "texto": "Considerar públicas todas as chaves utilizadas em projetos web"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A finalidade e as permissões da chave determinam como ela deve ser utilizada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma credencial deve receber somente as ___ necessárias para executar sua função.",
+              "opcoes": [
+                "atualizações",
+                "publicações",
+                "permissões"
+              ],
+              "resposta": "permissões",
+              "explicacao": "Limitar permissões reduz os possíveis impactos de uma exposição."
+            }
+          ]
+        },
+        {
+          "nome": "Frontend, backend e variáveis de ambiente",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Frontend é a parte da aplicação executada no ambiente do usuário, como o navegador. Não trate informações enviadas ao navegador como secretas.",
+            "O backend pode realizar operações protegidas no servidor. Credenciais privadas devem permanecer em ambientes confiáveis, fora do código enviado ao usuário.",
+            "Variáveis de ambiente ajudam a separar configurações do código. Porém, uma variável incluída no frontend pode ficar pública. Utilize armazenamento de segredos apropriado."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Onde uma chave secreta de um serviço externo deve permanecer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "No código JavaScript enviado ao navegador"
+                },
+                {
+                  "id": "b",
+                  "texto": "Em um ambiente protegido do backend"
+                },
+                {
+                  "id": "c",
+                  "texto": "Em um arquivo público de configuração"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O backend permite realizar operações protegidas sem entregar a credencial secreta ao navegador."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Variáveis de ambiente ajudam a separar configurações do ___.",
+              "opcoes": [
+                "código",
+                "logotipo",
+                "domínio"
+              ],
+              "resposta": "código",
+              "explicacao": "Separar configurações facilita a manutenção e pode contribuir para a proteção de credenciais quando implementado corretamente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma chave foi colocada em uma variável de ambiente, mas seu valor é incluído no código enviado ao navegador. Ela continua secreta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, porque está em uma variável de ambiente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, desde que o nome da variável seja diferente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não. Informações entregues ao navegador não devem ser consideradas secretas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O armazenamento inicial não protege uma credencial quando seu valor acaba sendo entregue ao usuário."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o fluxo de uma integração protegida com um serviço externo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "O backend valida a solicitação e as permissões"
+                },
+                {
+                  "id": "b",
+                  "texto": "O usuário solicita uma funcionalidade pelo frontend"
+                },
+                {
+                  "id": "c",
+                  "texto": "O backend consulta o serviço utilizando a credencial protegida"
+                },
+                {
+                  "id": "d",
+                  "texto": "O frontend recebe somente os dados necessários"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c",
+                "d"
+              ],
+              "explicacao": "O backend verifica a solicitação, executa a integração protegida e retorna apenas as informações necessárias."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual cuidado deve existir ao configurar arquivos que armazenam credenciais?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Impedir sua publicação indevida e restringir o acesso"
+                },
+                {
+                  "id": "b",
+                  "texto": "Adicionar os arquivos ao repositório público para facilitar a instalação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Disponibilizar os arquivos junto com as imagens do site"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Arquivos com segredos devem permanecer protegidos contra acesso e publicação indevidos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O navegador deve receber somente as informações necessárias para a utilização da ___.",
+              "opcoes": [
+                "credencial",
+                "aplicação",
+                "chave secreta"
+              ],
+              "resposta": "aplicação",
+              "explicacao": "Limitar as informações enviadas ao usuário ajuda a reduzir exposições desnecessárias."
+            }
+          ]
+        },
+        {
+          "nome": "O que fazer quando uma chave é exposta?",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Uma credencial secreta exposta deve ser tratada como potencialmente comprometida, mesmo quando não há sinais de utilização indevida.",
+            "Revogue a credencial comprometida pelo serviço responsável e gere uma substituta quando necessário. Remover a chave do código não é suficiente.",
+            "Revise registros de utilização, custos e permissões. Corrija a origem da exposição antes de voltar a utilizar a integração."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você publicou acidentalmente uma chave secreta em um repositório. Qual medida é prioritária?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Alterar o nome do arquivo que contém a chave"
+                },
+                {
+                  "id": "b",
+                  "texto": "Remover a chave do código e continuar utilizando-a"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revogar a credencial comprometida e substituir sua utilização"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma chave já exposta pode continuar válida mesmo depois de ser removida do código."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Invalidar uma credencial para impedir sua utilização futura é chamado de ___.",
+              "opcoes": [
+                "revogação",
+                "publicação",
+                "renderização"
+              ],
+              "resposta": "revogação",
+              "explicacao": "Revogar uma credencial significa retirar sua validade conforme os mecanismos oferecidos pelo serviço."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma chave foi exposta, mas ainda não existe evidência de uso indevido. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Continuar utilizando a chave até perceber algum problema"
+                },
+                {
+                  "id": "b",
+                  "texto": "Tratar a credencial como comprometida e aplicar medidas de proteção"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aguardar que o serviço bloqueie automaticamente a chave"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A ausência de evidências de utilização indevida não comprova que a credencial permanece segura."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a resposta a uma chave exposta em um projeto que pode ser temporariamente interrompido.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Corrigir a origem da exposição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Revogar a credencial comprometida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Configurar uma nova credencial protegida"
+                },
+                {
+                  "id": "d",
+                  "texto": "Testar a integração e acompanhar sua utilização"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c",
+                "d"
+              ],
+              "explicacao": "Invalide a chave exposta, corrija a falha, configure uma substituta e verifique o funcionamento seguro."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Por que revisar os registros de utilização após uma exposição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Para identificar possíveis atividades não autorizadas e avaliar impactos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Para tornar novamente válida a chave revogada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Para eliminar a necessidade de corrigir a origem da exposição"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Os registros podem ajudar a investigar a utilização da credencial e as consequências do incidente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Após substituir uma chave exposta, é necessário corrigir a ___ da exposição.",
+              "opcoes": [
+                "aparência",
+                "duração",
+                "origem"
+              ],
+              "resposta": "origem",
+              "explicacao": "Corrigir a causa evita que a nova credencial seja exposta pelo mesmo problema."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Guardião das chaves de API",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma aplicação utiliza uma API de IA que exige uma credencial privada. Qual arquitetura protege melhor essa credencial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Armazenar a chave diretamente no navegador"
+                },
+                {
+                  "id": "b",
+                  "texto": "Realizar as operações protegidas no backend com validação de acesso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Incluir a chave em um arquivo público de configuração"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O backend pode proteger a credencial e controlar quais solicitações estão autorizadas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O princípio do menor privilégio recomenda conceder apenas as permissões ___.",
+              "opcoes": [
+                "necessárias",
+                "disponíveis",
+                "administrativas"
+              ],
+              "resposta": "necessárias",
+              "explicacao": "Permissões limitadas ajudam a reduzir os impactos de erros e comprometimentos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você removeu uma chave secreta de um repositório público. Qual medida ainda precisa ser considerada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Renomear o projeto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Alterar a aparência do frontend"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revogar a chave, pois ela pode ter sido copiada ou permanecer no histórico"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Excluir uma credencial de um arquivo não elimina todas as possíveis cópias nem invalida seu uso."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a configuração segura de uma integração antes da publicação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Configurar o armazenamento protegido da credencial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar a documentação do serviço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar a exposição de informações no projeto"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir as permissões necessárias"
+                },
+                {
+                  "id": "e",
+                  "texto": "Publicar somente após a aprovação dos testes"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c",
+                "e"
+              ],
+              "explicacao": "Conheça os requisitos, limite as permissões, proteja a credencial e revise o projeto antes da publicação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual instrução deve ser utilizada ao pedir que uma IA desenvolva uma integração?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilize referências fictícias para as credenciais e mantenha os segredos no backend"
+                },
+                {
+                  "id": "b",
+                  "texto": "Inclua minha chave verdadeira diretamente nos exemplos de código"
+                },
+                {
+                  "id": "c",
+                  "texto": "Armazene todas as credenciais em arquivos públicos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Referências fictícias permitem desenvolver e estudar uma integração sem expor credenciais reais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma variável de ambiente não garante sigilo quando seu valor é enviado ao ___.",
+              "opcoes": [
+                "servidor protegido",
+                "navegador",
+                "cofre digital"
+              ],
+              "resposta": "navegador",
+              "explicacao": "Informações disponibilizadas no ambiente do usuário não devem ser tratadas como segredos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Todas as chaves de API precisam permanecer secretas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, independentemente da documentação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Não, todas podem ser publicadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Depende da finalidade, das permissões e das orientações oficiais"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Alguns serviços oferecem chaves publicáveis e chaves secretas com finalidades diferentes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Após identificar uma exposição, você percebe um consumo incomum de recursos. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ignorar porque a aplicação ainda funciona"
+                },
+                {
+                  "id": "b",
+                  "texto": "Revisar os registros e custos, proteger as credenciais e procurar suporte quando necessário"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aumentar os limites de consumo sem investigar"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A atividade incomum deve ser investigada e os possíveis impactos precisam ser controlados."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a recuperação de uma integração após a revogação de uma chave exposta.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Configurar uma nova credencial com permissões adequadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar e corrigir a causa da exposição"
+                },
+                {
+                  "id": "c",
+                  "texto": "Acompanhar o funcionamento e os registros"
+                },
+                {
+                  "id": "d",
+                  "texto": "Testar a integração corrigida"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Corrija a causa antes de configurar outra credencial. Depois, teste e acompanhe a integração."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume a proteção de chaves de API?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Distinguir credenciais públicas e privadas, proteger segredos e limitar permissões"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confiar exclusivamente no nome das variáveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "Compartilhar todas as credenciais com as ferramentas de desenvolvimento"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A proteção depende da finalidade das credenciais, do armazenamento adequado e do controle de acesso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Protegendo bancos de dados e aplicações",
+      "licoes": [
+        {
+          "nome": "Por que um banco de dados precisa de proteção?",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um banco de dados armazena informações utilizadas por uma aplicação, como produtos, pedidos, usuários e agendamentos.",
+            "Um banco desprotegido pode permitir que informações sejam consultadas, alteradas ou excluídas sem autorização.",
+            "Nem toda informação precisa ser privada. Um cardápio pode ser público, enquanto dados de clientes devem receber proteção adequada."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação de uma barbearia normalmente precisa de acesso restrito?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O nome comercial divulgado no site"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os dados pessoais armazenados sobre seus clientes"
+                },
+                {
+                  "id": "c",
+                  "texto": "A lista pública de serviços oferecidos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Dados pessoais de clientes não devem ser disponibilizados indiscriminadamente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O banco de dados é utilizado para armazenar e organizar ___.",
+              "opcoes": [
+                "informações",
+                "transições",
+                "domínios"
+              ],
+              "resposta": "informações",
+              "explicacao": "Bancos de dados permitem armazenar e consultar informações utilizadas por aplicações."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação representa uma configuração inadequada para um sistema de agendamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Clientes consultam os horários disponíveis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Funcionários autorizados administram a agenda"
+                },
+                {
+                  "id": "c",
+                  "texto": "Visitantes conseguem consultar informações privadas de todos os clientes"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A consulta de informações privadas deve ser limitada às pessoas e funções autorizadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o planejamento da proteção de um banco de dados.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir quem pode acessar cada categoria"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar as informações armazenadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Classificar as informações conforme sua sensibilidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Configurar e testar os controles de acesso"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Conheça os dados, classifique sua sensibilidade, defina as permissões e verifique sua aplicação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja precisa exibir seus produtos publicamente. Isso significa que seu banco inteiro deve ficar acessível?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Não. Somente as informações destinadas ao público devem ser disponibilizadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, porque o catálogo utiliza o banco de dados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sim, desde que exista um sistema de login"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma aplicação pode disponibilizar informações públicas mantendo outros dados protegidos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As informações devem ser acessadas conforme as ___ de cada usuário.",
+              "opcoes": [
+                "preferências",
+                "permissões",
+                "publicações"
+              ],
+              "resposta": "permissões",
+              "explicacao": "Permissões determinam quais informações e operações estão autorizadas."
+            }
+          ]
+        },
+        {
+          "nome": "Autenticação não é autorização",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Autenticação verifica a identidade de um usuário. Autorização determina quais recursos e operações esse usuário pode acessar.",
+            "Estar conectado não significa possuir permissão para visualizar ou alterar todas as informações de uma aplicação.",
+            "Esconder um botão administrativo no frontend não substitui a verificação de permissões. As operações protegidas precisam de controles em ambientes confiáveis."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual conceito determina o que um usuário pode fazer dentro de uma aplicação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Autenticação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Autorização"
+                },
+                {
+                  "id": "c",
+                  "texto": "Renderização"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A autorização verifica se determinada identidade possui permissão para realizar uma operação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Verificar a identidade de um usuário faz parte da ___.",
+              "opcoes": [
+                "hospedagem",
+                "autorização",
+                "autenticação"
+              ],
+              "resposta": "autenticação",
+              "explicacao": "A autenticação confirma a identidade apresentada pelo usuário."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente realizou login em uma loja virtual. Isso permite que ele administre todos os pedidos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Não. As operações administrativas exigem permissões específicas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, porque qualquer usuário autenticado possui acesso completo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sim, quando o cadastro possui um e-mail verificado"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A autenticação não concede automaticamente privilégios administrativos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o processamento de uma solicitação que exige identidade verificada e permissão.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Verificar a autorização para a operação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Receber a solicitação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Executar somente se as verificações forem aprovadas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Confirmar a identidade autenticada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Neste fluxo, a aplicação verifica a identidade e as permissões antes de executar a operação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA removeu o botão administrativo da interface dos clientes. Isso é suficiente para proteger as operações administrativas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, porque a funcionalidade deixou de aparecer"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, desde que a interface esteja protegida por login"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não. As permissões também precisam ser verificadas na execução das operações"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A proteção não pode depender apenas da aparência da interface. As regras precisam ser efetivamente aplicadas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma operação protegida deve ser negada quando não existe ___ adequada.",
+              "opcoes": [
+                "autorização",
+                "publicação",
+                "animação"
+              ],
+              "resposta": "autorização",
+              "explicacao": "O acesso deve ser concedido somente quando as condições de autorização forem atendidas."
+            }
+          ]
+        },
+        {
+          "nome": "RLS e controle de acesso aos dados",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "RLS significa Row Level Security, ou segurança em nível de linha. É um recurso que permite controlar o acesso a registros individuais de uma tabela.",
+            "No Supabase, políticas de RLS podem determinar quais registros usuários autorizados conseguem consultar, inserir, atualizar ou excluir.",
+            "Ativar RLS não substitui a criação de políticas corretas, a revisão das permissões e os testes. Credenciais privilegiadas, como chaves secretas do Supabase, podem contornar essas políticas."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a finalidade do RLS?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Melhorar exclusivamente o desempenho das imagens"
+                },
+                {
+                  "id": "b",
+                  "texto": "Substituir o banco de dados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Controlar o acesso aos registros conforme políticas definidas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "RLS permite aplicar regras de segurança aos registros de uma tabela."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "RLS significa segurança em nível de ___.",
+              "opcoes": [
+                "linha",
+                "domínio",
+                "interface"
+              ],
+              "resposta": "linha",
+              "explicacao": "Row Level Security aplica controles de acesso considerando os registros de uma tabela."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual regra faz sentido para um aplicativo em que cada cliente possui seus próprios pedidos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Todos os clientes podem alterar todos os pedidos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cada cliente acessa somente os pedidos para os quais possui autorização"
+                },
+                {
+                  "id": "c",
+                  "texto": "Qualquer visitante pode consultar os dados privados dos pedidos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O controle por registro ajuda a separar informações pertencentes a diferentes usuários."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a configuração planejada de controles por registro em um ambiente de testes.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Configurar as políticas e permissões necessárias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar os dados e os tipos de usuário"
+                },
+                {
+                  "id": "c",
+                  "texto": "Testar acessos permitidos e negados com dados fictícios"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir as regras de acesso esperadas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Os requisitos de acesso orientam a configuração. Os testes verificam se as regras funcionam conforme planejado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Onde devem permanecer as chaves secretas privilegiadas do Supabase?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Em ambientes protegidos do servidor"
+                },
+                {
+                  "id": "b",
+                  "texto": "No código público do frontend"
+                },
+                {
+                  "id": "c",
+                  "texto": "Em arquivos disponibilizados aos usuários"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essas chaves possuem privilégios elevados e não devem ser expostas ao navegador ou aos usuários."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As políticas de RLS precisam passar por ___ para confirmar seu comportamento.",
+              "opcoes": [
+                "publicidades",
+                "cobranças",
+                "testes"
+              ],
+              "resposta": "testes",
+              "explicacao": "Os testes ajudam a verificar se acessos legítimos são permitidos e acessos indevidos são bloqueados."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Defensor dos bancos de dados",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um sistema de agendamento possui clientes, funcionários e administradores. Qual estratégia de acesso é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conceder acesso administrativo a todos os usuários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir permissões específicas conforme as responsabilidades de cada perfil"
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilizar uma única conta compartilhada"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Separar responsabilidades permite conceder somente os acessos necessários para cada função."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Autenticação verifica a identidade. Autorização verifica as ___.",
+              "opcoes": [
+                "permissões",
+                "mensalidades",
+                "publicações"
+              ],
+              "resposta": "permissões",
+              "explicacao": "Os conceitos são complementares, mas representam verificações diferentes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma aplicação possui login funcionando, mas não verifica as permissões de acesso aos dados privados. Qual conclusão é correta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A aplicação está protegida porque exige login"
+                },
+                {
+                  "id": "b",
+                  "texto": "A aplicação precisa apenas de melhorias visuais"
+                },
+                {
+                  "id": "c",
+                  "texto": "A aplicação apresenta uma deficiência de autorização que precisa ser corrigida"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Verificar a identidade não substitui a necessidade de controlar quais recursos cada usuário pode acessar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a revisão de segurança de um banco pertencente ao seu próprio projeto.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Revisar as políticas e permissões"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar tabelas e informações sensíveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "Testar novamente após as correções"
+                },
+                {
+                  "id": "d",
+                  "texto": "Realizar testes autorizados com contas e dados fictícios"
+                },
+                {
+                  "id": "e",
+                  "texto": "Corrigir as inconsistências identificadas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "e",
+                "c"
+              ],
+              "explicacao": "Conheça os dados, revise as regras, teste o comportamento, corrija os problemas e confirme os resultados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja utiliza Supabase e precisa exibir um catálogo público. Qual configuração é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Permitir a leitura dos produtos públicos e restringir operações administrativas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Desativar todos os controles de acesso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Fornecer uma chave administrativa aos visitantes"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Informações públicas podem ser disponibilizadas sem conceder permissões administrativas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma política de segurança deve negar por padrão aquilo que não foi explicitamente ___.",
+              "opcoes": [
+                "publicado",
+                "autorizado",
+                "armazenado"
+              ],
+              "resposta": "autorizado",
+              "explicacao": "Negar por padrão reduz o risco de conceder permissões por engano."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Ativar RLS garante sozinho que todas as informações estão protegidas corretamente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, independentemente das políticas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, quando existe uma tela de login"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não. Também é necessário revisar políticas, privilégios e configurações"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A eficácia do RLS depende de sua configuração e dos privilégios utilizados para acessar os dados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa possui dois funcionários responsáveis apenas pelo atendimento. Quais permissões eles devem receber?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Controle completo de todos os sistemas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Somente os acessos necessários para realizar o atendimento"
+                },
+                {
+                  "id": "c",
+                  "texto": "As mesmas permissões do proprietário"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O princípio do menor privilégio limita os acessos conforme as responsabilidades de cada pessoa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de uma matriz de permissões.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir as operações necessárias para cada perfil"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar os perfis de usuário"
+                },
+                {
+                  "id": "c",
+                  "texto": "Validar as regras em um ambiente autorizado"
+                },
+                {
+                  "id": "d",
+                  "texto": "Registrar e configurar as permissões definidas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Identifique as funções, determine as necessidades de acesso, configure as regras e confirme seu funcionamento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume a proteção adequada de bancos de dados?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Classificar os dados, restringir permissões e verificar continuamente os controles"
+                },
+                {
+                  "id": "b",
+                  "texto": "Proteger somente a aparência do painel administrativo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Considerar todos os dados públicos quando existe uma aplicação web"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A proteção depende de regras de acesso adequadas, configurações corretas e revisão contínua."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Desenvolvimento seguro com inteligência artificial",
+      "licoes": [
+        {
+          "nome": "Os riscos do código gerado por IA",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Ferramentas de vibe coding podem gerar interfaces, funcionalidades e integrações. Porém, o código produzido pode apresentar falhas de segurança.",
+            "Uma aplicação que funciona visualmente ainda pode possuir problemas de autenticação, autorização, validação de dados e proteção de credenciais.",
+            "O Papo avisa: peça que a IA explique suas decisões. Revise o código e consulte a documentação oficial antes de confiar em uma implementação."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA criou um painel administrativo funcional. Qual conclusão é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O painel está seguro porque foi criado por IA"
+                },
+                {
+                  "id": "b",
+                  "texto": "O painel ainda precisa de revisão das funcionalidades e dos controles de segurança"
+                },
+                {
+                  "id": "c",
+                  "texto": "O painel não precisa de testes porque possui login"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O funcionamento visual não comprova a segurança das operações executadas pela aplicação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O código produzido por inteligência artificial precisa passar por ___ técnica.",
+              "opcoes": [
+                "revisão",
+                "publicidade",
+                "precificação"
+              ],
+              "resposta": "revisão",
+              "explicacao": "A revisão ajuda a identificar erros, implementações inadequadas e possíveis vulnerabilidades."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prompt estabelece requisitos de segurança mais adequados para um sistema de agendamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Crie um sistema bonito e publique imediatamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Implemente qualquer solução que funcione sem considerar permissões"
+                },
+                {
+                  "id": "c",
+                  "texto": "Crie o sistema com autenticação, autorização, proteção de credenciais e testes dos controles de acesso"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Requisitos explícitos ajudam a orientar a IA, mas a implementação ainda precisa ser verificada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um ciclo de desenvolvimento seguro assistido por IA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Revisar o código e executar testes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir requisitos funcionais e de segurança"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir problemas identificados e testar novamente"
+                },
+                {
+                  "id": "d",
+                  "texto": "Gerar uma implementação inicial"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Defina os requisitos, desenvolva uma versão, verifique seu comportamento e corrija os problemas encontrados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA sugeriu desativar um controle de segurança para corrigir um erro. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Investigar a causa do erro e buscar uma correção que preserve a proteção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aceitar porque a prioridade é fazer o sistema funcionar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Desativar permanentemente todos os controles semelhantes"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Resolver um erro funcional não deve criar uma exposição de segurança desnecessária."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma aplicação precisa atender aos requisitos funcionais e aos requisitos de ___.",
+              "opcoes": [
+                "popularidade",
+                "segurança",
+                "divulgação"
+              ],
+              "resposta": "segurança",
+              "explicacao": "Uma entrega responsável considera tanto o funcionamento quanto a proteção dos recursos."
+            }
+          ]
+        },
+        {
+          "nome": "Validação, dependências e ambientes de teste",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Validar dados significa verificar se as informações recebidas atendem aos formatos e às regras esperadas. A validação no frontend não substitui a validação necessária no servidor.",
+            "Dependências são bibliotecas e outros componentes utilizados pelo projeto. Elas precisam de manutenção e revisão de segurança.",
+            "Separe ambientes de desenvolvimento, testes e produção sempre que possível. Utilize dados fictícios nos testes e mantenha credenciais separadas."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a finalidade da validação de dados?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Verificar se as informações recebidas atendem às regras esperadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Permitir automaticamente qualquer informação recebida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Substituir todas as verificações de autorização"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A validação ajuda a evitar que informações inválidas sejam processadas pela aplicação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Bibliotecas e componentes externos utilizados por um projeto podem ser chamados de ___.",
+              "opcoes": [
+                "sessões",
+                "dependências",
+                "permissões"
+              ],
+              "resposta": "dependências",
+              "explicacao": "Dependências fornecem funcionalidades utilizadas pelo código da aplicação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA sugeriu instalar uma biblioteca desconhecida. O que verificar primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Somente se o nome da biblioteca parece profissional"
+                },
+                {
+                  "id": "b",
+                  "texto": "Somente se a instalação é rápida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sua existência, origem, necessidade, manutenção e informações de segurança"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A IA pode sugerir componentes inadequados ou inexistentes. Verificar sua origem ajuda a reduzir riscos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma atualização planejada de uma dependência.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Aplicar a atualização no ambiente de testes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a dependência e sua versão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar o funcionamento e a segurança"
+                },
+                {
+                  "id": "d",
+                  "texto": "Consultar as informações oficiais da atualização"
+                },
+                {
+                  "id": "e",
+                  "texto": "Publicar a atualização aprovada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c",
+                "e"
+              ],
+              "explicacao": "Conheça a atualização, aplique-a em um ambiente controlado, teste e publique após a aprovação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual conjunto de informações é mais adequado para testar um sistema de cadastro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Dados pessoais de clientes copiados da produção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registros fictícios preparados para os cenários de teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "Credenciais reais compartilhadas entre os desenvolvedores"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Dados fictícios permitem testar funcionalidades sem expor informações reais desnecessariamente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O ambiente utilizado pelos usuários reais é normalmente chamado de ambiente de ___.",
+              "opcoes": [
+                "rascunho",
+                "simulação",
+                "produção"
+              ],
+              "resposta": "produção",
+              "explicacao": "Produção é o ambiente em que a aplicação é disponibilizada para sua utilização efetiva."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Revisando um projeto criado com IA",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Simule uma revisão de segurança de um aplicativo fictício de agendamento desenvolvido com inteligência artificial. Identifique os problemas apresentados e proponha correções defensivas.",
+              "personagem": "Interprete Papo, orientador de desenvolvimento seguro da Lábia. Apresente um projeto fictício de agendamento para uma barbearia. O projeto possui cadastro de clientes, painel administrativo, integração com uma API de IA e banco de dados Supabase. Informe gradualmente quatro problemas hipotéticos: uma credencial privada foi incluída no frontend, as políticas de acesso aos registros ainda não foram configuradas adequadamente, as permissões administrativas dependem apenas da interface e os testes utilizam informações reais desnecessariamente. Peça ao aluno que identifique os riscos e explique como corrigi-los. Mantenha a atividade exclusivamente defensiva e baseada em descrições fictícias. Não forneça credenciais, links de sistemas reais, comandos ofensivos, procedimentos de exploração ou instruções para contornar controles. Não solicite acesso a projetos reais. Após até oito mensagens do aluno, apresente um feedback objetivo com os acertos, as correções necessárias e uma ordem sugerida de prioridades.",
+              "abertura": "Bora revisar esse projeto antes de publicar? Temos um aplicativo de agendamento criado com IA. A interface funciona, mas descobrimos que uma credencial privada foi incluída no frontend. Qual seria sua primeira medida?",
+              "objetivo": "Identificar problemas de segurança em um projeto fictício, priorizar correções e propor medidas de proteção antes da publicação.",
+              "criterios": [
+                "Reconhecer o risco de exposição da credencial privada",
+                "Recomendar sua revogação e substituição quando necessário",
+                "Manter credenciais secretas em ambientes protegidos",
+                "Diferenciar autenticação de autorização",
+                "Propor políticas adequadas de acesso aos registros",
+                "Reconhecer que esconder elementos da interface não garante segurança",
+                "Recomendar a utilização de dados fictícios nos testes",
+                "Definir permissões conforme as responsabilidades dos usuários",
+                "Prever revisão das funcionalidades após as correções",
+                "Priorizar a correção dos riscos antes da publicação",
+                "Reconhecer quando é necessário procurar um profissional especializado",
+                "Perde pontos ao solicitar credenciais reais",
+                "Perde pontos ao recomendar a desativação permanente de proteções",
+                "Perde pontos ao sugerir testes em sistemas de terceiros sem autorização",
+                "Perde pontos ao afirmar que o projeto está completamente seguro sem evidências"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Desenvolvedor seguro com IA",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual conjunto de verificações deve fazer parte da revisão de um aplicativo criado com IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Somente aparência, velocidade e responsividade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Credenciais, permissões, validação de dados, dependências e funcionamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Somente a existência de uma página de login"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma revisão completa considera o funcionamento e diferentes componentes relacionados à segurança."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O código gerado pela IA não substitui a responsabilidade ___ pela segurança do projeto.",
+              "opcoes": [
+                "humana",
+                "visual",
+                "automática"
+              ],
+              "resposta": "humana",
+              "explicacao": "As pessoas responsáveis pelo projeto precisam verificar as decisões e implementações produzidas pela IA."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma aplicação valida os dados apenas no frontend. Qual melhoria deve ser considerada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Remover todas as validações para melhorar o desempenho"
+                },
+                {
+                  "id": "b",
+                  "texto": "Adicionar mais mensagens visuais sem modificar o processamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Implementar as verificações necessárias também no servidor"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A validação no frontend melhora a experiência, mas o processamento protegido também precisa verificar os dados recebidos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize este fluxo de preparação segura de uma aplicação antes da publicação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Executar testes funcionais e de segurança autorizados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir os requisitos de segurança"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar o código e as configurações"
+                },
+                {
+                  "id": "d",
+                  "texto": "Implementar as funcionalidades"
+                },
+                {
+                  "id": "e",
+                  "texto": "Corrigir os problemas e repetir os testes"
+                },
+                {
+                  "id": "f",
+                  "texto": "Publicar a versão aprovada e acompanhar seu funcionamento"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "c",
+                "a",
+                "e",
+                "f"
+              ],
+              "explicacao": "A segurança precisa participar do desenvolvimento, da revisão, dos testes e da manutenção após a publicação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um sistema de IA utiliza uma chave secreta e processa solicitações de usuários. Qual cuidado adicional é importante?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Validar solicitações, controlar permissões e estabelecer limites adequados de utilização"
+                },
+                {
+                  "id": "b",
+                  "texto": "Permitir utilização ilimitada por qualquer visitante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Distribuir a chave secreta aos usuários autenticados"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Proteger a credencial não é suficiente. A aplicação também precisa controlar como seus recursos são utilizados."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de compartilhar informações com uma ferramenta de IA, avalie sua necessidade e ___.",
+              "opcoes": [
+                "popularidade",
+                "sensibilidade",
+                "aparência"
+              ],
+              "resposta": "sensibilidade",
+              "explicacao": "Informações confidenciais e dados pessoais desnecessários não devem ser compartilhados indiscriminadamente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma aplicação foi aprovada em testes com uma conta administrativa. O que ainda deve ser verificado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Somente a aparência da página inicial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Somente a velocidade do cadastro"
+                },
+                {
+                  "id": "c",
+                  "texto": "O comportamento dos diferentes perfis e a aplicação correta das restrições"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Testar apenas um perfil privilegiado não comprova que as demais permissões funcionam corretamente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você identificou um possível problema de segurança em um site que pertence a outra empresa. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Modificar os dados para demonstrar o problema"
+                },
+                {
+                  "id": "b",
+                  "texto": "Não realizar testes não autorizados e comunicar a observação por um canal apropriado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Publicar informações privadas para comprovar a suspeita"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A avaliação de sistemas de terceiros exige autorização. Comunicar uma observação não justifica acessar ou modificar dados indevidamente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma revisão de segurança após receber uma alteração de código gerada por IA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Executar os testes em um ambiente autorizado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar quais componentes foram alterados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aprovar somente após verificar os resultados"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar os possíveis impactos sobre as proteções existentes"
+                },
+                {
+                  "id": "e",
+                  "texto": "Corrigir as inconsistências e repetir os testes"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "e",
+                "c"
+              ],
+              "explicacao": "Compreenda as mudanças, avalie os riscos, teste a implementação e corrija os problemas antes de aprová-la."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume a criação responsável de aplicações com inteligência artificial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Desenvolver com requisitos claros, proteger dados e credenciais, controlar permissões e verificar a implementação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar qualquer projeto que a IA classifique como concluído"
+                },
+                {
+                  "id": "c",
+                  "texto": "Priorizar a velocidade de entrega mesmo quando existem problemas de segurança"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Parabéns! O Papo avisa: agora você conhece os principais cuidados para desenvolver aplicações com IA. Na próxima seção, vai aprender a proteger os dados dos clientes, organizar backups, administrar permissões e compreender os fundamentos da LGPD."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

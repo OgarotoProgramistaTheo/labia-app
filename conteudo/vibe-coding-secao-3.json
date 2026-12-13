@@ -1,0 +1,1719 @@
+{
+  "trilha": "vibe-coding",
+  "secao": {
+    "numero": 3,
+    "nome": "Sites que vendem"
+  },
+  "unidades": [
+    {
+      "nome": "Monte uma página com uma ação clara",
+      "licoes": [
+        {
+          "nome": "Escolha o que o visitante deve fazer",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma landing page é uma página montada em torno de um objetivo. A conversão acontece quando a pessoa completa a ação que você queria facilitar.",
+            "O botão que chama pra essa ação é o CTA. O rótulo ajuda o visitante a prever o que vai acontecer depois do toque."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma vidraçaria quer receber pedidos de cotação. Ela atende pelo WhatsApp e não vende vidro direto na página. Qual botão combina com o atendimento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ver tipos de vidro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir orçamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Concluir a compra"
+                },
+                {
+                  "id": "d",
+                  "texto": "Conhecer a equipe"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Pedir orçamento inicia o atendimento que a página quer gerar. Ver os tipos de vidro ajuda na escolha, mas não inicia a cotação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia quer marcar aulas experimentais. Dez pessoas abriram a agenda, mas o relatório só conta conversão quando alguém marca um horário. Qual evento entra nessa conta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Abertura da agenda"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consulta de uma turma"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmação do horário"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Confirmar o horário completa a ação escolhida. Abrir a agenda indica interesse, mas a pessoa ainda pode sair sem marcar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Num site de conserto de fogões, o botão já tem um nome claro, mas abre o contato de outra empresa. O problema está no ___ do botão.",
+              "opcoes": [
+                "contraste",
+                "rótulo",
+                "destino"
+              ],
+              "resposta": "destino",
+              "explicacao": "O destino define pra onde o visitante vai. Mudar o rótulo deixaria o número errado no mesmo lugar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma pizzaria quer divulgar a retirada no balcão. O cardápio de retirada já foi aprovado, mas ainda não tem link. Organize a preparação do botão.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Tocar no botão e conferir se aparece o cardápio de retirada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Colocar o link no botão Ver cardápio de retirada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Disponibilizar o cardápio aprovado num endereço que o público consiga abrir"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "O cardápio precisa de um endereço pra ser ligado ao botão. Só olhar o rótulo depois da edição não confirma que a pessoa chega ao cardápio certo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina quer receber pedidos de revisão. Na capa, o botão de revisão, o Instagram e a história da oficina têm o mesmo destaque. Como você orienta o olhar do visitante?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Dou destaque ao pedido de revisão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Dou mais espaço à história da oficina"
+                },
+                {
+                  "id": "c",
+                  "texto": "Agrupo as três ações num menu geral"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O destaque ajuda a encontrar a ação principal da página. Colocar tudo num menu geral preserva os links, mas exige outra decisão antes de pedir a revisão."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um salão promete consulta de horários no botão, mas o toque abre uma conversa vazia. A recepção consulta as vagas por mensagem. Qual ajuste deixa claro o que a cliente pode fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trocar o rótulo para Ver agenda completa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar o rótulo para Consultar por mensagem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar o rótulo para Confirmar meu horário"
+                },
+                {
+                  "id": "d",
+                  "texto": "Trocar o rótulo para Ver horários disponíveis"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O rótulo descreve o canal e não promete uma agenda na tela. Ver horários disponíveis cria a expectativa de que a lista já vai abrir."
+            }
+          ]
+        },
+        {
+          "nome": "Organize a página pelas dúvidas do cliente",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "O visitante pode chegar sem conhecer o negócio. Título, texto e imagens ajudam a responder o que é oferecido e se aquilo serve pra ele.",
+            "A ordem das seções depende da decisão de quem visita. Uma informação que elimina uma dúvida importante merece aparecer antes de um detalhe que pode esperar."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma floricultura recebe muitos pedidos de fora da área de entrega. O título já explica o que a loja vende. Que informação vale aproximar do botão de encomenda?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A história da floricultura"
+                },
+                {
+                  "id": "b",
+                  "texto": "As fotos de todos os arranjos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Os bairros atendidos"
+                },
+                {
+                  "id": "d",
+                  "texto": "O nome dos fornecedores"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Os bairros ajudam a pessoa a decidir antes de montar um pedido. A galeria completa mostra opções, mas não resolve se a entrega chega até ela."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A primeira tela de uma escola de música diz “Seu talento começa aqui”. Os visitantes perguntam se há aulas pra quem nunca tocou. Qual título responde melhor?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aulas de música para iniciantes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um novo jeito de viver a música"
+                },
+                {
+                  "id": "c",
+                  "texto": "Seu próximo passo na escola de música"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O título mostra a oferta e deixa claro que ela serve pra iniciantes. Um novo jeito de viver a música soa convidativo, mas não responde quem pode fazer a aula."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Numa página de marcenaria, o título tem mais destaque que as notas sobre acabamento. Essa diferença cria uma ___ visual.",
+              "opcoes": [
+                "hierarquia",
+                "galeria",
+                "etiqueta"
+              ],
+              "resposta": "hierarquia",
+              "explicacao": "A hierarquia indica o que deve chamar atenção primeiro. A galeria é um tipo de conteúdo e não explica a diferença de destaque."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de mudas quer orientar quem nunca comprou dela. A equipe pediu que a pessoa entenda a oferta, confirme onde pode retirar e só depois reserve. Monte esse trecho da página.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Mostrar o botão Reservar muda"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentar as mudas à venda"
+                },
+                {
+                  "id": "c",
+                  "texto": "Informar os pontos de retirada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A pessoa descobre o que pode reservar e se consegue retirar antes de agir. Começar pelo botão exige uma decisão sem essas informações."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma página de locação de mesas mostra fotos, mas esconde o que vem no conjunto numa seção de perguntas. A maioria das dúvidas é sobre a quantidade de cadeiras. Onde a informação ajuda mais?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "No rodapé de todas as páginas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ao lado de cada conjunto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Na apresentação da empresa"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A quantidade aparece onde a pessoa compara os conjuntos. Repetir a informação no rodapé exige que ela procure e faça a associação por conta própria."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A foto de capa de uma lavanderia mostra a fachada e ocupa a tela inteira. Quem chega pra pedir coleta demora a descobrir que o serviço existe. O que você testa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma foto maior com o nome da rua"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma galeria da fachada antes dos serviços"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma chamada de coleta junto à capa"
+                },
+                {
+                  "id": "d",
+                  "texto": "Um texto sobre a fachada no fim da página"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A chamada põe a informação de coleta no ponto em que a pessoa chega. Dar mais espaço à fachada mantém escondido o serviço que ela procura."
+            }
+          ]
+        },
+        {
+          "nome": "Peça só o necessário no formulário",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Cada campo pede tempo e informação de quem preenche. Um campo obrigatório deve ter uma função naquela etapa do atendimento.",
+            "Se o envio travar, ajude a pessoa a continuar. Uma mensagem ao lado do campo costuma ser mais fácil de usar quando diz o que falta corrigir."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma confeitaria precisa da data da festa e de um contato pra retornar. O endereço só é combinado se houver entrega. Que campos entram no primeiro pedido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Data e um contato"
+                },
+                {
+                  "id": "b",
+                  "texto": "Data e endereço completo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Contato e endereço completo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Data e contato bastam pra recepção fazer o primeiro retorno. Pedir o endereço já na entrada ocupa espaço e ainda deixa faltar a data se ela não for solicitada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma escola de idiomas aceita inscrição sem o campo “Como nos conheceu?”. Na tela, esse campo pode ser marcado como ___.",
+              "opcoes": [
+                "obrigatório",
+                "opcional",
+                "indisponível"
+              ],
+              "resposta": "opcional",
+              "explicacao": "A pessoa pode deixar o campo vazio e continuar. Indisponível sugeriria que ela nem consegue responder se quiser."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No formulário de uma bicicletaria, a pessoa esqueceu o telefone. Qual aviso ajuda a corrigir o erro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Confira todos os dados do pedido"
+                },
+                {
+                  "id": "b",
+                  "texto": "O formulário precisa ser revisado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Informe um telefone para retorno"
+                },
+                {
+                  "id": "d",
+                  "texto": "Não foi possível salvar a solicitação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O aviso indica o campo e explica pra que ele serve. Pedir uma revisão geral obriga a pessoa a descobrir sozinha qual dado falta."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de capoeira vai testar o cadastro de aula aberta. A equipe quer verificar se alguém consegue corrigir um campo vazio sem perder os outros dados. Organize a simulação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Preencher o campo faltante e enviar de novo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir se os dados já digitados ficaram na tela"
+                },
+                {
+                  "id": "c",
+                  "texto": "Tentar enviar com um campo obrigatório vazio"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "O primeiro envio provoca o erro e permite checar a preservação dos dados antes da correção. Preencher tudo logo de cara só testa o caminho sem erro."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma locadora de brinquedos pede uma foto da festa pra calcular a proposta. A equipe explica que consegue responder só com a data e o tipo de brinquedo. O que você sugere?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Exigir a foto na primeira tela"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir a foto depois, se fizer falta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar a foto por um vídeo curto"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A equipe pode fazer a primeira análise com os dados que já precisa. Trocar a foto por vídeo mantém o trabalho extra sem ajudar a responder."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num orçamento de toldos, o formulário diz “Enviado com sucesso”. A equipe precisa demonstrar que recebeu o pedido fictício. O que vale mostrar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O pedido na fila da equipe"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma captura do botão de envio"
+                },
+                {
+                  "id": "c",
+                  "texto": "A lista dos campos obrigatórios"
+                },
+                {
+                  "id": "d",
+                  "texto": "O rótulo da tela de confirmação"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O pedido na fila comprova o recebimento. A mensagem de sucesso mostra o que o visitante viu e não substitui essa checagem."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: facilite a decisão de quem chega",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa de fretes só analisa mudanças dentro da cidade. Na página atual, a região atendida fica depois de um formulário longo. Que mudança evita pedidos que a equipe não pode atender?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mostrar a região antes do formulário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Repetir o nome da empresa na capa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir mais detalhes sobre os móveis"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A região aparece antes de a pessoa investir tempo no pedido. Pedir mais detalhes dos móveis aumenta o esforço sem responder se o destino é atendido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma barbearia tem como meta receber pedidos de agendamento. Abrir a página foi uma visita. Enviar o pedido foi uma ___.",
+              "opcoes": [
+                "publicação",
+                "conversão",
+                "referência"
+              ],
+              "resposta": "conversão",
+              "explicacao": "O envio completa a ação definida para essa página. A visita é um passo anterior e pode terminar sem pedido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de costura aceita interessados numa lista de espera porque a turma lotou. A página ainda destaca “Garanta sua vaga”. Que CTA entra agora?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar minha vaga"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar o curso completo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Entrar na lista de espera"
+                },
+                {
+                  "id": "d",
+                  "texto": "Começar a matrícula online"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O botão descreve o que a escola pode oferecer. Confirmar uma vaga sugere que a matrícula será garantida mesmo sem lugar disponível."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de aquários promete responder cotações. A tela atual confirma envio mesmo sem contato. Organize um teste de recuperação com dados fictícios.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Enviar com o contato preenchido e conferir a fila da loja"
+                },
+                {
+                  "id": "b",
+                  "texto": "Tentar enviar sem contato"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir se aparece um aviso que indica o campo faltante"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O teste verifica se a falta de contato é tratada e se a pessoa consegue concluir depois. Começar com tudo preenchido só avalia o envio válido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina de máquinas quer uma página pra receber consultas sobre conserto. Pra fazer a triagem, basta saber o tipo de máquina e ter um canal de retorno. Qual par de campos entra?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Modelo e endereço completo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Tipo de máquina e contato"
+                },
+                {
+                  "id": "c",
+                  "texto": "Contato e comprovante de compra"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Os dois campos dão à equipe o necessário pra começar. Pedir comprovante antes da triagem adiciona esforço e ainda deixa faltar o tipo de máquina."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um estúdio de tatuagem quer facilitar a consulta aos trabalhos feitos pela equipe. O botão de contato domina a capa e o portfólio só aparece no rodapé. Onde você testa o acesso ao portfólio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Na capa, com um rótulo claro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Na página de contato, após o envio"
+                },
+                {
+                  "id": "c",
+                  "texto": "No rodapé, com mais links ao redor"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A capa coloca o portfólio ao alcance de quem chegou pra ver trabalhos. Exigir contato primeiro inverte a ordem da decisão."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de tintas quer medir pedidos de amostras. Hoje ela conta cliques, mas não confere registros. Organize a verificação de um pedido de teste.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Verificar se a equipe recebeu o pedido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Abrir o botão de amostra como visitante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar o formulário com dados fictícios"
+                },
+                {
+                  "id": "d",
+                  "texto": "Contar o teste como concluído após confirmar o recebimento"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "A checagem acompanha o caminho do botão até o recebimento. Contar logo no clique pode confundir interesse com pedido entregue."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de bolos de casamento quer que o casal consulte os modelos antes de pedir cotação. O botão atual diz “Comprar agora”. Qual rótulo atende à próxima decisão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Finalizar meu pedido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pagar pela encomenda"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolher data de entrega"
+                },
+                {
+                  "id": "d",
+                  "texto": "Ver modelos de bolo"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "Consultar os modelos ajuda o casal a chegar à cotação com uma ideia. Comprar agora pula essa escolha e sugere uma compra que o fluxo ainda não oferece."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "No orçamento de uma serralheria, a altura é necessária e não foi informada. Em vez de mostrar “algo deu errado”, indique o ___ que ficou vazio.",
+              "opcoes": [
+                "campo",
+                "menu",
+                "domínio"
+              ],
+              "resposta": "campo",
+              "explicacao": "Apontar o campo de altura ajuda a corrigir o envio. Indicar um menu não localiza a informação que falta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A página de um espaço de festas tem dois botões: “Ver capacidade” e “Pedir visita”. A equipe quer reduzir pedidos de quem precisa de um lugar maior. Qual teste dá uma pista melhor?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Contar quantas fotos abriram no celular"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir se a pessoa acha a capacidade antes de pedir visita"
+                },
+                {
+                  "id": "c",
+                  "texto": "Perguntar qual cor do botão parece mais moderna"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O teste verifica se a informação necessária aparece antes do pedido. A preferência de cor não mostra se a pessoa sabe que o espaço atende ao tamanho da festa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Crie uma interface que dá pra usar",
+      "licoes": [
+        {
+          "nome": "Deixe texto e ações fáceis de enxergar",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Contraste é a diferença que ajuda a distinguir texto e fundo. Um fundo com foto pode ter partes claras e escuras, mesmo quando o texto usa sempre a mesma cor.",
+            "Cor sozinha pode não ser suficiente pra comunicar estado. Uma palavra ou um símbolo com rótulo também pode mostrar o que mudou."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O horário de uma farmácia aparece em branco sobre a foto clara da fachada. A equipe quer manter a imagem. Qual ajuste resolve a leitura sem tirar a foto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aproximar o texto da borda"
+                },
+                {
+                  "id": "b",
+                  "texto": "Colocar um fundo escuro atrás do texto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usar um recorte maior da fachada"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O fundo escuro ajuda a separar as letras da foto. Aumentar o recorte pode mudar a imagem sem garantir diferença suficiente atrás do horário."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No catálogo de uma loja de tênis, o tamanho esgotado aparece só em vermelho. Qual mudança esclarece a situação pra quem não distingue bem as cores?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Acrescentar o rótulo Esgotado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar um vermelho mais forte"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar o vermelho por laranja"
+                },
+                {
+                  "id": "d",
+                  "texto": "Colocar uma borda da mesma cor"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O rótulo dá o significado sem exigir que a pessoa diferencie as cores. Usar outro tom ainda deixa o estado dependente da cor."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Na tela de uma padaria, a diferença entre o preço em cinza claro e o fundo branco ficou pequena. Falta ___ para ler o preço com facilidade.",
+              "opcoes": [
+                "alinhamento",
+                "contraste",
+                "espaçamento"
+              ],
+              "resposta": "contraste",
+              "explicacao": "O problema é distinguir as letras do fundo. Aumentar o espaçamento pode separar elementos, mas não muda a diferença entre as cores."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "A equipe de uma loja de cortinas quer corrigir o botão que some atrás de algumas fotos. Organize uma revisão que confira o ajuste em mais de uma imagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Aplicar um fundo estável ao botão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Rever o botão sobre as fotos claras e escuras usadas na página"
+                },
+                {
+                  "id": "c",
+                  "texto": "Localizar as fotos em que o botão fica difícil de enxergar"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "Localizar a falha orienta a edição e rever imagens diferentes verifica se ela se sustenta. Testar só a foto em que tudo já aparecia pode esconder o problema."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O erro de CEP no site de uma loja de móveis só deixa a borda vermelha. A pessoa percebe a cor, mas não entende o que fazer. O que você adiciona?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma segunda borda no formulário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um fundo vermelho mais intenso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma frase informando como corrigir o CEP"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A frase explica qual dado revisar. Intensificar o vermelho chama a atenção, mas não diz o que a pessoa precisa corrigir."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O menu de um restaurante japonês ficou legível no monitor do estúdio, mas é difícil de ler no celular da gerente. Que checagem pesa mais antes da publicação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Rever a leitura na tela em que falhou"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir a paleta no arquivo da marca"
+                },
+                {
+                  "id": "c",
+                  "texto": "Medir só a largura da tela do estúdio"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A tela com o problema permite verificar a melhora na condição real. A paleta da marca ajuda a escolher cores, mas não comprova que o texto ficou legível."
+            }
+          ]
+        },
+        {
+          "nome": "Teste o caminho pelo teclado",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Quem navega com o teclado precisa saber onde está. O foco visível indica qual controle vai receber a próxima ação.",
+            "Uma sequência de foco pode seguir o fluxo da página. Se ela salta um botão importante ou vai parar num lugar inesperado, completar a tarefa fica mais difícil."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No site de uma escola de inglês, o botão Pedir aula experimental abre com o mouse. Ao usar Tab, ele nunca recebe foco. Que ajuste resolve a barreira?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aumentar o tamanho do botão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mudar a cor ao passar o mouse"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usar um controle acionável pelo teclado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O controle precisa ser alcançável e acionável pelo teclado. Aumentar o tamanho favorece o toque, mas não coloca o botão no caminho do Tab."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Ao navegar com Tab na página de uma bicicletaria, uma marca aparece em volta do link selecionado. Essa marca indica o ___.",
+              "opcoes": [
+                "foco",
+                "envio",
+                "estoque"
+              ],
+              "resposta": "foco",
+              "explicacao": "O foco informa qual controle está pronto pra receber uma ação. A marca não quer dizer que o link já foi aberto."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num cadastro de aulas de judô, o teclado passa do campo Nome direto para Enviar, pulando o campo Turma. O que vale investigar primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A ordem e o acesso aos campos pelo teclado"
+                },
+                {
+                  "id": "b",
+                  "texto": "O tamanho da foto ao lado do cadastro"
+                },
+                {
+                  "id": "c",
+                  "texto": "A margem que separa o cadastro do rodapé"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A falha observada está no caminho entre os controles. Alterar a margem pode mudar o visual sem incluir o campo Turma na navegação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de material elétrico quer confirmar que dá pra abrir o formulário de orçamento sem mouse. Organize o teste pela página inicial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Checar se o formulário de orçamento abriu"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar Tab até o link de orçamento e observar o foco"
+                },
+                {
+                  "id": "c",
+                  "texto": "Acionar o link pelo teclado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O teste passa por encontrar, acionar e conferir o destino do link. Clicar com o mouse no meio não comprova que o caminho pelo teclado está completo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O dono de uma loja de colchões acha a borda de foco feia. Como melhorar o visual sem deixar a pessoa sem referência ao navegar pelo teclado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Remover a borda em todos os controles"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar a borda por um indicador visível"
+                },
+                {
+                  "id": "c",
+                  "texto": "Deixar um indicador só quando houver mouse"
+                },
+                {
+                  "id": "d",
+                  "texto": "Mostrar a borda apenas no primeiro link"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Outro indicador visível pode combinar com o visual e mostrar onde a pessoa está. Remover a borda sem substituí-la apaga essa informação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No site de uma escola de artes, dá pra avançar pelos links com Tab. Em “Ver oficinas”, o foco aparece, mas apertar Enter não abre nada. Qual parte do teste falhou?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A localização visual do foco"
+                },
+                {
+                  "id": "b",
+                  "texto": "A leitura da ordem dos links"
+                },
+                {
+                  "id": "c",
+                  "texto": "A abertura do link pelo teclado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O foco visível mostra que o controle foi alcançado. O teste ainda falha porque a ação pelo teclado não abre o destino."
+            }
+          ]
+        },
+        {
+          "nome": "Dê uma função pra cada imagem",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma imagem informativa pode precisar de texto alternativo. Descreva o que ela acrescenta à página, levando em conta o motivo de estar ali.",
+            "Se a informação precisa ser consultada ou copiada, pode valer colocá-la direto no texto da página. Imagens de enfeite não precisam repetir o conteúdo que já está escrito."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cardápio de uma tapiocaria aparece só como foto. A equipe quer facilitar a consulta dos recheios e preços no celular. O que você acrescenta à página?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A lista dos itens e preços em texto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Outra foto do mesmo cardápio, ampliada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma legenda dizendo Cardápio da casa"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A lista em texto deixa os itens e valores disponíveis sem depender da foto. Uma legenda com o título do cardápio não informa o que pode ser pedido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de tintas usa manchas coloridas só pra enfeitar um título que já está em texto. Nesse lugar, as manchas têm função ___.",
+              "opcoes": [
+                "decorativa",
+                "comercial",
+                "explicativa"
+              ],
+              "resposta": "decorativa",
+              "explicacao": "As manchas compõem o visual e não acrescentam instruções ao título. Uma imagem explicativa traria informação que a pessoa precisaria entender."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma fábrica de mochilas usa uma foto pra mostrar que o bolso de notebook abre pela lateral. Qual descrição ajuda quem não vê a imagem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Foto de mochila em fundo claro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mochila com bolso lateral para notebook"
+                },
+                {
+                  "id": "c",
+                  "texto": "Imagem principal da página da mochila"
+                },
+                {
+                  "id": "d",
+                  "texto": "Mochila fotografada no estúdio da loja"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A descrição fala da abertura que a imagem quer mostrar. Dizer que o fundo é claro descreve a produção da foto, mas não informa sobre o bolso."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma oficina de cerâmica recebeu fotos autorizadas pra mostrar o antes e o depois de um reparo. Organize a revisão antes de publicar a comparação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir se a comparação faz sentido ao ler as descrições sem ver as fotos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar qual foto mostra a peça antes e qual mostra depois"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escrever descrições que distingam os dois estados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Identificar as imagens evita trocar a ordem da comparação. Conferir só o alinhamento visual não revela se as descrições ajudam quem não vê as fotos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Na página de uma casa de ração, as orientações de retirada já estão em texto. Ao lado aparece uma foto decorativa do balcão. O que merece mais atenção nessa revisão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Repetir as orientações no nome da foto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Transformar as orientações em uma imagem maior"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir se o texto basta pra orientar a retirada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "As instruções precisam funcionar mesmo sem a foto. Repetir tudo no nome da imagem não ajuda se o texto principal estiver incompleto."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cartaz de um curso de padaria tem três datas e um endereço. Qual teste mostra se as informações continuam disponíveis quando a imagem não carrega?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Consultar datas e endereço no texto da página"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ver se o fundo do cartaz é do mesmo tom"
+                },
+                {
+                  "id": "c",
+                  "texto": "Abrir o cartaz em uma resolução maior"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Encontrar os dados no texto confirma que o cartaz não é a única fonte. Uma imagem maior continua indisponível quando o arquivo não carrega."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: a página funciona de mais de um jeito",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de frutas junta duas informações num mesmo banner: preço da cesta e prazo de pedidos. O texto some em parte da foto. O que resolve a consulta mesmo sem carregar o banner?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Exportar o banner com mais resolução"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar preço e prazo em texto legível"
+                },
+                {
+                  "id": "c",
+                  "texto": "Recortar a foto para sobrar menos espaço"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Os dados em texto continuam disponíveis sem a imagem. Exportar com mais resolução melhora a definição, mas mantém preço e prazo presos ao banner."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "No catálogo de uma loja de ceras, os links recebem Tab, mas nenhuma indicação aparece. Falta um foco ___.",
+              "opcoes": [
+                "visível",
+                "ampliado",
+                "automático"
+              ],
+              "resposta": "visível",
+              "explicacao": "A pessoa precisa perceber qual link está selecionado. Mover o foco automaticamente não resolve a falta de uma indicação na tela."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma serralheria usa uma foto pra mostrar a diferença entre portão de correr e portão de abrir. Que descrição cumpre a função da comparação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Foto de dois portões de metal"
+                },
+                {
+                  "id": "b",
+                  "texto": "Portões instalados em entradas de casas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Portões com pintura fosca em área externa"
+                },
+                {
+                  "id": "d",
+                  "texto": "Um portão desliza na lateral; o outro abre em folhas"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "A descrição explica como cada modelo abre. Dizer só que são dois portões informa o tema da foto sem comunicar a diferença."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de artigos para bebês corrigiu um link que não aparecia na navegação por teclado. Organize a checagem numa página de produto.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar que abriu a tabela de medidas do produto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Navegar até o link da tabela e observar o foco"
+                },
+                {
+                  "id": "c",
+                  "texto": "Acionar o link pelo teclado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O teste verifica se o link ficou alcançável, acionável e com o destino certo. Ver a tabela aberta por mouse só comprova outra forma de acesso."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No cardápio de uma creperia, a opção indisponível tem o mesmo texto de uma opção disponível e só muda de cor. Qual ajuste comunica o estado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Acrescentar a palavra Indisponível"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar um tom de cinza mais escuro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar a cor do nome do cardápio"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A palavra informa o estado até pra quem não distingue as cores. Escurecer o tom exige que a pessoa ainda reconheça o código por cor."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de colchões mudou a foto da capa. Em algumas versões da imagem, o botão branco fica invisível e a borda de foco também. O que merece revisão junto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A largura da foto e o nome do arquivo"
+                },
+                {
+                  "id": "b",
+                  "texto": "A leitura do botão e a indicação de foco"
+                },
+                {
+                  "id": "c",
+                  "texto": "O domínio e a pasta das imagens"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A pessoa precisa perceber o botão e saber quando ele está selecionado. Redimensionar a imagem pode manter uma área clara exatamente atrás dos dois."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "O cartaz de uma feira de orgânicos é a única fonte de horário e local. A organização quer que alguém confira esses dados sem ver o cartaz. Organize a publicação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Abrir a página sem a imagem e conferir se dá pra decidir quando e onde ir"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar com a feira o horário e o endereço do cartaz"
+                },
+                {
+                  "id": "c",
+                  "texto": "Adicionar os dados confirmados ao texto da página"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Conferir a fonte evita transcrever um cartaz desatualizado. Abrir a página com a imagem ainda presente pode esconder a falta de informação no texto."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No site de uma escola de vôlei, o foco passa pelo formulário e chega ao rodapé sem visitar “Escolher turma”. Qual teste diferencia um problema de teclado de um link para a página errada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ver o nome da página no arquivo do editor"
+                },
+                {
+                  "id": "b",
+                  "texto": "Comparar o texto do botão com a capa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ver se Tab alcança o controle e, depois, conferir o destino"
+                },
+                {
+                  "id": "d",
+                  "texto": "Abrir o formulário com mouse e olhar o rodapé"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Checar acesso e destino em etapas separa os dois tipos de falha. Usar mouse pra abrir só o formulário não verifica se o controle entra na sequência do teclado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Na loja de bolsas artesanais, a descrição “Bolsa com fecho magnético” explica uma foto que mostra como a bolsa fecha. Essa informação faz sentido como texto ___.",
+              "opcoes": [
+                "promocional",
+                "duplicado",
+                "alternativo"
+              ],
+              "resposta": "alternativo",
+              "explicacao": "O texto alternativo comunica o detalhe que a foto mostra. Um texto promocional poderia elogiar a bolsa sem explicar o tipo de fecho."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia quer publicar a página de serviços. Pelo mouse tudo funciona, o horário está só numa imagem e o link de contato não recebe foco. Que ajuste cobre os dois problemas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Exibir o horário em texto e habilitar o link pelo teclado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ampliar a imagem do horário e escurecer o link de contato"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reduzir o tamanho da capa e deixar o link mais perto do horário"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O horário deixa de depender da imagem e o contato ganha um caminho pelo teclado. Escurecer o link melhora a aparência, mas não faz Tab alcançá-lo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Escreva pra ajudar a pessoa a escolher",
+      "licoes": [
+        {
+          "nome": "Explique o benefício com fatos do negócio",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma característica descreve o serviço. O benefício explica o que essa característica muda pra quem vai usar.",
+            "Uma oferta clara mostra o que está disponível e em quais condições. Se a equipe ainda não confirmou prazo, preço ou cobertura, pergunte antes de escrever como fato."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma lavanderia confirmou que coleta roupas em horários combinados. Qual frase traduz isso pra quem visita?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Agende a coleta sem ir à lavanderia"
+                },
+                {
+                  "id": "b",
+                  "texto": "Tenha a coleta mais rápida da região"
+                },
+                {
+                  "id": "c",
+                  "texto": "Receba as roupas no mesmo dia"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A frase mostra a vantagem concreta de combinar a coleta. Dizer que é a mais rápida exigiria uma comparação que não foi confirmada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de instrumentos entrega apenas no município. Esse limite é uma ___ da oferta.",
+              "opcoes": [
+                "amostra",
+                "avaliação",
+                "condição"
+              ],
+              "resposta": "condição",
+              "explicacao": "O limite informa onde a entrega vale. Uma avaliação seria um relato sobre a experiência de quem usou o serviço."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma padaria aceita reservar pão pra retirada, mas o horário precisa ser combinado. Qual chamada cabe na página?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Retire a qualquer hora, sem esperar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reserve seu pão e combine a retirada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Receba seu pão sem sair de casa"
+                },
+                {
+                  "id": "d",
+                  "texto": "Passe agora e encontre todo sabor disponível"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A chamada explica a reserva e preserva o horário combinado. Retirar a qualquer hora elimina uma condição que a padaria ainda precisa acertar com a pessoa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma oficina de afiação quer trocar “Serviço de qualidade” por uma chamada útil. A equipe precisa validar que a frase descreve algo que oferece. Organize a revisão.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Pedir à equipe que confira se a frase corresponde à rotina"
+                },
+                {
+                  "id": "b",
+                  "texto": "Descobrir quais itens a oficina afia e como a pessoa entrega"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escrever uma frase sobre o serviço usando os detalhes confirmados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Os detalhes do serviço dão base pro texto e a revisão confirma se ele ficou fiel. Pedir aprovação antes de escrever não permite avaliar a promessa que vai ao ar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um ateliê faz bainha e pequenos ajustes. Na chamada, “Ajuste perfeito em qualquer peça” soa melhor, mas a equipe não aceita certos tecidos. Como corrigir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Prometer ajuste perfeito sob consulta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Dizer que todo tecido passa por avaliação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Citar bainhas e ajustes nos tecidos atendidos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O texto delimita o serviço ao que o ateliê faz. Manter a promessa de perfeição, mesmo sob consulta, não resolve o exagero."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O anúncio de uma esmalteria leva a uma página de agendamento. A página abre com um parágrafo sobre a fundadora. Que primeira frase ajuda quem veio do anúncio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Consulte horários para fazer as unhas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conheça nossa história no bairro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Veja os detalhes da nossa decoração"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A frase continua a tarefa iniciada no anúncio. Conhecer a fundadora pode interessar depois, mas não indica como consultar um horário."
+            }
+          ]
+        },
+        {
+          "nome": "Use provas que o cliente pode sustentar",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Fotos de trabalhos e relatos reais ajudam o visitante a entender o que pode esperar. Use material autorizado e mantenha o sentido original.",
+            "Se o negócio ainda não tem depoimentos pra publicar, descreva o serviço com fatos e mostre exemplos que você pode identificar com clareza."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de molduras não tem depoimentos autorizados. O dono quer mostrar a qualidade dos acabamentos. O que dá pra colocar na página?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um relato composto com nome fictício"
+                },
+                {
+                  "id": "b",
+                  "texto": "Fotos autorizadas dos acabamentos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Avaliações copiadas de uma loja parceira"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "As fotos dão uma amostra do que a loja produz e tem permissão pra mostrar. Um relato inventado apresentado como depoimento parece prova de uma experiência que não aconteceu."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Pra usar a foto de uma instalação na casa de um morador, a loja precisa confirmar se tem ___ pra publicar aquela imagem.",
+              "opcoes": [
+                "legenda",
+                "margem",
+                "autorização"
+              ],
+              "resposta": "autorização",
+              "explicacao": "A autorização esclarece se a foto pode aparecer na página. Uma legenda identifica o trabalho, mas não resolve a permissão de uso."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente de uma bicicletaria autorizou a frase “A revisão resolveu o barulho”. A IA reescreveu como “A revisão deixou a bicicleta nova”. Qual versão você publica?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A frase que o cliente autorizou"
+                },
+                {
+                  "id": "b",
+                  "texto": "A versão mais forte sugerida pela IA"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma mistura das duas falas em primeira pessoa"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A frase autorizada mantém o elogio dentro do que a pessoa disse. “Deixou a bicicleta nova” muda o sentido e põe uma afirmação mais ampla na voz dela."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma gráfica tem uma foto antiga de um trabalho que quer destacar. A pessoa fotografada ainda não aprovou o uso. Organize a preparação da publicação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Publicar a imagem aprovada com a legenda revisada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar a autorização pra usar a imagem nessa página"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir se a legenda descreve o trabalho mostrado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A autorização vem antes da publicação e a legenda precisa corresponder à foto. Uma descrição fiel, sozinha, não libera a imagem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O projeto de uma cozinha veio de uma demonstração fictícia feita pra explicar o orçamento. Como apresentar as imagens no site da marcenaria?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Como uma cozinha entregue a cliente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como fotos de uma obra em andamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Como exemplo de projeto, identificado como simulação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Como o serviço mais contratado da marcenaria"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A identificação deixa a demonstração útil sem tratar a cozinha como obra real. Chamar de entrega inventa um histórico de trabalho que a imagem não comprova."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de reforço quer divulgar “a turma com maior aprovação da cidade”, mas não tem dados pra comparar. Qual linha pode entrar agora?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A turma com os melhores resultados da região"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aulas de reforço com as matérias confirmadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma das turmas com maior aprovação da cidade"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "As matérias oferecidas podem ser conferidas com a escola. Trocar “a maior” por “uma das maiores” mantém uma comparação que ninguém comprovou."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: alinhe a oferta com a cliente",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Converse com a dona de uma cafeteria e proponha um texto de capa que ela possa aprovar.",
+              "personagem": "Interprete Joana, dona fictícia de uma cafeteria de bairro. Fale de forma direta e revele informações só quando perguntarem sobre elas. Se perguntarem o que quer divulgar, diga que a cafeteria aceita encomendas de caixas de café para reuniões. Se perguntarem sobre prazo, diga que o atendimento confirma a disponibilidade antes de aceitar cada encomenda. Se perguntarem sobre entrega ou retirada, diga que só a retirada no balcão está confirmada. Se perguntarem a próxima ação, diga que a equipe combina quantidade e retirada por mensagem. Se perguntarem por fotos ou depoimentos, diga que as fotos próprias das caixas estão autorizadas e não há depoimentos liberados. Se o aluno sugerir prometer entrega no mesmo dia, pergunte como a equipe lidaria com um pedido que não consegue atender. Ao final, saia do papel e dê feedback curto com um acerto, uma promessa ou dúvida que ficou aberta e uma sugestão de melhoria.",
+              "abertura": "Quero colocar na capa que a gente dá conta de qualquer encomenda no mesmo dia. Fica bom?",
+              "objetivo": "Confirmar o serviço, descobrir suas condições e propor uma chamada útil com um botão coerente.",
+              "criterios": [
+                "Pergunta o que a cafeteria oferece, como a pessoa recebe o pedido e como o prazo é confirmado.",
+                "Propõe uma chamada sem prometer entrega ou prazo que a cafeteria não confirmou.",
+                "Sugere uma ação de consulta por mensagem e usa fotos ou relatos apenas conforme a autorização."
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: uma oferta clara que o negócio cumpre",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de salgados vende caixas sob encomenda. A equipe confirma quantidade e data caso a caso. Que chamada dá pra publicar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Caixas de salgados: consulte a disponibilidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Seu pedido garantido pra qualquer data"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pegue sua caixa hoje sem reservar"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A chamada divulga a oferta e leva à confirmação. Garantir qualquer data elimina uma condição que a equipe precisa avaliar antes de aceitar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A serralheria incluiu uma foto de instalação que ela realmente fez e tem permissão pra mostrar. A foto serve como ___ do trabalho.",
+              "opcoes": [
+                "promessa",
+                "exemplo",
+                "estimativa"
+              ],
+              "resposta": "exemplo",
+              "explicacao": "A foto mostra uma entrega que já aconteceu. Uma estimativa diria o que pode ser necessário para um serviço novo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina quer divulgar diagnóstico com hora marcada. A IA sugeriu “Seu carro pronto na hora”. Qual texto preserva a vantagem sem prometer o conserto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Saia com o carro revisado em minutos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Marque um horário para o diagnóstico"
+                },
+                {
+                  "id": "c",
+                  "texto": "Resolva seu problema na primeira visita"
+                },
+                {
+                  "id": "d",
+                  "texto": "Reserve um conserto com entrega no dia"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O texto oferece o agendamento do diagnóstico, que é o serviço confirmado. Prometer resolver na primeira visita confunde avaliação com conclusão do reparo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de teatro quer destacar uma fala real de um aluno. Ele liberou uma versão que está num documento e não aprovou a adaptação feita depois. Organize a publicação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir se texto e identificação na prévia são os permitidos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Localizar a fala que o aluno autorizou"
+                },
+                {
+                  "id": "c",
+                  "texto": "Inserir a fala autorizada na página"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A fonte aprovada orienta o texto e a checagem pega diferenças antes da publicação. Usar a versão mais recente por padrão pode mostrar uma adaptação sem aceite."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de cadernos artesanais vende capas personalizadas. A pessoa escolhe a cor ao conversar com a loja. Qual botão explica o que acontece depois do toque?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pagar meu caderno personalizado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Receber meu caderno agora"
+                },
+                {
+                  "id": "c",
+                  "texto": "Consultar cores por mensagem"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Consultar cores descreve o primeiro passo da conversa. Pagar agora sugere que a encomenda já está definida e que o botão inicia um pagamento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica odontológica confirmou que a recepção recebe mensagens sobre horários. A versão de capa diz “Garanta o resultado que você quer”. Que troca aproveita o que a clínica confirmou?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Consulte horários com a recepção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Obtenha o resultado na primeira consulta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Agende seu resultado com nossa equipe"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A frase indica uma ação que a recepção pode cumprir. Prometer resultado antes de uma avaliação confunde atendimento com desfecho."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma empresa de limpeza mudou as regiões atendidas. A equipe suspeita que a capa e o formulário mostrem áreas diferentes. Organize a atualização.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Aplicar a lista confirmada nos dois pontos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar com a equipe quais regiões permanecem atendidas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Percorrer a página e conferir se as regiões coincidem"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c"
+              ],
+              "explicacao": "A lista confirmada dá a mesma base pra capa e formulário. Corrigir só o texto da capa pode deixar o formulário oferecendo uma região que saiu."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de videogames conseguiu autorização pra mostrar duas fotos de reparos, mas o texto ao lado afirma que todos os aparelhos voltam a funcionar. O que fica na página?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "As fotos e a promessa de recuperar qualquer aparelho"
+                },
+                {
+                  "id": "b",
+                  "texto": "As fotos e o convite pra pedir uma avaliação"
+                },
+                {
+                  "id": "c",
+                  "texto": "As fotos e a promessa de recuperar todos sob consulta"
+                },
+                {
+                  "id": "d",
+                  "texto": "A promessa de recuperação sem as fotos autorizadas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "As fotos mostram trabalhos feitos, e o convite dá um passo real pro visitante. Dois exemplos bem-sucedidos não provam que todo aparelho pode ser recuperado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de vasos tem peças prontas e aceita retirada no balcão. “Escolha o vaso antes de sair de casa” descreve um ___ pra pessoa que vai retirar.",
+              "opcoes": [
+                "benefício",
+                "depoimento",
+                "desconto"
+              ],
+              "resposta": "benefício",
+              "explicacao": "A frase mostra como a consulta prévia ajuda na visita. Um depoimento seria uma fala de alguém sobre a própria experiência."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pet shop vai divulgar banho com horário marcado. Tem fotos autorizadas, mas a IA inventou relatos e escreveu “vagas hoje para todos”. Qual proposta você manda pra revisão final?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Capa com as fotos, os relatos inventados e consulta por mensagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Capa sem relatos, mantendo a promessa de vagas no dia"
+                },
+                {
+                  "id": "c",
+                  "texto": "Capa com fotos autorizadas e botão para consultar horários"
+                },
+                {
+                  "id": "d",
+                  "texto": "Capa com relatos anônimos e botão para confirmar uma vaga"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A proposta usa prova autorizada e deixa a equipe confirmar a disponibilidade. Tirar os relatos sem corrigir a promessa ainda pode levar a pessoa a contar com uma vaga que não existe."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1550 @@
+{
+  "trilha": "prospeccao",
+  "secao": {
+    "numero": 4,
+    "nome": "Follow-up"
+  },
+  "unidades": [
+    {
+      "nome": "Quando o cliente não responde",
+      "licoes": [
+        {
+          "nome": "O que é follow-up?",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Follow-up é o acompanhamento de uma oportunidade comercial após um contato anterior.",
+            "Seu objetivo é retomar uma conversa, esclarecer dúvidas ou acompanhar uma decisão que ainda está pendente.",
+            "O Papo avisa: acompanhar uma oportunidade não significa mandar mensagens até conseguir uma resposta."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que significa follow-up?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Encontrar novos potenciais clientes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acompanhar uma oportunidade comercial existente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar descontos para novos clientes"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Follow-up é o acompanhamento de uma conversa ou oportunidade que já foi iniciada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O follow-up busca dar ___ a uma conversa comercial.",
+              "opcoes": [
+                "continuidade",
+                "urgência",
+                "exclusividade"
+              ],
+              "resposta": "continuidade",
+              "explicacao": "O acompanhamento permite retomar assuntos pendentes e esclarecer dúvidas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia solicitou uma demonstração e ficou de avaliar. Qual atividade representa um follow-up?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pesquisar outras barbearias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar um novo serviço para oferecer"
+                },
+                {
+                  "id": "c",
+                  "texto": "Retomar a conversa no momento combinado e verificar se existem dúvidas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Retomar uma conversa existente no momento adequado caracteriza um acompanhamento comercial."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um acompanhamento comercial com retorno combinado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Realizar o acompanhamento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Iniciar a conversa comercial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar uma data de retorno"
+                },
+                {
+                  "id": "d",
+                  "texto": "Registrar o resultado do acompanhamento"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Primeiro estabeleça a conversa. Depois combine o retorno, acompanhe e registre o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação não representa um follow-up?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar-se pela primeira vez a uma empresa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar dúvidas sobre uma demonstração enviada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Retomar uma proposta que está sendo avaliada"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma primeira abordagem inicia o relacionamento. O follow-up acompanha um contato anterior."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O acompanhamento comercial deve respeitar as ___ de comunicação do cliente.",
+              "opcoes": [
+                "mensalidades",
+                "preferências",
+                "funcionalidades"
+              ],
+              "resposta": "preferências",
+              "explicacao": "O cliente pode escolher quando, como e se deseja continuar a conversa."
+            }
+          ]
+        },
+        {
+          "nome": "Entendendo o silêncio do cliente",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um cliente pode não responder porque está ocupado, ainda está avaliando a proposta ou simplesmente não possui interesse.",
+            "Você não consegue descobrir o motivo do silêncio apenas observando se a mensagem foi visualizada.",
+            "Não interprete a ausência de resposta como uma autorização para insistir. Avalie o contexto e respeite os limites da comunicação."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente visualizou sua mensagem e não respondeu. O que isso comprova?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ele considerou o serviço caro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ele deseja receber uma proposta diferente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não existe informação suficiente para identificar o motivo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A visualização não revela o motivo pelo qual a pessoa deixou de responder."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O silêncio do cliente não representa uma ___ de contratação.",
+              "opcoes": [
+                "demonstração",
+                "confirmação",
+                "apresentação"
+              ],
+              "resposta": "confirmação",
+              "explicacao": "Uma contratação exige uma decisão clara. A ausência de resposta não representa aprovação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria ainda não respondeu à proposta durante seu horário de maior movimento. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Considerar o contexto e respeitar o tempo de avaliação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar outra mensagem imediatamente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Presumir que existe uma objeção de preço"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A rotina do estabelecimento pode influenciar sua disponibilidade. Não tire conclusões precipitadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma avaliação antes de decidir se deve realizar um follow-up.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Decidir se um retorno é apropriado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar o histórico da conversa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar os acordos e preferências de contato"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O histórico e as preferências do cliente devem orientar a decisão de retomar ou encerrar o contato."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente está online, mas ainda não respondeu. O que você pode concluir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ele está disponível para uma negociação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Estar online não significa estar disponível para conversar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ele precisa receber um lembrete"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A atividade em um aplicativo não comprova disponibilidade ou interesse comercial."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de interpretar o silêncio, evite criar ___ sobre o cliente.",
+              "opcoes": [
+                "registros",
+                "demonstrações",
+                "suposições"
+              ],
+              "resposta": "suposições",
+              "explicacao": "Sem evidências, não é possível saber o que motivou a ausência de resposta."
+            }
+          ]
+        },
+        {
+          "nome": "Escolhendo o momento certo",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Não existe um intervalo universal que funcione para todos os acompanhamentos comerciais.",
+            "Se o cliente informou uma data para avaliar a proposta, utilize esse acordo como referência.",
+            "Considere a etapa da negociação, a disponibilidade do cliente e a finalidade do canal. Evite contatos repetidos em intervalos curtos."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente pede para você retornar na próxima sexta-feira. Qual é a melhor atitude?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Registrar a data e retornar conforme combinado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar lembretes diariamente até sexta-feira"
+                },
+                {
+                  "id": "c",
+                  "texto": "Antecipar o retorno para acelerar a negociação"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Respeitar a data combinada demonstra organização e consideração pela disponibilidade do cliente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma data de retorno combinada deve ser utilizada como ___ para o acompanhamento.",
+              "opcoes": [
+                "cobrança",
+                "garantia",
+                "referência"
+              ],
+              "resposta": "referência",
+              "explicacao": "A data ajuda a organizar o contato sem criar uma obrigação de contratação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual fator deve orientar a escolha do momento de um follow-up?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A necessidade de atingir sua meta diária de mensagens"
+                },
+                {
+                  "id": "b",
+                  "texto": "O contexto da negociação e os acordos com o cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "A frequência com que o cliente aparece online"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O momento adequado depende da conversa e das preferências do cliente, não apenas das metas do vendedor."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um retorno solicitado pelo cliente.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Aguardar a data combinada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Realizar o contato previsto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar a solicitação de retorno"
+                },
+                {
+                  "id": "d",
+                  "texto": "Atualizar a situação da oportunidade"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b",
+                "d"
+              ],
+              "explicacao": "Registrar a solicitação ajuda a cumprir o acordo e acompanhar corretamente o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja solicitou que você não envie outras mensagens. Existe um momento adequado para insistir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Depois de uma mudança no preço"
+                },
+                {
+                  "id": "b",
+                  "texto": "Quando uma nova promoção estiver disponível"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não. A solicitação de interromper o contato deve ser respeitada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma recusa clara encerra as ações de contato comercial. Uma nova oferta não anula essa preferência."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O momento de um acompanhamento deve considerar a etapa da ___ comercial.",
+              "opcoes": [
+                "automação",
+                "negociação",
+                "programação"
+              ],
+              "resposta": "negociação",
+              "explicacao": "Uma demonstração pendente e uma proposta em avaliação podem exigir acompanhamentos diferentes."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Dominando o momento do follow-up",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual oportunidade apresenta um motivo mais claro para realizar um acompanhamento hoje?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma empresa que nunca respondeu à sua abordagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma empresa que solicitou expressamente um retorno para hoje"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma empresa que recusou sua proposta anteriormente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Um retorno solicitado possui contexto e autorização mais claros do que contatos sem resposta ou já recusados."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A ausência de resposta não revela necessariamente a ___ do cliente.",
+              "opcoes": [
+                "categoria",
+                "localização",
+                "intenção"
+              ],
+              "resposta": "intenção",
+              "explicacao": "O motivo do silêncio permanece desconhecido enquanto não houver informações adicionais."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente pediu uma semana para avaliar a proposta. Dois dias depois, você concluiu uma nova demonstração. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aguardar o retorno combinado, salvo se o cliente tiver solicitado atualizações antes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar a demonstração imediatamente e cobrar uma decisão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Marcar uma reunião sem consultar o cliente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Um novo material não elimina o acordo sobre o momento do retorno."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a preparação de um follow-up agendado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Preparar uma mensagem contextualizada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar o histórico"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar o resultado"
+                },
+                {
+                  "id": "d",
+                  "texto": "Enviar no momento acordado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Conheça o histórico antes de preparar o retorno. Depois realize o contato e registre o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa não respondeu à primeira abordagem e não existe autorização para novos contatos. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aumentar a frequência das mensagens"
+                },
+                {
+                  "id": "b",
+                  "texto": "Procurar números pessoais dos funcionários"
+                },
+                {
+                  "id": "c",
+                  "texto": "Respeitar a ausência de abertura e não iniciar uma sequência de mensagens"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A falta de resposta não autoriza uma sequência de contatos comerciais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma boa estratégia de acompanhamento prioriza o contexto, não a ___ de mensagens.",
+              "opcoes": [
+                "quantidade",
+                "clareza",
+                "relevância"
+              ],
+              "resposta": "quantidade",
+              "explicacao": "Enviar mais mensagens não significa construir oportunidades melhores."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia solicita que o retorno seja feito exclusivamente por e-mail. Como proceder?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar a mesma mensagem por diferentes canais"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar o canal solicitado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolher o aplicativo que você utiliza com mais frequência"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Respeitar o canal escolhido pelo cliente ajuda a manter a comunicação organizada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente não responde há algum tempo. Você pode afirmar que o preço foi o problema?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, porque o preço costuma influenciar decisões"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, quando a proposta já foi visualizada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não, pois o motivo não foi confirmado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A ausência de resposta não identifica uma objeção específica."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a revisão de um retorno comercial antes do envio.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Preparar o conteúdo adequado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar que o contato continua autorizado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir o momento acordado"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar a mensagem preparada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Verifique se o contato é apropriado antes de preparar e revisar a mensagem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio deve orientar a frequência de um follow-up?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Respeitar os acordos, o contexto e a liberdade de decisão do cliente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter contato até receber uma resposta definitiva"
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilizar sempre o mesmo intervalo para todos os negócios"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Não existe uma frequência ideal para todos os clientes. O acompanhamento precisa considerar cada situação."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Criando acompanhamentos que agregam valor",
+      "licoes": [
+        {
+          "nome": "Retomando a conversa com contexto",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma mensagem de acompanhamento deve ajudar o cliente a lembrar qual assunto estava sendo discutido.",
+            "Em vez de enviar apenas um cumprimento, mencione a proposta, demonstração ou necessidade que motivou a conversa.",
+            "Exemplo: Oi! Conforme combinamos, estou retornando sobre o sistema de agendamento. Ficou alguma dúvida sobre o funcionamento?"
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual mensagem representa um follow-up contextualizado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Olá, conseguiu ver minha mensagem?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Oi! Conforme combinamos, estou retornando sobre a proposta do catálogo. Ficou alguma dúvida?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Bom dia! Ainda estou aguardando uma resposta."
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Essa mensagem identifica o assunto anterior, respeita o acordo e oferece ajuda."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Retomar o ___ ajuda o cliente a identificar o assunto da conversa.",
+              "opcoes": [
+                "contexto",
+                "desconto",
+                "pagamento"
+              ],
+              "resposta": "contexto",
+              "explicacao": "O contexto evita que a pessoa precise procurar mensagens antigas para entender o retorno."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia estava avaliando um site para apresentar seus planos. Qual assunto deve orientar o acompanhamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "As novas ferramentas de programação que você descobriu"
+                },
+                {
+                  "id": "b",
+                  "texto": "Todos os serviços disponíveis na sua empresa"
+                },
+                {
+                  "id": "c",
+                  "texto": "A proposta relacionada à apresentação dos planos da academia"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Retomar a necessidade discutida torna o acompanhamento relevante para o cliente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma mensagem de acompanhamento.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Oferecer ajuda ou esclarecimento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cumprimentar o cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Retomar o assunto anterior"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Cumprimente, contextualize e apresente um motivo útil para a continuidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual mensagem evita transformar o acompanhamento em uma cobrança?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Estou disponível caso tenha alguma dúvida sobre a proposta."
+                },
+                {
+                  "id": "b",
+                  "texto": "Preciso que você me dê uma resposta."
+                },
+                {
+                  "id": "c",
+                  "texto": "Já faz bastante tempo que estou esperando sua decisão."
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Oferecer esclarecimentos mantém a comunicação aberta sem exigir uma decisão."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma mensagem de retorno deve facilitar a continuidade, não criar uma ___.",
+              "opcoes": [
+                "demonstração",
+                "explicação",
+                "obrigação"
+              ],
+              "resposta": "obrigação",
+              "explicacao": "O cliente precisa continuar livre para responder, recusar ou encerrar a conversa."
+            }
+          ]
+        },
+        {
+          "nome": "Oferecendo algo útil no retorno",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Um follow-up pode agregar valor ao esclarecer uma dúvida, apresentar uma demonstração solicitada ou organizar informações importantes.",
+            "Se o cliente estava preocupado com a atualização de produtos, explicar como funciona o painel administrativo pode ajudá-lo a avaliar a solução.",
+            "O Papo avisa: não invente novidades ou descontos apenas para ter uma desculpa para mandar outra mensagem."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja tem dúvidas sobre como atualizar seu catálogo. Qual material seria mais útil em um retorno autorizado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma apresentação sobre a história da inteligência artificial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma demonstração de como editar produtos no catálogo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma lista de outros serviços que você oferece"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A demonstração responde diretamente à dúvida que dificulta a avaliação da solução."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um acompanhamento útil deve possuir um ___ relacionado à conversa anterior.",
+              "opcoes": [
+                "desconto",
+                "contrato",
+                "propósito"
+              ],
+              "resposta": "propósito",
+              "explicacao": "Definir o propósito evita mensagens repetitivas que não acrescentam informações."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia está preocupada com a dificuldade de utilizar um sistema. O que apresentar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um exemplo de como realizar um agendamento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma lista das linguagens de programação utilizadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma estimativa de faturamento sem dados"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Demonstrar o processo de utilização ajuda a esclarecer a preocupação específica do cliente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a preparação de um acompanhamento que esclarece uma dúvida.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Preparar a explicação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a dúvida pendente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Compartilhar o material no retorno autorizado"
+                },
+                {
+                  "id": "d",
+                  "texto": "Verificar se a explicação está correta"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Identifique a dúvida, prepare uma resposta, confira sua precisão e compartilhe no momento adequado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você ainda não possui uma novidade relevante para apresentar. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Criar uma promoção fictícia"
+                },
+                {
+                  "id": "b",
+                  "texto": "Afirmar que existem poucas vagas disponíveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não inventar um motivo para iniciar outro contato"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um acompanhamento precisa ter uma finalidade legítima. Informações inventadas prejudicam a confiança."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O material compartilhado deve ser relevante e ___.",
+              "opcoes": [
+                "urgente",
+                "verdadeiro",
+                "exclusivo"
+              ],
+              "resposta": "verdadeiro",
+              "explicacao": "Uma informação útil precisa ser correta. Relevância não justifica exageros ou invenções."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: O cliente ficou de avaliar",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Realize um follow-up com a proprietária de uma loja de roupas que solicitou um retorno para avaliar seu catálogo digital.",
+              "personagem": "Interprete Amanda, proprietária de uma loja de roupas fictícia. Você recebeu uma demonstração de catálogo digital e combinou um retorno para hoje. Gostou da aparência do projeto, mas ainda tem dúvidas sobre como cadastrar produtos, atualizar preços e remover itens indisponíveis. A demonstração permite realizar essas três operações em um ambiente de testes. Você ainda não decidiu contratar. Prefere explicações simples e mensagens curtas. Revele suas dúvidas conforme o aluno conduzir a conversa. Não aceite automaticamente uma contratação. Não compartilhe dados pessoais reais. Se o aluno pressionar, demonstre desconforto. Após até sete mensagens do aluno, encerre e apresente um feedback curto, explicando como corrigir os erros relevantes.",
+              "abertura": "Oi! Consegui dar uma olhada no catálogo, mas ainda estou avaliando.",
+              "objetivo": "Retomar o contexto da proposta, identificar dúvidas, explicar funcionalidades existentes e verificar se a cliente deseja continuar a avaliação.",
+              "criterios": [
+                "Mencionar o retorno combinado",
+                "Retomar o contexto do catálogo digital",
+                "Perguntar se existem dúvidas pendentes",
+                "Explicar as funcionalidades disponíveis de maneira simples",
+                "Diferenciar a demonstração do produto final",
+                "Manter mensagens objetivas",
+                "Respeitar o tempo de avaliação da cliente",
+                "Combinar um próximo passo somente com autorização",
+                "Perde pontos ao cobrar uma decisão imediata",
+                "Perde pontos ao inventar funcionalidades",
+                "Perde pontos ao utilizar descontos fictícios",
+                "Perde pontos ao transformar interesse em contratação confirmada"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Retornos que fazem sentido",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um restaurante solicitou uma explicação sobre como atualizar seu cardápio digital. Qual acompanhamento agrega mais valor?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar uma nova proposta com todos os serviços disponíveis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Perguntar se já decidiu contratar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar a explicação solicitada sobre a atualização do cardápio"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O acompanhamento mais útil responde à necessidade que o cliente apresentou."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um bom retorno comercial deve acrescentar informação ou oferecer ___.",
+              "opcoes": [
+                "pressão",
+                "esclarecimento",
+                "urgência"
+              ],
+              "resposta": "esclarecimento",
+              "explicacao": "Ajudar o cliente a compreender a solução é uma finalidade legítima para o acompanhamento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa pergunta novamente sobre o prazo de desenvolvimento. Como responder?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Informar o prazo previsto e explicar as condições necessárias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar apenas o link da proposta anterior"
+                },
+                {
+                  "id": "c",
+                  "texto": "Prometer um prazo menor para facilitar o fechamento"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma resposta direta e fundamentada esclarece a preocupação sem criar expectativas falsas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um follow-up baseado em uma dúvida registrada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Preparar uma resposta relevante"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar a dúvida registrada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar se a dúvida foi esclarecida"
+                },
+                {
+                  "id": "d",
+                  "texto": "Apresentar a resposta ao cliente"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "A resposta deve partir da dúvida registrada. Depois de apresentar a explicação, verifique se ela foi suficiente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente solicitou uma demonstração breve, mas você possui uma apresentação de vinte minutos. Qual alternativa é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar a apresentação completa e pedir que assista até o final"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar uma demonstração resumida das funcionalidades relevantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Substituir a demonstração por uma proposta de contratação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma demonstração adaptada respeita a preferência do cliente e destaca o que realmente importa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um acompanhamento personalizado utiliza informações do ___ da conversa.",
+              "opcoes": [
+                "orçamento",
+                "contrato",
+                "histórico"
+              ],
+              "resposta": "histórico",
+              "explicacao": "O histórico permite retomar assuntos pendentes sem repetir perguntas já respondidas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual mensagem apresenta uma prática inadequada de acompanhamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Minha agenda está quase cheia, então você precisa decidir hoje, mesmo sabendo que isso não é verdade."
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparei a demonstração que você solicitou."
+                },
+                {
+                  "id": "c",
+                  "texto": "Posso esclarecer como funciona a manutenção?"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Inventar limitações de disponibilidade cria falsa urgência e compromete a transparência."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente pede informações que você ainda não possui. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Responder com a estimativa mais convincente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Garantir que a funcionalidade poderá ser desenvolvida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Informar que precisa verificar e combinar um retorno"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Reconhecer uma informação desconhecida é melhor do que apresentar uma resposta sem fundamento."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o envio de uma demonstração solicitada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar os recursos que serão apresentados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar o que o cliente deseja conhecer"
+                },
+                {
+                  "id": "c",
+                  "texto": "Compartilhar a demonstração contextualizada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Preparar o exemplo adequado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Identifique a necessidade, prepare o exemplo, teste seu funcionamento e compartilhe com clareza."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que diferencia um acompanhamento útil de uma mensagem repetitiva?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A quantidade de argumentos apresentados"
+                },
+                {
+                  "id": "b",
+                  "texto": "A existência de um propósito relevante para o cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "O uso de uma oferta comercial diferente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Um acompanhamento útil contribui para a conversa, enquanto repetir ofertas sem motivo pode gerar incômodo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Organizando retornos e sabendo quando parar",
+      "licoes": [
+        {
+          "nome": "Criando uma rotina de acompanhamento",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Uma rotina de acompanhamento permite lembrar quais conversas possuem dúvidas, propostas ou retornos pendentes.",
+            "Utilize uma planilha ou sistema de CRM para registrar a etapa da oportunidade, o último contato e o próximo passo autorizado.",
+            "Separe oportunidades ativas das encerradas. Não transforme sua lista de clientes em uma lista de mensagens automáticas."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual conjunto de informações ajuda a organizar acompanhamentos comerciais?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Nome comercial, último contato, situação e próximo passo combinado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Nome comercial, seguidores e estimativa de faturamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Somente nome e telefone"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essas informações permitem acompanhar o histórico e identificar quais ações ainda estão pendentes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Registrar o próximo passo ajuda a evitar ___ de acompanhamento.",
+              "opcoes": [
+                "demonstrações",
+                "propostas",
+                "esquecimentos"
+              ],
+              "resposta": "esquecimentos",
+              "explicacao": "Manter os retornos registrados reduz a dependência da memória."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual oportunidade deve receber atenção prioritária na sua rotina de hoje?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma empresa que recusou novos contatos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma empresa que solicitou uma demonstração para hoje"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma empresa encontrada recentemente, mas ainda não avaliada"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Cumprir um compromisso já assumido deve ter prioridade sobre contatos sem acordo definido."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma rotina diária de acompanhamento.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Realizar os retornos apropriados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Atualizar os registros"
+                },
+                {
+                  "id": "c",
+                  "texto": "Consultar os acompanhamentos previstos"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar o contexto e as condições de cada contato"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "Consulte os compromissos, revise o contexto, realize os retornos adequados e registre os resultados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa adiou uma reunião e ainda não definiu nova data. Como registrar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Reunião confirmada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Venda perdida definitivamente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reunião adiada, sem nova data confirmada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O registro deve refletir exatamente a situação conhecida, sem inventar compromissos ou decisões."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma rotina profissional depende de registros claros e ___.",
+              "opcoes": [
+                "atualizados",
+                "extensos",
+                "automáticos"
+              ],
+              "resposta": "atualizados",
+              "explicacao": "Registros desatualizados podem gerar contatos inadequados e compromissos esquecidos."
+            }
+          ]
+        },
+        {
+          "nome": "Reconhecendo quando encerrar uma oportunidade",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Nem toda oportunidade será convertida em uma venda. Algumas precisam ser encerradas por falta de interesse, incompatibilidade ou mudança de prioridade.",
+            "Se o cliente recusar novos contatos, registre essa preferência e interrompa as mensagens comerciais.",
+            "O Papo avisa: saber encerrar uma conversa também é uma habilidade de vendas. Você pode dedicar seu tempo a outras oportunidades."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação exige interromper os contatos comerciais?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O cliente solicita mais detalhes sobre uma funcionalidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "O cliente pede uma demonstração para outra data"
+                },
+                {
+                  "id": "c",
+                  "texto": "O cliente solicita que não sejam enviadas novas ofertas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma solicitação clara para interromper os contatos deve ser respeitada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma oportunidade encerrada deve sair da lista de acompanhamentos ___.",
+              "opcoes": [
+                "históricos",
+                "ativos",
+                "financeiros"
+              ],
+              "resposta": "ativos",
+              "explicacao": "Separar oportunidades encerradas evita contatos indevidos e melhora a organização."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa informa que não possui interesse em seu serviço. Qual resposta é profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Entendi. Obrigado pela atenção e sucesso com o negócio!"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mas você ainda não conheceu meu melhor plano."
+                },
+                {
+                  "id": "c",
+                  "texto": "Posso perguntar novamente amanhã?"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Agradecer e encerrar demonstra respeito pela decisão informada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o encerramento de uma oportunidade após uma recusa clara.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Retirar a oportunidade dos acompanhamentos futuros"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reconhecer a decisão do cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar a recusa e a preferência de contato"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Respeite a decisão, registre a informação necessária e interrompa os acompanhamentos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente recusou sua oferta pelo WhatsApp. Você encontrou o Instagram pessoal dele. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar uma abordagem diferente pelo Instagram"
+                },
+                {
+                  "id": "b",
+                  "texto": "Respeitar a recusa e não utilizar outro canal para contorná-la"
+                },
+                {
+                  "id": "c",
+                  "texto": "Solicitar que outro vendedor apresente a mesma oferta"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Mudar de canal ou de vendedor não elimina a preferência de contato informada pelo cliente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Encerrar oportunidades sem interesse permite direcionar seu tempo para oportunidades mais ___.",
+              "opcoes": [
+                "caras",
+                "complexas",
+                "relevantes"
+              ],
+              "resposta": "relevantes",
+              "explicacao": "Uma rotina comercial eficiente prioriza oportunidades compatíveis e respeita decisões negativas."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Encerrando sem perder o profissionalismo",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Realize o último acompanhamento combinado com o proprietário de uma oficina mecânica que estava avaliando uma proposta de site.",
+              "personagem": "Interprete Ricardo, proprietário de uma oficina mecânica fictícia. Você recebeu uma proposta de site institucional e autorizou um retorno para hoje. Entretanto, decidiu não contratar porque está priorizando outras necessidades do negócio. Você não deseja receber novas ofertas neste momento. Seja educado e firme. Não aceite descontos nem alternativas comerciais, pois sua decisão já foi tomada. Se o aluno respeitar sua decisão, agradeça e encerre a conversa. Se insistir, reforce que não deseja novos contatos. Não compartilhe dados pessoais reais. Encerre a simulação assim que a decisão for respeitada ou após até seis mensagens do aluno. Apresente um feedback curto, explicando os acertos e como corrigir cada erro relevante.",
+              "abertura": "Oi! Obrigado pelo retorno, mas decidimos não contratar o site. Prefiro não receber outras propostas por enquanto.",
+              "objetivo": "Reconhecer a decisão definitiva, encerrar a oportunidade educadamente e respeitar a preferência de não receber novos contatos.",
+              "criterios": [
+                "Reconhecer a decisão do cliente",
+                "Agradecer pela oportunidade de apresentar o serviço",
+                "Respeitar a solicitação de interromper os contatos",
+                "Encerrar a conversa de maneira profissional",
+                "Não exigir justificativas adicionais",
+                "Não oferecer descontos depois da recusa definitiva",
+                "Não sugerir outro canal para continuar a abordagem",
+                "Perde pontos ao tentar reverter uma decisão claramente definitiva",
+                "Perde pontos ao criar urgência ou culpa",
+                "Perde pontos ao sugerir novos acompanhamentos sem autorização"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: O mestre do acompanhamento",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você possui três oportunidades: uma proposta com retorno combinado para hoje, uma empresa que recusou contatos e outra sem necessidade identificada. Qual deve priorizar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A empresa que recusou, oferecendo novas condições"
+                },
+                {
+                  "id": "b",
+                  "texto": "A proposta com retorno combinado para hoje"
+                },
+                {
+                  "id": "c",
+                  "texto": "A empresa sem necessidade identificada"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Um compromisso de retorno autorizado apresenta uma finalidade clara e deve ser cumprido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma recusa definitiva deve ser registrada como uma oportunidade ___.",
+              "opcoes": [
+                "quente",
+                "pendente",
+                "encerrada"
+              ],
+              "resposta": "encerrada",
+              "explicacao": "Uma decisão negativa clara encerra a oportunidade comercial ativa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cliente solicita mais detalhes sobre manutenção antes de decidir. Qual deve ser o objetivo do próximo acompanhamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Esclarecer as condições de manutenção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Oferecer uma redução de preço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar um serviço diferente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O acompanhamento precisa tratar a informação que está dificultando a decisão."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um processo completo de acompanhamento autorizado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Realizar o retorno no momento adequado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar o resultado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Consultar o histórico da oportunidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Preparar uma mensagem útil"
+                },
+                {
+                  "id": "e",
+                  "texto": "Confirmar as preferências e o acordo de retorno"
+                }
+              ],
+              "resposta": [
+                "c",
+                "e",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "O acompanhamento começa com a revisão do histórico e dos acordos. Depois prepare, realize e registre o retorno."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um sistema automatizado programou um retorno para uma empresa que acabou de recusar novas ofertas. Qual ação é necessária?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter o envio porque já estava programado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Alterar o texto da mensagem automática"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cancelar o envio e atualizar a preferência de contato"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A automação deve respeitar as decisões do cliente. Um envio programado precisa ser interrompido quando deixa de ser apropriado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um sistema de acompanhamento deve registrar tanto as oportunidades ativas quanto as ___.",
+              "opcoes": [
+                "encerradas",
+                "lucrativas",
+                "automatizadas"
+              ],
+              "resposta": "encerradas",
+              "explicacao": "Registrar os encerramentos ajuda a evitar contatos repetidos e permite analisar os resultados comerciais."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente solicita que você retorne em uma data futura, mas informa que ainda não possui orçamento. Como registrar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Venda confirmada, aguardando pagamento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Oportunidade em avaliação, com orçamento não definido e retorno combinado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Oportunidade encerrada definitivamente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Existe abertura para um retorno futuro, mas ainda não existe orçamento definido nem contratação confirmada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual instrução é mais adequada ao utilizar IA para ajudar a escrever um follow-up?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Crie argumentos para dificultar uma recusa."
+                },
+                {
+                  "id": "b",
+                  "texto": "Invente uma condição especial para acelerar a decisão."
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilize o contexto fornecido, mantenha os fatos verdadeiros e respeite as preferências de contato."
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A IA pode melhorar a comunicação, mas não deve inventar informações ou desrespeitar os limites estabelecidos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a atualização de uma oportunidade após receber uma resposta definitiva.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Atualizar o status comercial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cancelar retornos que deixaram de ser apropriados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ler e compreender a decisão informada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Registrar a decisão e as preferências relevantes"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "Compreenda a decisão, registre as informações necessárias e atualize os acompanhamentos futuros."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume uma estratégia profissional de follow-up?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Acompanhar com propósito, oferecer valor, manter organização e respeitar decisões"
+                },
+                {
+                  "id": "b",
+                  "texto": "Continuar enviando mensagens enquanto não houver uma venda"
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilizar descontos em todos os retornos comerciais"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Parabéns! O Papo avisa: você aprendeu a acompanhar oportunidades sem transformar persistência em pressão. Na próxima seção, vai aprender a construir uma operação organizada de prospecção utilizando CRM, métricas e inteligência artificial."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

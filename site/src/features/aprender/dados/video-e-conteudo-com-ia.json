@@ -1,0 +1,1180 @@
+{
+  "slug": "video-e-conteudo-com-ia",
+  "nome": "Vídeo e conteúdo com IA",
+  "resumo": "Roteiro, edição e vídeo que prende do começo ao fim.",
+  "categoria": "criar",
+  "ordem": 6,
+  "secoes": [
+    {
+      "nome": "Fundamentos",
+      "ordem": 1,
+      "unidades": [
+        {
+          "nome": "Ganchos que despertam atenção",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "O que é um gancho?",
+              "cards": [
+                "Gancho é o elemento inicial de um conteúdo que desperta a atenção do público e apresenta um motivo para continuar assistindo.",
+                "Um gancho pode ser uma pergunta, uma situação interessante, uma demonstração visual ou a apresentação de um problema.",
+                "O Papo avisa: chamar atenção é importante, mas entregar aquilo que você prometeu é ainda mais."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é a principal função de um gancho?",
+                "O elemento inicial que desperta a atenção do público é chamado de ___.",
+                "Qual gancho é mais adequado para um vídeo sobre agendamento online?",
+                "Organize a criação de um gancho começando pelo objetivo do vídeo.",
+                "Qual característica torna um gancho inadequado?",
+                "Um bom gancho combina atenção e ___."
+              ]
+            },
+            {
+              "nome": "Tipos de ganchos",
+              "cards": [
+                "Um gancho de curiosidade apresenta uma pergunta ou informação que será desenvolvida durante o vídeo.",
+                "Um gancho de problema mostra uma dificuldade conhecida pelo público. Um gancho de benefício apresenta uma melhoria possível.",
+                "Um gancho visual utiliza imagens, movimentos ou demonstrações para despertar atenção. Diferentes tipos podem ser combinados."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual alternativa representa um gancho de curiosidade?",
+                "Um gancho que apresenta uma dificuldade do público é chamado de gancho de ___.",
+                "Qual abertura utiliza principalmente um gancho visual?",
+                "Organize a escolha de um gancho baseado no público.",
+                "Qual frase representa um gancho de benefício?",
+                "Um gancho visual utiliza elementos como imagens e ___."
+              ]
+            },
+            {
+              "nome": "Criando ganchos para diferentes públicos",
+              "cards": [
+                "O mesmo assunto pode receber diferentes ganchos dependendo de quem está assistindo.",
+                "Um empresário pode se interessar pelos benefícios de um site. Um estudante de programação pode preferir entender como o site foi desenvolvido.",
+                "Crie diferentes versões da abertura e compare seus resultados em condições semelhantes. Não existe um gancho universalmente perfeito."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Você quer apresentar um sistema de agendamento para donos de barbearias. Qual gancho é mais direcionado?",
+                "A escolha da abertura deve considerar os interesses do público-___.",
+                "Qual gancho seria mais adequado para estudantes interessados em inteligência artificial?",
+                "Organize um teste de duas versões de gancho.",
+                "Uma abertura obteve mais visualizações, mas o público abandonou rapidamente o vídeo. Qual hipótese merece investigação?",
+                "Um teste isolado não comprova que determinado gancho sempre terá o melhor ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Mestre dos ganchos",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Uma pizzaria quer divulgar seu novo cardápio digital. Qual abertura apresenta um benefício concreto?",
+                "O gancho precisa estar alinhado ao ___ apresentado durante o vídeo.",
+                "Qual alternativa representa uma promessa inadequada para um vídeo educativo sobre IA?",
+                "Organize o desenvolvimento de uma abertura personalizada.",
+                "Um vídeo começa mostrando um sistema funcionando antes de explicar como foi desenvolvido. Qual recurso está sendo utilizado?",
+                "Uma abertura que exagera ou distorce informações pode prejudicar a ___.",
+                "Você está produzindo um vídeo para iniciantes em programação. Qual linguagem é mais adequada?",
+                "Qual situação caracteriza um clickbait enganoso?",
+                "Organize a melhoria de um gancho com desempenho abaixo do esperado.",
+                "Qual princípio resume a criação de bons ganchos?"
+              ]
+            }
+          ],
+          "slug": "ganchos-que-despertam-atencao"
+        },
+        {
+          "nome": "Retenção e estrutura de conteúdo",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Entendendo a retenção",
+              "cards": [
+                "Retenção é uma forma de acompanhar quanto do conteúdo o público continua assistindo ao longo do vídeo.",
+                "O tempo médio de visualização indica quanto tempo, em média, o público assistiu. Ele pode ajudar a avaliar o desempenho do conteúdo.",
+                "O Papo avisa: o gancho conquista a atenção inicial. O desenvolvimento precisa oferecer motivos reais para continuar assistindo."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "O que a retenção de público ajuda a analisar?",
+                "O tempo médio de visualização mede a duração média em que o conteúdo foi ___.",
+                "Em um exemplo fictício, um vídeo possui 40 segundos e tempo médio de visualização de 20 segundos. Qual porcentagem da duração esses 20 segundos representam?",
+                "Organize uma análise simples de retenção.",
+                "Um vídeo recebeu muitas visualizações, mas apresenta baixo tempo médio de visualização. O que isso sugere?",
+                "Uma queda na retenção ajuda a formular uma ___ sobre o conteúdo."
+              ]
+            },
+            {
+              "nome": "Começo, desenvolvimento e conclusão",
+              "cards": [
+                "Uma estrutura simples de vídeo possui três partes: abertura, desenvolvimento e conclusão.",
+                "A abertura apresenta o assunto. O desenvolvimento explica ou demonstra a ideia. A conclusão entrega o resultado principal e pode indicar um próximo passo.",
+                "Cada parte deve contribuir para o objetivo do vídeo. Evite introduções longas e informações que não ajudam o público."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é a função principal do desenvolvimento?",
+                "A parte que encerra a ideia principal do vídeo é chamada de ___.",
+                "Um vídeo promete ensinar como criar um catálogo digital. O que deve aparecer no desenvolvimento?",
+                "Organize a estrutura básica de um vídeo educativo.",
+                "Qual informação pode ser retirada de um vídeo sobre agendamento online?",
+                "Cada parte do vídeo deve contribuir para seu ___ principal."
+              ]
+            },
+            {
+              "nome": "Mantendo o interesse do público",
+              "cards": [
+                "Manter o interesse exige apresentar informações úteis, desenvolver a ideia e evitar repetições desnecessárias.",
+                "Exemplos visuais, mudanças de enquadramento, demonstrações e legendas podem facilitar a compreensão quando utilizados com propósito.",
+                "Não confunda ritmo com excesso de estímulos. Um vídeo organizado e compreensível pode ser mais adequado do que uma sequência de efeitos sem necessidade."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Qual recurso pode ajudar a manter o interesse em um vídeo sobre criação de sites?",
+                "Os recursos visuais devem facilitar a ___ do conteúdo.",
+                "Um vídeo possui várias pausas longas que não acrescentam significado. Qual melhoria vale testar?",
+                "Organize a revisão do ritmo de um vídeo.",
+                "Qual situação representa uma utilização adequada de legendas?",
+                "Um vídeo deve manter um ritmo adequado sem prejudicar sua ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Dominando a retenção",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Um vídeo fictício possui 60 segundos e tempo médio de visualização de 30 segundos. Qual porcentagem da duração isso representa?",
+                "O desenvolvimento precisa entregar aquilo que foi prometido na ___.",
+                "Um tutorial apresenta uma grande queda de retenção durante uma explicação técnica. Qual ação é mais adequada?",
+                "Organize o desenvolvimento de um conteúdo que apresenta um problema e sua solução.",
+                "Qual afirmação sobre duração de vídeos está correta?",
+                "Elementos visuais devem possuir uma ___ dentro da comunicação.",
+                "Um vídeo educativo entrega sua explicação principal rapidamente. O que fazer depois?",
+                "Dois vídeos possuem durações diferentes. Qual cuidado deve existir ao comparar o tempo médio de visualização?",
+                "Organize uma melhoria de conteúdo baseada em indicadores de retenção.",
+                "Qual estratégia contribui para uma retenção construída de maneira responsável?"
+              ]
+            }
+          ],
+          "slug": "retencao-e-estrutura-de-conteudo"
+        },
+        {
+          "nome": "Formatos e estratégias de conteúdo",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Conhecendo os formatos de vídeo",
+              "cards": [
+                "Existem diferentes formatos de conteúdo: tutoriais, demonstrações, histórias, comparações, explicações e conteúdos de entretenimento.",
+                "Talking head é um formato em que uma pessoa fala diretamente para a câmera. Motion graphics utiliza elementos gráficos animados para comunicar ideias.",
+                "Também existem vídeos sem apresentação pessoal, conhecidos como faceless. Eles podem utilizar narração, imagens, animações e gravações de tela."
+              ],
+              "ordem": 1,
+              "minutos": 5,
+              "perguntas": [
+                "Qual formato é mais adequado para ensinar uma pessoa a utilizar determinada ferramenta?",
+                "Um conteúdo em que o criador não precisa aparecer diante da câmera pode ser chamado de ___.",
+                "Um vídeo explica um serviço utilizando textos, ícones e elementos gráficos animados. Qual formato está sendo utilizado?",
+                "Organize a escolha de um formato de conteúdo.",
+                "Uma barbearia deseja apresentar o funcionamento de seu novo sistema de agendamento. Qual formato é mais diretamente adequado?",
+                "O formato talking head apresenta uma pessoa falando diretamente para a ___."
+              ]
+            },
+            {
+              "nome": "Conteúdo educativo, entretenimento e vendas",
+              "cards": [
+                "Conteúdo educativo busca ensinar algo. Conteúdo de entretenimento busca divertir ou despertar interesse por uma experiência.",
+                "Conteúdo comercial apresenta produtos, serviços ou benefícios relacionados a uma possível contratação.",
+                "Esses objetivos podem coexistir. Um vídeo pode ensinar algo útil, entreter o público e apresentar um serviço relacionado ao assunto."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual conteúdo possui um objetivo principalmente educativo?",
+                "Um conteúdo que apresenta serviços e incentiva uma possível contratação possui finalidade ___.",
+                "Qual vídeo combina educação e divulgação comercial de maneira transparente?",
+                "Organize o planejamento de um conteúdo educativo com finalidade comercial secundária.",
+                "Uma academia deseja ensinar seus alunos a utilizar seu aplicativo de agendamento. Qual objetivo deve orientar o vídeo?",
+                "Um conteúdo comercial deve comunicar sua oferta com ___."
+              ]
+            },
+            {
+              "nome": "Planejando conteúdo com inteligência artificial",
+              "cards": [
+                "A inteligência artificial pode ajudar a encontrar ideias, criar versões de ganchos, organizar roteiros e sugerir formatos de conteúdo.",
+                "Informe o objetivo, o público, o assunto, o tom e as limitações do projeto. Quanto mais relevante for o contexto, mais direcionada poderá ser a resposta.",
+                "O Papo avisa: revise tudo. A IA pode inventar informações, reproduzir ideias genéricas ou sugerir materiais que você não possui autorização para utilizar."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Qual instrução apresenta contexto suficiente para uma IA sugerir ideias de vídeo?",
+                "Informar o público e o objetivo fornece mais ___ para a inteligência artificial.",
+                "A IA sugeriu uma estatística sobre vendas que você não conseguiu verificar. O que fazer?",
+                "Organize um planejamento de conteúdo com auxílio de IA.",
+                "Uma IA sugeriu utilizar uma gravação de outra pessoa sem autorização. Qual alternativa é mais adequada?",
+                "As sugestões produzidas por inteligência artificial precisam passar por uma ___ humana."
+              ]
+            },
+            {
+              "nome": "Chefão: Criador de conteúdo inteligente",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Uma loja de roupas quer ensinar seus clientes a consultar produtos pelo catálogo digital. Qual formato combina melhor com esse objetivo?",
+                "A escolha do formato deve considerar o público e o ___ do conteúdo.",
+                "Você deseja produzir um vídeo educativo sem aparecer diante da câmera. Qual abordagem é adequada?",
+                "Organize a produção inicial de um conteúdo digital.",
+                "Qual instrução para uma IA produzir sugestões de conteúdo é mais responsável?",
+                "Um conteúdo que utiliza uma sequência de acontecimentos para comunicar uma ideia pode adotar o formato de ___.",
+                "Uma empresa quer divulgar um serviço, mas o vídeo foi planejado para ensinar uma habilidade sem relação com sua oferta. Qual melhoria faz sentido?",
+                "Um vídeo produzido com auxílio de IA possui uma abertura interessante, mas apresenta informações incorretas. O que deve ser priorizado?",
+                "Organize um ciclo de criação e melhoria de conteúdo.",
+                "Qual princípio resume os fundamentos da criação de conteúdo com IA?"
+              ]
+            }
+          ],
+          "slug": "formatos-e-estrategias-de-conteudo"
+        }
+      ]
+    },
+    {
+      "nome": "Roteiro com IA",
+      "ordem": 2,
+      "unidades": [
+        {
+          "nome": "Encontrando ideias de conteúdo",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Da página em branco à primeira ideia",
+              "cards": [
+                "Uma boa ideia de conteúdo nasce da combinação entre um assunto, uma necessidade do público e um objetivo.",
+                "Você não precisa esperar pela inspiração. Utilize dúvidas frequentes, experiências, demonstrações e situações do cotidiano como fontes de ideias.",
+                "O Papo avisa: antes de perguntar à IA o que publicar, explique para quem você está criando."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é um bom ponto de partida para encontrar ideias de conteúdo?",
+                "As perguntas frequentes dos clientes podem servir como fonte de ___.",
+                "Uma pizzaria recebe muitas perguntas sobre seus sabores. Qual ideia de vídeo atende diretamente a essa necessidade?",
+                "Organize a descoberta de uma ideia baseada nas necessidades do público.",
+                "Você encontrou um vídeo popular sobre tecnologia. Como utilizá-lo como inspiração?",
+                "Uma ideia precisa estar alinhada ao ___ do conteúdo."
+              ]
+            },
+            {
+              "nome": "Criando ideias com prompts",
+              "cards": [
+                "Um prompt é uma instrução enviada à inteligência artificial. Ele pode incluir contexto, tarefa, formato e restrições.",
+                "Exemplo: crie cinco ideias de vídeos curtos para uma academia. O público são iniciantes. Utilize linguagem simples e apresente temas educativos.",
+                "Quanto mais específico for o pedido, mais direcionadas poderão ser as sugestões. Isso não elimina a necessidade de revisão."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual prompt apresenta informações mais completas?",
+                "Informações sobre o público e o assunto fazem parte do ___ fornecido à IA.",
+                "Você deseja ideias de vídeos que possam ser produzidos sem aparecer diante da câmera. O que informar no prompt?",
+                "Organize a criação de um prompt para gerar ideias.",
+                "A IA apresentou ideias muito genéricas. Qual instrução pode melhorar o resultado?",
+                "Definir o formato da resposta ajuda a IA a entregar sugestões mais ___."
+              ]
+            },
+            {
+              "nome": "Selecionando e organizando suas ideias",
+              "cards": [
+                "Nem toda ideia interessante precisa virar um vídeo. Avalie sua relevância, originalidade, viabilidade e alinhamento ao objetivo.",
+                "Organize um banco de ideias com tema, público, formato e situação da produção.",
+                "Um calendário editorial distribui os conteúdos ao longo do tempo. Escolha uma frequência que permita produzir com qualidade."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Qual critério deve ajudar a escolher uma ideia de conteúdo?",
+                "Um documento que reúne temas para futuras produções pode ser chamado de banco de ___.",
+                "Uma ideia exige equipamentos que você não possui. Qual alternativa é adequada?",
+                "Organize a transformação de sugestões em um calendário editorial.",
+                "Uma tendência popular não possui relação com seu público. O que fazer?",
+                "O calendário ___ ajuda a organizar os conteúdos que serão produzidos e publicados."
+              ]
+            },
+            {
+              "nome": "Chefão: A fábrica de ideias",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Uma oficina deseja atrair clientes interessados em manutenção preventiva. Qual ideia está mais alinhada ao objetivo?",
+                "Um prompt deve informar a tarefa e o resultado ___.",
+                "A IA sugeriu dez ideias, mas várias dependem de informações não confirmadas. Qual atitude é adequada?",
+                "Organize um processo de geração e seleção de ideias com IA.",
+                "Qual estratégia ajuda a manter variedade em um perfil de conteúdo?",
+                "Antes de selecionar uma ideia, avalie sua relevância e sua ___.",
+                "Você quer produzir um vídeo educativo sobre IA para iniciantes. Qual restrição pode melhorar as sugestões?",
+                "Qual situação demonstra um uso criativo da inteligência artificial?",
+                "Organize uma revisão periódica do banco de ideias.",
+                "Qual princípio resume a geração profissional de ideias?"
+              ]
+            }
+          ],
+          "slug": "encontrando-ideias-de-conteudo"
+        },
+        {
+          "nome": "Construindo roteiros e histórias",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "A estrutura de um roteiro profissional",
+              "cards": [
+                "Um roteiro organiza aquilo que será falado, mostrado e desenvolvido durante um vídeo.",
+                "Uma estrutura simples pode incluir gancho, contexto, desenvolvimento, conclusão e chamada para ação.",
+                "Você pode separar o roteiro em cenas, indicando narração, elementos visuais e duração aproximada. Isso facilita a produção."
+              ],
+              "ordem": 1,
+              "minutos": 5,
+              "perguntas": [
+                "Qual é a principal função de um roteiro?",
+                "A descrição daquilo que será ouvido durante o vídeo pode fazer parte da ___.",
+                "Qual estrutura está mais completa para um vídeo educativo curto?",
+                "Organize este modelo de roteiro explicativo.",
+                "Você está escrevendo um roteiro para uma animação. Qual informação adicional será útil para a produção?",
+                "A duração indicada para cada cena de um roteiro pode ser uma ___."
+              ]
+            },
+            {
+              "nome": "Storytelling: contando histórias com propósito",
+              "cards": [
+                "Storytelling é a utilização de histórias para comunicar uma ideia, experiência ou mensagem.",
+                "Uma estrutura narrativa pode apresentar um personagem, uma situação inicial, um desafio, uma ação e um resultado.",
+                "Histórias fictícias podem ilustrar conceitos. Não apresente acontecimentos inventados como experiências reais de clientes."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "O que caracteriza o storytelling?",
+                "O personagem de uma história pode enfrentar um ___ que movimenta a narrativa.",
+                "Qual exemplo utiliza storytelling para apresentar um sistema de agendamento?",
+                "Organize os acontecimentos desta narrativa fictícia.",
+                "Uma IA criou uma história sobre um cliente que dobrou o faturamento, mas esse cliente não existe. Como utilizar o material?",
+                "Uma narrativa inventada deve ser identificada como ___ quando puder ser confundida com um caso real."
+              ]
+            },
+            {
+              "nome": "Treino: Criando um roteiro para um cliente",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: O mestre dos roteiros",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Uma academia solicita um vídeo curto explicando como funciona seu sistema de agendamento. Qual roteiro atende melhor ao objetivo?",
+                "O roteiro deve manter ___ entre a abertura, o desenvolvimento e a conclusão.",
+                "Qual prompt solicita um roteiro de maneira mais completa?",
+                "Organize a criação de um roteiro com auxílio de IA.",
+                "Um roteiro foi planejado para 30 segundos, mas sua leitura em voz alta levou 55 segundos. Qual ajuste faz sentido?",
+                "A organização visual de cenas antes da produção pode ser realizada com um ___.",
+                "Um roteiro apresenta um personagem fictício utilizando um produto. Qual cuidado é importante?",
+                "A IA criou um roteiro com uma funcionalidade que o produto ainda não possui. O que fazer?",
+                "Organize a revisão final de um roteiro antes da produção.",
+                "Qual princípio caracteriza um roteiro profissional?"
+              ]
+            }
+          ],
+          "slug": "construindo-roteiros-e-historias"
+        },
+        {
+          "nome": "Legendas, chamadas para ação e revisão",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Escrevendo legendas para publicações",
+              "cards": [
+                "A legenda de uma publicação é o texto que acompanha o vídeo ou a imagem. Ela pode contextualizar, complementar ou resumir o conteúdo.",
+                "Uma boa legenda apresenta uma mensagem clara, informações relevantes e, quando necessário, uma chamada para ação.",
+                "O Papo avisa: a legenda não precisa repetir palavra por palavra aquilo que o vídeo já explicou."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é uma função da legenda de uma publicação?",
+                "A legenda de uma publicação deve estar relacionada ao ___ apresentado.",
+                "Qual legenda é mais adequada para um vídeo que apresenta o novo cardápio digital de uma pizzaria?",
+                "Organize a criação de uma legenda comercial.",
+                "Qual prompt ajuda a produzir uma legenda alinhada ao roteiro?",
+                "Uma legenda deve utilizar uma linguagem adequada ao seu ___."
+              ]
+            },
+            {
+              "nome": "Legendas dentro do vídeo e acessibilidade",
+              "cards": [
+                "As legendas inseridas dentro do vídeo representam falas e, quando necessário, informações sonoras relevantes.",
+                "Ferramentas de IA podem auxiliar na transcrição automática. Nomes, palavras técnicas e pontuação precisam ser revisados.",
+                "Utilize textos legíveis, contraste adequado e sincronização com o áudio. Evite posicionar legendas sobre informações visuais importantes."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual é uma função importante das legendas dentro do vídeo?",
+                "Converter uma fala em texto é um processo chamado de ___.",
+                "Uma ferramenta de IA transcreveu incorretamente o nome da empresa. Qual atitude é adequada?",
+                "Organize a produção de legendas automáticas a partir de um vídeo editado.",
+                "Uma legenda branca aparece sobre um fundo muito claro e fica difícil de ler. Qual ajuste é adequado?",
+                "As legendas precisam estar ___ com as falas correspondentes."
+              ]
+            },
+            {
+              "nome": "Revisando roteiros e criando CTAs",
+              "cards": [
+                "CTA significa chamada para ação. Em um vídeo, ele pode convidar o público a conhecer um produto, consultar informações ou experimentar um aprendizado.",
+                "Escolha uma ação principal relacionada ao objetivo. Muitos pedidos diferentes podem tornar a mensagem confusa.",
+                "Revise o roteiro e a legenda antes de produzir. Confira os fatos, as permissões de uso, a duração, a linguagem e a coerência entre promessa e entrega."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Qual CTA é mais adequado para um vídeo que ensina a utilizar um catálogo digital?",
+                "Um CTA apresenta um próximo passo claro e ___.",
+                "Qual informação deve ser verificada antes da aprovação de um roteiro comercial?",
+                "Organize a revisão de um roteiro com auxílio de IA.",
+                "Um roteiro termina com cinco chamadas para ações diferentes. Qual melhoria vale testar?",
+                "O roteiro deve passar por uma revisão final antes da etapa de ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Do roteiro à publicação",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Uma loja deseja divulgar seu catálogo digital utilizando um vídeo curto. Qual planejamento está mais completo?",
+                "As legendas dentro do vídeo devem contribuir para a compreensão e a ___.",
+                "Qual instrução ajuda a gerar uma legenda responsável utilizando IA?",
+                "Organize um processo completo de planejamento de conteúdo com IA.",
+                "Um roteiro educativo utiliza um dado que não foi confirmado. Qual solução é adequada?",
+                "Uma história deve desenvolver sua mensagem com uma sequência ___ de acontecimentos.",
+                "O roteiro de um vídeo promete ensinar uma técnica, mas termina antes de apresentar a explicação. O que corrigir?",
+                "Você revisou a legenda da publicação, mas as legendas dentro do vídeo ainda possuem erros. O material está pronto?",
+                "Organize a preparação final de um vídeo que utiliza um roteiro aprovado.",
+                "Qual princípio resume a criação profissional de roteiros com inteligência artificial?"
+              ]
+            }
+          ],
+          "slug": "legendas-chamadas-para-acao-e-revisao"
+        }
+      ]
+    },
+    {
+      "nome": "Criando com IA",
+      "ordem": 3,
+      "unidades": [
+        {
+          "nome": "Gerando imagens com inteligência artificial",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Transformando palavras em imagens",
+              "cards": [
+                "Uma IA generativa de imagens pode criar representações visuais a partir de instruções escritas, conhecidas como prompts.",
+                "Descreva o objeto principal, o cenário, o estilo visual, a iluminação e a composição desejada.",
+                "O Papo avisa: uma imagem bonita não significa que ela está correta. Confira os detalhes antes de utilizá-la."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é a função de um prompt na geração de imagens?",
+                "O ambiente em que os elementos de uma imagem aparecem é chamado de ___.",
+                "Qual prompt descreve melhor uma imagem ilustrativa para uma pizzaria?",
+                "Organize um processo básico de geração de imagens com IA.",
+                "Uma imagem gerada por IA apresenta um logotipo com letras incorretas. O que fazer?",
+                "A distribuição dos elementos dentro de uma imagem é chamada de ___."
+              ]
+            },
+            {
+              "nome": "Estilo visual, iluminação e composição",
+              "cards": [
+                "O estilo visual determina a aparência de uma imagem. Fotografia realista, ilustração vetorial, desenho 2D e renderização 3D são exemplos.",
+                "A iluminação influencia a atmosfera. Uma luz suave pode criar uma aparência acolhedora, enquanto contrastes intensos podem produzir um efeito dramático.",
+                "Organize a composição para destacar o elemento principal. Deixe espaço suficiente para textos quando a imagem fizer parte de uma peça publicitária."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual estilo é adequado para criar um mascote com formas simples e cores chapadas?",
+                "A ___ influencia as sombras, o contraste e a atmosfera de uma imagem.",
+                "Você deseja adicionar um título à parte superior de uma imagem publicitária. Qual instrução ajuda na composição?",
+                "Organize o planejamento visual de uma imagem comercial.",
+                "Uma cafeteria deseja transmitir uma atmosfera acolhedora em uma imagem ilustrativa. Qual descrição está mais alinhada ao objetivo?",
+                "O elemento que recebe maior destaque em uma composição pode ser chamado de ponto ___."
+              ]
+            },
+            {
+              "nome": "Formatos e consistência de identidade visual",
+              "cards": [
+                "Proporção de imagem é a relação entre sua largura e altura. Exemplos comuns são 1:1, quadrado, 9:16, vertical, e 16:9, horizontal.",
+                "Para manter uma identidade visual consistente, defina cores, estilo, tipografia e características dos elementos principais.",
+                "Quando utilizar referências visuais, tenha as permissões necessárias. Compare os resultados gerados com a identidade original."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Qual proporção representa uma imagem vertical adequada para ocupar a tela de um celular na orientação retrato?",
+                "Um conjunto de cores utilizadas regularmente por uma marca é chamado de ___ de cores.",
+                "Você precisa gerar várias imagens do mascote Papo. Como aumentar a consistência visual?",
+                "Organize a criação de uma coleção de imagens para uma marca.",
+                "Uma loja deseja divulgar uma roupa real, mas a IA alterou detalhes do produto. Qual atitude é adequada?",
+                "Manter características semelhantes em diferentes peças ajuda a preservar a ___ visual."
+              ]
+            },
+            {
+              "nome": "Chefão: Dominando a geração de imagens",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Qual prompt oferece a descrição visual mais completa?",
+                "Uma imagem quadrada possui proporção ___.",
+                "Uma IA criou uma imagem publicitária com textos ilegíveis. Qual solução é adequada?",
+                "Organize a produção de uma imagem para uma campanha comercial.",
+                "Uma cafeteria ainda não possui determinado produto, mas deseja utilizar uma imagem gerada para ilustrar uma ideia futura. Como apresentar o material?",
+                "A consistência visual depende da manutenção de características ___ entre diferentes imagens.",
+                "Você deseja utilizar a fotografia de uma pessoa como referência em uma campanha. Qual cuidado deve priorizar?",
+                "Uma imagem apresenta proporção incorreta para a publicação planejada. Qual ajuste faz sentido?",
+                "Organize a correção de uma imagem gerada com inconsistências.",
+                "Qual princípio representa uma utilização profissional de imagens geradas por IA?"
+              ]
+            }
+          ],
+          "slug": "gerando-imagens-com-inteligencia-artificial"
+        },
+        {
+          "nome": "Gerando vídeos e animações com IA",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Do texto e da imagem ao vídeo",
+              "cards": [
+                "Text-to-video é a geração de vídeo a partir de instruções textuais. Image-to-video utiliza uma imagem como referência para gerar uma sequência em movimento.",
+                "Um prompt de vídeo pode descrever o personagem, o cenário, os movimentos, a iluminação e o comportamento da câmera.",
+                "O Papo avisa: gerar um vídeo é diferente de gerar uma imagem. Você também precisa acompanhar o que acontece ao longo do tempo."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "O que significa text-to-video?",
+                "Na geração image-to-video, uma ___ pode servir de referência inicial.",
+                "Você possui uma ilustração do Papo e deseja fazê-lo acenar. Qual abordagem é diretamente relacionada ao objetivo?",
+                "Organize a geração de uma cena animada baseada em uma imagem.",
+                "Qual instrução é mais adequada para gerar uma cena de vídeo?",
+                "Em um vídeo gerado por IA, também é necessário avaliar a qualidade dos ___."
+              ]
+            },
+            {
+              "nome": "Direção de cena e movimentos de câmera",
+              "cards": [
+                "Direção de cena é o planejamento do que acontece visualmente durante uma sequência de vídeo.",
+                "A câmera pode permanecer estática, aproximar-se do objeto ou deslocar-se pelo ambiente. Cada movimento deve contribuir para a mensagem.",
+                "Descreva separadamente o movimento dos personagens e o movimento da câmera. Isso ajuda a comunicar melhor sua intenção à IA."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Você deseja apresentar detalhes de uma xícara em uma cena publicitária. Qual movimento de câmera pode ajudar?",
+                "Uma câmera que permanece na mesma posição e orientação pode ser descrita como ___.",
+                "Qual prompt diferencia claramente o movimento do personagem e o movimento da câmera?",
+                "Organize o planejamento de uma cena com movimento.",
+                "Uma cena gerada apresenta movimentos tão intensos que dificultam visualizar o produto. Qual ajuste vale testar?",
+                "O movimento de câmera deve possuir um ___ dentro da cena."
+              ]
+            },
+            {
+              "nome": "Criando cenas consistentes",
+              "cards": [
+                "Uma produção com várias cenas precisa manter continuidade visual. Personagens, objetos, cores e ambientes devem permanecer coerentes quando necessário.",
+                "Dividir um roteiro em cenas menores permite gerar, revisar e substituir partes específicas do conteúdo.",
+                "Revise deformações, mudanças inesperadas e movimentos incoerentes. Nem toda sequência gerada será adequada para utilização."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "O mascote de uma marca aparece com cores diferentes em duas cenas que deveriam representar o mesmo momento. Qual problema ocorreu?",
+                "Dividir um vídeo em cenas facilita a produção e a ___ de trechos específicos.",
+                "Uma cena mostra um produto mudando de formato sem motivo. Qual atitude é adequada?",
+                "Organize a produção de um vídeo composto por várias cenas.",
+                "Qual prática ajuda a manter a aparência de um personagem ao longo de diferentes cenas?",
+                "Uma sequência de cenas relacionadas precisa preservar sua ___ visual."
+              ]
+            },
+            {
+              "nome": "Chefão: Diretor de vídeos com IA",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Uma empresa possui uma ilustração autorizada de seu mascote e deseja animá-la. Qual técnica corresponde diretamente ao projeto?",
+                "Text-to-video utiliza instruções em formato de ___ para orientar a geração.",
+                "Qual instrução é mais completa para gerar uma cena animada do Papo?",
+                "Organize a direção de um vídeo gerado por IA.",
+                "Um vídeo mostra uma funcionalidade de um aplicativo que ainda não existe. Como utilizar essa cena em uma apresentação de projeto?",
+                "Uma cena gerada que apresenta movimentos incoerentes precisa passar por ___.",
+                "Você precisa produzir uma animação com cinco cenas. Apenas uma apresenta problemas. Qual estratégia reduz o retrabalho?",
+                "Qual situação exige atenção especial antes de publicar um vídeo gerado por IA?",
+                "Organize a revisão de uma sequência animada.",
+                "Qual princípio resume uma boa produção de vídeos com IA?"
+              ]
+            }
+          ],
+          "slug": "gerando-videos-e-animacoes-com-ia"
+        },
+        {
+          "nome": "Narração, vozes e avatares digitais",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Criando narrações com inteligência artificial",
+              "cards": [
+                "Text-to-speech, ou TTS, é uma tecnologia que transforma textos escritos em fala sintetizada.",
+                "A escolha da voz, do ritmo e da entonação deve considerar o público e o objetivo do conteúdo.",
+                "Leia e revise a narração gerada. Nomes, siglas, palavras estrangeiras e pausas podem precisar de ajustes."
+              ],
+              "ordem": 1,
+              "minutos": 5,
+              "perguntas": [
+                "Qual é a função da tecnologia text-to-speech?",
+                "A variação da voz utilizada para comunicar emoções e intenções é chamada de ___.",
+                "Qual narração é mais adequada para um tutorial destinado a iniciantes?",
+                "Organize a criação de uma narração sintetizada.",
+                "Uma voz sintetizada pronuncia incorretamente o nome de uma marca. O que fazer?",
+                "O ritmo da narração precisa favorecer a ___ da mensagem."
+              ]
+            },
+            {
+              "nome": "Avatares, vozes sintéticas e consentimento",
+              "cards": [
+                "Um avatar digital é uma representação visual que pode atuar como personagem ou apresentador em conteúdos.",
+                "Algumas tecnologias permitem sincronizar movimentos da boca com uma narração. Esse processo é conhecido como lip sync.",
+                "Não reproduza a identidade ou a voz de uma pessoa real sem as autorizações necessárias. Nunca utilize um avatar para fabricar depoimentos ou fingir ser outra pessoa."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "O que é um avatar digital?",
+                "A sincronização dos movimentos da boca com uma fala é conhecida como lip ___.",
+                "Qual utilização de um avatar é adequada para a Lábia?",
+                "Organize a produção de um vídeo com um avatar fictício.",
+                "Uma empresa pede que você reproduza a voz de uma pessoa famosa para fazer parecer que ela recomenda um produto. Qual atitude é adequada?",
+                "A utilização comercial da identidade de uma pessoa deve respeitar as ___ necessárias."
+              ]
+            },
+            {
+              "nome": "Treino: Produzindo um vídeo completo com IA",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: Produtor audiovisual com IA",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Você precisa transformar um roteiro escrito em uma narração. Qual tecnologia atende diretamente à necessidade?",
+                "Antes de utilizar uma voz sintetizada comercialmente, confira suas condições de ___.",
+                "Uma loja deseja criar um apresentador digital para explicar seus produtos. Qual alternativa é adequada?",
+                "Organize este fluxo completo de produção audiovisual com IA.",
+                "Um avatar apresenta movimentos labiais incompatíveis com a narração. Qual etapa precisa ser ajustada?",
+                "Um vídeo sintético que possa ser confundido com uma gravação real exige atenção à ___.",
+                "Uma narração gerada por IA possui boa qualidade sonora, mas apresenta uma informação incorreta sobre o produto. O que fazer?",
+                "Você produziu um vídeo utilizando fotografias, voz sintetizada e animações. Qual verificação deve acontecer antes da entrega comercial?",
+                "Organize a aprovação de um vídeo produzido para um cliente.",
+                "Qual princípio resume a produção profissional de imagens, vídeos, vozes e avatares com IA?"
+              ]
+            }
+          ],
+          "slug": "narracao-vozes-e-avatares-digitais"
+        }
+      ]
+    },
+    {
+      "nome": "Edição",
+      "ordem": 4,
+      "unidades": [
+        {
+          "nome": "Cortes, transições e ritmo",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Entendendo a edição de vídeo",
+              "cards": [
+                "Editar um vídeo significa selecionar, organizar e transformar materiais audiovisuais para comunicar uma mensagem.",
+                "A timeline, ou linha do tempo, é o espaço em que você organiza vídeos, imagens, áudios e textos na sequência desejada.",
+                "O Papo avisa: editar não é colocar efeitos em tudo. É retirar o que atrapalha e destacar o que realmente importa."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é a principal finalidade da edição de vídeo?",
+                "O espaço utilizado para organizar vídeos e áudios em sequência é chamado de ___.",
+                "Você gravou um tutorial com vários erros de fala. Qual é uma função da edição nesse projeto?",
+                "Organize um fluxo básico de edição.",
+                "Por que organizar os arquivos antes de começar a edição?",
+                "A edição deve estar alinhada ao ___ principal do conteúdo."
+              ]
+            },
+            {
+              "nome": "Cortes que melhoram a comunicação",
+              "cards": [
+                "Um corte permite separar ou remover trechos de uma gravação. Ele ajuda a eliminar erros, repetições e pausas desnecessárias.",
+                "Jump cut é um corte que cria um salto perceptível entre momentos de uma mesma cena ou enquadramento.",
+                "Um bom corte preserva o sentido da mensagem. Não remova partes de uma fala de maneira que altere aquilo que a pessoa realmente quis dizer."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual trecho pode ser removido de um tutorial sem prejudicar a explicação?",
+                "Um corte que cria um salto perceptível em uma mesma cena pode ser chamado de jump ___.",
+                "Você removeu uma frase e a explicação passou a apresentar outro significado. Qual atitude é adequada?",
+                "Organize a remoção de um erro de gravação.",
+                "Qual é um possível problema de realizar cortes excessivos?",
+                "Ao remover trechos de uma fala, preserve seu significado ___."
+              ]
+            },
+            {
+              "nome": "Transições, ritmo e imagens de apoio",
+              "cards": [
+                "Uma transição conecta duas cenas. O corte direto realiza essa mudança imediatamente. Outras transições podem suavizar ou estilizar a passagem.",
+                "B-roll é um material visual complementar utilizado para ilustrar aquilo que está sendo apresentado na gravação principal.",
+                "O ritmo depende da duração das cenas, das pausas, dos movimentos e do áudio. Escolha um ritmo adequado ao assunto, sem prejudicar a compreensão."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "O que é B-roll?",
+                "O recurso que conecta uma cena a outra pode ser chamado de ___.",
+                "Um vídeo apresenta os benefícios de um catálogo digital. Qual B-roll é mais relevante?",
+                "Organize a inserção de imagens de apoio em uma narração.",
+                "Qual situação justifica uma edição com ritmo mais tranquilo?",
+                "As transições devem contribuir para a ___ entre as cenas."
+              ]
+            },
+            {
+              "nome": "Chefão: Mestre dos cortes e do ritmo",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Uma barbearia deseja divulgar seu sistema de agendamento. Qual edição apresenta maior coerência?",
+                "Um corte direto realiza a mudança entre duas cenas de maneira ___.",
+                "Durante uma entrevista, você percebe que um corte alterou o contexto da resposta. O que fazer?",
+                "Organize a montagem inicial de um vídeo a partir de materiais gravados.",
+                "Um tutorial possui uma sequência de cortes rápidos que impede visualizar os passos demonstrados. Qual melhoria é adequada?",
+                "O B-roll deve possuir relação com a mensagem ___.",
+                "Uma pizzaria quer apresentar seus produtos reais. Qual material visual é mais apropriado?",
+                "Qual afirmação sobre transições está correta?",
+                "Organize a melhoria do ritmo de um vídeo já montado.",
+                "Qual princípio resume uma boa montagem audiovisual?"
+              ]
+            }
+          ],
+          "slug": "cortes-transicoes-e-ritmo"
+        },
+        {
+          "nome": "Legendas, design e efeitos visuais",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Criando legendas profissionais",
+              "cards": [
+                "As legendas ajudam o público a acompanhar a fala, inclusive quando o vídeo é assistido sem som.",
+                "Ferramentas de reconhecimento de fala podem gerar transcrições automáticas. Revise palavras, nomes, pontuação e sincronização.",
+                "O Papo avisa: uma legenda bonita que ninguém consegue ler não cumpre sua função."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual tecnologia permite transformar automaticamente uma fala em texto?",
+                "Uma legenda precisa aparecer no momento correspondente à ___.",
+                "Uma legenda desaparece antes que o público consiga terminar a leitura. Qual ajuste é adequado?",
+                "Organize a criação de legendas automáticas em um vídeo com cortes finalizados.",
+                "Qual prática melhora a legibilidade das legendas?",
+                "A transcrição automática precisa passar por uma ___ antes da publicação."
+              ]
+            },
+            {
+              "nome": "Hierarquia visual e identidade da marca",
+              "cards": [
+                "Hierarquia visual é a organização dos elementos para indicar quais informações possuem maior importância.",
+                "Tamanho, contraste, posição e espaçamento ajudam a direcionar a atenção para títulos, produtos e mensagens principais.",
+                "Utilize cores e fontes coerentes com a identidade da marca. Considere também as áreas da tela que podem ser cobertas pela interface da plataforma."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual é a função da hierarquia visual?",
+                "A diferença visual entre um texto e seu fundo é chamada de ___.",
+                "Uma marca utiliza uma identidade visual definida. Como preparar os textos de seus vídeos?",
+                "Organize o planejamento visual dos textos de um vídeo.",
+                "O botão de interação de uma rede social cobre parte da legenda do vídeo. Qual correção faz sentido?",
+                "O uso consistente de cores, fontes e elementos gráficos ajuda a preservar a ___ visual."
+              ]
+            },
+            {
+              "nome": "Animações, keyframes e efeitos",
+              "cards": [
+                "Um keyframe, ou quadro-chave, registra o valor de uma propriedade em determinado momento da timeline.",
+                "Utilizando keyframes, você pode criar mudanças de posição, escala, rotação e transparência ao longo do tempo.",
+                "Animações devem destacar informações ou explicar ideias. Evite movimentos excessivos e efeitos que dificultem a leitura ou causem desconforto visual."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Qual é a função de um keyframe na edição?",
+                "A propriedade que controla o tamanho relativo de um elemento é chamada de ___.",
+                "Você quer fazer um título surgir gradualmente na tela. Qual propriedade pode ser animada?",
+                "Organize uma animação simples de posição utilizando dois keyframes.",
+                "Qual utilização de animação contribui para um vídeo comercial?",
+                "A intensidade dos efeitos deve respeitar a clareza e o conforto ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Designer audiovisual",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Um vídeo comercial possui textos pequenos, pouco contraste e várias animações simultâneas. Qual ajuste deve ser priorizado?",
+                "O nome dado a um quadro que registra uma propriedade em determinado momento é ___.",
+                "Uma ferramenta de IA gerou legendas com o nome incorreto de um produto. Qual é a melhor solução?",
+                "Organize a preparação das legendas de um vídeo comercial.",
+                "Você deseja destacar uma informação importante sem interromper a demonstração. Qual recurso é adequado?",
+                "A organização que define quais elementos devem receber maior atenção é chamada de hierarquia ___.",
+                "Um editor utiliza uma fonte decorativa que dificulta a leitura das legendas. Qual melhoria é adequada?",
+                "Qual prática ajuda a melhorar a acessibilidade de um vídeo?",
+                "Organize a criação de um título animado após definir sua mensagem.",
+                "Qual princípio deve orientar os recursos gráficos de um vídeo?"
+              ]
+            }
+          ],
+          "slug": "legendas-design-e-efeitos-visuais"
+        },
+        {
+          "nome": "Áudio, inteligência artificial e exportação",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Trilhas sonoras e efeitos de áudio",
+              "cards": [
+                "A trilha sonora ajuda a construir a atmosfera de um vídeo. Efeitos sonoros podem destacar ações, movimentos e acontecimentos.",
+                "A narração precisa permanecer compreensível. Ajuste os volumes para evitar que músicas e efeitos dificultem a escuta.",
+                "Antes de utilizar uma música ou efeito sonoro, confira as permissões e condições de uso, especialmente em projetos comerciais."
+              ],
+              "ordem": 1,
+              "minutos": 5,
+              "perguntas": [
+                "Qual é uma função da trilha sonora?",
+                "O ajuste dos níveis de diferentes elementos sonoros faz parte da ___ de áudio.",
+                "A música de fundo está dificultando a compreensão da narração. Qual ajuste é adequado?",
+                "Organize a preparação do áudio de um vídeo narrado.",
+                "Você encontrou uma música na internet e deseja utilizá-la em um anúncio para um cliente. O que deve verificar?",
+                "Os efeitos sonoros devem complementar as ações sem prejudicar a ___ da mensagem."
+              ]
+            },
+            {
+              "nome": "Utilizando IA para acelerar a edição",
+              "cards": [
+                "Ferramentas de edição assistida por IA podem auxiliar na transcrição, redução de ruídos, remoção de fundos e identificação de trechos relevantes.",
+                "Esses recursos podem reduzir tarefas repetitivas, mas também podem remover informações importantes ou produzir resultados incorretos.",
+                "Preserve os arquivos originais e compare os resultados antes e depois dos ajustes automáticos. Verifique também as condições de privacidade da ferramenta."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual atividade pode ser auxiliada por inteligência artificial durante a edição?",
+                "Antes de aplicar alterações automáticas, preserve os arquivos ___.",
+                "Uma ferramenta de redução de ruído removeu partes importantes da voz. Qual atitude é adequada?",
+                "Organize a aplicação responsável de uma melhoria automática de áudio.",
+                "Uma IA sugere remover uma pausa importante de um vídeo educativo. O que fazer?",
+                "A edição assistida por IA deve manter uma etapa de supervisão ___."
+              ]
+            },
+            {
+              "nome": "Exportação e controle de qualidade",
+              "cards": [
+                "Exportar significa gerar um arquivo de vídeo a partir do projeto editado. MP4 é um exemplo comum de formato de arquivo audiovisual.",
+                "A resolução indica as dimensões da imagem em pixels. FPS significa quadros por segundo. O bitrate representa a quantidade de dados utilizada por unidade de tempo.",
+                "Escolha configurações compatíveis com o destino do vídeo. Revise o arquivo exportado, pois problemas podem aparecer mesmo quando o projeto parece correto no editor."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "O que significa FPS em um vídeo?",
+                "As dimensões de uma imagem em pixels representam sua ___.",
+                "Qual resolução corresponde a uma composição vertical de proporção 9:16?",
+                "Organize a exportação de um vídeo com edição finalizada.",
+                "Mantendo o mesmo codec e outras condições semelhantes, qual é um possível efeito de aumentar o bitrate?",
+                "Depois de exportar um vídeo, é importante revisar o arquivo ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Editor audiovisual profissional",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Um cliente solicita um vídeo vertical para apresentar seus produtos. Qual configuração representa a proporção desejada?",
+                "A quantidade de dados utilizada por unidade de tempo em um fluxo de vídeo é chamada de ___.",
+                "Você exportou um vídeo e percebeu que a narração está fora de sincronia com as cenas. O que fazer?",
+                "Organize este fluxo completo de edição audiovisual.",
+                "Um cliente envia gravações que contêm informações confidenciais. Você deseja utilizar uma ferramenta de IA para editá-las. Qual cuidado é necessário?",
+                "Antes de utilizar músicas em um vídeo comercial, verifique suas condições de ___.",
+                "Um vídeo possui boa qualidade visual, mas apresenta áudio distorcido. Qual conclusão é adequada?",
+                "Uma IA selecionou automaticamente trechos de uma entrevista, mas retirou informações essenciais. Qual atitude é profissional?",
+                "Organize a aprovação final de uma edição comercial.",
+                "Qual princípio resume uma edição audiovisual profissional com auxílio de IA?"
+              ]
+            }
+          ],
+          "slug": "audio-inteligencia-artificial-e-exportacao"
+        }
+      ]
+    },
+    {
+      "nome": "Conteúdo que vende",
+      "ordem": 5,
+      "unidades": [
+        {
+          "nome": "Anúncios e criativos comerciais",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "A diferença entre conteúdo e anúncio",
+              "cards": [
+                "Um conteúdo orgânico é distribuído sem pagamento direto pela sua veiculação. Um anúncio pago utiliza investimento para alcançar determinado público.",
+                "Um criativo é a peça de comunicação utilizada em uma campanha. Ele pode combinar vídeo, imagem, texto, narração e chamada para ação.",
+                "O Papo avisa: investir dinheiro na divulgação não transforma automaticamente um conteúdo ruim em um anúncio eficiente."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual característica diferencia um anúncio pago de uma publicação orgânica?",
+                "Uma peça visual ou audiovisual utilizada em uma campanha pode ser chamada de ___.",
+                "Uma pizzaria quer divulgar seu novo cardápio digital. Qual criativo está mais alinhado ao objetivo?",
+                "Organize o planejamento inicial de um criativo publicitário.",
+                "Um anúncio possui boa qualidade visual, mas não explica o produto. Qual problema precisa ser corrigido?",
+                "Um anúncio precisa estar alinhado ao público e ao ___ da campanha."
+              ]
+            },
+            {
+              "nome": "Criando anúncios persuasivos",
+              "cards": [
+                "AIDA é um modelo de comunicação que representa quatro etapas: atenção, interesse, desejo e ação.",
+                "Comece despertando atenção. Apresente informações relevantes, demonstre benefícios e ofereça um próximo passo claro.",
+                "Persuasão não significa manipulação. Utilize benefícios reais, demonstrações verificáveis e condições comerciais transparentes."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "O que significa a sigla AIDA?",
+                "No modelo AIDA, a primeira etapa busca despertar a ___ do público.",
+                "Qual argumento apresenta um benefício realista de um sistema de agendamento?",
+                "Organize as quatro etapas do modelo AIDA.",
+                "Qual prática deve ser evitada em um anúncio?",
+                "A comunicação persuasiva deve apresentar benefícios com ___."
+              ]
+            },
+            {
+              "nome": "Medindo o desempenho dos criativos",
+              "cards": [
+                "Impressões representam exibições do anúncio. Cliques representam interações de clique registradas conforme os critérios da plataforma.",
+                "CTR é a taxa de cliques. Divida a quantidade de cliques pelas impressões e multiplique por 100.",
+                "CPA é o custo por aquisição ou ação definida. Divida o investimento pela quantidade de aquisições registradas. Uma boa métrica deve ser interpretada conforme o objetivo da campanha."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Um anúncio fictício recebeu 1000 impressões e 50 cliques. Qual foi seu CTR?",
+                "Para calcular o CTR, divida os cliques pelas ___.",
+                "Em uma campanha fictícia, foram investidos R$ 200 e registradas 10 aquisições. Qual foi o CPA?",
+                "Organize uma análise de desempenho publicitário.",
+                "Um anúncio recebeu muitos cliques, mas nenhuma venda. Qual conclusão é adequada?",
+                "Uma campanha sem aquisições possui um CPA não ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Criador de anúncios inteligentes",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Uma loja de roupas deseja divulgar seu catálogo digital. Qual estrutura publicitária é mais adequada?",
+                "A última etapa do modelo AIDA é a ___.",
+                "Um criativo fictício recebeu 2000 impressões e 80 cliques. Qual foi seu CTR?",
+                "Organize um processo de criação e avaliação de um anúncio.",
+                "Uma campanha fictícia investiu R$ 300 e registrou 15 aquisições. Qual foi o CPA?",
+                "Uma afirmação publicitária sobre determinado produto precisa ser verdadeira e ___.",
+                "Dois anúncios foram exibidos para públicos diferentes. Um obteve mais cliques. O que considerar?",
+                "Uma IA sugeriu utilizar uma avaliação fictícia como prova de satisfação dos clientes. Qual atitude é adequada?",
+                "Organize um teste que compara duas versões de um criativo.",
+                "Qual princípio representa uma estratégia publicitária profissional?"
+              ]
+            }
+          ],
+          "slug": "anuncios-e-criativos-comerciais"
+        },
+        {
+          "nome": "UGC e conteúdo autêntico",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "O que é UGC?",
+              "cards": [
+                "UGC significa User Generated Content, ou conteúdo gerado pelo usuário. Avaliações, fotografias e vídeos produzidos por consumidores são exemplos.",
+                "No mercado publicitário, também existem criadores contratados para produzir conteúdos com linguagem natural e formato semelhante ao UGC.",
+                "Um conteúdo contratado não deve fingir ser uma recomendação espontânea. Identifique sua natureza publicitária quando necessário."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "O que significa UGC?",
+                "Uma avaliação espontânea produzida por um consumidor pode ser um exemplo de ___.",
+                "Qual situação representa conteúdo publicitário no estilo UGC?",
+                "Organize a produção de um conteúdo publicitário no estilo UGC.",
+                "Uma loja deseja reutilizar um vídeo produzido espontaneamente por um consumidor em uma campanha. O que fazer?",
+                "A comunicação no estilo UGC costuma utilizar uma linguagem mais ___."
+              ]
+            },
+            {
+              "nome": "Demonstrações, experiências e prova social",
+              "cards": [
+                "Uma demonstração mostra como um produto funciona. Um depoimento relata uma experiência verdadeira de alguém que utilizou o produto.",
+                "Prova social utiliza experiências e avaliações autênticas para ajudar outras pessoas a conhecer uma oferta.",
+                "A IA pode criar personagens e demonstrações ilustrativas. Ela não deve ser utilizada para inventar consumidores satisfeitos e apresentar suas experiências como reais."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual é a principal diferença entre uma demonstração e um depoimento?",
+                "Avaliações autênticas de consumidores podem funcionar como prova ___.",
+                "Você ainda não utilizou um produto, mas foi contratado para produzir um vídeo sobre ele. Qual abordagem é adequada?",
+                "Organize a produção de uma demonstração comercial.",
+                "Um cliente solicita um vídeo com um avatar que afirma ter comprado e aprovado um produto. Essa experiência nunca aconteceu. Qual alternativa oferecer?",
+                "Uma experiência apresentada como depoimento real precisa ser ___."
+              ]
+            },
+            {
+              "nome": "Treino: Criando um conteúdo comercial no estilo UGC",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: Especialista em conteúdo autêntico",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Qual conteúdo apresenta uma abordagem comercial transparente no estilo UGC?",
+                "A utilização comercial de um vídeo produzido por terceiros exige verificar suas ___ de uso.",
+                "Uma empresa não possui avaliações de clientes. Qual alternativa ajuda a demonstrar credibilidade?",
+                "Organize a preparação de um vídeo comercial no estilo UGC.",
+                "Qual recurso ajuda a apresentar uma bolsa de maneira útil para consumidores?",
+                "Uma demonstração comercial deve representar o produto de maneira ___.",
+                "Um criador apresenta uma opinião sobre um produto recebido gratuitamente de uma empresa. Qual informação merece atenção?",
+                "Uma IA criou uma imagem mais atraente de um produto, mas modificou suas características. O que fazer?",
+                "Organize a reutilização comercial de um depoimento verdadeiro.",
+                "Qual princípio resume uma produção responsável no estilo UGC?"
+              ]
+            }
+          ],
+          "slug": "ugc-e-conteudo-autentico"
+        },
+        {
+          "nome": "Vendendo produção audiovisual como serviço",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Transformando habilidades em serviços",
+              "cards": [
+                "Você pode oferecer serviços como criação de roteiros, edição de vídeos, animações, demonstrações de produtos e produção de criativos comerciais.",
+                "Defina exatamente o que será entregue. Informe quantidade de vídeos, duração aproximada, formatos, materiais necessários e revisões incluídas.",
+                "Um portfólio com projetos demonstrativos próprios pode ajudar potenciais clientes a avaliar suas habilidades, mesmo antes de suas primeiras contratações."
+              ],
+              "ordem": 1,
+              "minutos": 5,
+              "perguntas": [
+                "Qual serviço utiliza diretamente as habilidades desenvolvidas neste curso?",
+                "O conjunto de trabalhos utilizados para demonstrar suas habilidades é chamado de ___.",
+                "Qual descrição apresenta um serviço com escopo mais claro?",
+                "Organize a criação de uma oferta de produção audiovisual.",
+                "Uma pizzaria deseja divulgar seus sabores, mas não possui fotografias próprias. Como conduzir o projeto?",
+                "O ___ de um serviço estabelece aquilo que está incluído na entrega."
+              ]
+            },
+            {
+              "nome": "Calculando o preço de uma produção",
+              "cards": [
+                "O preço de uma produção pode considerar tempo de trabalho, custos de ferramentas, licenciamento, complexidade, revisões e margem desejada.",
+                "Em um exemplo fictício, uma produção utiliza R$ 30 em recursos e quatro horas de trabalho avaliadas em R$ 40 por hora. O custo considerado é de R$ 190.",
+                "Não confunda preço com lucro. O dinheiro recebido também precisa cobrir os custos e demais despesas relacionadas ao serviço."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Em um exemplo fictício, você utiliza três horas de trabalho avaliadas em R$ 50 por hora e R$ 40 em ferramentas. Qual é o custo considerado?",
+                "O valor recebido por uma produção precisa cobrir seus ___ antes de representar lucro.",
+                "Um projeto fictício foi vendido por R$ 300 e possui custos totais de R$ 180. Qual é a diferença entre receita e custos?",
+                "Organize a definição de um preço para um projeto audiovisual.",
+                "Um cliente solicita cinco revisões adicionais além das condições combinadas. Qual atitude é profissional?",
+                "O preço de um projeto deve considerar seu nível de ___."
+              ]
+            },
+            {
+              "nome": "Treino: Vendendo um pacote de vídeos",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão final: Produtor de conteúdo profissional",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Uma pizzaria solicita um vídeo para divulgar seu cardápio digital. Qual planejamento reúne as principais habilidades deste curso?",
+                "O elemento inicial que desperta atenção e introduz o conteúdo é chamado de ___.",
+                "Um projeto fictício possui custos totais de R$ 240 e foi vendido por R$ 400. Qual é a diferença entre a receita e os custos?",
+                "Organize o fluxo de um projeto audiovisual, desde o entendimento do cliente até a entrega.",
+                "Um cliente solicita um depoimento falso utilizando um avatar realista. Qual alternativa é adequada?",
+                "Um indicador que acompanha a permanência do público ao longo de um vídeo é a ___.",
+                "Um anúncio fictício recebeu 5000 impressões e 150 cliques. Qual foi seu CTR?",
+                "Um cliente contratou apenas a produção de quatro vídeos e pergunta por que você ainda não criou campanhas de anúncios. Como responder?",
+                "Organize o controle de qualidade final de um vídeo comercial.",
+                "Você concluiu o curso de Vídeo e Conteúdo com IA. Qual princípio deve orientar seus próximos projetos?"
+              ]
+            }
+          ],
+          "slug": "vendendo-producao-audiovisual-como-servico"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1809 @@
+{
+  "trilha": "inteligencia-artificial",
+  "secao": {
+    "numero": 3,
+    "nome": "IA no dia a dia"
+  },
+  "unidades": [
+    {
+      "nome": "Estude sem entregar o raciocínio pra IA",
+      "licoes": [
+        {
+          "nome": "Descubra onde você trava",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Quando você erra várias questões do mesmo assunto, procure o ponto em que as tentativas começam a dar errado. O número de acertos sozinho não mostra isso.",
+            "Peça à IA uma pergunta curta e explique como pensou. Assim fica mais fácil descobrir se faltou entender a ideia ou se o problema apareceu na hora de aplicar."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma aprendiz de papelaria sabe fazer a conta do desconto, mas às vezes usa o valor de outro produto. Que treino mira a dificuldade dela?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Repetir a tabuada antes de ler os preços"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar o preço sobre o qual vale o desconto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir apenas o total no gabarito"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O erro começa na escolha do valor. Conferir só o total revela que algo deu errado, mas não mostra se ela escolheu o produto certo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um aluno de um curso de informática reconhece os atalhos na apostila, mas não sabe quando usar cada um. Uma pergunta pra localizar essa dificuldade faz parte do ___.",
+              "opcoes": [
+                "gabarito",
+                "diagnóstico",
+                "certificado"
+              ],
+              "resposta": "diagnóstico",
+              "explicacao": "O diagnóstico identifica o que já foi entendido e o que merece treino. O gabarito mostra a resposta esperada, mas não revela sozinho onde o aluno travou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No treinamento de uma padaria, duas pessoas responderam errado sobre qual encomenda sai primeiro. Uma não leu o horário e a outra confundiu retirada com entrega. Como a instrutora usa a IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pede uma questão curta pra cada dificuldade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pede a mesma explicação geral pras duas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pede uma lista maior de horários pra decorar"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "As perguntas separadas ajudam a testar causas diferentes. Uma explicação geral pode repetir justamente a parte que cada pessoa já entendeu."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma aprendiz de gráfica lê bem em centímetros, mas erra ao passar medidas pra milímetros. Organize um estudo que mostre o ponto exato da dúvida.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Treinar com outra medida a partir do ponto em que houve confusão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Tentar uma conversão curta explicando a operação escolhida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comparar o raciocínio com um exemplo conferido pela instrutora"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A tentativa mostra como ela escolheu a operação. Comparar só números finais pode esconder que ela confundiu multiplicar e dividir."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num curso de fotografia, a aluna acertou qual foto está mais escura, mas disse que chutou. Como testar se ela consegue reconhecer o mesmo caso de novo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Marcar o conteúdo como dominado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir que repita a alternativa que marcou"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mostrar outro par e pedir que justifique"
+                },
+                {
+                  "id": "d",
+                  "texto": "Entregar a resposta antes de mostrar as fotos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um exemplo novo com justificativa dá evidência de compreensão. Repetir a letra da primeira questão pode mostrar só que ela lembrou o chute."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma aluna de costura entende o que é margem de costura, mas esquece de incluí-la ao marcar o tecido. Qual retorno vale pedir à IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Outra definição de margem de costura"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma situação pra praticar onde marcar a margem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um resumo sobre todos os tipos de tecido"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A dificuldade está em aplicar a ideia na marcação. Outra definição pode repetir o que ela já sabe sem treinar a tarefa que falhou."
+            }
+          ]
+        },
+        {
+          "nome": "Tente lembrar antes de ver a resposta",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Recuperação ativa é tentar trazer uma ideia à memória antes de consultar o material. Ela mostra o que você consegue explicar sem ter a resposta na frente.",
+            "Se travar, peça uma pista pequena. Depois de usar a pista, tente um exemplo novo pra ver se consegue avançar com menos ajuda."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma florista quer lembrar os cuidados de três plantas estudados num curso. Como usar a IA sem receber as respostas antes da tentativa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir um resumo pra ler durante cada pergunta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir perguntas e responder antes da correção"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir uma tabela que já indique o cuidado certo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A tentativa mostra o que ela consegue lembrar sozinha. Ler o resumo enquanto responde testa mais a consulta do que a lembrança."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "No treino de atendimento de uma locadora, a funcionária ficou em dúvida. Antes do gabarito, ela pede uma ___ que aponte onde procurar sem resolver o caso.",
+              "opcoes": [
+                "pista",
+                "nota",
+                "resposta"
+              ],
+              "resposta": "pista",
+              "explicacao": "Uma pista orienta a próxima tentativa. Receber a resposta completa tira a chance de a funcionária construir a solução."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um aluno de culinária leu três vezes a explicação sobre ajustar porções. Ele quer saber se consegue aplicar a ideia. Qual desafio cabe agora?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ajustar uma receita nova sem olhar a solução"
+                },
+                {
+                  "id": "b",
+                  "texto": "Copiar mais uma vez a receita do exemplo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reler a definição enquanto marca a resposta"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O caso novo exige usar a ideia pessoalmente. Copiar a receita conhecida pode parecer fácil mesmo quando a proporção ainda não foi entendida."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma aprendiz de sebo confunde quando oferecer reserva e quando oferecer encomenda. A lojista separou casos fictícios. Organize o treino sem deixar a regra à vista.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir a decisão usando a regra da loja"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher uma ação pro primeiro caso sem consultar a regra"
+                },
+                {
+                  "id": "c",
+                  "texto": "Responder a outro caso sem olhar a correção anterior"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c"
+              ],
+              "explicacao": "A primeira tentativa mostra o que foi lembrado. Depois da conferência, o caso novo verifica se o ajuste foi aprendido, em vez de só repetido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa oficina, um aprendiz acertou o procedimento de devolução depois de receber uma pista. Como separar o que ele aprendeu do que a pista entregou?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Registrar que ele já faz tudo sozinho"
+                },
+                {
+                  "id": "b",
+                  "texto": "Repetir o mesmo caso com a mesma pista"
+                },
+                {
+                  "id": "c",
+                  "texto": "Testar outro caso sem mostrar a pista"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um caso equivalente sem ajuda mostra o que ele consegue recuperar depois. Repetir a mesma pista não verifica se ela ainda é necessária."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma aluna de planilhas quer treinar qual fórmula escolher, e não decorar o nome de três fórmulas. O que ela pede à IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Situações curtas pra escolher e justificar uma fórmula"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma lista de fórmulas com a ordem alfabética"
+                },
+                {
+                  "id": "c",
+                  "texto": "Três respostas prontas pra copiar no caderno"
+                },
+                {
+                  "id": "d",
+                  "texto": "Um glossário sem exemplos de uso"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Escolher e justificar liga a fórmula ao problema. O glossário pode servir de consulta, mas não testa se ela sabe quando aplicar cada opção."
+            }
+          ]
+        },
+        {
+          "nome": "Transforme feedback em nova tentativa",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Feedback bom aponta um acerto e um ponto específico pra melhorar. “Está errado” não explica que parte do raciocínio vale revisar.",
+            "Confira o feedback com o material do curso quando houver dúvida. A IA pode corrigir com confiança e ainda assim usar uma regra diferente da ensinada."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma aluna de um curso de confeitaria acertou o número de porções, mas não soube justificar a divisão. Qual retorno ajuda a estudar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma nota pela aparência da resposta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma dica sobre o passo da divisão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma resposta pronta pra decorar"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A dica aponta o trecho que falta entender. Decorar a solução pode conservar o número certo sem ajudar a repetir o raciocínio."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma aprendiz de atendimento recebeu “Você confirmou o dia, mas faltou indicar o local”. Esse comentário específico é um ___.",
+              "opcoes": [
+                "prazo",
+                "cadastro",
+                "feedback"
+              ],
+              "resposta": "feedback",
+              "explicacao": "A frase mostra um acerto e o ponto que falta corrigir. Um prazo diria quando entregar, não o que melhorar na resposta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num curso de edição de vídeo, a IA corrigiu o aluno usando uma regra diferente da apostila. O que o aluno faz antes de aceitar a correção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Confere a regra e leva a divergência à instrutora"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aceita a IA porque a explicação foi maior"
+                },
+                {
+                  "id": "c",
+                  "texto": "Repete a pergunta até a IA concordar"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A apostila e a instrutora ajudam a esclarecer qual regra vale no exercício. Perguntar várias vezes até obter concordância não verifica qual explicação está certa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma aluna de um curso de vendas misturou preço unitário e valor total numa simulação de papelaria. Organize a revisão do erro.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Resolver outro orçamento com quantidade diferente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar na tentativa onde o preço unitário virou total"
+                },
+                {
+                  "id": "c",
+                  "texto": "Refazer o trecho explicando o que cada valor representa"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Encontrar o ponto da troca orienta a correção. Um segundo orçamento mostra se ela entendeu a diferença, em vez de só copiar o primeiro."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um aprendiz de bicicletaria pede feedback sobre uma explicação que deu. A IA responde “Muito bom!”. Como ele consegue um retorno que dê pra usar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pede mais elogios no mesmo estilo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pede uma nota maior e uma resposta curta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pede que aponte um acerto e um trecho confuso"
+                },
+                {
+                  "id": "d",
+                  "texto": "Pede que reescreva tudo sem comentar a tentativa"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um acerto e um trecho confuso mostram o que manter e onde mexer. Uma nota sozinha não identifica que parte da explicação precisa de revisão."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma aluna de marketing copiou uma resposta corrigida e ficou com a frase certa. Que evidência ainda falta pra dizer que ela entendeu?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma justificativa dela num caso parecido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma cópia com a formatação da professora"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma versão escrita com palavras mais difíceis"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Explicar um caso parecido mostra que ela consegue aplicar a correção. A apresentação da cópia não diz quem fez o raciocínio."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: pratique até conseguir explicar",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa loja de tintas, um aprendiz sabe onde fica a tabela de rendimento, mas escolhe a linha errada quando muda o acabamento. Que treino começa pelo problema certo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Localizar a tabela em outra página do manual"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher a linha certa em dois acabamentos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Decorar os valores da primeira linha"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A atividade testa como o acabamento orienta a escolha da linha. Decorar um rendimento isolado não ensina a consultar os outros casos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Num curso de desenho, a aluna fechou a apostila e tentou explicar como localizar a linha do horizonte. Ela treinou a recuperação ___.",
+              "opcoes": [
+                "assistida",
+                "passiva",
+                "ativa"
+              ],
+              "resposta": "ativa",
+              "explicacao": "Ela tentou trazer a ideia à memória sem ler. Reler a definição seria uma atividade diferente e não mostraria o que ela recorda sozinha."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma vendedora nova de uma loja de tecidos quer aprender a comparar duas fichas de produto. Monte um treino que permita descobrir se ela consegue fazer isso sozinha.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar outro par de fichas sem olhar a explicação anterior"
+                },
+                {
+                  "id": "b",
+                  "texto": "Fazer uma primeira comparação e explicar o que olhou"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir o critério que faltou com a responsável"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A primeira tentativa expõe a lacuna, e o segundo par testa se ela aplicou o ajuste. Repetir só o par já corrigido pode mostrar memória da resposta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num treinamento de uma loja de flores, a IA avaliou um pedido como incompleto por falta de endereço. A regra da loja diz que retirada no balcão dispensa endereço. Como seguir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conferir o tipo de pedido e a regra da loja"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aceitar a avaliação e pedir o endereço sempre"
+                },
+                {
+                  "id": "c",
+                  "texto": "Desconsiderar todas as orientações da loja"
+                },
+                {
+                  "id": "d",
+                  "texto": "Marcar incompleto porque a IA respondeu primeiro"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A regra muda conforme a modalidade, então é preciso confirmar qual caso foi avaliado. Exigir endereço sempre ignora a condição de retirada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma aprendiz de cinema errou uma pergunta difícil. Ela quer continuar sem receber a solução. Qual pedido mantém o raciocínio com ela?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mostre logo todas as opções corretas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reescreva minha resposta como se estivesse certa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Dê uma pista sobre o que devo observar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A pista ajuda a olhar pro detalhe relevante mantendo a decisão com a aprendiz. Mostrar as opções certas encerra a tentativa antes de ela raciocinar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Na simulação de uma loja de informática, um aprendiz explicou por que escolheu um cabo. Além da alternativa marcada, a instrutora agora pode avaliar o ___.",
+              "opcoes": [
+                "estoque",
+                "raciocínio",
+                "formato"
+              ],
+              "resposta": "raciocínio",
+              "explicacao": "A justificativa mostra a ligação entre a necessidade e a escolha. A formatação da resposta não diz se o critério usado foi adequado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num curso de jardinagem, a IA deu a mesma explicação a quem confundiu dois nomes de plantas e a quem não entendeu por que elas precisam de cuidados diferentes. O que muda a próxima rodada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Fazer a mesma pergunta com menos palavras"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar um treino de nomes de um treino de cuidados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aplicar um desafio longo com todos os temas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Os dois treinos atacam dificuldades diferentes. Encurtar a mesma pergunta pode manter sem diagnóstico a diferença entre nomear e explicar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de música quer avaliar se os alunos entenderam um ritmo, sem deixar a solução tocar antes da tentativa. Organize a prática.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Tocar outra sequência parecida depois da correção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Tentar a primeira sequência sem ouvir a solução"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comparar a tentativa com o exemplo conferido pela professora"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Tentar primeiro mostra o que o aluno consegue recuperar. Ouvir a solução antes pode facilitar a imitação sem mostrar se ele entende a sequência."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma atendente de uma loja de móveis resolveu um caso com ajuda. Uma semana depois, acertou outro sem pista e explicou a decisão. Qual evidência é mais forte?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O acerto explicado no caso novo"
+                },
+                {
+                  "id": "b",
+                  "texto": "A quantidade de pistas que recebeu"
+                },
+                {
+                  "id": "c",
+                  "texto": "A extensão da solução que leu"
+                },
+                {
+                  "id": "d",
+                  "texto": "O nome do aplicativo usado no treino"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Resolver e justificar outro caso sem ajuda dá evidência de aplicação. Contar pistas informa como foi o treino, mas não mostra o que ficou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma turma de design praticou escolha de contraste. A IA deu feedback sobre a cor e a turma quer perceber se a correção vale pra outra tela. Qual atividade fecha a revisão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Copiar a combinação da primeira tela"
+                },
+                {
+                  "id": "b",
+                  "texto": "Decorar os nomes das cores sugeridas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Avaliar outra tela e justificar o ajuste"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O novo caso verifica se a turma aprendeu a observar legibilidade. Copiar uma combinação pronta pode funcionar naquela tela e falhar em outra."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Escreva e revise sem perder o sentido",
+      "licoes": [
+        {
+          "nome": "Organize as ideias antes de escrever",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um esboço coloca as ideias principais à vista antes de virar texto. Isso ajuda a perceber se faltou um dado ou se há um detalhe fora do assunto.",
+            "Comece pensando no que o leitor precisa saber ou fazer. Deixe a escolha das palavras pro momento em que a direção da mensagem estiver clara."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma associação vai convidar vizinhos pra limpar a praça. Antes de escrever, o grupo confirma dia, ponto de encontro e o que levar. Qual estrutura serve de rascunho?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "História da praça, fotos e comentários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Convite, data, encontro e materiais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Título, slogans e nomes dos apoiadores"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A estrutura junta o que a pessoa precisa pra participar. Slogans podem ajudar na divulgação, mas não dizem onde encontrar o grupo ou o que levar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de escrever um anúncio, a loja de calçados escreveu só “motivo da mudança, novo horário, canal de dúvidas”. Ela preparou um ___.",
+              "opcoes": [
+                "esboço",
+                "depoimento",
+                "comprovante"
+              ],
+              "resposta": "esboço",
+              "explicacao": "A lista organiza o recado sem ser a versão pronta. Um comprovante registraria algo que já aconteceu."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de artes quer divulgar uma aula aberta. O esboço tem data, local e atividade, mas termina sem dizer como participar. O que falta acrescentar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A fonte usada no cartaz"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um parágrafo sobre a história da escola"
+                },
+                {
+                  "id": "c",
+                  "texto": "O caminho pra participar da aula"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O leitor precisa saber se deve se inscrever ou se pode só aparecer. Contar a história da escola não esclarece essa ação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma equipe de futsal quer escrever um recado com os detalhes de um treino em outro local. Organize a preparação do rascunho.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Redigir o recado com as informações reunidas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar a mudança principal: o treino será em outro local"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar endereço, horário e instrução de chegada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A mudança define o centro do recado e os demais dados sustentam o texto. Redigir primeiro pode levar a preencher o endereço com uma suposição."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de móveis quer pedir indicações de transportadoras num grupo. A IA montou um esboço de um anúncio de venda. Qual retorno coloca o texto no rumo certo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Organize a pergunta em torno das indicações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Inclua mais fotos no anúncio de venda"
+                },
+                {
+                  "id": "c",
+                  "texto": "Faça o anúncio com um título mais curto"
+                },
+                {
+                  "id": "d",
+                  "texto": "Troque os móveis anunciados por outros"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O retorno corrige o objetivo antes de mexer na redação. Um anúncio menor ainda seria uma venda, e não um pedido de indicações."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma sorveteria quer escrever um recado de amanhã. No esboço, há uma explicação sobre a receita e uma nota sobre o horário especial. Se só couber o que afeta a visita, o que fica?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A curiosidade sobre a receita"
+                },
+                {
+                  "id": "b",
+                  "texto": "O horário especial de amanhã"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma descrição da decoração da loja"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O horário muda quando a pessoa pode ir à loja. A história da receita pode interessar, mas não orienta essa visita."
+            }
+          ]
+        },
+        {
+          "nome": "Revise sem trocar os fatos",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "A IA pode cortar repetições ou simplificar a frase. Peça pra preservar nomes, números e condições que já foram aprovados.",
+            "Compare a saída com a fonte antes de usar. Vale ler os pontos que mudariam a decisão da pessoa, como prazo, local ou exceção."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina escreveu “orçamento sem custo, reparo cobrado à parte”. Na revisão, a IA deixou só “serviço sem custo”. O que precisa voltar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A diferença entre orçamento e reparo"
+                },
+                {
+                  "id": "b",
+                  "texto": "O tamanho da primeira frase do aviso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma descrição dos custos de todas as peças"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A revisão apagou uma condição importante e passou a sugerir reparo grátis. Aumentar a frase não recupera necessariamente essa diferença."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma clínica trocou “compareça com antecedência” por “chegue um pouco antes” e manteve os demais dados. Foi uma mudança de ___.",
+              "opcoes": [
+                "endereço",
+                "redação",
+                "regra de acesso"
+              ],
+              "resposta": "redação",
+              "explicacao": "A frase mudou de forma e preservou a orientação de chegar antes. Uma mudança de regra alteraria o que a pessoa precisa fazer."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A data aprovada de uma feira é domingo. O texto revisado diz sábado, mas ficou bem mais fácil de ler. Você publica?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, porque o texto está mais claro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, se o título também falar em sábado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Só após corrigir a data e conferir o aviso"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A clareza só ajuda se orientar pro dia certo. Repetir sábado no título reforçaria o erro em vez de resolver a divergência."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de mochilas quer simplificar o texto que explica a retirada. O portão e o horário precisam ficar iguais. Organize a revisão usando o aviso aprovado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir portão e horário na nova versão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Marcar no original o portão e o horário confirmados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir frases mais simples, preservando os dados marcados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Marcar os dados orienta o pedido e dá o que conferir depois. Pedir apenas pra simplificar deixa a IA decidir quais detalhes cortar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de dança mandou “A turma de terça tem reposição, a de quinta mantém a aula normal”. A revisão diz “Todas as turmas terão reposição”. Qual edição é necessária?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trocar “todas” por “algumas” sem citar os dias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Restaurar a diferença entre terça e quinta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Acrescentar uma frase simpática no começo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Remover a reposição e deixar só a saudação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Os dias definem qual orientação vale pra cada turma. Dizer “algumas” evita generalizar, mas ainda obriga as famílias a perguntar de qual turma se trata."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de vasos pediu tom mais amigável. A IA adicionou que a retirada é gratuita, e a loja nunca falou de taxa. Que retorno preserva a revisão útil?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mantenha o tom e retire a alegação de gratuidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Troque “gratuita” por “sem custo adicional”"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mantenha a promessa e acrescente uma nota"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O tom era o ajuste desejado. Trocar por uma frase equivalente deixa no texto a mesma promessa que a loja não confirmou."
+            }
+          ]
+        },
+        {
+          "nome": "Adapte a mensagem pro público e pro canal",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "O jeito de escrever depende de quem recebe. Uma pessoa que chegou agora pode precisar de um detalhe que todo mundo do grupo já conhece.",
+            "Cada canal muda a leitura. Na portaria, o aviso precisa funcionar sozinho. Num grupo, pode fazer sentido mandar um endereço clicável ou responder a uma dúvida recente."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A academia publicou no grupo “A aula mudou pra sala de sempre do segundo andar”. O aviso da entrada será lido por alunos novos. Como adaptar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter “sala de sempre” em letras maiores"
+                },
+                {
+                  "id": "b",
+                  "texto": "Informar o nome ou o número da sala"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar a frase por “falamos no grupo”"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A identificação da sala dá informação a quem não conhece a rotina. Aumentar a frase vaga melhora a leitura visual, mas não revela qual sala procurar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma papelaria manteve a mesma data e falou de forma mais direta no recado de balcão. Ela ajustou o ___ ao público.",
+              "opcoes": [
+                "arquivo",
+                "estoque",
+                "tom"
+              ],
+              "resposta": "tom",
+              "explicacao": "O tom é o jeito de falar. A data e o estoque pertencem ao conteúdo do recado e não precisaram mudar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um estúdio de foto quer usar como cartaz uma mensagem que termina em “clique no endereço abaixo”. O cartaz vai ficar no corredor. O que muda?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Escrever o endereço no próprio cartaz"
+                },
+                {
+                  "id": "b",
+                  "texto": "Imprimir o botão sem mostrar o endereço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Manter só a frase que pede o clique"
+                },
+                {
+                  "id": "d",
+                  "texto": "Trocar o endereço pela foto do estúdio"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O texto precisa permitir a consulta no papel. Um botão impresso sem endereço não oferece a interação que a frase promete."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de quadrinhos vai transformar um lembrete do grupo em aviso de vitrine. Organize a adaptação pra quem nunca viu a conversa.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Ler o aviso sozinho e conferir se data e local bastam pra entender"
+                },
+                {
+                  "id": "b",
+                  "texto": "Marcar o que no lembrete depende de mensagens anteriores"
+                },
+                {
+                  "id": "c",
+                  "texto": "Incluir no aviso os detalhes confirmados que o grupo já conhecia"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Identificar as referências internas mostra o que precisa ser explicado. Copiar a mensagem inteira pode conservar frases que só fazem sentido no grupo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um brechó costuma brincar com seguidores antigos. Pra receber pessoas que chegaram por um anúncio, quer explicar a primeira visita. Qual frase funciona sem contexto prévio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Já sabe o caminho de sempre, né?"
+                },
+                {
+                  "id": "b",
+                  "texto": "O clube do garimpo se encontra no lugar de sempre"
+                },
+                {
+                  "id": "c",
+                  "texto": "Entre pela galeria e suba pro primeiro andar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A instrução ensina o caminho a quem não conhece o local. Uma brincadeira sobre “de sempre” depende de uma experiência que a pessoa ainda não teve."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A recepção de uma escola de música quer avisar os responsáveis sobre um cancelamento hoje. O mesmo texto vai pro mural amanhã, como registro. Qual adaptação evita confusão no mural?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trocar o nome da aula por um título genérico"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar a data do cancelamento no lugar de “hoje”"
+                },
+                {
+                  "id": "c",
+                  "texto": "Manter “hoje” e aumentar a fonte no mural"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A data continua clara quando o aviso é lido em outro dia. Aumentar “hoje” deixa a palavra mais visível, mas não corrige a referência de tempo."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: escreva uma vez e adapte com cuidado",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pastelaria vai informar que sexta haverá só retirada. A IA escreveu que todas as entregas foram suspensas por tempo indeterminado. Que edição devolve o sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Dizer que a mudança vale apenas pra sexta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter a suspensão e trocar o tom do aviso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apagar a opção de retirada da mensagem"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A sexta delimita a mudança e a retirada continua disponível. Melhorar o tom da suspensão geral ainda informaria uma regra diferente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um centro cultural vai publicar o mesmo convite na bio e num cartaz. Ele encurtou o da bio e pôs o endereço por extenso no papel. Adaptou o texto a cada ___.",
+              "opcoes": [
+                "gabarito",
+                "horário",
+                "canal"
+              ],
+              "resposta": "canal",
+              "explicacao": "A bio e o cartaz são meios diferentes de leitura. O horário do evento pode continuar igual nas duas peças."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de aquários quer avisar clientes sobre a retirada em outra unidade. Vai mandar a versão no grupo e afixar outra no balcão. Monte o fluxo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir os dados nos dois avisos e revisar cada um no seu canal"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar a unidade, o endereço e o período da mudança"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escrever as duas versões com base nos mesmos fatos"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A base comum evita que as versões orientem pra lugares diferentes. Aprovar só a mensagem do grupo deixaria o texto do balcão sem checagem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma papelaria anuncia uma oficina de encadernação. O esboço diz “sábado, no balcão”, mas a pessoa precisa reservar pelo telefone antes de ir. Que parte falta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma história sobre encadernação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma frase sobre os materiais da loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma orientação pra reservar por telefone"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A orientação diz o que fazer antes de aparecer no balcão. Falar dos materiais da loja não substitui a reserva."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de velas pediu um aviso com a condição “retirada após confirmação”. A revisão ficou “retire assim que pedir”. Qual versão da regra vale?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A retirada pode acontecer após o pedido"
+                },
+                {
+                  "id": "b",
+                  "texto": "A retirada depende da confirmação"
+                },
+                {
+                  "id": "c",
+                  "texto": "A retirada fica livre durante todo o dia"
+                },
+                {
+                  "id": "d",
+                  "texto": "A retirada acontece antes da confirmação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A confirmação é o marco aprovado pra retirada. Tratar o pedido como suficiente pode fazer a pessoa chegar antes de a loja liberar a compra."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de gerar o texto de uma feira de plantas, a equipe anotou objetivo, público, local e ação esperada. Usou essas notas como ___ do anúncio.",
+              "opcoes": [
+                "esboço",
+                "depoimento",
+                "resultado publicado"
+              ],
+              "resposta": "esboço",
+              "explicacao": "As notas organizam o que vai entrar no anúncio. O resultado publicado ainda precisa ser escrito e conferido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica quer escrever um aviso pro corredor sem expor quais pacientes têm consulta. O rascunho veio com nomes e a direção da recepção. O que fica?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A direção da recepção, sem nomes"
+                },
+                {
+                  "id": "b",
+                  "texto": "A direção e os primeiros nomes"
+                },
+                {
+                  "id": "c",
+                  "texto": "A lista de nomes com as iniciais da equipe"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "No corredor, o público só precisa saber aonde ir. Manter primeiros nomes ainda liga pessoas a um atendimento sem ajudar na orientação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma confeitaria quer tirar o tom formal do aviso. O horário de fechamento e a exceção de domingo devem permanecer. Organize a checagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Pedir uma versão em tom de conversa mantendo as condições"
+                },
+                {
+                  "id": "b",
+                  "texto": "Marcar o horário e a exceção no aviso aprovado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Testar se o texto novo orienta certo num dia comum e no domingo"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c"
+              ],
+              "explicacao": "As marcações fixam o que precisa continuar. Ler só como cliente de um dia comum pode deixar passar a perda da exceção de domingo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de eletrônicos usa abreviações no chat interno. Um recado público sobre deixar o aparelho na loja saiu com a mesma sigla desconhecida. Que revisão atende quem vem pela primeira vez?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Escrever o nome do local por extenso"
+                },
+                {
+                  "id": "b",
+                  "texto": "Colocar a sigla em todas as linhas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mover a sigla pro início da mensagem"
+                },
+                {
+                  "id": "d",
+                  "texto": "Completar o aviso com termos internos da equipe"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O nome completo dá a referência a quem não participou do chat. Antecipar a sigla não explica seu significado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de skate quer divulgar uma sessão aberta. Um texto longo tem data, local e idade mínima confirmados. Um texto curto perde a idade. Como aproveitar a versão curta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar curta e responder sobre idade depois"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter o corte e trocar apenas o título"
+                },
+                {
+                  "id": "c",
+                  "texto": "Repor a idade e cortar um detalhe secundário"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A idade mínima muda quem pode participar, então precisa permanecer. Responder só depois pode fazer alguém planejar uma ida sem saber que não poderá participar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Pesquise e organize tarefas",
+      "licoes": [
+        {
+          "nome": "Comece a pesquisa por uma pergunta",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma pergunta de pesquisa ajuda a escolher onde procurar. Diga o que precisa descobrir e qual período, lugar ou situação importa.",
+            "Use a IA pra organizar buscas e comparar o que encontrou. Quando um detalhe orienta sua decisão, abra a fonte e confira se ela realmente confirma a informação."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma feira de bairro quer reaproveitar o que guardou do evento passado. Por onde começa a pesquisa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Quais itens guardados servem pras bancas deste ano?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como funcionam todas as feiras sustentáveis?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quais materiais costumam aparecer em feiras?"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A pergunta delimita o estoque e a edição do evento. Pesquisar feiras em geral pode render ideias sem identificar o que o grupo já tem."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de roupa quer pesquisar só comentários de clientes que fizeram retirada neste mês. Esse limite define o ___ da pesquisa.",
+              "opcoes": [
+                "resultado",
+                "recorte",
+                "título"
+              ],
+              "resposta": "recorte",
+              "explicacao": "O recorte diz quais comentários entram e qual período vale. O resultado só aparece depois que o material for examinado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma associação quer saber o dia da próxima reunião. A IA indica o dia usando uma agenda antiga. Onde a associação deve conferir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Num resumo de reuniões do ano passado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Numa lista de outros eventos do bairro"
+                },
+                {
+                  "id": "c",
+                  "texto": "No aviso atual da própria associação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O aviso atual pode confirmar a próxima reunião. A agenda antiga mostra o que estava previsto antes e pode não valer mais."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de artigos de festa quer descobrir quais mesas do acervo servem pra um evento. Organize a consulta usando o tamanho pedido.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar quais mesas atendem às medidas verificadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir as medidas que o evento precisa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Consultar as fichas das mesas que estão disponíveis"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "As medidas orientam a busca e as fichas sustentam a lista final. Escolher pelas fotos pode levar a uma mesa bonita que não cabe."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma bicicletaria quer escolher quais câmaras de ar repor. A IA listou modelos comuns sem olhar o balcão. Qual fonte responde ao que falta naquela loja?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um catálogo genérico de bicicletas"
+                },
+                {
+                  "id": "b",
+                  "texto": "O estoque atual e os pedidos da loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma lista de modelos recém-lançados"
+                },
+                {
+                  "id": "d",
+                  "texto": "Um ensaio sobre o uso de bicicletas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Os registros mostram o que a loja tem e o que precisou atender. Modelos comuns podem não corresponder à procura daquele balcão."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de futsal quer saber se um ginásio está disponível no sábado. A busca mostrou que o local já recebeu treinos. O que ainda falta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A confirmação da agenda daquele sábado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mais fotos de treinos antigos"
+                },
+                {
+                  "id": "c",
+                  "texto": "O nome dos times que já passaram por lá"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O uso anterior mostra que o espaço comporta treinos, mas não diz se está livre na data. A agenda atual é a evidência necessária pra marcar."
+            }
+          ]
+        },
+        {
+          "nome": "Monte um plano na ordem em que dá pra agir",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma dependência existe quando uma tarefa precisa de um resultado de outra. Planeje essas ligações antes de distribuir tudo no calendário.",
+            "Nem todas as tarefas precisam esperar. Enquanto falta uma decisão, procure o que pode avançar com os dados que já existem."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola vai imprimir crachás pra um evento. A lista de participantes ainda pode mudar. Que ação dá pra adiantar sem imprimir nomes errados?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Montar e testar o modelo de crachá"
+                },
+                {
+                  "id": "b",
+                  "texto": "Imprimir todos os nomes ainda provisórios"
+                },
+                {
+                  "id": "c",
+                  "texto": "Fechar a lista só depois de distribuir os crachás"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O modelo pode avançar sem a lista final. Imprimir os nomes provisórios já usa um dado que ainda pode mudar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O mapa das bancas de um bazar só pode ser fechado quando a escola confirmar o pátio. A confirmação é uma ___ do mapa final.",
+              "opcoes": [
+                "revisão",
+                "preferência",
+                "dependência"
+              ],
+              "resposta": "dependência",
+              "explicacao": "O espaço libera a definição do mapa. Uma preferência seria a escolha de uma cor ou de outro detalhe que não impede o trabalho."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma confeitaria precisa separar embalagens e colocar etiquetas com os sabores. O tipo de caixa já foi aprovado, mas a lista de sabores ainda não. Como dividir o trabalho?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Etiquetar agora e separar caixas depois"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar as caixas e aguardar os sabores pras etiquetas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aguardar até pra conferir as caixas aprovadas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Separar as caixas usa uma decisão que já existe. Etiquetar antes dos sabores pode exigir refazer o material."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma oficina vai buscar bicicletas numa feira de manutenção. O trajeto depende dos pontos em que os clientes deixaram as bikes. Organize a saída da equipe.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Passar o trajeto confirmado pra pessoa que fará a coleta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar os pontos de coleta com a feira"
+                },
+                {
+                  "id": "c",
+                  "texto": "Agrupar os pontos e montar o trajeto"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Os pontos confirmados orientam o trajeto. Passar uma rota antes desse levantamento pode deixar bicicletas fora da coleta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma turma quer gravar uma apresentação. O roteiro e o local podem ser preparados em paralelo. A gravação depende dos dois. Como mostrar isso no plano?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Marcar gravação antes de confirmar o lugar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Esperar pelo local até começar o roteiro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Preparar os dois antes de liberar a gravação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Tratar a gravação como independente do roteiro"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O plano preserva as duas condições da gravação sem bloquear o roteiro. Esperar pelo local pra começar a escrever cria uma dependência que não existe no caso."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de canecas tem três tarefas pra lançar uma vitrine: confirmar os preços, montar o fundo das fotos e publicar a tabela. Qual depende dos preços?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar a tabela"
+                },
+                {
+                  "id": "b",
+                  "texto": "Montar o fundo das fotos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Guardar os modelos na prateleira"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A tabela precisa dos valores confirmados pra sair. Preparar o fundo das fotos pode acontecer mesmo enquanto a equipe resolve os preços."
+            }
+          ]
+        },
+        {
+          "nome": "Dê dono e próximo passo às pendências",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma pendência é algo que ainda precisa de decisão ou conferência. Ela fica mais fácil de resolver quando tem responsável e próxima ação.",
+            "Um plano gerado pela IA pode parecer pronto mesmo com informações provisórias. Marque o que ainda não foi confirmado pra equipe não tratar como combinado."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A planilha de uma feira diz “confirmar tomada”, sem indicar quem vê isso. Como escrever uma pendência que alguém consiga assumir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Bia confirma a tomada com a coordenação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Tomada provavelmente disponível perto da banca"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ver energia elétrica se sobrar tempo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A linha diz quem age e com quem confirma. “Provavelmente disponível” parece uma informação útil, mas não encaminha a dúvida."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um curso de fotografia já confirmou a sala, mas ninguém sabe se o projetor está liberado. O projetor ainda é uma ___.",
+              "opcoes": [
+                "entrega",
+                "pendência",
+                "aprovação"
+              ],
+              "resposta": "pendência",
+              "explicacao": "A liberação continua em aberto. Chamar de aprovação faria a equipe contar com um equipamento que ainda não foi confirmado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de flores vai fotografar os arranjos. O plano da IA colocou “entrega terça” sem a fotógrafa confirmar. Qual mudança deixa o plano honesto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Retirar a fotógrafa da lista de contatos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Divulgar terça como se fosse uma data fechada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Marcar terça como proposta e pedir confirmação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A equipe separa a data sugerida do compromisso real. Divulgar terça como certeza pode fazer outras tarefas dependerem de um prazo que ninguém aceitou."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma associação vai pedir caixas a uma papelaria parceira. O plano já contou com as caixas, mas o pedido ainda não teve resposta. Organize a revisão.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Atualizar o plano e avisar a equipe após a resposta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Marcar as caixas como pendentes e definir quem consulta a papelaria"
+                },
+                {
+                  "id": "c",
+                  "texto": "Perguntar se haverá caixas e em que quantidade"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O registro torna claro que o material ainda não está garantido. Atualizar o plano antes da resposta manteria uma quantidade sem base."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma doceria confirmou quem fará as embalagens. Falta definir quem entrega os pedidos. A IA atribuiu as duas tarefas à mesma pessoa. Que correção evita confusão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aceitar a lista pra não mexer no cronograma"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter a embalagem e marcar a entrega sem responsável"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar as duas tarefas de pessoa ao mesmo tempo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Apagar as duas responsabilidades do plano"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A correção mantém o que foi combinado e revela o que falta decidir. Aceitar a lista dá uma tarefa a alguém sem confirmação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma equipe de teatro conseguiu confirmar a hora do ensaio. No plano compartilhado, a hora ainda está marcada como pendente. O que faz com a informação nova?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Atualiza o plano e avisa quem depende do horário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mantém a dúvida só pra conservar o histórico"
+                },
+                {
+                  "id": "c",
+                  "texto": "Anota num rascunho separado sem avisar o grupo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A atualização libera quem precisa organizar a chegada. Um rascunho separado não ajuda se a equipe continua consultando o plano antigo."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: saia da pesquisa com um plano utilizável",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma biblioteca de bairro vai organizar uma troca de livros. Ela quer saber quantas caixas consegue reaproveitar, sem fazer uma pesquisa geral sobre reciclagem. Que pergunta serve?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Quais caixas do estoque estão boas pra levar livros?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Por que caixas são comuns em bibliotecas?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quais embalagens aparecem em todo tipo de evento?"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A pergunta aponta pro inventário e pra condição das caixas. Pesquisar embalagens em geral não mostra o que a biblioteca tem pronto pra usar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de skates só pode marcar a demonstração depois de confirmar a pista. A disponibilidade do local é uma ___ do agendamento.",
+              "opcoes": [
+                "publicação",
+                "dependência",
+                "assinatura"
+              ],
+              "resposta": "dependência",
+              "explicacao": "A agenda precisa da pista disponível pra fechar o encontro. Publicação seria divulgar depois que a decisão estiver pronta."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Um estúdio de dança prepara uma apresentação. A quantidade de cadeiras depende do público confirmado e a locadora precisa receber o número final. Organize essa parte do plano.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Enviar à locadora a quantidade calculada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir o total de presenças confirmadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Calcular quantas cadeiras serão necessárias"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O total de presenças sustenta o cálculo, que vem antes do pedido. Pedir antes pode produzir uma entrega diferente do que o evento precisa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria organiza uma oficina infantil. A pessoa que receberia as inscrições ainda não aceitou a tarefa. A IA preencheu o nome dela no plano como responsável. Como corrigir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar o plano e trocar o nome só se houver reclamação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Marcar a atribuição como proposta e confirmar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apagar as inscrições do evento por enquanto"
+                },
+                {
+                  "id": "d",
+                  "texto": "Manter o nome e mudar o título da planilha"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A proposta pode ficar visível sem virar responsabilidade aceita. Publicar como decisão pode levar todo mundo a procurar uma pessoa que ainda não assumiu."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia quer se preparar pra uma ação da rua. O resumo da IA fala em domingo, mas foi gerado a partir de um cartaz sem mês. O que dá pra fazer antes de divulgar horário especial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Repetir o domingo que saiu no resumo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar o mês atual como padrão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir dia e mês com a organização"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A confirmação resolve se o cartaz vale pra ação atual. Supor o mês a partir de hoje pode ligar o aviso a um evento diferente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A equipe de uma loja de discos concordou que Lia vai confirmar a entrega das caixas. Ao anotar Lia no plano, o grupo definiu a pessoa ___.",
+              "opcoes": [
+                "responsável",
+                "visitante",
+                "destinatária"
+              ],
+              "resposta": "responsável",
+              "explicacao": "Lia assumiu a próxima ação de confirmar. A pessoa destinatária seria quem recebe uma mensagem ou a entrega."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um grupo vai expor fotos. O salão comercial ainda não foi confirmado, mas as imagens autorizadas já estão separadas. O que dá pra adiantar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Revisar as legendas das fotos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Imprimir o mapa definitivo da entrada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Divulgar o endereço do salão nos convites"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "As legendas podem ser revistas com o material que já existe. Imprimir o mapa ou anunciar o endereço depende do espaço confirmado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma casa de sucos quer pesquisar por que faltam copos no fim do turno. A equipe ainda não sabe se o registro de saída está completo. Organize uma investigação que evite estimar a falta no chute.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar a conclusão e o que os dados ainda não mostram"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir qual turno e qual tipo de copo entram na pergunta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir a contagem inicial e as saídas registradas daquele turno"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O recorte indica quais registros consultar e evita misturar períodos. Dar uma causa antes de conferir as saídas trataria um palpite como resposta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma livraria vai decidir a ordem de uma feira. Os títulos já estão confirmados, mas a mesa de lançamentos depende da aprovação da entrada. O plano da IA marcou as duas coisas como prontas. Que revisão representa a situação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Marcar tudo pronto e ajustar no dia"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter os títulos e sinalizar a mesa como pendente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Suspender a lista de títulos até aprovar a entrada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Escolher outra entrada sem consultar a equipe"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A revisão separa o que já foi aprovado da tarefa que espera outra decisão. Suspender os títulos cria atraso numa parte que pode continuar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina de mosaico quer usar um espaço cedido. A pesquisa mostrou dois endereços possíveis e ninguém sabe qual foi aprovado. Que linha entra no plano de divulgação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Divulgar o endereço mais próximo do centro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar as duas opções como locais do curso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar o endereço antes de publicar o convite"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A confirmação do espaço libera a divulgação do local certo. Publicar dois endereços transfere ao público uma dúvida que a equipe ainda precisa resolver."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

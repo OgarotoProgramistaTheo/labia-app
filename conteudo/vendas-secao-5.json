@@ -1,0 +1,1588 @@
+{
+  "trilha": "vendas",
+  "secao": {
+    "numero": 5,
+    "nome": "Vendas avançadas"
+  },
+  "unidades": [
+    {
+      "nome": "Vendendo pelo WhatsApp",
+      "licoes": [
+        {
+          "nome": "Transformando mensagens em conversas",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Vender pelo WhatsApp exige clareza, organização e atenção. Diferentemente de uma reunião, o cliente pode responder quando estiver disponível.",
+            "Evite mensagens enormes. Apresente uma ideia por vez, faça perguntas relevantes e adapte a conversa conforme as respostas.",
+            "O Papo avisa: não transforme uma conversa em uma apresentação de vinte slides. Seja direto, mas não seja apressado."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual abordagem facilita uma conversa comercial pelo WhatsApp?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar todas as informações em uma única mensagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar mensagens claras e adaptar a conversa às respostas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilizar exclusivamente mensagens de áudio"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Mensagens claras facilitam a leitura. Adaptar a conversa evita apresentar informações desnecessárias."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma boa conversa comercial respeita a ___ do cliente.",
+              "opcoes": [
+                "disponibilidade",
+                "concorrência",
+                "precificação"
+              ],
+              "resposta": "disponibilidade",
+              "explicacao": "O cliente pode estar trabalhando ou atendendo outras pessoas. Nem sempre poderá responder imediatamente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um dono de oficina pergunta como funciona seu serviço. Qual resposta é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar uma lista completa de tecnologias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar diretamente os dados para pagamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar resumidamente o serviço e perguntar sobre a necessidade da oficina"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma explicação objetiva seguida de uma pergunta ajuda a direcionar a conversa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma conversa comercial pelo WhatsApp.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar uma solução relevante"
+                },
+                {
+                  "id": "b",
+                  "texto": "Entender a necessidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Iniciar a conversa"
+                },
+                {
+                  "id": "d",
+                  "texto": "Combinar o próximo passo"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a",
+                "d"
+              ],
+              "explicacao": "Conheça o cliente antes de apresentar uma solução e avance conforme o interesse demonstrado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cliente faz uma pergunta específica sobre suporte. Como responder?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Responder diretamente e oferecer detalhes adicionais, se necessário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reenviar toda a apresentação comercial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Solicitar uma reunião antes de responder qualquer dúvida"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Responder diretamente economiza tempo e demonstra atenção à necessidade do cliente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma mensagem comercial deve ser objetiva, clara e ___.",
+              "opcoes": [
+                "urgente",
+                "extensa",
+                "respeitosa"
+              ],
+              "resposta": "respeitosa",
+              "explicacao": "A comunicação profissional precisa respeitar o tempo, as dúvidas e as escolhas do cliente."
+            }
+          ]
+        },
+        {
+          "nome": "Demonstrações, portfólio e reuniões",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Mostrar uma solução funcionando pode ajudar mais do que apenas descrevê-la. Utilize demonstrações, vídeos curtos ou projetos do seu portfólio.",
+            "Escolha exemplos relacionados ao negócio do cliente. Para uma pizzaria, demonstrar um cardápio digital pode ser mais relevante do que mostrar um sistema financeiro.",
+            "Quando a negociação exigir mais detalhes, ofereça uma reunião. Explique seu objetivo e combine um horário adequado."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual demonstração seria mais relevante para uma barbearia interessada em agendamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um catálogo de roupas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um sistema de gestão financeira"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um exemplo funcional de agendamento de horários"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A demonstração precisa estar relacionada à necessidade apresentada pelo cliente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um conjunto de projetos que demonstra suas habilidades é chamado de ___.",
+              "opcoes": [
+                "contrato",
+                "portfólio",
+                "orçamento"
+              ],
+              "resposta": "portfólio",
+              "explicacao": "O portfólio reúne exemplos que ajudam outras pessoas a avaliar a qualidade do seu trabalho."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você possui um projeto demonstrativo que nunca foi vendido. Como apresentá-lo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Como uma demonstração desenvolvida para apresentar suas habilidades"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como um projeto entregue a um cliente anônimo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Como uma solução comercial já validada pelo mercado"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Projetos demonstrativos são válidos, desde que sua natureza seja informada com transparência."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o convite para uma reunião.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Combinar um horário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Explicar o objetivo da reunião"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar o interesse do cliente"
+                },
+                {
+                  "id": "d",
+                  "texto": "Confirmar o encontro"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a",
+                "d"
+              ],
+              "explicacao": "Uma reunião precisa ter propósito, interesse das partes e horário combinado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cliente prefere conhecer a proposta por mensagem. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Insistir na reunião porque facilita o fechamento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar uma apresentação adequada e oferecer esclarecimentos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar somente o preço e aguardar"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Adaptar o formato da apresentação respeita a preferência do cliente sem comprometer a clareza."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de compartilhar uma demonstração, verifique se ela está ___.",
+              "opcoes": [
+                "vendida",
+                "precificada",
+                "funcionando"
+              ],
+              "resposta": "funcionando",
+              "explicacao": "Testar a demonstração evita apresentar recursos quebrados ou gerar expectativas incorretas."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Uma venda pelo WhatsApp",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Conduza uma conversa comercial pelo WhatsApp com o proprietário de uma pizzaria interessado em um cardápio digital.",
+              "personagem": "Interprete Bruno, proprietário de uma pizzaria fictícia. Você está trabalhando e prefere mensagens curtas. Atualmente envia fotos do cardápio pelo WhatsApp e precisa atualizar preços manualmente. Gostaria de conhecer uma alternativa, mas não deseja participar de uma reunião longa. Responda naturalmente e revele informações conforme as perguntas do aluno. Questione como funcionará a atualização do cardápio. Não compartilhe dados pessoais reais. Não aceite automaticamente uma contratação. Após até oito mensagens do aluno, encerre e apresente um feedback objetivo.",
+              "abertura": "Oi! Vi que você faz sites. Como funcionaria um cardápio digital pra minha pizzaria?",
+              "objetivo": "Entender a necessidade, apresentar uma solução adequada, explicar seus benefícios e combinar um próximo passo de maneira natural.",
+              "criterios": [
+                "Utilizar mensagens claras e objetivas",
+                "Investigar como funciona o cardápio atual",
+                "Identificar dificuldades relacionadas à atualização",
+                "Explicar uma solução compatível com a necessidade",
+                "Apresentar uma demonstração como possibilidade",
+                "Respeitar a preferência de conversar por mensagem",
+                "Combinar um próximo passo com autorização",
+                "Perde pontos ao enviar textos desnecessariamente extensos",
+                "Perde pontos ao inventar resultados financeiros",
+                "Perde pontos ao pressionar pela contratação"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Especialista em vendas por mensagem",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cliente responde apenas com mensagens curtas. Como adaptar sua comunicação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar explicações completas independentemente das respostas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar mensagens objetivas e perguntas específicas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Interpretar as respostas curtas como aprovação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Adaptar a comunicação facilita a conversa. Respostas curtas não significam necessariamente interesse ou desinteresse."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O portfólio deve apresentar exemplos ___ do seu trabalho.",
+              "opcoes": [
+                "garantidos",
+                "exclusivos",
+                "autênticos"
+              ],
+              "resposta": "autênticos",
+              "explicacao": "Exemplos autênticos demonstram suas habilidades sem criar uma experiência profissional fictícia."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente pede uma demonstração de um recurso ainda não desenvolvido. Qual é a resposta adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Explicar que o recurso ainda não está pronto e apresentar o que já funciona"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar imagens simuladas como prova de funcionamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Garantir que o recurso funcionará sem necessidade de testes"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A transparência permite que o cliente diferencie funcionalidades prontas de possibilidades futuras."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma venda consultiva pelo WhatsApp.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar a proposta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a necessidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Iniciar a conversa"
+                },
+                {
+                  "id": "d",
+                  "texto": "Demonstrar uma solução"
+                },
+                {
+                  "id": "e",
+                  "texto": "Confirmar o próximo passo"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a",
+                "e"
+              ],
+              "explicacao": "Uma conversa comercial evolui conforme o cliente compreende a solução e demonstra interesse."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja pede informações sobre preço antes de explicar o projeto. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Informar um preço definitivo sem conhecer o trabalho"
+                },
+                {
+                  "id": "b",
+                  "texto": "Evitar responder até conseguir marcar uma reunião"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar os critérios de preço e solicitar as informações necessárias"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Conhecer o escopo permite apresentar um orçamento fundamentado sem fugir da pergunta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma reunião comercial precisa ter um ___ definido.",
+              "opcoes": [
+                "desconto",
+                "objetivo",
+                "pagamento"
+              ],
+              "resposta": "objetivo",
+              "explicacao": "Definir o objetivo ajuda a aproveitar o tempo e direcionar a conversa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você enviou uma proposta e o cliente ainda não respondeu. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Respeitar o tempo de avaliação e realizar um retorno contextualizado, quando apropriado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar novas mensagens sempre que ele estiver online"
+                },
+                {
+                  "id": "c",
+                  "texto": "Considerar o silêncio como autorização para iniciar"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A ausência de resposta não representa aprovação nem autorização para contatos repetidos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prática protege melhor a confiança durante uma negociação por mensagem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apagar mensagens que contenham condições anteriores"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter as condições comerciais registradas e atualizadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar todos os detalhes somente por áudio"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Registros claros ajudam ambas as partes a consultar as condições que foram combinadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o envio de uma demonstração.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Enviar o exemplo com contexto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Selecionar um projeto relevante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Perguntar se atende à necessidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Testar seu funcionamento"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Selecione, teste, contextualize e permita que o cliente avalie o exemplo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que caracteriza uma venda profissional pelo WhatsApp?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Responder imediatamente em qualquer horário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Automatizar toda a comunicação, independentemente do contexto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comunicar com clareza, entender necessidades e respeitar decisões"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A qualidade da comunicação é mais importante do que a velocidade ou a quantidade de mensagens."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Mensalidades e receita recorrente",
+      "licoes": [
+        {
+          "nome": "Entendendo a receita recorrente",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Receita recorrente é o dinheiro recebido periodicamente por um serviço que continua sendo oferecido.",
+            "Você pode cobrar pela criação de um site e oferecer separadamente um serviço mensal de manutenção, suporte ou atualização.",
+            "A mensalidade precisa ter uma justificativa. O cliente deve entender o que continuará recebendo depois da entrega inicial."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação representa receita recorrente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Receber mensalmente por manutenção e suporte de um site"
+                },
+                {
+                  "id": "b",
+                  "texto": "Dividir o pagamento de um site em parcelas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Receber um pagamento único pelo desenvolvimento"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A receita recorrente está ligada à continuidade de um serviço. Parcelar uma venda única não cria necessariamente uma assinatura."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma mensalidade deve corresponder a uma entrega ___.",
+              "opcoes": [
+                "inicial",
+                "contínua",
+                "eventual"
+              ],
+              "resposta": "contínua",
+              "explicacao": "O cliente precisa compreender qual serviço ou benefício continuará recebendo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual serviço pode justificar uma mensalidade para uma pizzaria?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A criação inicial do logotipo"
+                },
+                {
+                  "id": "b",
+                  "texto": "A entrega única de um arquivo de apresentação"
+                },
+                {
+                  "id": "c",
+                  "texto": "A manutenção do cardápio digital e o suporte técnico contínuo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Manutenção e suporte envolvem responsabilidades que permanecem após a entrega inicial."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de um serviço recorrente.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir o preço mensal"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar uma necessidade contínua"
+                },
+                {
+                  "id": "c",
+                  "texto": "Calcular custos e responsabilidades"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir os serviços incluídos"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "c",
+                "a"
+              ],
+              "explicacao": "Uma mensalidade sustentável começa com uma necessidade real e entregas bem definidas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Por que a receita recorrente pode ajudar no planejamento de um negócio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Porque elimina a possibilidade de cancelamentos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Porque pode tornar parte das receitas mais previsível"
+                },
+                {
+                  "id": "c",
+                  "texto": "Porque elimina os custos de manutenção"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Receitas periódicas podem facilitar o planejamento, mas continuam sujeitas a cancelamentos e despesas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O recebimento recorrente depende da continuidade do ___ oferecido.",
+              "opcoes": [
+                "desconto",
+                "parcelamento",
+                "serviço"
+              ],
+              "resposta": "serviço",
+              "explicacao": "Uma relação recorrente precisa manter benefícios e condições que façam sentido para o cliente."
+            }
+          ]
+        },
+        {
+          "nome": "Criando planos de manutenção",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um plano de manutenção pode incluir atualizações, monitoramento, backups, suporte e pequenas alterações.",
+            "Defina quais tarefas estão incluídas, os horários de atendimento e os limites do plano. Manutenção não significa desenvolver funcionalidades ilimitadas.",
+            "O Papo avisa: mensalidade sem responsabilidade definida pode virar uma dor de cabeça para você e para o cliente."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual plano de manutenção está mais bem definido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Suporte completo para qualquer necessidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manutenção técnica, atualizações e alterações dentro de limites combinados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Desenvolvimento contínuo conforme os pedidos do cliente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Definir serviços e limites ajuda a evitar interpretações diferentes sobre as responsabilidades."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O plano mensal precisa definir suas entregas e seus ___.",
+              "opcoes": [
+                "concorrentes",
+                "resultados",
+                "limites"
+              ],
+              "resposta": "limites",
+              "explicacao": "Os limites determinam quais solicitações fazem parte do serviço contratado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia solicita um novo sistema financeiro, mas contratou somente manutenção do site. Como agir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Avaliar a solicitação como um novo projeto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Desenvolver o sistema dentro da mensalidade existente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aumentar automaticamente a mensalidade"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma funcionalidade fora do escopo deve ser avaliada e negociada separadamente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a elaboração de um plano mensal.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Estabelecer condições de atendimento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar necessidades contínuas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir tarefas e limites"
+                },
+                {
+                  "id": "d",
+                  "texto": "Apresentar o plano"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Primeiro entenda as necessidades. Depois transforme essas necessidades em serviços bem definidos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma automação utiliza uma API de IA com consumo variável. O que considerar no plano?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Somente o custo inicial da implementação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apenas o número de clientes atendidos"
+                },
+                {
+                  "id": "c",
+                  "texto": "O consumo previsto, os limites e a responsabilidade pelos custos adicionais"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Custos variáveis precisam ser acompanhados para evitar despesas inesperadas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O atendimento de suporte deve respeitar as condições previamente ___.",
+              "opcoes": [
+                "estimadas",
+                "acordadas",
+                "automatizadas"
+              ],
+              "resposta": "acordadas",
+              "explicacao": "Condições acordadas permitem organizar expectativas e responsabilidades."
+            }
+          ]
+        },
+        {
+          "nome": "Calculando a saúde da receita mensal",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "MRR significa receita recorrente mensal. É uma forma de acompanhar quanto os serviços recorrentes representam por mês.",
+            "Imagine cinco clientes fictícios pagando R$ 100 mensais. O MRR seria R$ 500. Esse número representa receita, não lucro.",
+            "Para conhecer o resultado da operação, desconte despesas com ferramentas, infraestrutura, atendimento e demais custos aplicáveis. Acompanhe também os cancelamentos."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em uma simulação, seis clientes pagam R$ 100 mensais. Qual é o MRR?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "R$ 100"
+                },
+                {
+                  "id": "b",
+                  "texto": "R$ 500"
+                },
+                {
+                  "id": "c",
+                  "texto": "R$ 600"
+                },
+                {
+                  "id": "d",
+                  "texto": "R$ 700"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Multiplique seis clientes por R$ 100. O resultado é R$ 600 de receita recorrente mensal."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "MRR significa receita recorrente ___.",
+              "opcoes": [
+                "anual",
+                "mensal",
+                "semanal"
+              ],
+              "resposta": "mensal",
+              "explicacao": "MRR é a sigla em inglês para receita recorrente mensal."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um negócio fictício recebe R$ 800 mensais e possui R$ 300 de custos totais. Qual é seu resultado no período?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "R$ 500 positivos"
+                },
+                {
+                  "id": "b",
+                  "texto": "R$ 800 positivos"
+                },
+                {
+                  "id": "c",
+                  "texto": "R$ 1.100 positivos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Subtraia os custos da receita. R$ 800 menos R$ 300 resulta em R$ 500."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma análise financeira mensal simples.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Calcular o resultado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar as receitas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar possíveis melhorias"
+                },
+                {
+                  "id": "d",
+                  "texto": "Registrar os custos"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Registre receitas e custos antes de calcular o resultado e avaliar melhorias."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um negócio fictício possui oito assinantes de R$ 100. Dois cancelam e nenhum novo entra. Qual será o novo MRR?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "R$ 800"
+                },
+                {
+                  "id": "b",
+                  "texto": "R$ 600"
+                },
+                {
+                  "id": "c",
+                  "texto": "R$ 200"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Restaram seis assinantes. Seis vezes R$ 100 corresponde a R$ 600 mensais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Receita não é sinônimo de lucro porque existem ___.",
+              "opcoes": [
+                "clientes",
+                "contratos",
+                "despesas"
+              ],
+              "resposta": "despesas",
+              "explicacao": "O resultado financeiro depende da receita menos os custos e despesas aplicáveis."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Construindo uma operação recorrente",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia contratou a criação de um site. Qual oferta recorrente pode fazer sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Cobrar novamente pelo desenvolvimento já pago"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cobrar mensalmente sem definir novos serviços"
+                },
+                {
+                  "id": "c",
+                  "texto": "Oferecer manutenção, suporte e atualizações com condições definidas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma mensalidade precisa corresponder a serviços ou benefícios contínuos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O preço mensal precisa considerar o custo de manter a operação ___.",
+              "opcoes": [
+                "gratuita",
+                "funcionando",
+                "exclusiva"
+              ],
+              "resposta": "funcionando",
+              "explicacao": "Manter um serviço disponível pode exigir infraestrutura, ferramentas e trabalho."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em uma simulação, dez clientes pagam R$ 80 por mês. Qual é o MRR?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "R$ 800"
+                },
+                {
+                  "id": "b",
+                  "texto": "R$ 880"
+                },
+                {
+                  "id": "c",
+                  "texto": "R$ 80"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Dez clientes multiplicados por R$ 80 resultam em R$ 800 de receita recorrente mensal."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a contratação de um serviço recorrente.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar preço e condições"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a necessidade contínua"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar a contratação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir serviços e limites"
+                },
+                {
+                  "id": "e",
+                  "texto": "Iniciar o atendimento"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c",
+                "e"
+              ],
+              "explicacao": "As entregas e condições devem estar claras antes da confirmação e do início do serviço."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma automação começa a consumir mais recursos do que o previsto. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Reduzir funcionalidades sem comunicar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Investigar o consumo e discutir ajustes conforme as condições contratadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aumentar a cobrança automaticamente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Investigar os custos e comunicar mudanças permite manter uma operação transparente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A saída de assinantes reduz a receita recorrente quando não é compensada por novas ___.",
+              "opcoes": [
+                "despesas",
+                "revisões",
+                "contratações"
+              ],
+              "resposta": "contratações",
+              "explicacao": "Novas assinaturas podem compensar receitas perdidas com cancelamentos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um serviço possui R$ 1.000 de receita mensal e R$ 1.200 de custos totais. Qual é o resultado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Lucro de R$ 200"
+                },
+                {
+                  "id": "b",
+                  "texto": "Resultado de R$ 1.000 positivos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Prejuízo de R$ 200"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Os custos superam a receita em R$ 200. Portanto, existe prejuízo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente deseja cancelar seu plano de manutenção. Qual é a atitude profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Explicar as condições combinadas e orientar o encerramento com clareza"
+                },
+                {
+                  "id": "b",
+                  "texto": "Dificultar o cancelamento para preservar a receita"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ameaçar excluir seus arquivos imediatamente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O encerramento precisa respeitar os acordos, os dados e a autonomia do cliente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a revisão financeira de um serviço recorrente.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Investigar mudanças nos custos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar a receita mensal"
+                },
+                {
+                  "id": "c",
+                  "texto": "Avaliar a necessidade de ajustes"
+                },
+                {
+                  "id": "d",
+                  "texto": "Calcular o resultado financeiro"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Conhecer receitas e despesas permite avaliar a sustentabilidade do serviço."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a base de uma operação recorrente saudável?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ter muitos assinantes, independentemente dos custos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Entregar valor contínuo, controlar custos e manter condições transparentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reduzir o atendimento depois da contratação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma operação sustentável depende de qualidade, organização financeira e confiança."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Pós-venda, fidelização e indicações",
+      "licoes": [
+        {
+          "nome": "A venda não termina no pagamento",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Pós-venda é o acompanhamento realizado depois da contratação. Ele ajuda a garantir que o cliente consiga utilizar aquilo que recebeu.",
+            "Ao entregar um site, explique como utilizar suas funcionalidades, acessar o painel e solicitar suporte.",
+            "O Papo avisa: conquistar um cliente é importante. Cumprir o combinado é o que sustenta a confiança."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual atividade faz parte do pós-venda?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pesquisar novos nichos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ensinar o cliente a utilizar o sistema entregue"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criar uma primeira abordagem comercial"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O pós-venda ajuda o cliente a aproveitar a solução depois da contratação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Depois da entrega, o cliente precisa compreender como ___ a solução.",
+              "opcoes": [
+                "revender",
+                "precificar",
+                "utilizar"
+              ],
+              "resposta": "utilizar",
+              "explicacao": "Uma solução útil precisa ser compreendida por quem vai utilizá-la."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você entregou um catálogo digital para uma loja. Qual orientação é importante?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Como cadastrar, editar e atualizar os produtos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como desenvolver outro catálogo do zero"
+                },
+                {
+                  "id": "c",
+                  "texto": "Como contratar novas funcionalidades imediatamente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O treinamento deve priorizar as tarefas que o cliente realizará na rotina."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a entrega profissional de um projeto.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Orientar o cliente sobre a utilização"
+                },
+                {
+                  "id": "b",
+                  "texto": "Testar as funcionalidades contratadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar o projeto final"
+                },
+                {
+                  "id": "d",
+                  "texto": "Registrar a entrega e as condições de suporte"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Teste a solução antes de apresentá-la. Depois, oriente o cliente e registre a entrega."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cliente relata um erro em uma funcionalidade contratada. Qual é a primeira atitude?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Oferecer imediatamente um novo plano"
+                },
+                {
+                  "id": "b",
+                  "texto": "Afirmar que o problema foi causado pelo cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Entender o erro e avaliar sua origem"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Investigar o problema permite identificar a causa e determinar a correção adequada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma entrega profissional deve respeitar os compromissos ___.",
+              "opcoes": [
+                "estimados",
+                "assumidos",
+                "divulgados"
+              ],
+              "resposta": "assumidos",
+              "explicacao": "Cumprir as condições contratadas é essencial para manter a confiança."
+            }
+          ]
+        },
+        {
+          "nome": "Fidelização e novas oportunidades",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Fidelização acontece quando o cliente continua escolhendo seu serviço porque encontra qualidade, confiança e benefícios reais.",
+            "Upsell é oferecer uma versão mais completa de uma solução. Cross-sell é oferecer um serviço complementar.",
+            "Uma nova oferta deve nascer de uma necessidade identificada. Não transforme cada atendimento de suporte em uma tentativa de venda."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia possui um site institucional e deseja adicionar agendamento. Qual situação isso representa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Upsell, quando representa uma versão mais completa do site"
+                },
+                {
+                  "id": "b",
+                  "texto": "Prospecção fria"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cancelamento de serviço"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O upsell oferece uma versão mais completa de uma solução que o cliente já utiliza."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Oferecer um serviço complementar é chamado de ___.",
+              "opcoes": [
+                "follow-up",
+                "upsell",
+                "cross-sell"
+              ],
+              "resposta": "cross-sell",
+              "explicacao": "Cross-sell apresenta uma solução adicional relacionada às necessidades do cliente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria utiliza seu cardápio digital e precisa melhorar suas redes sociais. Qual oferta complementar pode fazer sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Substituir o cardápio que já funciona"
+                },
+                {
+                  "id": "b",
+                  "texto": "Oferecer produção de conteúdo, caso corresponda à necessidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aumentar a mensalidade atual sem adicionar serviços"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A produção de conteúdo pode complementar a solução existente quando existe uma necessidade real."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma oferta para um cliente existente.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar a oferta complementar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Avaliar a satisfação com o serviço atual"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar uma nova necessidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Verificar a adequação da solução"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "d",
+                "a"
+              ],
+              "explicacao": "Uma nova oferta deve considerar a experiência atual do cliente e suas necessidades."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente está insatisfeito com um erro no sistema atual. O que priorizar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Oferecer um plano superior"
+                },
+                {
+                  "id": "b",
+                  "texto": "Solicitar uma indicação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Investigar o problema e atender conforme as responsabilidades assumidas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Resolver problemas do serviço existente é mais importante do que tentar vender novas funcionalidades."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A fidelização depende da entrega contínua de ___.",
+              "opcoes": [
+                "valor",
+                "descontos",
+                "mensagens"
+              ],
+              "resposta": "valor",
+              "explicacao": "O cliente precisa continuar encontrando benefícios reais na relação comercial."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Conquistando uma indicação",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Realize o pós-venda de um site entregue para uma academia. Avalie a satisfação do cliente e solicite uma indicação somente se houver abertura.",
+              "personagem": "Interprete Diego, proprietário de uma academia fictícia. Você recebeu um site recentemente e está satisfeito com o visual. Entretanto, ainda possui dúvidas sobre como atualizar os horários das aulas. Conhece outro proprietário de academia que talvez tenha interesse em um site, mas prefere consultar essa pessoa antes de compartilhar qualquer contato. Seja amigável e objetivo. Revele suas necessidades conforme as perguntas do aluno. Não forneça dados pessoais ou contatos reais. Não aceite automaticamente novas ofertas. Após até oito mensagens do aluno, encerre a simulação e apresente um feedback curto.",
+              "abertura": "O site ficou bem legal! Só ainda não entendi direito como atualizo os horários das aulas.",
+              "objetivo": "Ajudar o cliente a utilizar a solução, verificar sua satisfação e solicitar uma indicação de forma respeitosa, sem pressionar ou solicitar dados de terceiros sem autorização.",
+              "criterios": [
+                "Demonstrar interesse pela experiência do cliente",
+                "Priorizar a dúvida apresentada",
+                "Oferecer uma orientação clara sobre a utilização",
+                "Confirmar se a necessidade foi atendida",
+                "Solicitar feedback sem induzir uma avaliação positiva",
+                "Identificar uma oportunidade de indicação, quando houver abertura",
+                "Respeitar a privacidade de possíveis indicados",
+                "Perde pontos ao tentar vender antes de resolver a dúvida",
+                "Perde pontos ao solicitar contatos sem autorização",
+                "Perde pontos ao pressionar por depoimentos ou indicações",
+                "Perde pontos ao inventar funcionalidades do sistema"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão final: Do primeiro contato à fidelização",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja está satisfeita com o site, mas ainda não sabe atualizar os produtos. O que fazer antes de oferecer outro serviço?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar um plano mais completo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ajudar o cliente a utilizar corretamente o sistema atual"
+                },
+                {
+                  "id": "c",
+                  "texto": "Solicitar um depoimento sobre a experiência"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O cliente precisa conseguir utilizar aquilo que já contratou antes de avaliar novas ofertas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O relacionamento que continua após a contratação é chamado de ___.",
+              "opcoes": [
+                "prospecção",
+                "fechamento",
+                "pós-venda"
+              ],
+              "resposta": "pós-venda",
+              "explicacao": "O pós-venda acompanha a experiência do cliente após a contratação e a entrega."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente satisfeito conhece outro comerciante interessado em tecnologia. Qual é a melhor maneira de solicitar uma indicação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir que compartilhe sua apresentação ou faça uma introdução autorizada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Solicitar imediatamente os contatos de todos os comerciantes que conhece"
+                },
+                {
+                  "id": "c",
+                  "texto": "Condicionar a continuidade do suporte à indicação"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma introdução autorizada respeita a privacidade e permite que o possível cliente demonstre interesse."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o ciclo completo de uma venda consultiva.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar a solução e a proposta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Realizar o pós-venda"
+                },
+                {
+                  "id": "c",
+                  "texto": "Iniciar a conversa"
+                },
+                {
+                  "id": "d",
+                  "texto": "Entregar o projeto"
+                },
+                {
+                  "id": "e",
+                  "texto": "Identificar as necessidades"
+                },
+                {
+                  "id": "f",
+                  "texto": "Esclarecer dúvidas e formalizar a contratação"
+                }
+              ],
+              "resposta": [
+                "c",
+                "e",
+                "a",
+                "f",
+                "d",
+                "b"
+              ],
+              "explicacao": "Uma venda profissional começa pelo entendimento do cliente e continua depois da entrega."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica considera seu sistema caro. Depois, explica que está preocupada com os custos mensais. Qual é a melhor resposta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Oferecer um desconto no desenvolvimento sem discutir a mensalidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Garantir que o sistema pagará seus próprios custos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Esclarecer as despesas recorrentes e avaliar alternativas compatíveis"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A objeção está relacionada aos custos contínuos. A resposta precisa tratar essa preocupação diretamente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Oferecer uma versão mais completa de uma solução existente é uma estratégia chamada de ___.",
+              "opcoes": [
+                "cross-sell",
+                "upsell",
+                "follow-up"
+              ],
+              "resposta": "upsell",
+              "explicacao": "Upsell significa oferecer uma evolução da solução atual, quando ela atende a uma necessidade real."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você quer utilizar o projeto de um cliente e seu depoimento em seu portfólio. Qual é a atitude adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Solicitar autorização e combinar quais informações poderão ser divulgadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar automaticamente porque você desenvolveu o projeto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criar um depoimento com base na sua percepção sobre o cliente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A autorização ajuda a respeitar a privacidade, os acordos e a imagem do cliente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em uma simulação, você possui cinco clientes pagando R$ 200 por mês. Os custos totais são R$ 400. Qual é o resultado mensal?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "R$ 1.000 positivos"
+                },
+                {
+                  "id": "b",
+                  "texto": "R$ 600 positivos"
+                },
+                {
+                  "id": "c",
+                  "texto": "R$ 400 positivos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Cinco vezes R$ 200 resulta em R$ 1.000 de receita. Subtraindo R$ 400 de custos, sobram R$ 600."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um processo de melhoria após a entrega.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Avaliar os ajustes necessários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar a satisfação do cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar se a melhoria resolveu a necessidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Entender o feedback recebido"
+                },
+                {
+                  "id": "e",
+                  "texto": "Realizar os ajustes acordados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "e",
+                "c"
+              ],
+              "explicacao": "O feedback precisa ser compreendido e transformado em melhorias adequadas, respeitando o escopo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você concluiu o curso de vendas. Qual princípio deve acompanhar todas as suas negociações?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aumentar o faturamento independentemente da necessidade do cliente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar a mesma abordagem para todos os negócios"
+                },
+                {
+                  "id": "c",
+                  "texto": "Entender problemas, oferecer soluções, negociar com transparência e cumprir compromissos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Parabéns! O Papo está orgulhoso da sua evolução. Vender é uma habilidade que combina comunicação, estratégia, responsabilidade e capacidade de resolver problemas reais. Agora é hora de continuar praticando."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

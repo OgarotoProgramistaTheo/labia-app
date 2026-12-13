@@ -1,0 +1,1591 @@
+{
+  "trilha": "inteligencia-artificial",
+  "secao": {
+    "numero": 4,
+    "nome": "IA pra ganhar dinheiro"
+  },
+  "unidades": [
+    {
+      "nome": "Encontre um serviço que o negócio precisa",
+      "licoes": [
+        {
+          "nome": "Descubra o problema antes de montar a oferta",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Pergunte por uma situação recente. “O que aconteceu da última vez?” costuma revelar mais sobre a rotina do que “Você quer usar IA?”.",
+            "Um primeiro serviço pode resolver uma parte do trabalho. Escolha algo que o negócio consiga experimentar e dizer se ajudou."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma sapataria recebe mensagens sobre serviços que não faz. Antes de oferecer um catálogo, o que vale descobrir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qual cor a dona prefere para a capa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Quais serviços geram mais confusão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Qual tamanho de catálogo a dona espera"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "As dúvidas reais indicam o que a entrega precisa esclarecer. Escolher o tamanho do catálogo já presume que ele é a solução."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A equipe de uma academia mostrou que responde à mesma pergunta sobre aula experimental todo dia. A repetição ajuda a confirmar uma ___ de atendimento.",
+              "opcoes": [
+                "garantia",
+                "entrega",
+                "demanda"
+              ],
+              "resposta": "demanda",
+              "explicacao": "A rotina mostra uma necessidade concreta. A entrega seria o material ou serviço criado depois pra atender a essa necessidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cafeteria pediu “algo com IA”. A conversa revelou que a equipe perde tempo atualizando descrições em três lugares. Qual proposta pequena dá pra testar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma ficha única e três versões revisadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um calendário completo de conteúdo mensal"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um novo canal de mensagens pra cafeteria"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A ficha dá uma base comum pra atualizar os três canais. Criar um canal novo pode até aumentar o trabalho que a equipe já tem."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de dança pensa em contratar ajuda com a divulgação das turmas. Organize uma conversa que termine com uma proposta baseada na rotina.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Propor uma entrega pra resolver a parte escolhida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir um exemplo recente de divulgação que deu trabalho"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar qual parte desse trabalho vale simplificar primeiro"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O exemplo mostra onde o trabalho trava e a escolha define a primeira entrega. Propor um pacote antes de ouvir pode incluir tarefas que a escola já resolve bem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma marcenaria quer testar um guia de perguntas antes da visita técnica. Qual resultado indica que o guia presta pro atendimento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O guia ocupa uma página inteira"
+                },
+                {
+                  "id": "b",
+                  "texto": "O texto usa os termos da marcenaria"
+                },
+                {
+                  "id": "c",
+                  "texto": "A equipe reúne os dados pra visita"
+                },
+                {
+                  "id": "d",
+                  "texto": "O documento tem o visual da marca"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Reunir os dados necessários mostra que o guia cumpre sua função. Usar os termos da marcenaria ajuda no tom, mas não garante que as perguntas certas foram feitas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um sebo quer textos pra divulgar eventos, mas a equipe não confirma programação a tempo. O que esclarecer antes de assumir a redação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qual parte da capa precisa de mais espaço"
+                },
+                {
+                  "id": "b",
+                  "texto": "Quem confirma a programação e quando"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quantos estilos de título vão ser usados"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A redação depende da programação certa. Variar títulos deixa o material mais flexível, mas não resolve a falta de fatos confirmados."
+            }
+          ]
+        },
+        {
+          "nome": "Mostre uma amostra que você pode explicar",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma amostra de portfólio mostra o tipo de trabalho que você consegue entregar. Pode ser uma demonstração fictícia, desde que esteja identificada como tal.",
+            "Mostre o ponto de partida, o que você melhorou e como conferiu. Uma imagem bonita ajuda a apresentar, mas pode esconder o trabalho de revisão."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você montou um guia de atendimento pra um pet shop inventado. Que legenda explica a origem do trabalho?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Projeto publicado para um pet shop"
+                },
+                {
+                  "id": "b",
+                  "texto": "Resultado de um atendimento real"
+                },
+                {
+                  "id": "c",
+                  "texto": "Demonstração com um negócio fictício"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A legenda mostra que a peça serve pra demonstrar uma habilidade. Chamá-la de projeto publicado inventaria uma experiência com cliente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma amostra pra loja de roupas usa produtos inventados e não cita clientes. Nessa demonstração, os dados são ___.",
+              "opcoes": [
+                "fictícios",
+                "aprovados pelo cliente",
+                "exportados"
+              ],
+              "resposta": "fictícios",
+              "explicacao": "Os dados foram criados pra simular a tarefa. Dizer que foram exportados sugeriria que vieram de uma base que já existia."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num portfólio de revisão, você quer mostrar como deixou mais claro o aviso de uma papelaria fictícia. Que comparação evidencia seu trabalho?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O aviso antes e depois, com o ajuste explicado"
+                },
+                {
+                  "id": "b",
+                  "texto": "A capa do projeto em três estilos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma lista dos nomes das ferramentas usadas"
+                },
+                {
+                  "id": "d",
+                  "texto": "A imagem final sem descrição da tarefa"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O antes e depois mostra o que mudou e por quê. A imagem final sozinha pode mostrar o acabamento, mas não evidencia qual dúvida a revisão resolveu."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Você quer demonstrar um serviço de descrição de produtos sem usar o catálogo de ninguém. Organize o preparo da amostra.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Publicar a amostra identificada como fictícia"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar fichas fictícias de alguns produtos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escrever descrições e conferir cada atributo nas fichas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "As fichas dão uma base pra demonstrar a redação e a conferência. Publicar primeiro faria a amostra sair sem mostrar que as descrições respeitam a fonte."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um restaurante aprovou um cardápio com sua ajuda, mas vocês não combinaram publicação em portfólio. Qual ação cabe antes de divulgar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar só a primeira página com o logo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Combinar quais trechos podem aparecer"
+                },
+                {
+                  "id": "c",
+                  "texto": "Publicar e oferecer retirada se pedirem"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O aceite do cardápio diz respeito à entrega ao restaurante. Publicar mesmo uma página não resolve a falta de acordo sobre o uso no portfólio."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma amostra de respostas pra uma oficina fictícia promete “reduzir pela metade o tempo de atendimento”. Você só produziu os textos. Como descrever o trabalho?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter a redução como resultado provável"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar o número por “economia garantida”"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mostrar as respostas e dizer o que foi revisado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A descrição mostra o que existe e dá pra conferir. Trocar um número por uma garantia continua prometendo um resultado que não foi medido."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: descubra antes de oferecer",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Converse com a dona de um banho e tosa e combine uma amostra pequena que ela possa avaliar.",
+              "personagem": "Interprete Cris, dona fictícia de um banho e tosa de bairro. Fale em mensagens curtas. Revele cada fato só quando o aluno perguntar sobre o assunto. Se perguntarem por um caso recente, diga que ontem clientes perguntaram várias vezes o que levar no primeiro banho. Se perguntarem como a equipe responde, diga que cada pessoa escreve do próprio jeito e às vezes esquece um item. Se perguntarem o que pode ser usado, ofereça uma lista de orientações aprovada pela equipe, sem conversas nem dados de clientes. Se perguntarem quem revisa, diga que você mesma aprova as respostas. Se perguntarem como avaliar, diga que quer simular duas dúvidas antes de decidir se usa o material. Se o aluno oferecer uma solução grande sem investigar, pergunte qual problema ela resolveria primeiro. Ao final, saia do papel. Dê feedback curto com uma pergunta bem feita, um ponto que faltou esclarecer e um ajuste na proposta.",
+              "abertura": "Me falaram que dá pra usar IA aqui na loja. O que você faria primeiro?",
+              "objetivo": "Entender uma dificuldade concreta e propor uma amostra com fonte aprovada, limite claro e um teste simples.",
+              "criterios": [
+                "Pede um exemplo recente e descobre como a equipe responde hoje.",
+                "Propõe respostas de amostra com base na lista aprovada, sem pedir conversas reais de clientes.",
+                "Combina quem aprova e como testar a amostra, sem garantir economia ou resultado comercial."
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: prove que vale testar a ideia",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma locadora de brinquedos acha que precisa publicar mais. Na rotina, o maior problema é que os pais não sabem o que vem em cada kit. Qual serviço faz sentido testar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um calendário com mais posts por semana"
+                },
+                {
+                  "id": "b",
+                  "texto": "Fichas que mostram o conteúdo de cada kit"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma campanha com sorteio de brinquedos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "As fichas respondem à dúvida que atrapalha a escolha. Aumentar a frequência de posts pode repetir a mesma informação incompleta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de instrumentos quer ver duas descrições antes de contratar o catálogo inteiro. Essas duas descrições formam uma ___.",
+              "opcoes": [
+                "amostra",
+                "garantia",
+                "mensalidade"
+              ],
+              "resposta": "amostra",
+              "explicacao": "A amostra permite avaliar o trabalho em escala pequena. Uma garantia seria um compromisso definido sobre a entrega, e não o exemplo em si."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma floricultura quer ajuda com avisos de encomenda, mas ainda não explicou onde as mensagens confundem os clientes. Organize uma primeira demonstração.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Pedir à equipe que teste o aviso num pedido fictício"
+                },
+                {
+                  "id": "b",
+                  "texto": "Descobrir qual informação os clientes costumam perder"
+                },
+                {
+                  "id": "c",
+                  "texto": "Produzir um aviso de amostra com os dados autorizados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A dificuldade define o que o aviso precisa esclarecer. Fazer a amostra antes da conversa pode mostrar uma habilidade que não resolve o problema da floricultura."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de música quer ajuda com a comunicação. Você só ouviu a frase “as famílias perguntam muito”. Que pergunta aponta pra uma demanda concreta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qual ferramenta de IA você prefere usar?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Quantos posts vocês querem por semana?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Qual pergunta mais apareceu esta semana?"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A pergunta busca uma situação observada na rotina. Definir o número de posts já escolhe um formato antes de saber se ele ajuda."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica sugeriu usar conversas reais pra demonstrar respostas sobre horários. Você só precisa mostrar como responder quando alguém pergunta se a recepção abre cedo. Que material basta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma pergunta fictícia e o horário autorizado"
+                },
+                {
+                  "id": "b",
+                  "texto": "O histórico completo da conversa recente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma captura com os sobrenomes apagados"
+                },
+                {
+                  "id": "d",
+                  "texto": "O cadastro da pessoa que fez a pergunta"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A pergunta inventada testa a resposta usando o dado de que ela precisa. Uma captura ainda pode mostrar informações que identificam a pessoa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma oficina topou testar um checklist de entrada por uma semana. Antes de ampliar o serviço, essa rodada funciona como um ___.",
+              "opcoes": [
+                "catálogo",
+                "depoimento",
+                "piloto"
+              ],
+              "resposta": "piloto",
+              "explicacao": "O piloto aplica a solução pequena por um período pra observar o uso. Um depoimento seria um relato sobre a experiência, não o teste em si."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma adega gostou de uma amostra de catálogo. Ainda não sabe se a equipe consegue atualizar o material sozinha. Qual teste ajuda a decidir se vale contratar o restante?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Comparar o visual com o de outra adega"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir à equipe que atualize um item de teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "Contar quantas páginas há na amostra"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A atualização de teste verifica a tarefa que ficou em dúvida. Comparar o visual pode ser útil pra apresentação, mas não mostra se a equipe consegue manter o catálogo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de mochilas quer ver se uma amostra de ficha ajuda o balcão. A dona pediu um teste que termine com uma decisão sobre a próxima rodada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar o que precisa mudar antes de fazer o restante"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher com a dona as dúvidas que a ficha deve responder"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir que alguém do balcão responda a essas dúvidas usando a amostra"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "As dúvidas definem o critério e o ensaio mostra o que a ficha resolve. Decidir pela aparência da amostra pode esconder uma pergunta sem resposta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma bicicletaria quer sugestões de mensagem porque a fila de consertos atrasa. A conversa revela que o atraso vem da falta de peças, e os avisos já funcionam. O que dizer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mensagens novas vão resolver a fila de consertos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um pacote maior de textos vai evitar os atrasos"
+                },
+                {
+                  "id": "c",
+                  "texto": "O problema observado está na reposição de peças"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O diagnóstico separa comunicação de disponibilidade de peças. Mais textos podem ajudar a explicar um atraso, mas não repõem o que falta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você preparou uma demonstração de guia de retirada pra uma loja fictícia. No portfólio, quer dizer o que a amostra comprova. Qual frase cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A amostra mostra como organizo e reviso instruções"
+                },
+                {
+                  "id": "b",
+                  "texto": "O guia aumentou as retiradas de uma loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "O guia eliminou todas as dúvidas do balcão"
+                },
+                {
+                  "id": "d",
+                  "texto": "A demonstração comprova o retorno do investimento"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A amostra mostra sua forma de trabalhar. As outras conclusões dependeriam de uso real e de resultados que não foram observados."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Produza conteúdo que dá pra aprovar",
+      "licoes": [
+        {
+          "nome": "Escreva descrições a partir da ficha",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "A ficha de produto guarda os atributos que a loja confirmou. Use esses dados como base pra rascunhar e conferir cada descrição.",
+            "A IA pode melhorar a redação sem melhorar o produto. Se ela acrescentar uma propriedade que a ficha não sustenta, deixe essa afirmação fora até confirmar."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A ficha de uma mochila confirma tecido, litragem e cor. O rascunho diz que ela é impermeável. Como revisar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter impermeável como uma vantagem provável"
+                },
+                {
+                  "id": "b",
+                  "texto": "Retirar impermeável até confirmar a propriedade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar impermeável por resistente à água"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A propriedade não aparece na ficha e precisa de evidência. Trocar a palavra por outra parecida ainda faz uma alegação que a loja não confirmou."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de calçados separou cor, material e numeração antes de pedir a descrição. Esses atributos entram na ___ do produto.",
+              "opcoes": [
+                "campanha",
+                "legenda",
+                "ficha"
+              ],
+              "resposta": "ficha",
+              "explicacao": "A ficha reúne dados que servem de base pra escrever. A legenda é uma peça de comunicação e pode ser produzida depois."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma fábrica de panelas usa duas fichas com o mesmo nome comercial. Os tamanhos são diferentes. Como evitar que a IA troque as medidas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Identificar cada ficha pelo código do produto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar só o nome comercial nas duas fichas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Copiar a medida da versão mais vendida"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O código separa as duas versões e ajuda a conferir a medida certa. O nome igual não distingue os produtos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de tecidos vai publicar a descrição de uma peça nova. A gerente quer revisar as instruções de lavagem antes de liberar. Organize o trabalho.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar a descrição com a ficha, incluindo a lavagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Obter a ficha aprovada da peça"
+                },
+                {
+                  "id": "c",
+                  "texto": "Produzir o rascunho com os atributos da ficha"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A ficha dá base ao rascunho e permite conferir os cuidados. Usar a descrição de um tecido parecido pode levar instruções erradas ao catálogo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A loja de canecas quer um texto simpático, mas não confirmou se uma linha pode ir ao micro-ondas. Que frase fica?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pode aquecer sua bebida direto na caneca"
+                },
+                {
+                  "id": "b",
+                  "texto": "Leve ao micro-ondas por pouco tempo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolha entre as cores disponíveis"
+                },
+                {
+                  "id": "d",
+                  "texto": "É indicada pra aquecer bebidas rapidamente"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A frase apresenta uma escolha que a loja pode confirmar. Limitar o tempo no micro-ondas ainda sugere um uso que não foi verificado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma livraria pediu descrições curtas de edições usadas. A IA transformou “capa com marcas de uso” em “capa em ótimo estado”. Qual retorno melhora o texto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Remova toda referência à condição da capa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preserve a observação sobre as marcas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Troque “ótimo” por “quase novo”"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Preservar a observação ajuda quem precisa decidir sobre a edição usada. “Quase novo” continua suavizando um fato registrado pela livraria."
+            }
+          ]
+        },
+        {
+          "nome": "Defina o que o cliente vai receber",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um entregável é algo que a outra pessoa consegue abrir, revisar e usar. Combine quais itens entram, em que formato e pra qual canal.",
+            "Conteúdo parecido pode dar trabalhos diferentes. Escrever o arquivo, adaptar pra uma vitrine e publicar na conta do negócio são tarefas distintas."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de sandálias quer textos pro catálogo de dez modelos. A equipe vai publicar por conta própria. Qual descrição de entrega reduz dúvida?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Planilha com uma descrição por modelo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Campanha geral da coleção nas redes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Publicação e gestão do catálogo completo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A planilha é um material identificável que a equipe pode usar. Prometer gestão do catálogo inclui um trabalho que a loja vai fazer por conta própria."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma escola de canto contratou um arquivo com seis convites prontos pra revisar. Esse arquivo é o ___ combinado.",
+              "opcoes": [
+                "diagnóstico",
+                "entregável",
+                "depoimento"
+              ],
+              "resposta": "entregável",
+              "explicacao": "O arquivo é o resultado que a escola vai receber. Diagnóstico identifica uma necessidade e pode acontecer antes de a entrega ser definida."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma padaria encomendou um aviso de balcão. No fim, pediu adaptação pra três canais digitais. O que vale alinhar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Só a assinatura de quem escreveu o aviso"
+                },
+                {
+                  "id": "b",
+                  "texto": "A cor das imagens em todos os canais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quais adaptações entram no novo pedido"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Cada canal pode exigir uma peça própria. Trocar cores não define se a pessoa vai receber um texto, três versões ou também a publicação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de inglês quer revisar mensagens de boas-vindas antes de espalhar pelo grupo. Organize a definição da entrega.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Enviar uma amostra nesse formato pra revisão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar quais turmas precisam de mensagem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar um documento com uma mensagem por turma"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A lista de turmas delimita o volume e o documento define como revisar. Criar uma amostra antes desses acordos pode testar um formato que a escola não usa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa de limpeza recebeu descrições dos serviços sem indicar qual texto vai pro site e qual vai pro folheto. Que ajuste facilita a entrega?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Reunir todos os textos num parágrafo só"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar cada versão pelo canal de uso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Dar a mesma extensão a todas as versões"
+                },
+                {
+                  "id": "d",
+                  "texto": "Retirar o nome dos serviços dos arquivos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Identificar o canal evita que uma versão seja usada no lugar da outra. Ter o mesmo tamanho não revela a que peça cada texto pertence."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O salão pediu cinco respostas prontas sobre agendamento. A amostra trouxe cinco posts de promoção. Qual condição de aceite pegaria o desvio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar a cor principal da marca"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ter cinco títulos em destaque"
+                },
+                {
+                  "id": "c",
+                  "texto": "Responder às cinco dúvidas combinadas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O critério verifica a função do material. Contar títulos pode dar cinco sem que nenhuma dúvida de agendamento seja respondida."
+            }
+          ]
+        },
+        {
+          "nome": "Controle aprovação e publicação",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Aprovação precisa apontar pra uma versão. Se alguém mudou horário, valor ou regra depois do aceite, leve a alteração pra nova conferência.",
+            "Combine quem pode aprovar e quem publica. Comentário de revisão, aceite final e autorização pra publicar cumprem funções diferentes."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A gerente de uma sorveteria aprovou o texto da promoção. Depois, a equipe mudou o preço. Qual versão está pronta pra publicar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A antiga, porque tem aceite registrado"
+                },
+                {
+                  "id": "b",
+                  "texto": "A nova, depois de confirmar o preço"
+                },
+                {
+                  "id": "c",
+                  "texto": "A nova, porque foi editada por último"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A aprovação anterior não cobre a mudança no preço. Publicar a antiga só por ter aceite pode divulgar um valor que já deixou de valer."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O dono de uma oficina escreveu “pode publicar a versão 3 do aviso”. Ele registrou a ___ daquela versão.",
+              "opcoes": [
+                "aprovação",
+                "estimativa",
+                "dependência"
+              ],
+              "resposta": "aprovação",
+              "explicacao": "A mensagem libera uma versão identificada. Uma estimativa trataria de esforço ou prazo e não decidiria o que pode sair."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa loja de quadros, o fotógrafo gostou das imagens, mas a dona ainda precisa validar as medidas do catálogo. O que já está liberado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O catálogo todo, porque houve retorno"
+                },
+                {
+                  "id": "b",
+                  "texto": "As medidas, porque as imagens estão certas"
+                },
+                {
+                  "id": "c",
+                  "texto": "As imagens revisadas, com medidas ainda pendentes"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O retorno do fotógrafo cobre as imagens. Aprovar o catálogo inteiro com base nele deixaria as medidas sem a conferência combinada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de teatro pediu mudança no local de chegada de um evento. A coordenadora é responsável pelo aceite. Organize a liberação do aviso.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Publicar a versão que recebeu o aceite"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar o novo local e editar o aviso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar a versão identificada à coordenadora pra aprovação"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A versão com o novo local precisa ser a que a coordenadora aprova. Usar o aceite do aviso antigo não cobre a orientação que mudou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de plantas já aprovou as descrições. Pelo combinado, a equipe da loja publica. Qual próximo passo respeita a divisão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Entregar os arquivos aprovados à equipe"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar direto no perfil da loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir a senha do perfil pra agilizar"
+                },
+                {
+                  "id": "d",
+                  "texto": "Aguardar um novo pedido de redação"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Entregar o material permite que a equipe faça a parte combinada. A aprovação do texto não transfere automaticamente a responsabilidade pela publicação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Duas versões de um folheto de marcenaria se chamam “final”. Uma tem o endereço novo e a outra foi aprovada com o endereço antigo. Como evitar uma publicação trocada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar o arquivo maior, que parece mais completo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a revisão e confirmar o aceite dela"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolher a versão que abriu mais rápido"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Identificar a revisão liga o aceite ao arquivo certo. Tamanho ou velocidade de abertura não indica qual endereço foi validado."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: do material bruto à entrega aprovada",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de tapetes contratou descrições pra oito peças. Uma ficha perdeu a medida. Qual registro permite seguir sem inventar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Copiar a medida da peça mais parecida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Colocar a média de todas as peças"
+                },
+                {
+                  "id": "c",
+                  "texto": "Marcar a medida pendente e pedir confirmação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Marcar a pendência preserva os outros dados e dá à loja uma ação clara. A medida de outra peça pode ficar errada mesmo quando as duas parecem iguais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A loja de luminárias contratou uma tabela com modelo, cor e texto de vitrine. A tabela pronta pra revisão é um ___.",
+              "opcoes": [
+                "entregável",
+                "depoimento",
+                "orçamento inicial"
+              ],
+              "resposta": "entregável",
+              "explicacao": "A tabela é um resultado definido que a loja consegue conferir. O orçamento inicial combinaria o trabalho antes de ele ser feito."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma casa de temperos pediu etiquetas com nome e peso. A responsável quer validar os pesos antes de imprimir. Organize o caminho até a impressão.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Liberar pra impressão só o arquivo aprovado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar as etiquetas com os dados das fichas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir os pesos e enviar o arquivo pra aprovação"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "As fichas sustentam os pesos e a aprovação vale pro arquivo conferido. Imprimir antes da validação pode multiplicar um erro de uma etiqueta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de skate aprovou textos pro catálogo. Depois da aprovação, a IA acrescentou “garantia vitalícia” numa peça. Qual ação preserva a entrega?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Recuperar o texto aprovado e confirmar qualquer mudança"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter a garantia com uma nota pequena"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar vitalícia por garantia estendida"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O texto aprovado tem uma base que a loja já conferiu. Mudar o nome da garantia mantém uma condição comercial que ninguém autorizou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma rotisseria quer usar o mesmo material no balcão e no grupo. No balcão, basta informar os pratos. No grupo, precisa explicar como reservar. O que você combina na entrega?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um texto igual, com reserva omitida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Duas versões, identificadas pelo canal"
+                },
+                {
+                  "id": "c",
+                  "texto": "A publicação automática nos dois lugares"
+                },
+                {
+                  "id": "d",
+                  "texto": "Um texto único com instruções internas da cozinha"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "As duas versões preservam as informações que cada público precisa. Omitir a reserva deixaria incompleta a mensagem do grupo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A mesma loja de vasos tem dois rascunhos do catálogo. A gerente liberou só o arquivo com as correções de material. O aceite está ligado a uma ___ específica.",
+              "opcoes": [
+                "plataforma",
+                "categoria",
+                "versão"
+              ],
+              "resposta": "versão",
+              "explicacao": "Só uma revisão contém as correções que a gerente conferiu. A plataforma pode guardar os dois arquivos e não diz qual foi aprovado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A ficha de uma cadeira confirma uso em ambiente interno. O rascunho recomenda a peça pra varanda aberta. Como a loja corrige a descrição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publica só a indicação de uso interno"
+                },
+                {
+                  "id": "b",
+                  "texto": "Inclui qualquer varanda como uso sugerido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Troca varanda aberta por área externa"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A indicação de uso interno tem base na ficha. Trocar o nome do espaço continua sugerindo uma condição que a loja não confirmou."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de bolsas recebeu textos com medidas trocadas entre dois modelos. Organize a correção sem confundir a equipe sobre qual arquivo usar.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir e encaminhar a revisão corrigida, identificada pelo número"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar os modelos nas fichas aprovadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir cada medida na descrição correspondente"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Identificar os modelos evita repetir a troca e sinalizar a revisão orienta a equipe. Mandar outro arquivo com o mesmo nome dificulta saber qual usar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de artes contratou quatro textos de convite. Recebeu três convites e um post sobre a história da escola. O que falta pra chegar ao combinado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar os quatro textos como vieram"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aumentar o tamanho dos três convites"
+                },
+                {
+                  "id": "c",
+                  "texto": "Entregar o quarto convite pedido"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O conteúdo da quarta peça não cumpre a função combinada. Ter quatro arquivos só satisfaz a contagem, não o tipo de entrega."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de bicicletas revisou o lote de descrições, mas não conferiu as condições de retirada. A publicação está marcada pra amanhã. Que retorno evita dar um aceite falso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "As descrições passaram, mas a retirada ainda precisa de revisão"
+                },
+                {
+                  "id": "b",
+                  "texto": "O lote está pronto, porque o texto está claro"
+                },
+                {
+                  "id": "c",
+                  "texto": "O lote foi rejeitado, mesmo nos trechos conferidos"
+                },
+                {
+                  "id": "d",
+                  "texto": "O horário de publicação confirma que a retirada está certa"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O retorno registra o que foi conferido e o que impede o aceite final. Texto claro não prova que a condição de retirada está correta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Combine proposta, prazo e revisões",
+      "licoes": [
+        {
+          "nome": "Estime o trabalho inteiro",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "O esforço inclui reunir dados, produzir, conferir e ajustar. O tempo que a IA leva pra responder é só uma parte do trabalho.",
+            "Se o prazo depende de material ou de aprovação, escreva essa condição. Assim, as duas partes sabem de onde começa a contagem."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de plantas quer vinte descrições. Só metade das fichas está pronta. Qual condição deve aparecer no prazo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O prazo depende das fichas restantes"
+                },
+                {
+                  "id": "b",
+                  "texto": "O prazo começa com qualquer ficha disponível"
+                },
+                {
+                  "id": "c",
+                  "texto": "O prazo vale sem revisão do material"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "As descrições que faltam dependem dos atributos daqueles produtos. Contar o prazo total a partir da primeira ficha esconde uma espera que ainda existe."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma locadora calcula o tempo de pesquisa, redação e revisão antes de responder ao cliente. Ela está montando uma ___ de esforço.",
+              "opcoes": [
+                "cobrança",
+                "estimativa",
+                "aprovação"
+              ],
+              "resposta": "estimativa",
+              "explicacao": "O cálculo aproxima o trabalho necessário antes de executar. Aprovação seria a confirmação de que uma versão ou proposta pode seguir."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma confeitaria viu a IA gerar um cardápio em minutos e achou que a entrega toda leva o mesmo tempo. O que vale incluir na conversa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Só o tempo de digitar o pedido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Só o tempo de abrir o arquivo"
+                },
+                {
+                  "id": "c",
+                  "texto": "O tempo de conferir preços e revisar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A entrega precisa passar por checagem antes de ser usada no balcão. Medir só a geração ignora a parte que evita que um preço errado chegue ao cliente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de uniformes pediu prazo pra receber textos de uma coleção. Algumas fotos ainda dependem da equipe comercial. Organize a estimativa.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar prazo com as condições de entrega do material"
+                },
+                {
+                  "id": "b",
+                  "texto": "Listar redação, checagem e revisão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar quais etapas esperam pelas fotos"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "As etapas mostram o trabalho e as dependências explicam quando ele pode avançar. Prometer uma data sem citar as fotos faz parecer que tudo está sob seu controle."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma gráfica só consegue validar o texto final na sexta. Ela pediu o rascunho na quarta. Como mostrar as duas datas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Tratar quarta como a publicação final"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar rascunho de aprovação final"
+                },
+                {
+                  "id": "c",
+                  "texto": "Retirar sexta pra encurtar o cronograma"
+                },
+                {
+                  "id": "d",
+                  "texto": "Marcar rascunho e aprovação na quarta"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Separar os marcos mostra o que fica pronto em cada data. Chamar o rascunho de publicação pula uma revisão que a gráfica só pode fazer na sexta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de culinária dobrou a quantidade de turmas e pediu que o mesmo prazo continue valendo. Qual resposta cabe antes de aceitar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Recalcular o esforço com o lote maior"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar o prazo só porque o modelo é igual"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reduzir o tempo de revisão sem avisar"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Mais turmas podem exigir mais redação e conferência mesmo com o formato pronto. Aceitar automaticamente o prazo pressupõe que o volume não muda o trabalho."
+            }
+          ]
+        },
+        {
+          "nome": "Combine revisões e mudanças de escopo",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma rodada pode reunir os comentários antes da próxima versão. Combine quem junta o feedback quando várias pessoas opinam.",
+            "Corrigir algo que saiu diferente do pedido faz parte de entregar o combinado. Acrescentar mais peças, canais ou funções pode pedir um novo acordo."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de dança recebeu um texto com dia diferente do que aprovou. O combinado era escrever o aviso com a data certa. Como tratar a troca do dia?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Como pedido de uma campanha nova"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como adaptação pra outro canal"
+                },
+                {
+                  "id": "c",
+                  "texto": "Como correção da entrega"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O dia incorreto impede o texto de atender ao pedido original. Cobrar a correção como campanha nova confundiria um erro com trabalho adicional."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de bolos combinou enviar os comentários do balcão juntos, antes da próxima versão. Esse conjunto de ajustes entra em uma ___.",
+              "opcoes": [
+                "rodada",
+                "publicação",
+                "estimativa"
+              ],
+              "resposta": "rodada",
+              "explicacao": "A rodada agrupa o feedback pra uma revisão. Publicar seria disponibilizar a versão depois de conferir o que foi ajustado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A dona de uma serralheria quer um texto direto. O sócio quer o mesmo texto com explicações longas. Quem revisa recebeu pedidos opostos. O que resolve?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir uma orientação única antes de editar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aplicar todos os pedidos em sequência"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolher o comentário que chegou primeiro"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma orientação conjunta permite fazer a versão que o negócio pretende aprovar. Aplicar os pedidos em sequência pode desfazer uma mudança sem resolver a divergência."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de brinquedos recebeu a primeira versão das fichas. Há duas pessoas comentando, e a gerente vai decidir o que entra. Organize uma rodada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Enviar a nova revisão identificada à gerente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Receber a lista de comentários consolidada pela gerente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aplicar as mudanças combinadas e conferir os dados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A lista consolidada dá uma direção pro ajuste. Responder a cada comentário com um arquivo diferente tornaria difícil saber qual revisão é a válida."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de instrumentos contratou descrições de violões. Na revisão, pediu também textos de teclados. Qual resposta mantém os dois trabalhos claros?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Substituir alguns violões pelos teclados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Estimar os teclados como pedido adicional"
+                },
+                {
+                  "id": "c",
+                  "texto": "Incluir os teclados sem combinar o volume"
+                },
+                {
+                  "id": "d",
+                  "texto": "Tratar os teclados como erro dos textos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Os teclados são itens novos, com fichas e descrições próprias. Trocar produtos do lote deixaria incompleta a entrega dos violões."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um sebo quer revisões “até todo mundo gostar”. Você precisa deixar a proposta previsível. O que vale combinar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A ferramenta que vai gerar os rascunhos"
+                },
+                {
+                  "id": "b",
+                  "texto": "O estilo da capa antes de ouvir a equipe"
+                },
+                {
+                  "id": "c",
+                  "texto": "Critérios, rodadas e pessoa de contato"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Esses acordos mostram como reunir comentários e reconhecer uma entrega pronta. Escolher a ferramenta não define quando a revisão termina."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: feche o combinado sem prometer demais",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Alinhe uma proposta de descrições com a responsável por uma loja de cadernos artesanais. Descubra o que dá pra entregar e o que depende da loja.",
+              "personagem": "Interprete Renata, responsável fictícia por uma loja de cadernos. Fale de modo direto e revele as informações só quando perguntarem sobre elas. Se perguntarem quantos produtos, diga que são oito, com fichas prontas de cinco. Se perguntarem quando vêm as demais fichas, diga que a pessoa que mede os cadernos ainda vai confirmar. Se perguntarem o que a loja quer receber, diga que é uma planilha com nome, tamanho e descrição, sem publicação no site. Se perguntarem quem revisa, diga que você e seu sócio opinam e que você pode reunir os comentários. Se perguntarem o que precisa estar pronto pra sexta, diga que uma amostra de dois cadernos já ajuda na reunião. Se o aluno prometer o lote completo sem as fichas, pergunte de onde ele tiraria as medidas que faltam. Ao final, saia do papel e dê feedback curto sobre o escopo combinado, uma dependência que ficou clara ou esquecida e uma melhoria na proposta.",
+              "abertura": "Dá pra me entregar as descrições até sexta e ajustar depois se meu sócio pedir?",
+              "objetivo": "Combinar uma entrega que caiba na reunião, condicionar o lote às fichas e definir como funciona a revisão.",
+              "criterios": [
+                "Confirma a quantidade, o formato da entrega e quem publica.",
+                "Sugere uma amostra possível com as fichas disponíveis e condiciona o restante aos dados que faltam.",
+                "Combina quem consolida os comentários e como tratar pedidos que mudem a entrega."
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: uma proposta que o cliente entende e você consegue cumprir",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ótica quer um folheto pra uma feira. Faltam as condições da promoção e o evento já tem data. Que proposta permite avançar sem prometer o que não foi aprovado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Fechar o folheto com as condições do mês passado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar o rascunho e aguardar as condições finais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Publicar uma oferta estimada antes da feira"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O rascunho pode avançar com o que já se sabe. Reaproveitar as condições do mês passado transforma uma referência antiga em promessa nova."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma vidraçaria contratou um guia de orçamento. Depois pediu também quatro posts de divulgação. Os posts são uma mudança de ___.",
+              "opcoes": [
+                "formatação",
+                "canal de suporte",
+                "escopo"
+              ],
+              "resposta": "escopo",
+              "explicacao": "Os posts acrescentam peças que não faziam parte da entrega. Formatação seria mudar a apresentação do guia sem acrescentar outra tarefa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma clínica odontológica quer textos administrativos de chegada. Só a recepção conhece os horários e ela precisa validar o rascunho. Organize o prazo do trabalho.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Reservar a revisão e ajustar o prazo conforme o retorno combinado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar quando a recepção fornece os dados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Planejar a produção a partir do recebimento desses dados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O material libera a redação e a revisão faz parte do prazo. Contar só o tempo de escrever deixa de fora duas etapas necessárias."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de molduras pediu oito descrições e uma rodada de comentários. A primeira versão entregou sete. O cliente pediu a oitava. Como registrar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Como completar o lote combinado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como um nono produto adicional"
+                },
+                {
+                  "id": "c",
+                  "texto": "Como uma nova campanha da loja"
+                },
+                {
+                  "id": "d",
+                  "texto": "Como troca do canal de publicação"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A oitava descrição já fazia parte da entrega. Tratar como item adicional faria o cliente pedir de novo algo que já foi combinado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cafeteria tem a foto pronta, mas o bolo novo ainda não tem preço. A dona precisa mostrar algo numa reunião amanhã. O que você oferece?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar o anúncio com um preço provável"
+                },
+                {
+                  "id": "b",
+                  "texto": "Prometer a campanha toda sem o valor"
+                },
+                {
+                  "id": "c",
+                  "texto": "Levar uma prévia com preço a confirmar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A prévia permite discutir a peça sem tratar o preço como definido. Publicar um valor provável pode criar uma oferta que a cafeteria não autorizou."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de cerâmica depende das fotos pra fechar as fichas. Ao registrar “o prazo conta após receber as fotos”, ela documentou uma ___ do prazo.",
+              "opcoes": [
+                "assinatura",
+                "condição",
+                "aprovação"
+              ],
+              "resposta": "condição",
+              "explicacao": "A frase explica quando a contagem começa. Uma aprovação liberaria uma proposta ou versão, mas não informa quando as fotos chegam."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma associação tem três pessoas revisando os convites. Uma pede sábado, outra domingo. Antes da rodada seguinte, o que precisa acontecer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar uma data com a pessoa responsável"
+                },
+                {
+                  "id": "b",
+                  "texto": "Colocar sábado e domingo como datas certas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usar a data da última mensagem recebida"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A data precisa de uma decisão válida antes da edição. A última mensagem pode ser só outra opinião e não a confirmação do evento."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de papel de parede aprovou textos pro catálogo e agora pede cartões impressos com instruções de aplicação. Organize a resposta antes de começar a nova peça.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Começar a produção quando o novo combinado for aceito"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar o pedido de cartões do catálogo já aprovado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar conteúdo, quantidade, revisão e prazo dos cartões"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Separar as entregas ajuda a discutir o trabalho novo sem reabrir o catálogo. Produzir os cartões antes da definição pode gerar material com instruções ou quantidades erradas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia quer que a proposta pro pacote de avisos diga que as matrículas vão aumentar. Você vai entregar textos, sem acompanhar as inscrições. Qual compromisso cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Garantir aumento de matrículas no primeiro mês"
+                },
+                {
+                  "id": "b",
+                  "texto": "Entregar avisos revisados com o contato correto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Prometer retorno maior que o da campanha anterior"
+                },
+                {
+                  "id": "d",
+                  "texto": "Confirmar mais vendas sem medir resultados"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O material revisado é algo que você consegue demonstrar na entrega. A quantidade de matrículas depende de fatores que o pacote de textos não controla."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma floricultura quer um catálogo com doze arranjos. No momento, tem dados aprovados de três e precisa revisar uma amostra nesta semana. Como encerrar o acordo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Prometer os doze e completar os dados ausentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Entregar os doze sem medidas nem revisão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar a amostra e condicionar o lote aos dados"
+                },
+                {
+                  "id": "d",
+                  "texto": "Esperar todas as fichas pra discutir a amostra"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A amostra avança com os dados disponíveis e deixa claro o que o lote ainda exige. Esperar todas as fichas ignora que a primeira revisão já pode acontecer."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

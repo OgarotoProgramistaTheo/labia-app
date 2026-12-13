@@ -1,0 +1,98 @@
+/* ===== Final: o Papo no balanço chamando pra começar ===== */
+.final {
+  background: var(--papel);
+  padding-top: 96px;
+  overflow: clip;
+  text-align: center;
+}
+.final-texto h2 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(2.5rem, 1.4rem + 4vw, 4.5rem);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  color: var(--laranja-texto);
+}
+.final-texto p {
+  font-size: 1.25rem;
+  color: var(--texto-2);
+  margin: 16px auto 32px;
+  max-width: 30ch;
+}
+.final-cena {
+  width: min(100% - 40px, 560px);
+  margin: 32px auto 0;
+}
+.onda {
+  display: block;
+  width: 100%;
+  height: clamp(48px, 7vw, 100px);
+  margin-top: -6px;
+}
+.balanco {
+  transform-origin: 50% 0;
+}
+.f-olhos {
+  transform-origin: 50% 50%;
+}
+.f-item {
+  transform-origin: 50% 50%;
+}
+.mov .final-cena .balanco {
+  animation: balanca 3.2s ease-in-out infinite;
+}
+@keyframes balanca {
+  0%,
+  100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+}
+.mov .final-cena .f-asa {
+  animation: oi-loop 5s ease-in-out infinite;
+}
+@keyframes oi-loop {
+  0%,
+  58%,
+  92%,
+  100% {
+    transform: none;
+  }
+  64%,
+  76% {
+    transform: rotate(-44deg);
+  }
+  70%,
+  82% {
+    transform: rotate(-22deg);
+  }
+}
+.mov .final-cena .f-olhos {
+  animation: pisca-loop 4s infinite;
+}
+@keyframes pisca-loop {
+  0%,
+  45%,
+  51%,
+  100% {
+    transform: none;
+  }
+  48% {
+    transform: scaleY(0.1);
+  }
+}
+.mov .final-cena .f-item {
+  animation: boia-sv 3s ease-in-out infinite;
+  animation-delay: var(--d, 0s);
+}
+@keyframes boia-sv {
+  0%,
+  100% {
+    transform: none;
+  }
+  50% {
+    transform: translateY(-12px) rotate(8deg);
+  }
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<title>Lábia - B á com olho e topete</title>
+<path d="M120 84 C110 50 136 26 172 34 C148 42 140 60 148 86 Z" fill="#2F7BFF"/>
+<path fill="#FF6B1A" fill-rule="evenodd" d="M120 96 A68 68 0 1 0 120 232 A68 68 0 1 0 120 96 Z M120 128 A36 36 0 1 1 120 200 A36 36 0 1 1 120 128 Z"/>
+<rect x="156" y="96" width="36" height="136" rx="18" fill="#FF6B1A"/>
+<circle cx="120" cy="164" r="36" fill="#FFFFFF"/>
+<ellipse cx="128" cy="168" rx="15" ry="20" fill="#12161C"/>
+<circle cx="122" cy="158" r="6" fill="#FFFFFF"/>
+</svg>

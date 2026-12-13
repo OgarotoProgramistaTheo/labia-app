@@ -1,0 +1,1147 @@
+{
+  "slug": "prospeccao",
+  "nome": "Prospecção",
+  "resumo": "Onde achar cliente e o que mandar na primeira mensagem.",
+  "categoria": "vender",
+  "ordem": 2,
+  "secoes": [
+    {
+      "nome": "Fundamentos",
+      "ordem": 1,
+      "unidades": [
+        {
+          "nome": "Clientes frios, mornos e quentes",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "O que é prospectar?",
+              "cards": [
+                "Prospectar é identificar possíveis clientes para um produto ou serviço. É o processo de encontrar oportunidades comerciais antes de começar uma venda.",
+                "Lead é um potencial cliente identificado. Ele ainda não é necessariamente um comprador e pode nem conhecer seu trabalho.",
+                "O Papo avisa: encontrar uma empresa não significa encontrar uma oportunidade. Você precisa avaliar se sua solução faz sentido para aquele negócio."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é o principal objetivo da prospecção?",
+                "Um potencial cliente identificado pode ser chamado de ___.",
+                "Você cria sistemas de agendamento. Qual atividade representa prospecção?",
+                "Organize uma prospecção que começa pela definição do serviço.",
+                "Qual é a diferença entre um lead e um cliente?",
+                "A prospecção busca oportunidades antes da etapa de ___."
+              ]
+            },
+            {
+              "nome": "A temperatura dos leads",
+              "cards": [
+                "Um lead frio ainda não demonstrou interesse relevante na sua solução. Ele pode nem conhecer seu trabalho.",
+                "Um lead morno demonstrou alguma curiosidade, mas ainda não apresentou sinais claros de intenção de contratar.",
+                "Um lead quente apresenta sinais mais fortes de interesse comercial. Essa classificação ajuda a organizar oportunidades, mas não garante uma venda."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Você identificou uma academia que nunca teve contato com seu serviço. Como classificaria esse lead inicialmente?",
+                "Um lead que demonstra curiosidade, mas ainda não pretende contratar, pode ser considerado ___.",
+                "Qual situação apresenta um sinal mais forte de um lead quente?",
+                "Organize estes sinais do menor para o maior interesse comercial demonstrado.",
+                "Uma pizzaria pede um orçamento, mas depois informa que desistiu do projeto. O que fazer com a classificação?",
+                "A temperatura de um lead representa sinais de ___ comercial."
+              ]
+            },
+            {
+              "nome": "Como identificar oportunidades reais",
+              "cards": [
+                "Um lead pode demonstrar interesse e ainda não ser adequado para seu serviço. Temperatura e qualificação são conceitos diferentes.",
+                "Qualificar um lead significa avaliar se existe uma necessidade, se sua solução consegue atendê-la e se há condições para uma possível contratação.",
+                "Use informações verificáveis. Não presuma que uma empresa possui dinheiro, problemas ou intenção de compra apenas pela aparência."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Uma empresa demonstra interesse em contratar um aplicativo complexo que você ainda não consegue desenvolver. Como avaliar esse lead?",
+                "Avaliar se um potencial cliente combina com sua solução é uma etapa de ___.",
+                "Uma barbearia não possui site. O que essa informação permite concluir?",
+                "Organize uma avaliação inicial baseada em evidências.",
+                "Qual informação ajuda a qualificar um possível cliente de automação?",
+                "Um lead quente não representa uma venda ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Identificando bons leads",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Qual negócio apresenta sinais mais fortes de interesse em contratar um site?",
+                "A classificação de um lead pode mudar conforme surgem novas ___.",
+                "Uma empresa deseja contratar uma automação, mas você não trabalha com esse serviço. Qual análise é correta?",
+                "Organize uma análise inicial de oportunidades.",
+                "Uma clínica pede informações gerais sobre seu serviço, mas não possui um projeto definido. Qual classificação inicial faz mais sentido?",
+                "Identificar uma empresa não significa confirmar sua ___ de comprar.",
+                "Uma loja possui muitos seguidores nas redes sociais. O que você pode concluir?",
+                "Um lead frio solicita espontaneamente uma demonstração do seu produto. O que fazer?",
+                "Organize a atualização de um lead após receber novas informações.",
+                "Qual princípio resume uma boa prospecção inicial?"
+              ]
+            }
+          ],
+          "slug": "clientes-frios-mornos-e-quentes"
+        },
+        {
+          "nome": "Escolhendo um nicho de mercado",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "O que é um nicho?",
+              "cards": [
+                "Um nicho é um segmento específico do mercado. Barbearias, oficinas mecânicas e clínicas odontológicas são exemplos.",
+                "Escolher um nicho ajuda você a conhecer melhor as dificuldades, a linguagem e a rotina de determinados negócios.",
+                "O Papo avisa: tentar atender todo mundo logo no começo pode dificultar a construção de uma oferta clara."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual alternativa representa um nicho de mercado mais específico?",
+                "Um segmento específico do mercado pode ser chamado de ___.",
+                "Qual é uma vantagem de trabalhar inicialmente com um nicho?",
+                "Organize os segmentos do mais amplo para o mais específico.",
+                "Você desenvolve cardápios digitais. Qual nicho possui relação mais direta com seu serviço?",
+                "Conhecer um nicho ajuda a adaptar sua ___ às necessidades dos negócios."
+              ]
+            },
+            {
+              "nome": "Encontrando um nicho compatível",
+              "cards": [
+                "Não existe um nicho universalmente perfeito. A escolha depende das suas habilidades, da solução oferecida e das necessidades do mercado.",
+                "Avalie se você consegue entregar um serviço útil, se existem potenciais clientes acessíveis e se a contratação pode fazer sentido para eles.",
+                "Uma boa escolha precisa considerar também a dificuldade de execução. Sistemas que envolvem dados sensíveis podem exigir cuidados técnicos adicionais."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Você sabe desenvolver sites institucionais, mas ainda não domina sistemas complexos. Qual oportunidade está mais alinhada às suas habilidades?",
+                "A escolha de um nicho deve considerar a sua capacidade de ___ a solução.",
+                "Um nicho parece possuir grande potencial financeiro, mas você não conhece suas necessidades. Qual é o melhor próximo passo?",
+                "Organize a escolha de um nicho começando por suas habilidades.",
+                "Qual característica torna um nicho interessante para determinado serviço?",
+                "Antes de assumir que um nicho é lucrativo, é necessário ___ essa hipótese."
+              ]
+            },
+            {
+              "nome": "Validando seu nicho na prática",
+              "cards": [
+                "Validar um nicho significa testar se existe uma necessidade real e se sua solução pode atender a essa necessidade.",
+                "Pesquise informações públicas, converse com pessoas interessadas e apresente demonstrações identificadas como exemplos.",
+                "Registre os resultados. Se descobrir que suas hipóteses estavam erradas, ajuste sua oferta ou avalie outro segmento."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Qual atividade ajuda a validar um nicho de sistemas de agendamento?",
+                "Uma hipótese comercial precisa ser comparada com ___ reais.",
+                "Você pesquisou barbearias e descobriu que várias já utilizam sistemas de agendamento. Qual atitude faz sentido?",
+                "Organize um ciclo de validação de nicho.",
+                "Uma pizzaria gostou da demonstração do seu cardápio digital. O que esse resultado comprova?",
+                "A validação ajuda a reduzir decisões baseadas apenas em ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Escolhendo seu mercado",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Você desenvolve catálogos digitais. Qual segmento possui maior compatibilidade inicial com essa oferta?",
+                "Escolher um nicho permite concentrar seus esforços em um ___ específico.",
+                "Qual situação apresenta uma hipótese que ainda precisa ser validada?",
+                "Organize a definição e validação de um nicho.",
+                "Você ainda está aprendendo programação. Qual critério merece atenção especial ao escolher um nicho?",
+                "Um resultado positivo isolado não comprova toda a ___ do mercado.",
+                "Durante sua pesquisa, os negócios demonstram interesse em serviços diferentes daqueles que você oferece. O que fazer?",
+                "Qual é a diferença entre estudar um nicho e estudar um cliente específico?",
+                "Organize sua reação após uma validação com resultados abaixo do esperado.",
+                "Qual princípio representa uma escolha profissional de nicho?"
+              ]
+            }
+          ],
+          "slug": "escolhendo-um-nicho-de-mercado"
+        },
+        {
+          "nome": "Definindo o cliente ideal",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Conhecendo o ICP",
+              "cards": [
+                "ICP significa perfil de cliente ideal. A sigla vem do inglês Ideal Customer Profile. Ele descreve os tipos de clientes que possuem maior compatibilidade com sua oferta.",
+                "Se você cria sites com agendamento, seu ICP pode incluir barbearias que atendem com horários marcados e precisam melhorar a organização.",
+                "O ICP funciona como um filtro. Ele ajuda a decidir quais oportunidades merecem uma avaliação mais aprofundada."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "O que significa ICP?",
+                "O ICP ajuda a identificar clientes com maior ___ com sua oferta.",
+                "Você oferece automações para perguntas frequentes. Qual perfil está mais alinhado ao seu serviço?",
+                "Organize a criação de um perfil de cliente ideal.",
+                "Qual é a diferença entre nicho e ICP?",
+                "O ICP funciona como um ___ para avaliar potenciais clientes."
+              ]
+            },
+            {
+              "nome": "Critérios para qualificar um cliente",
+              "cards": [
+                "Avalie quatro fatores importantes: necessidade, capacidade de entrega, momento da contratação e condições comerciais.",
+                "Você pode utilizar critérios como segmento, estrutura do negócio e problemas observáveis. Confirme informações que ainda não conhece durante uma conversa autorizada.",
+                "Não confunda um contato disponível com permissão para enviar publicidade. Respeite as preferências de comunicação e as regras de cada plataforma."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual conjunto de informações ajuda a qualificar uma oportunidade comercial?",
+                "Uma informação que você ainda não confirmou deve ser tratada como uma ___.",
+                "Uma academia precisa de um sistema, mas pretende investir somente no próximo semestre. Qual fator influencia essa oportunidade?",
+                "Organize uma qualificação inicial utilizando critérios previamente definidos.",
+                "Uma loja possui um número comercial disponível na internet. O que isso significa?",
+                "Um bom perfil de cliente deve utilizar critérios claros e ___."
+              ]
+            },
+            {
+              "nome": "Treino: Qualificando seu primeiro lead",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: O cliente ideal",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Você oferece sites com agendamento. Qual negócio apresenta maior compatibilidade inicial com seu ICP?",
+                "O perfil de cliente ideal deve ser atualizado conforme novos ___ são obtidos.",
+                "Uma barbearia corresponde ao seu ICP, mas informa que não deseja contratar nenhum serviço. Como classificá-la?",
+                "Organize uma estratégia inicial de prospecção orientada pelo ICP.",
+                "Uma clínica solicita um sistema que envolve informações sensíveis de pacientes. Você nunca desenvolveu esse tipo de sistema. Qual atitude é adequada?",
+                "Um lead qualificado apresenta características compatíveis com a solução, mas ainda precisa decidir sobre a ___.",
+                "Uma empresa possui boa avaliação online e muitos seguidores, mas você desconhece suas necessidades. Qual conclusão é correta?",
+                "Qual informação deve ser registrada como confirmada?",
+                "Organize a revisão do seu perfil de cliente ideal.",
+                "Você concluiu os fundamentos da prospecção. Qual estratégia deve orientar sua próxima etapa?"
+              ]
+            }
+          ],
+          "slug": "definindo-o-cliente-ideal"
+        }
+      ]
+    },
+    {
+      "nome": "Onde encontrar clientes",
+      "ordem": 2,
+      "unidades": [
+        {
+          "nome": "Encontrando clientes pelo Instagram",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "O Instagram como ferramenta de pesquisa",
+              "cards": [
+                "O Instagram não serve apenas para publicar conteúdo. Você também pode utilizá-lo para conhecer negócios e entender como eles se apresentam aos clientes.",
+                "Comece pesquisando pelo seu nicho e pela região desejada. Se você desenvolve sistemas de agendamento, procure barbearias e salões de beleza.",
+                "O Papo avisa: seu objetivo não é encontrar qualquer perfil. É encontrar negócios que tenham relação com o serviço que você oferece."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Você desenvolve sites para barbearias. Qual pesquisa é mais direcionada?",
+                "Antes de pesquisar empresas, defina o ___ que deseja atender.",
+                "Qual informação de um perfil comercial ajuda a compreender o negócio?",
+                "Organize uma pesquisa comercial pelo Instagram.",
+                "Uma loja possui poucos seguidores, mas apresenta produtos e atendimento ativo. Como avaliá-la?",
+                "Uma pesquisa mais específica tende a produzir resultados mais ___."
+              ]
+            },
+            {
+              "nome": "Analisando um perfil comercial",
+              "cards": [
+                "Ao encontrar um negócio, observe sua descrição, serviços, publicações recentes e links comerciais disponíveis.",
+                "Essas informações ajudam a entender como a empresa divulga seus produtos e atende seus clientes.",
+                "Um perfil ativo não significa que a empresa deseja contratar. Ele apenas oferece informações úteis para sua pesquisa."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Você oferece cardápios digitais. Qual informação merece mais atenção no perfil de uma pizzaria?",
+                "As publicações recentes podem indicar se o perfil comercial está ___.",
+                "Uma loja divulga seus produtos e direciona clientes ao WhatsApp. Qual hipótese pode ser investigada?",
+                "Organize a análise de um perfil comercial.",
+                "Uma academia não publica há algum tempo. O que você pode concluir?",
+                "A análise de um perfil deve separar fatos observados de ___."
+              ]
+            },
+            {
+              "nome": "Reconhecendo oportunidades digitais",
+              "cards": [
+                "Uma oportunidade digital aparece quando existe uma possível necessidade que pode ser atendida pela tecnologia.",
+                "Uma barbearia que organiza horários manualmente pode se beneficiar de um sistema de agendamento. Mas você precisa confirmar se isso realmente ajudaria.",
+                "Respeite a privacidade. Utilize informações comerciais relevantes e não transforme dados pessoais em listas de publicidade."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Uma loja recebe perguntas frequentes sobre tamanhos e disponibilidade. Qual solução vale investigar?",
+                "Uma oportunidade identificada durante a pesquisa ainda precisa ser ___.",
+                "Você não encontrou um link de site no Instagram de uma oficina. Qual registro é mais preciso?",
+                "Organize a identificação de uma possível oportunidade.",
+                "Uma empresa já possui um site funcional. Qual é a atitude adequada?",
+                "Informações comerciais públicas não representam autorização automática para enviar ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Investigador do Instagram",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Você oferece sistemas de agendamento. Qual perfil apresenta maior compatibilidade inicial?",
+                "Uma oportunidade observada em um perfil deve ser registrada inicialmente como uma ___.",
+                "Uma academia possui milhares de seguidores, mas você desconhece sua necessidade. Qual conclusão é adequada?",
+                "Organize uma pesquisa direcionada pelo Instagram.",
+                "Uma loja informa publicamente que seu catálogo está sendo reformulado. Qual registro é adequado?",
+                "Pesquisar um negócio ajuda a desenvolver uma abordagem mais ___.",
+                "Uma loja possui dois perfis aparentemente relacionados. O que fazer?",
+                "Qual informação é mais útil para pesquisar uma oportunidade de automação comercial?",
+                "Organize a verificação de uma empresa cujo site não foi encontrado no Instagram.",
+                "Qual princípio resume uma boa pesquisa comercial pelo Instagram?"
+              ]
+            }
+          ],
+          "slug": "encontrando-clientes-pelo-instagram"
+        },
+        {
+          "nome": "Encontrando clientes pelo Google Maps",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Pesquisando negócios por região",
+              "cards": [
+                "O Google Maps ajuda a localizar estabelecimentos comerciais e conhecer informações públicas sobre negócios de determinada região.",
+                "Pesquise combinando segmento e localização. Por exemplo: oficinas mecânicas em Campinas ou salões de beleza em Hortolândia.",
+                "O Papo avisa: pesquisar com organização é melhor do que navegar sem saber qual tipo de cliente você procura."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Você oferece cardápios digitais para restaurantes de uma cidade. Qual pesquisa é mais específica?",
+                "Uma pesquisa de negócios locais deve considerar o nicho e a ___.",
+                "Você encontrou uma empresa com o mesmo nome de outra em uma cidade diferente. O que fazer?",
+                "Organize uma pesquisa regional de estabelecimentos.",
+                "Um estabelecimento aparece em uma pesquisa, mas está marcado como fechado permanentemente. O que fazer?",
+                "O resultado de uma pesquisa local não confirma automaticamente a ___ comercial do negócio."
+              ]
+            },
+            {
+              "nome": "Interpretando avaliações comerciais",
+              "cards": [
+                "Avaliações públicas podem oferecer pistas sobre a experiência dos consumidores com determinado estabelecimento.",
+                "Observe comentários recentes e dificuldades que aparecem repetidamente. Uma reclamação isolada não comprova um problema geral.",
+                "Notas altas e muitas avaliações podem indicar uma presença digital estabelecida. Isso não comprova faturamento, orçamento ou interesse em contratar."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Vários comentários sobre uma barbearia mencionam dificuldades para marcar horários. Qual hipótese vale investigar?",
+                "Uma reclamação isolada não representa necessariamente um ___ geral.",
+                "Uma pizzaria possui excelentes avaliações. O que isso permite afirmar?",
+                "Organize uma análise responsável de avaliações.",
+                "Uma oficina recebeu uma avaliação negativa antiga sobre atendimento. Como utilizar essa informação?",
+                "Uma avaliação pública representa a experiência ___ por uma pessoa."
+              ]
+            },
+            {
+              "nome": "Verificando sites e presença digital",
+              "cards": [
+                "A ausência de um site no perfil de uma empresa pode indicar uma oportunidade de pesquisa. Mas o negócio pode ter um site divulgado em outro lugar.",
+                "Compare informações de diferentes fontes. Verifique se o endereço encontrado pertence realmente ao estabelecimento pesquisado.",
+                "Classifique os resultados com clareza: site localizado, site não localizado ou situação pendente de verificação."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Uma clínica não apresenta um endereço de site no Google Maps. Qual deve ser seu próximo passo?",
+                "Se um site não foi encontrado, a classificação mais precisa é site não ___.",
+                "Você encontra um site com o mesmo nome da empresa, mas com outro endereço comercial. O que fazer?",
+                "Organize uma verificação de presença digital.",
+                "Um site comercial não carregou durante sua primeira tentativa. Qual registro é mais adequado?",
+                "Registrar a ___ da consulta ajuda a saber quando a informação foi verificada."
+              ]
+            },
+            {
+              "nome": "Chefão: Explorador do mercado local",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Você oferece cardápios digitais. Qual pizzaria apresenta o sinal de necessidade mais relevante?",
+                "A ausência de um site em determinada fonte precisa de ___ complementar.",
+                "Dois estabelecimentos possuem avaliações semelhantes. Qual fator deve ajudar a definir a prioridade da pesquisa?",
+                "Organize uma pesquisa completa de negócios locais.",
+                "Uma academia possui muitas reclamações antigas, mas avaliações recentes positivas. Qual conclusão é mais responsável?",
+                "Avaliações comerciais fornecem indícios sobre a ___ dos consumidores.",
+                "Uma loja aparece sem site no Google Maps, mas possui um site oficial divulgado no Instagram. Como registrar?",
+                "Qual prática aumenta a qualidade de uma pesquisa comercial?",
+                "Organize a correção de uma informação comercial desatualizada.",
+                "Qual é a melhor forma de utilizar o Google Maps na prospecção?"
+              ]
+            }
+          ],
+          "slug": "encontrando-clientes-pelo-google-maps"
+        },
+        {
+          "nome": "LinkedIn e organização de leads",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Utilizando o LinkedIn profissionalmente",
+              "cards": [
+                "O LinkedIn é uma rede voltada ao ambiente profissional. Ele pode ajudar você a conhecer empresas, segmentos e funções profissionais.",
+                "Se você oferece automações de atendimento, pesquise empresas relacionadas ao seu nicho e entenda quais áreas utilizariam sua solução.",
+                "Use apenas informações relevantes para a pesquisa. Respeite as regras da plataforma, a privacidade e as preferências de contato."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Você oferece automações para atendimento comercial. Qual pesquisa no LinkedIn é mais relevante?",
+                "A pesquisa profissional deve considerar a ___ entre a empresa e o serviço oferecido.",
+                "Uma empresa divulga publicamente uma iniciativa para melhorar seu atendimento. O que isso representa?",
+                "Organize uma pesquisa profissional pelo LinkedIn.",
+                "Uma empresa possui um diretor comercial identificado publicamente. O que você pode concluir?",
+                "Uma conexão profissional não representa autorização automática para enviar mensagens ___."
+              ]
+            },
+            {
+              "nome": "Criando sua lista de oportunidades",
+              "cards": [
+                "Uma lista organizada de leads permite acompanhar as oportunidades sem depender da memória.",
+                "Registre nome comercial, segmento, cidade, fonte, data da pesquisa, situação do site e possíveis necessidades.",
+                "Separe informações confirmadas de hipóteses. Evite dados pessoais desnecessários e registros duplicados."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual conjunto de informações é mais útil para organizar uma oportunidade?",
+                "Registrar a ___ permite consultar novamente a origem de uma informação.",
+                "Você encontrou a mesma barbearia no Instagram e no Google Maps. Como registrar?",
+                "Organize a criação de uma lista de oportunidades.",
+                "Você desconhece o orçamento de uma empresa. Como preencher esse campo?",
+                "Revisar registros repetidos ajuda a evitar ___."
+              ]
+            },
+            {
+              "nome": "Priorizando oportunidades de qualidade",
+              "cards": [
+                "Nem todos os negócios encontrados precisam receber a mesma atenção. Organize as oportunidades conforme sua compatibilidade e as necessidades identificadas.",
+                "Você pode criar três prioridades: alta, média e baixa. Essa classificação interna ajuda a organizar a pesquisa, mas não representa uma previsão de compra.",
+                "O Papo avisa: uma lista pequena e bem pesquisada pode ser mais útil que uma lista enorme cheia de informações incorretas."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Você oferece automações de atendimento. Qual oportunidade merece maior prioridade de avaliação?",
+                "Classificar leads por prioridade ajuda a organizar seu ___ de pesquisa.",
+                "Qual é a diferença entre prioridade e temperatura de um lead?",
+                "Organize a priorização de uma lista de oportunidades.",
+                "Uma empresa classificada como prioridade alta informa que não deseja receber ofertas. Como atualizar a lista?",
+                "A qualidade de uma lista depende da relevância e da ___ das informações."
+              ]
+            },
+            {
+              "nome": "Chefão: O mestre da pesquisa comercial",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Você oferece sites para pequenos negócios locais. Qual estratégia de pesquisa é mais completa?",
+                "Um negócio encontrado em diferentes plataformas deve possuir um registro ___.",
+                "Um salão informa que precisa organizar seus horários, mas ainda não conhece seu trabalho. Como classificá-lo?",
+                "Organize um processo completo de pesquisa e organização de leads.",
+                "Sua lista informa que uma oficina não possui site, mas uma nova pesquisa localizou seu site oficial. O que fazer?",
+                "Informações desconhecidas devem permanecer identificadas como não ___.",
+                "Você encontra uma lista comercial antiga que não informa suas fontes. Qual atitude é adequada?",
+                "Uma loja possui Instagram ativo, site funcional e atendimento organizado. Você não identificou nenhuma necessidade relacionada ao seu serviço. Como classificá-la?",
+                "Organize uma revisão final da lista de oportunidades.",
+                "Você terminou a pesquisa de possíveis clientes. O que caracteriza uma lista de qualidade?"
+              ]
+            }
+          ],
+          "slug": "linkedin-e-organizacao-de-leads"
+        }
+      ]
+    },
+    {
+      "nome": "Primeira mensagem",
+      "ordem": 3,
+      "unidades": [
+        {
+          "nome": "Abordagem e gancho",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "A anatomia da primeira mensagem",
+              "cards": [
+                "A primeira mensagem não precisa vender seu serviço inteiro. Seu objetivo é iniciar uma conversa com um potencial cliente.",
+                "Uma boa abordagem pode ter quatro elementos: apresentação, contexto, motivo do contato e uma pergunta que facilite a resposta.",
+                "O Papo avisa: o cliente ainda não conhece você. Dê um motivo para ele querer continuar a conversa, sem pressionar."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é o principal objetivo da primeira mensagem de prospecção?",
+                "Apresentar-se ajuda o cliente a entender a ___ de quem está entrando em contato.",
+                "Qual abertura apresenta melhor o motivo do contato?",
+                "Organize os elementos de uma primeira mensagem comercial.",
+                "Qual informação normalmente pode esperar até uma etapa posterior da conversa?",
+                "Uma boa abordagem inicial facilita a ___ do cliente."
+              ]
+            },
+            {
+              "nome": "Criando um gancho relevante",
+              "cards": [
+                "Gancho é o elemento que desperta a atenção do cliente. Ele precisa ter relação com o negócio e com o assunto da conversa.",
+                "Uma observação verdadeira, uma pergunta útil ou uma necessidade identificada podem funcionar como gancho.",
+                "Não invente problemas para chamar atenção. Dizer que uma empresa está perdendo dinheiro sem possuir dados pode prejudicar sua credibilidade."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual gancho é mais relevante para oferecer um cardápio digital a uma pizzaria?",
+                "Um gancho deve despertar atenção sem utilizar informações ___.",
+                "Você não encontrou o site de uma academia. Qual gancho evita uma conclusão precipitada?",
+                "Organize a criação de um gancho personalizado.",
+                "Uma loja divulga que está reorganizando seu catálogo. Qual abordagem utiliza essa informação corretamente?",
+                "Um gancho personalizado deve ter relação com o ___ do negócio."
+              ]
+            },
+            {
+              "nome": "Treino: Criando sua primeira abordagem",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: A mensagem que abre portas",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Qual primeira mensagem combina apresentação, contexto e motivo do contato?",
+                "A função do gancho é despertar a ___ do cliente para um assunto relevante.",
+                "Você oferece automações. Qual gancho faz mais sentido para uma loja que recebe perguntas frequentes?",
+                "Organize a preparação de uma abordagem comercial.",
+                "Uma empresa disponibiliza seu WhatsApp exclusivamente para pedidos. O que fazer?",
+                "Uma observação sobre o cliente não deve ser apresentada como uma certeza quando ainda é uma ___.",
+                "Qual abordagem apresenta um problema de transparência?",
+                "Uma empresa informa que não recebe propostas pelo canal utilizado. Qual atitude é adequada?",
+                "Organize a revisão de uma primeira mensagem.",
+                "Qual princípio resume uma boa abordagem inicial?"
+              ]
+            }
+          ],
+          "slug": "abordagem-e-gancho"
+        },
+        {
+          "nome": "Personalização e prova de competência",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Personalização de verdade",
+              "cards": [
+                "Personalizar uma mensagem não significa apenas trocar o nome da empresa. Significa adaptar o conteúdo à realidade daquele negócio.",
+                "Uma pizzaria pode precisar organizar seu cardápio. Uma academia pode precisar apresentar seus planos. Cada abordagem deve considerar necessidades diferentes.",
+                "O Papo avisa: use sua pesquisa para melhorar a conversa, não para fingir intimidade com alguém que você não conhece."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "O que caracteriza uma mensagem realmente personalizada?",
+                "Uma mensagem personalizada deve considerar as possíveis ___ do cliente.",
+                "Você oferece sites institucionais para oficinas. Qual contexto é mais útil para personalizar a mensagem?",
+                "Organize a personalização de uma abordagem.",
+                "Duas barbearias possuem processos diferentes de agendamento. Como abordar cada uma?",
+                "Personalizar uma abordagem exige compreender o contexto ___ do negócio."
+              ]
+            },
+            {
+              "nome": "Prova social, portfólio e demonstração",
+              "cards": [
+                "Prova social é uma evidência da experiência de outras pessoas com um serviço. Avaliações e depoimentos autênticos são exemplos.",
+                "Um portfólio ou uma demonstração funcional também pode mostrar sua capacidade técnica, mesmo que você ainda não tenha clientes.",
+                "Apresente trabalhos demonstrativos como demonstrações. Utilize depoimentos e projetos de clientes somente com as autorizações necessárias."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual alternativa representa um exemplo de prova social?",
+                "Um projeto criado exclusivamente para mostrar suas habilidades deve ser identificado como uma ___.",
+                "Você ainda não realizou nenhuma venda. Como demonstrar sua capacidade de criar sites?",
+                "Organize a preparação de uma demonstração comercial.",
+                "Você possui um depoimento de um cliente, mas não recebeu autorização para divulgá-lo. O que fazer?",
+                "Uma boa evidência comercial deve ser autêntica e ___."
+              ]
+            },
+            {
+              "nome": "Treino: Mostrando valor sem inventar experiência",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: Construindo credibilidade",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Uma pizzaria quer conhecer sua capacidade de criar cardápios digitais. Qual evidência é mais relevante?",
+                "Depoimentos de clientes são exemplos de prova ___.",
+                "Você possui um site visualmente pronto, mas o sistema de agendamento ainda não funciona. Como apresentá-lo?",
+                "Organize a utilização de um projeto no portfólio.",
+                "Qual mensagem utiliza prova social de maneira responsável?",
+                "A credibilidade depende da correspondência entre aquilo que você afirma e aquilo que consegue ___.",
+                "Qual informação é inadequada para personalizar uma primeira mensagem?",
+                "Um possível cliente pede resultados financeiros de projetos anteriores. Você não possui esses dados. Qual resposta é adequada?",
+                "Organize a apresentação de uma evidência comercial relevante.",
+                "Qual princípio representa uma boa construção de credibilidade?"
+              ]
+            }
+          ],
+          "slug": "personalizacao-e-prova-de-competencia"
+        },
+        {
+          "nome": "Chamada para ação e abordagem completa",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Entendendo a chamada para ação",
+              "cards": [
+                "CTA é a sigla de Call to Action, ou chamada para ação. É uma frase que indica o próximo passo possível da conversa.",
+                "Perguntar se o cliente gostaria de conhecer uma demonstração é um exemplo de CTA. Convidar para uma reunião também pode ser, quando existe interesse.",
+                "O Papo avisa: faça um convite, não uma exigência. O próximo passo precisa ser fácil de entender e livre de pressão."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é a função de um CTA?",
+                "CTA significa chamada para ___.",
+                "Qual CTA é adequado para apresentar uma demonstração a um possível cliente?",
+                "Organize a apresentação de um CTA contextualizado.",
+                "Um cliente ainda não conhece sua solução. Qual próximo passo exige menos compromisso?",
+                "Uma chamada para ação deve ser clara e permitir uma resposta ___."
+              ]
+            },
+            {
+              "nome": "Construindo uma mensagem completa",
+              "cards": [
+                "Uma mensagem completa pode combinar apresentação, contexto, gancho, possível benefício e CTA. Nem todos esses elementos precisam ocupar frases separadas.",
+                "Exemplo: Olá! Trabalho com sites para pequenos negócios. Vi que vocês divulgam o cardápio pelo Instagram. Gostariam de conhecer uma alternativa de catálogo digital?",
+                "Antes de utilizar uma mensagem, confira se o canal é adequado, se as informações são verdadeiras e se o convite respeita a escolha do cliente."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual mensagem apresenta uma oferta relacionada ao contexto e termina com um CTA?",
+                "Uma abordagem completa deve conectar o contexto do cliente ao possível ___ da solução.",
+                "Uma mensagem possui cinco perguntas diferentes e apresenta todos os planos disponíveis. Como melhorá-la?",
+                "Organize os elementos de uma abordagem completa.",
+                "Qual afirmação deve ser retirada de uma mensagem comercial?",
+                "Antes de utilizar uma mensagem comercial, faça uma ___ do conteúdo."
+              ]
+            },
+            {
+              "nome": "Treino: Da pesquisa à primeira resposta",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: A primeira mensagem profissional",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Qual abordagem seria mais adequada para uma oficina que deseja melhorar a apresentação de seus serviços?",
+                "Uma pergunta que convida o cliente a conhecer uma demonstração funciona como um ___.",
+                "Você pesquisou uma loja, mas não conseguiu confirmar se ela possui dificuldades no atendimento. Como abordar o assunto?",
+                "Organize o processo completo de criação de uma primeira abordagem.",
+                "Um cliente responde que deseja conhecer seu trabalho. Qual é o próximo passo?",
+                "Uma mensagem comercial deve apresentar benefícios possíveis, e não ___ de resultados.",
+                "Você quer melhorar uma mensagem utilizando inteligência artificial. Qual instrução é mais adequada?",
+                "Uma pessoa solicita que você não envie outras propostas. O que fazer?",
+                "Organize a continuidade após uma resposta positiva à primeira mensagem.",
+                "Qual princípio resume tudo que você aprendeu nesta seção?"
+              ]
+            }
+          ],
+          "slug": "chamada-para-acao-e-abordagem-completa"
+        }
+      ]
+    },
+    {
+      "nome": "Follow-up",
+      "ordem": 4,
+      "unidades": [
+        {
+          "nome": "Quando o cliente não responde",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "O que é follow-up?",
+              "cards": [
+                "Follow-up é o acompanhamento de uma oportunidade comercial após um contato anterior.",
+                "Seu objetivo é retomar uma conversa, esclarecer dúvidas ou acompanhar uma decisão que ainda está pendente.",
+                "O Papo avisa: acompanhar uma oportunidade não significa mandar mensagens até conseguir uma resposta."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "O que significa follow-up?",
+                "O follow-up busca dar ___ a uma conversa comercial.",
+                "Uma barbearia solicitou uma demonstração e ficou de avaliar. Qual atividade representa um follow-up?",
+                "Organize um acompanhamento comercial com retorno combinado.",
+                "Qual situação não representa um follow-up?",
+                "O acompanhamento comercial deve respeitar as ___ de comunicação do cliente."
+              ]
+            },
+            {
+              "nome": "Entendendo o silêncio do cliente",
+              "cards": [
+                "Um cliente pode não responder porque está ocupado, ainda está avaliando a proposta ou simplesmente não possui interesse.",
+                "Você não consegue descobrir o motivo do silêncio apenas observando se a mensagem foi visualizada.",
+                "Não interprete a ausência de resposta como uma autorização para insistir. Avalie o contexto e respeite os limites da comunicação."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Um cliente visualizou sua mensagem e não respondeu. O que isso comprova?",
+                "O silêncio do cliente não representa uma ___ de contratação.",
+                "Uma pizzaria ainda não respondeu à proposta durante seu horário de maior movimento. Qual atitude é adequada?",
+                "Organize uma avaliação antes de decidir se deve realizar um follow-up.",
+                "Um cliente está online, mas ainda não respondeu. O que você pode concluir?",
+                "Antes de interpretar o silêncio, evite criar ___ sobre o cliente."
+              ]
+            },
+            {
+              "nome": "Escolhendo o momento certo",
+              "cards": [
+                "Não existe um intervalo universal que funcione para todos os acompanhamentos comerciais.",
+                "Se o cliente informou uma data para avaliar a proposta, utilize esse acordo como referência.",
+                "Considere a etapa da negociação, a disponibilidade do cliente e a finalidade do canal. Evite contatos repetidos em intervalos curtos."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Um cliente pede para você retornar na próxima sexta-feira. Qual é a melhor atitude?",
+                "Uma data de retorno combinada deve ser utilizada como ___ para o acompanhamento.",
+                "Qual fator deve orientar a escolha do momento de um follow-up?",
+                "Organize um retorno solicitado pelo cliente.",
+                "Uma loja solicitou que você não envie outras mensagens. Existe um momento adequado para insistir?",
+                "O momento de um acompanhamento deve considerar a etapa da ___ comercial."
+              ]
+            },
+            {
+              "nome": "Chefão: Dominando o momento do follow-up",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Qual oportunidade apresenta um motivo mais claro para realizar um acompanhamento hoje?",
+                "A ausência de resposta não revela necessariamente a ___ do cliente.",
+                "Um cliente pediu uma semana para avaliar a proposta. Dois dias depois, você concluiu uma nova demonstração. O que fazer?",
+                "Organize a preparação de um follow-up agendado.",
+                "Uma empresa não respondeu à primeira abordagem e não existe autorização para novos contatos. Qual atitude é adequada?",
+                "Uma boa estratégia de acompanhamento prioriza o contexto, não a ___ de mensagens.",
+                "Uma academia solicita que o retorno seja feito exclusivamente por e-mail. Como proceder?",
+                "Um cliente não responde há algum tempo. Você pode afirmar que o preço foi o problema?",
+                "Organize a revisão de um retorno comercial antes do envio.",
+                "Qual princípio deve orientar a frequência de um follow-up?"
+              ]
+            }
+          ],
+          "slug": "quando-o-cliente-nao-responde"
+        },
+        {
+          "nome": "Criando acompanhamentos que agregam valor",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Retomando a conversa com contexto",
+              "cards": [
+                "Uma mensagem de acompanhamento deve ajudar o cliente a lembrar qual assunto estava sendo discutido.",
+                "Em vez de enviar apenas um cumprimento, mencione a proposta, demonstração ou necessidade que motivou a conversa.",
+                "Exemplo: Oi! Conforme combinamos, estou retornando sobre o sistema de agendamento. Ficou alguma dúvida sobre o funcionamento?"
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual mensagem representa um follow-up contextualizado?",
+                "Retomar o ___ ajuda o cliente a identificar o assunto da conversa.",
+                "Uma academia estava avaliando um site para apresentar seus planos. Qual assunto deve orientar o acompanhamento?",
+                "Organize uma mensagem de acompanhamento.",
+                "Qual mensagem evita transformar o acompanhamento em uma cobrança?",
+                "Uma mensagem de retorno deve facilitar a continuidade, não criar uma ___."
+              ]
+            },
+            {
+              "nome": "Oferecendo algo útil no retorno",
+              "cards": [
+                "Um follow-up pode agregar valor ao esclarecer uma dúvida, apresentar uma demonstração solicitada ou organizar informações importantes.",
+                "Se o cliente estava preocupado com a atualização de produtos, explicar como funciona o painel administrativo pode ajudá-lo a avaliar a solução.",
+                "O Papo avisa: não invente novidades ou descontos apenas para ter uma desculpa para mandar outra mensagem."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Uma loja tem dúvidas sobre como atualizar seu catálogo. Qual material seria mais útil em um retorno autorizado?",
+                "Um acompanhamento útil deve possuir um ___ relacionado à conversa anterior.",
+                "Uma barbearia está preocupada com a dificuldade de utilizar um sistema. O que apresentar?",
+                "Organize a preparação de um acompanhamento que esclarece uma dúvida.",
+                "Você ainda não possui uma novidade relevante para apresentar. Qual atitude é adequada?",
+                "O material compartilhado deve ser relevante e ___."
+              ]
+            },
+            {
+              "nome": "Treino: O cliente ficou de avaliar",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: Retornos que fazem sentido",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Um restaurante solicitou uma explicação sobre como atualizar seu cardápio digital. Qual acompanhamento agrega mais valor?",
+                "Um bom retorno comercial deve acrescentar informação ou oferecer ___.",
+                "Uma empresa pergunta novamente sobre o prazo de desenvolvimento. Como responder?",
+                "Organize um follow-up baseado em uma dúvida registrada.",
+                "Um cliente solicitou uma demonstração breve, mas você possui uma apresentação de vinte minutos. Qual alternativa é mais adequada?",
+                "Um acompanhamento personalizado utiliza informações do ___ da conversa.",
+                "Qual mensagem apresenta uma prática inadequada de acompanhamento?",
+                "Um cliente pede informações que você ainda não possui. O que fazer?",
+                "Organize o envio de uma demonstração solicitada.",
+                "O que diferencia um acompanhamento útil de uma mensagem repetitiva?"
+              ]
+            }
+          ],
+          "slug": "criando-acompanhamentos-que-agregam-valor"
+        },
+        {
+          "nome": "Organizando retornos e sabendo quando parar",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Criando uma rotina de acompanhamento",
+              "cards": [
+                "Uma rotina de acompanhamento permite lembrar quais conversas possuem dúvidas, propostas ou retornos pendentes.",
+                "Utilize uma planilha ou sistema de CRM para registrar a etapa da oportunidade, o último contato e o próximo passo autorizado.",
+                "Separe oportunidades ativas das encerradas. Não transforme sua lista de clientes em uma lista de mensagens automáticas."
+              ],
+              "ordem": 1,
+              "minutos": 5,
+              "perguntas": [
+                "Qual conjunto de informações ajuda a organizar acompanhamentos comerciais?",
+                "Registrar o próximo passo ajuda a evitar ___ de acompanhamento.",
+                "Qual oportunidade deve receber atenção prioritária na sua rotina de hoje?",
+                "Organize uma rotina diária de acompanhamento.",
+                "Uma empresa adiou uma reunião e ainda não definiu nova data. Como registrar?",
+                "Uma rotina profissional depende de registros claros e ___."
+              ]
+            },
+            {
+              "nome": "Reconhecendo quando encerrar uma oportunidade",
+              "cards": [
+                "Nem toda oportunidade será convertida em uma venda. Algumas precisam ser encerradas por falta de interesse, incompatibilidade ou mudança de prioridade.",
+                "Se o cliente recusar novos contatos, registre essa preferência e interrompa as mensagens comerciais.",
+                "O Papo avisa: saber encerrar uma conversa também é uma habilidade de vendas. Você pode dedicar seu tempo a outras oportunidades."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual situação exige interromper os contatos comerciais?",
+                "Uma oportunidade encerrada deve sair da lista de acompanhamentos ___.",
+                "Uma empresa informa que não possui interesse em seu serviço. Qual resposta é profissional?",
+                "Organize o encerramento de uma oportunidade após uma recusa clara.",
+                "Um cliente recusou sua oferta pelo WhatsApp. Você encontrou o Instagram pessoal dele. O que fazer?",
+                "Encerrar oportunidades sem interesse permite direcionar seu tempo para oportunidades mais ___."
+              ]
+            },
+            {
+              "nome": "Treino: Encerrando sem perder o profissionalismo",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: O mestre do acompanhamento",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Você possui três oportunidades: uma proposta com retorno combinado para hoje, uma empresa que recusou contatos e outra sem necessidade identificada. Qual deve priorizar?",
+                "Uma recusa definitiva deve ser registrada como uma oportunidade ___.",
+                "Uma cliente solicita mais detalhes sobre manutenção antes de decidir. Qual deve ser o objetivo do próximo acompanhamento?",
+                "Organize um processo completo de acompanhamento autorizado.",
+                "Um sistema automatizado programou um retorno para uma empresa que acabou de recusar novas ofertas. Qual ação é necessária?",
+                "Um sistema de acompanhamento deve registrar tanto as oportunidades ativas quanto as ___.",
+                "Um cliente solicita que você retorne em uma data futura, mas informa que ainda não possui orçamento. Como registrar?",
+                "Qual instrução é mais adequada ao utilizar IA para ajudar a escrever um follow-up?",
+                "Organize a atualização de uma oportunidade após receber uma resposta definitiva.",
+                "Qual princípio resume uma estratégia profissional de follow-up?"
+              ]
+            }
+          ],
+          "slug": "organizando-retornos-e-sabendo-quando-parar"
+        }
+      ]
+    },
+    {
+      "nome": "Máquina de clientes",
+      "ordem": 5,
+      "unidades": [
+        {
+          "nome": "Rotina comercial e CRM",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Construindo uma rotina de prospecção",
+              "cards": [
+                "Uma máquina de clientes é uma operação comercial organizada e repetível. Ela ajuda a encontrar, qualificar e acompanhar oportunidades.",
+                "Divida sua rotina em pesquisa, qualificação, conversas comerciais, acompanhamento e análise dos resultados.",
+                "O Papo avisa: trabalhar com consistência não significa trabalhar o dia inteiro. Organize metas realistas e respeite sua capacidade de atendimento."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "O que caracteriza uma máquina de clientes?",
+                "Uma rotina comercial precisa de organização e ___.",
+                "Você possui uma demonstração prometida para hoje e precisa pesquisar novos clientes. Qual tarefa deve priorizar?",
+                "Organize um ciclo de prospecção que começa pela pesquisa.",
+                "Qual meta depende mais diretamente da sua própria execução?",
+                "Uma rotina sustentável deve considerar sua capacidade de ___."
+              ]
+            },
+            {
+              "nome": "Conhecendo o CRM",
+              "cards": [
+                "CRM significa Customer Relationship Management, ou gestão de relacionamento com clientes. O termo também identifica ferramentas utilizadas para organizar esse relacionamento.",
+                "Um CRM pode registrar oportunidades, histórico de conversas, propostas, próximas ações e preferências de contato.",
+                "Você não precisa começar com um sistema complexo. Uma planilha organizada pode atender às necessidades iniciais de uma operação pequena."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é a principal finalidade de uma ferramenta de CRM?",
+                "CRM significa gestão de ___ com clientes.",
+                "Você está começando a prospectar e possui poucas oportunidades. Qual ferramenta pode ser suficiente?",
+                "Organize a criação de um CRM simples antes de importar seus registros.",
+                "Qual informação é importante registrar após uma conversa comercial?",
+                "Um CRM confiável depende de informações corretas e ___."
+              ]
+            },
+            {
+              "nome": "Montando seu funil comercial",
+              "cards": [
+                "Um funil comercial representa as etapas pelas quais uma oportunidade pode passar, desde sua identificação até a contratação.",
+                "Um exemplo de funil possui estas etapas: identificado, qualificado, contato iniciado, negociação, proposta enviada e contratação confirmada.",
+                "Nem todos os leads avançam. Registre também as oportunidades encerradas e as que estão aguardando uma decisão."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "O que um funil comercial representa?",
+                "Uma oportunidade deve avançar no funil quando atender aos ___ da próxima etapa.",
+                "Uma loja recebeu sua proposta, mas ainda não decidiu contratar. Em qual etapa ela deve permanecer?",
+                "Organize as etapas deste funil comercial simplificado.",
+                "Uma academia informou que não deseja continuar a negociação. Como atualizar o funil?",
+                "Analisar o funil ajuda a identificar onde as oportunidades deixam de ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Organizando sua operação comercial",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Você possui diversas oportunidades em diferentes etapas. Qual estratégia facilita o acompanhamento?",
+                "O funil comercial ajuda a visualizar o ___ das oportunidades.",
+                "Uma empresa recebeu uma proposta, outra solicitou uma demonstração e uma terceira recusou novos contatos. Qual organização é adequada?",
+                "Organize a revisão diária do CRM antes dos retornos comerciais.",
+                "Qual situação indica que seu processo comercial precisa de melhorias?",
+                "Metas de atividade devem ser compatíveis com sua capacidade de ___.",
+                "Uma oportunidade aparece duas vezes no CRM. Qual ação melhora a qualidade dos dados?",
+                "Um cliente informa que precisa consultar seu sócio antes de decidir. Como atualizar o CRM?",
+                "Organize a implantação inicial de uma rotina comercial.",
+                "Qual princípio torna uma operação comercial mais organizada?"
+              ]
+            }
+          ],
+          "slug": "rotina-comercial-e-crm"
+        },
+        {
+          "nome": "Métricas e melhoria de resultados",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "As métricas que realmente importam",
+              "cards": [
+                "Métricas comerciais são indicadores que ajudam a acompanhar o desempenho da prospecção.",
+                "Você pode medir negócios pesquisados, leads qualificados, contatos realizados, respostas, reuniões, propostas e contratações.",
+                "O Papo avisa: números isolados não contam toda a história. Uma grande quantidade de contatos não significa uma operação eficiente."
+              ],
+              "ordem": 1,
+              "minutos": 5,
+              "perguntas": [
+                "Qual conjunto de métricas ajuda a avaliar um processo comercial?",
+                "Uma métrica comercial serve para acompanhar o ___ de uma atividade.",
+                "Em uma simulação, você pesquisou 50 empresas e identificou 20 compatíveis com sua oferta. Qual número representa os leads qualificados nessa avaliação?",
+                "Organize a implantação de um acompanhamento de métricas.",
+                "Qual erro pode distorcer a quantidade de oportunidades comerciais?",
+                "Para comparar métricas corretamente, mantenha critérios ___."
+              ]
+            },
+            {
+              "nome": "Calculando taxas de conversão",
+              "cards": [
+                "Uma taxa de conversão representa a proporção de oportunidades que avançaram para determinada etapa.",
+                "Para calcular uma taxa, divida a quantidade de oportunidades convertidas pela quantidade de oportunidades elegíveis na etapa inicial. Multiplique por 100.",
+                "Em um exemplo fictício, 20 empresas responderam entre 100 empresas contatadas. A taxa de resposta foi de 20%. Isso não representa uma referência universal de mercado."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Em uma simulação, 15 das 50 empresas contatadas responderam. Qual foi a taxa de resposta?",
+                "Para calcular uma taxa percentual, multiplique a proporção por ___.",
+                "Em um exemplo fictício, 4 das 20 propostas enviadas resultaram em contratação. Qual foi a taxa de conversão de propostas?",
+                "Organize o cálculo de uma taxa de conversão.",
+                "Nenhuma proposta foi enviada durante o período analisado. Como registrar a taxa de conversão de propostas?",
+                "Uma taxa de conversão observada no passado não representa uma ___ de resultados futuros."
+              ]
+            },
+            {
+              "nome": "Encontrando gargalos no funil",
+              "cards": [
+                "Um gargalo é uma dificuldade que limita o avanço das oportunidades em determinada etapa do processo.",
+                "Se muitas empresas recebem propostas, mas poucas contratam, investigue fatores como escopo, preço, confiança e adequação da solução.",
+                "Teste melhorias de maneira organizada. Alterar vários elementos ao mesmo tempo dificulta identificar qual mudança influenciou os resultados."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Você encontra muitos negócios, mas poucos atendem aos critérios do cliente ideal. Qual etapa merece investigação?",
+                "Uma dificuldade que limita o avanço de um processo pode ser chamada de ___.",
+                "Em uma simulação, muitas pessoas conhecem sua demonstração, mas poucas solicitam propostas. Qual ação é mais adequada?",
+                "Organize um ciclo de melhoria comercial.",
+                "Você testa duas abordagens comerciais. O primeiro grupo pertence a um nicho e o segundo a outro completamente diferente. Qual cuidado é necessário?",
+                "Um teste comercial deve manter condições comparáveis sempre que ___."
+              ]
+            },
+            {
+              "nome": "Chefão: O estrategista das métricas",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Em uma operação fictícia, 80 empresas foram pesquisadas e 32 atenderam aos critérios de qualificação. Qual foi a taxa de qualificação?",
+                "Uma taxa precisa de um numerador e um ___ diferente de zero.",
+                "Em um exemplo fictício, 10 reuniões foram realizadas e 6 resultaram em propostas. Qual foi a taxa de conversão de reuniões em propostas?",
+                "Organize uma análise de desempenho baseada em métricas.",
+                "Um teste fictício obteve 5 respostas em 10 contatos. Outro obteve 30 respostas em 100 contatos. Qual interpretação é correta?",
+                "Uma quantidade pequena de observações pode produzir resultados menos ___.",
+                "Você percebeu uma queda na taxa de contratação. O que os dados permitem concluir inicialmente?",
+                "Em uma simulação, 8 entre 40 empresas responderam. Dessas 8, 2 contrataram. Qual foi a taxa de contratação entre as empresas que responderam?",
+                "Organize um teste comercial que busca avaliar uma mudança específica.",
+                "Qual é o principal objetivo de acompanhar métricas comerciais?"
+              ]
+            }
+          ],
+          "slug": "metricas-e-melhoria-de-resultados"
+        },
+        {
+          "nome": "Inteligência artificial aplicada à prospecção",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Usando IA como assistente comercial",
+              "cards": [
+                "Ferramentas de IA, como ChatGPT, Claude e Gemini, podem ajudar a organizar informações, analisar critérios comerciais e preparar rascunhos.",
+                "Forneça contexto, explique sua oferta e informe quais critérios a IA deve utilizar para avaliar uma oportunidade.",
+                "A IA pode inventar informações ou interpretar dados incorretamente. Revise os resultados antes de tomar decisões comerciais."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual atividade pode ser auxiliada por uma ferramenta de IA?",
+                "Uma instrução enviada a uma ferramenta de IA pode ser chamada de ___.",
+                "Qual prompt é mais adequado para analisar uma lista de oportunidades?",
+                "Organize uma análise de oportunidades com auxílio de IA.",
+                "Uma IA afirma que determinada empresa não possui site, mas não apresenta evidências. Como registrar essa informação?",
+                "A inteligência artificial deve auxiliar a decisão comercial, não substituir a ___ humana."
+              ]
+            },
+            {
+              "nome": "Automatizando tarefas com responsabilidade",
+              "cards": [
+                "Uma automação executa tarefas seguindo condições previamente definidas. Ela pode ajudar a organizar registros, criar lembretes e preparar rascunhos.",
+                "Comece pelas tarefas repetitivas de menor risco. Mantenha revisão humana nas decisões que envolvem comunicação comercial ou informações importantes.",
+                "Proteja os dados utilizados. Evite compartilhar senhas, chaves de API, informações confidenciais e dados pessoais desnecessários com ferramentas de IA."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual tarefa é uma boa candidata para uma primeira automação comercial?",
+                "Antes de automatizar um processo, é importante definir suas ___ de execução.",
+                "Qual informação não deve ser incluída desnecessariamente em um prompt de prospecção?",
+                "Organize a implantação de uma automação interna de lembretes.",
+                "Uma automação criou um lembrete para uma oportunidade que foi encerrada. Qual melhoria deve ser realizada?",
+                "Antes de utilizar comercialmente uma automação, realize ___."
+              ]
+            },
+            {
+              "nome": "Treino: Gerenciando oportunidades com IA",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão final: Construindo sua máquina de clientes",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Você oferece sistemas de agendamento. Qual oportunidade deve receber maior prioridade?",
+                "A IA pode auxiliar na classificação de oportunidades, mas seus resultados precisam ser ___.",
+                "Uma lista contém empresas com sites não localizados. Qual instrução para a IA é mais adequada?",
+                "Organize um ciclo completo de prospecção profissional.",
+                "Em uma simulação, 100 empresas foram contatadas adequadamente, 20 responderam e 5 contrataram. Qual foi a taxa de contratação considerando todas as empresas contatadas?",
+                "Uma operação comercial saudável utiliza automação para reduzir tarefas repetitivas e preservar a qualidade do ___.",
+                "Seu CRM apresenta muitos leads qualificados, mas poucas propostas são solicitadas. Qual é o próximo passo?",
+                "Uma ferramenta de IA solicita acesso completo a todas as informações do seu CRM para gerar um relatório simples. Qual atitude é mais responsável?",
+                "Organize a melhoria de uma operação comercial com auxílio de IA.",
+                "Você concluiu o curso de prospecção. Qual princípio deve orientar sua operação comercial daqui em diante?"
+              ]
+            }
+          ],
+          "slug": "inteligencia-artificial-aplicada-a-prospeccao"
+        }
+      ]
+    }
+  ]
+}

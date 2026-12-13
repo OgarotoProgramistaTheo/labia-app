@@ -1,0 +1,22 @@
+/* ===== Menos movimento ===== */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+  }
+  .js .demo .quem,
+  .js .demo .balao,
+  .js .demo .resultado {
+    opacity: 1;
+    transform: none;
+  }
+  .js .demo .barra i {
+    transform: none;
+  }
+}

@@ -1,0 +1,26 @@
+# dependências e builds
+node_modules
+dist
+dev-dist
+coverage
+*.tsbuildinfo
+
+# variáveis de ambiente: só o exemplo vai pro repositório
+.env
+.env.*
+!.env.example
+
+# logs e sistema
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# editores
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# futuros apps nativos (Capacitor gera estas pastas; decidir no ROADMAP se entram no git)
+# android/
+# ios/

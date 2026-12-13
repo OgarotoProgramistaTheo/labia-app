@@ -1,0 +1,926 @@
+{
+  "slug": "ciberseguranca",
+  "nome": "Cibersegurança",
+  "resumo": "Protege você, o que você cria e o seu cliente.",
+  "categoria": "proteger",
+  "ordem": 7,
+  "secoes": [
+    {
+      "nome": "Proteja-se",
+      "ordem": 1,
+      "unidades": [
+        {
+          "nome": "Senhas e proteção de credenciais",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "O que torna uma senha segura?",
+              "cards": [
+                "Uma senha é uma credencial utilizada para comprovar que você possui autorização para acessar determinada conta.",
+                "Senhas longas, imprevisíveis e exclusivas para cada serviço ajudam a reduzir o risco de acessos indevidos.",
+                "O Papo avisa: evite utilizar datas de nascimento, nomes de familiares, sequências numéricas e informações fáceis de descobrir."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual característica contribui para a segurança de uma senha?",
+                "Uma senha deve ser difícil de ___.",
+                "Qual estratégia é mais adequada para criar uma senha?",
+                "Organize a criação de uma senha para uma nova conta.",
+                "Adicionar um símbolo ao final de uma senha previsível garante sua segurança?",
+                "Datas de nascimento são exemplos de informações pessoais que podem tornar senhas mais ___."
+              ]
+            },
+            {
+              "nome": "Por que não reutilizar senhas?",
+              "cards": [
+                "Reutilizar uma senha significa utilizar a mesma credencial em diferentes contas.",
+                "Se uma credencial reutilizada for exposta, outras contas protegidas pela mesma senha também podem ficar em risco.",
+                "Utilize senhas diferentes em cada serviço. Se uma senha for comprometida, substitua-a também nas outras contas em que ela foi reutilizada."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é o principal risco de reutilizar senhas?",
+                "Cada conta deve possuir uma senha ___.",
+                "Você utilizava a mesma senha em três serviços e recebeu um alerta confiável de vazamento. Qual atitude é adequada?",
+                "Organize a resposta a um vazamento confirmado de uma senha reutilizada.",
+                "Uma empresa utiliza a mesma senha para seu e-mail e painel administrativo. Qual melhoria é recomendada?",
+                "A reutilização de credenciais pode ampliar o impacto de um ___."
+              ]
+            },
+            {
+              "nome": "Gerenciadores de senhas",
+              "cards": [
+                "Um gerenciador de senhas ajuda a gerar, armazenar e organizar credenciais em um cofre digital protegido.",
+                "Proteja o gerenciador com uma senha principal forte e exclusiva. Ative proteções adicionais quando estiverem disponíveis.",
+                "Escolha uma ferramenta confiável, mantenha-a atualizada e conheça seus procedimentos de recuperação antes de guardar informações importantes."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Qual é a principal finalidade de um gerenciador de senhas?",
+                "O espaço protegido utilizado para armazenar credenciais pode ser chamado de ___ digital.",
+                "Como proteger a senha principal de um gerenciador?",
+                "Organize a adoção de um gerenciador de senhas.",
+                "Qual situação representa uma utilização inadequada de um gerenciador?",
+                "Antes de depender de um gerenciador, conheça seus procedimentos de ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Guardião das senhas",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Qual estratégia oferece uma proteção mais completa das credenciais?",
+                "Uma boa senha combina comprimento e ___.",
+                "Um funcionário deixou de trabalhar em uma empresa, mas ainda conhece uma senha administrativa compartilhada. Qual medida é adequada?",
+                "Organize uma revisão preventiva das credenciais de uma empresa.",
+                "Uma empresa solicita sua senha por uma mensagem inesperada para supostamente atualizar o cadastro. Como agir?",
+                "Uma senha exposta precisa ser ___.",
+                "Uma ferramenta de IA pede a senha da sua conta para analisar sua segurança. O que fazer?",
+                "Qual afirmação sobre gerenciadores de senhas está correta?",
+                "Organize uma troca de senha após suspeita fundamentada de comprometimento.",
+                "Qual princípio resume uma boa gestão de senhas?"
+              ]
+            }
+          ],
+          "slug": "senhas-e-protecao-de-credenciais"
+        },
+        {
+          "nome": "Autenticação em dois fatores e proteção de contas",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Entendendo a autenticação em dois fatores",
+              "cards": [
+                "Autenticação é o processo utilizado para verificar a identidade de um usuário.",
+                "A autenticação em dois fatores, ou 2FA, combina duas categorias diferentes de comprovação de identidade.",
+                "Essas categorias podem envolver algo que você sabe, como uma senha, algo que você possui, como um dispositivo, ou uma característica biométrica."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é a finalidade da autenticação?",
+                "A sigla 2FA significa autenticação em dois ___.",
+                "Qual combinação representa dois fatores diferentes?",
+                "Organize um exemplo de autenticação que utiliza senha e aplicativo autenticador.",
+                "Por que utilizar autenticação em dois fatores?",
+                "A impressão digital representa uma característica ___."
+              ]
+            },
+            {
+              "nome": "Aplicativos autenticadores e chaves de acesso",
+              "cards": [
+                "Alguns aplicativos autenticadores geram códigos temporários utilizados durante o acesso a uma conta.",
+                "Existem também chaves físicas de segurança e passkeys, ou chaves de acesso. Métodos compatíveis com FIDO podem oferecer proteção mais resistente ao phishing.",
+                "Nem todos os métodos oferecem o mesmo nível de proteção. Códigos recebidos por mensagens também precisam ser protegidos e nunca devem ser repassados a terceiros."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual é uma função comum de um aplicativo autenticador?",
+                "Passkeys também são conhecidas como chaves de ___.",
+                "Uma pessoa que afirma trabalhar no suporte solicita seu código temporário de autenticação. Qual atitude é adequada?",
+                "Organize a configuração de uma proteção adicional de conta.",
+                "Você recebeu uma solicitação inesperada para aprovar um acesso. O que fazer?",
+                "Códigos de autenticação devem ser mantidos em ___."
+              ]
+            },
+            {
+              "nome": "Recuperação de contas e sessões conectadas",
+              "cards": [
+                "Uma sessão representa um acesso autenticado a determinado serviço. Uma conta pode possuir sessões abertas em diferentes dispositivos.",
+                "Revise periodicamente os dispositivos conectados e encerre sessões desconhecidas utilizando os recursos oficiais do serviço.",
+                "Mantenha os meios de recuperação atualizados e proteja os códigos de recuperação. O e-mail principal merece atenção especial, pois pode ajudar a recuperar outras contas."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "O que representa uma sessão autenticada?",
+                "Códigos de recuperação precisam ser armazenados de maneira ___.",
+                "Você identificou um dispositivo conectado que não reconhece. Qual medida é adequada?",
+                "Organize uma revisão preventiva das sessões da própria conta.",
+                "Por que proteger especialmente o e-mail principal?",
+                "Os meios de recuperação da conta precisam permanecer ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Mestre da autenticação",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Qual combinação contribui para uma proteção mais completa de uma conta importante?",
+                "A autenticação em dois fatores adiciona uma camada extra de ___.",
+                "Uma conta exige uma senha e outra senha adicional. Isso representa necessariamente dois fatores diferentes?",
+                "Organize o reforço planejado da proteção de uma conta.",
+                "Você recebeu um código de autenticação sem ter solicitado acesso. O que fazer?",
+                "Os dispositivos conectados fazem parte das ___ que devem ser revisadas.",
+                "Você pretende substituir o celular utilizado para autenticação. Qual cuidado deve ter antes da mudança?",
+                "Uma conta utiliza autenticação em dois fatores. Isso elimina completamente o risco de fraude?",
+                "Organize uma reação diante de uma tentativa desconhecida de autenticação.",
+                "Qual princípio resume a proteção profissional de contas?"
+              ]
+            }
+          ],
+          "slug": "autenticacao-em-dois-fatores-e-protecao-de-contas"
+        },
+        {
+          "nome": "Golpes de Pix, WhatsApp e fraudes digitais",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Reconhecendo golpes pelo WhatsApp",
+              "cards": [
+                "Mensagens fraudulentas podem utilizar identidades falsas, pedidos inesperados de dinheiro e solicitações de códigos de verificação.",
+                "Uma fotografia de perfil, um nome conhecido ou uma mensagem enviada por uma conta familiar não comprovam a legitimidade de um pedido.",
+                "O Papo avisa: confirme pedidos inesperados por outro meio confiável. Nunca repasse códigos de autenticação ou senhas."
+              ],
+              "ordem": 1,
+              "minutos": 5,
+              "perguntas": [
+                "Um número desconhecido afirma pertencer a um familiar e solicita dinheiro. Qual atitude é mais segura?",
+                "O recurso de verificação em duas etapas adiciona uma camada de ___ à conta do WhatsApp.",
+                "Uma mensagem afirma que você precisa enviar um código recebido para confirmar uma promoção. O que fazer?",
+                "Organize uma reação segura diante de um pedido suspeito de dinheiro.",
+                "Uma mensagem de voz parece pertencer a uma pessoa conhecida. Isso comprova que seu pedido é legítimo?",
+                "Uma solicitação que utiliza pressão para impedir a verificação deve ser tratada com ___."
+              ]
+            },
+            {
+              "nome": "Protegendo pagamentos e transferências Pix",
+              "cards": [
+                "Antes de confirmar um Pix, confira o destinatário, o valor e a finalidade da transferência no aplicativo oficial da instituição financeira.",
+                "Uma imagem de comprovante não garante que o dinheiro foi recebido. Confirme o crédito diretamente na própria conta.",
+                "Em caso de fraude, comunique imediatamente sua instituição financeira e solicite a análise pelo Mecanismo Especial de Devolução, conhecido como MED. A devolução não é garantida."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual informação precisa ser conferida antes de confirmar uma transferência Pix?",
+                "Uma loja deve confirmar o recebimento de um Pix consultando sua própria ___.",
+                "Um fornecedor informa por mensagem que alterou os dados de pagamento. O que fazer?",
+                "Organize uma verificação segura antes de realizar um pagamento.",
+                "Uma pessoa percebeu que realizou um Pix em decorrência de um golpe. Qual deve ser sua prioridade?",
+                "O Mecanismo Especial de Devolução pode auxiliar na recuperação de valores relacionados a ___."
+              ]
+            },
+            {
+              "nome": "Treino: Evitando um golpe digital",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: Protetor contra fraudes digitais",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Uma mensagem enviada por um contato conhecido solicita uma transferência inesperada. Qual é a melhor atitude?",
+                "A fotografia de um comprovante não substitui a ___ do recebimento na própria conta.",
+                "Uma pessoa afirma que consegue recuperar dinheiro perdido em um golpe mediante pagamento antecipado. Como reagir?",
+                "Organize uma resposta inicial após identificar uma transferência fraudulenta.",
+                "Uma pessoa recebeu um código inesperado de verificação do WhatsApp. Qual conclusão é mais precisa?",
+                "A sigla MED significa Mecanismo Especial de ___.",
+                "Uma ferramenta de IA analisou uma mensagem e afirmou que ela é segura. Você ainda não confirmou a identidade do remetente. O que fazer?",
+                "Uma loja recebeu uma imagem indicando que determinado Pix foi agendado. O produto pode ser liberado considerando apenas essa imagem?",
+                "Organize uma resposta segura diante de uma possível fraude de identidade.",
+                "Qual princípio resume tudo que você aprendeu nesta seção?"
+              ]
+            }
+          ],
+          "slug": "golpes-de-pix-whatsapp-e-fraudes-digitais"
+        }
+      ]
+    },
+    {
+      "nome": "Segurança pra quem cria com IA",
+      "ordem": 2,
+      "unidades": [
+        {
+          "nome": "Chaves de API e proteção de credenciais",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Entendendo as chaves de API",
+              "cards": [
+                "Uma API permite que diferentes sistemas se comuniquem. Uma chave de API pode identificar uma aplicação e permitir determinadas operações.",
+                "Dependendo das permissões, uma chave secreta pode permitir acesso a informações, utilização de serviços e consumo de recursos cobrados.",
+                "O Papo avisa: nem toda chave de API é secreta. Confira a documentação para distinguir chaves publicáveis de credenciais privadas."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é uma possível função de uma chave de API?",
+                "Uma API permite a comunicação entre diferentes ___.",
+                "Qual pode ser uma consequência da exposição de uma chave secreta de um serviço de IA?",
+                "Organize a preparação de uma integração que utiliza uma chave secreta.",
+                "Como descobrir se uma chave pode ser utilizada publicamente no frontend?",
+                "Uma credencial deve receber somente as ___ necessárias para executar sua função."
+              ]
+            },
+            {
+              "nome": "Frontend, backend e variáveis de ambiente",
+              "cards": [
+                "Frontend é a parte da aplicação executada no ambiente do usuário, como o navegador. Não trate informações enviadas ao navegador como secretas.",
+                "O backend pode realizar operações protegidas no servidor. Credenciais privadas devem permanecer em ambientes confiáveis, fora do código enviado ao usuário.",
+                "Variáveis de ambiente ajudam a separar configurações do código. Porém, uma variável incluída no frontend pode ficar pública. Utilize armazenamento de segredos apropriado."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Onde uma chave secreta de um serviço externo deve permanecer?",
+                "Variáveis de ambiente ajudam a separar configurações do ___.",
+                "Uma chave foi colocada em uma variável de ambiente, mas seu valor é incluído no código enviado ao navegador. Ela continua secreta?",
+                "Organize o fluxo de uma integração protegida com um serviço externo.",
+                "Qual cuidado deve existir ao configurar arquivos que armazenam credenciais?",
+                "O navegador deve receber somente as informações necessárias para a utilização da ___."
+              ]
+            },
+            {
+              "nome": "O que fazer quando uma chave é exposta?",
+              "cards": [
+                "Uma credencial secreta exposta deve ser tratada como potencialmente comprometida, mesmo quando não há sinais de utilização indevida.",
+                "Revogue a credencial comprometida pelo serviço responsável e gere uma substituta quando necessário. Remover a chave do código não é suficiente.",
+                "Revise registros de utilização, custos e permissões. Corrija a origem da exposição antes de voltar a utilizar a integração."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Você publicou acidentalmente uma chave secreta em um repositório. Qual medida é prioritária?",
+                "Invalidar uma credencial para impedir sua utilização futura é chamado de ___.",
+                "Uma chave foi exposta, mas ainda não existe evidência de uso indevido. Qual atitude é adequada?",
+                "Organize a resposta a uma chave exposta em um projeto que pode ser temporariamente interrompido.",
+                "Por que revisar os registros de utilização após uma exposição?",
+                "Após substituir uma chave exposta, é necessário corrigir a ___ da exposição."
+              ]
+            },
+            {
+              "nome": "Chefão: Guardião das chaves de API",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Uma aplicação utiliza uma API de IA que exige uma credencial privada. Qual arquitetura protege melhor essa credencial?",
+                "O princípio do menor privilégio recomenda conceder apenas as permissões ___.",
+                "Você removeu uma chave secreta de um repositório público. Qual medida ainda precisa ser considerada?",
+                "Organize a configuração segura de uma integração antes da publicação.",
+                "Qual instrução deve ser utilizada ao pedir que uma IA desenvolva uma integração?",
+                "Uma variável de ambiente não garante sigilo quando seu valor é enviado ao ___.",
+                "Todas as chaves de API precisam permanecer secretas?",
+                "Após identificar uma exposição, você percebe um consumo incomum de recursos. O que fazer?",
+                "Organize a recuperação de uma integração após a revogação de uma chave exposta.",
+                "Qual princípio resume a proteção de chaves de API?"
+              ]
+            }
+          ],
+          "slug": "chaves-de-api-e-protecao-de-credenciais"
+        },
+        {
+          "nome": "Protegendo bancos de dados e aplicações",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Por que um banco de dados precisa de proteção?",
+              "cards": [
+                "Um banco de dados armazena informações utilizadas por uma aplicação, como produtos, pedidos, usuários e agendamentos.",
+                "Um banco desprotegido pode permitir que informações sejam consultadas, alteradas ou excluídas sem autorização.",
+                "Nem toda informação precisa ser privada. Um cardápio pode ser público, enquanto dados de clientes devem receber proteção adequada."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual informação de uma barbearia normalmente precisa de acesso restrito?",
+                "O banco de dados é utilizado para armazenar e organizar ___.",
+                "Qual situação representa uma configuração inadequada para um sistema de agendamento?",
+                "Organize o planejamento da proteção de um banco de dados.",
+                "Uma loja precisa exibir seus produtos publicamente. Isso significa que seu banco inteiro deve ficar acessível?",
+                "As informações devem ser acessadas conforme as ___ de cada usuário."
+              ]
+            },
+            {
+              "nome": "Autenticação não é autorização",
+              "cards": [
+                "Autenticação verifica a identidade de um usuário. Autorização determina quais recursos e operações esse usuário pode acessar.",
+                "Estar conectado não significa possuir permissão para visualizar ou alterar todas as informações de uma aplicação.",
+                "Esconder um botão administrativo no frontend não substitui a verificação de permissões. As operações protegidas precisam de controles em ambientes confiáveis."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual conceito determina o que um usuário pode fazer dentro de uma aplicação?",
+                "Verificar a identidade de um usuário faz parte da ___.",
+                "Um cliente realizou login em uma loja virtual. Isso permite que ele administre todos os pedidos?",
+                "Organize o processamento de uma solicitação que exige identidade verificada e permissão.",
+                "Uma IA removeu o botão administrativo da interface dos clientes. Isso é suficiente para proteger as operações administrativas?",
+                "Uma operação protegida deve ser negada quando não existe ___ adequada."
+              ]
+            },
+            {
+              "nome": "RLS e controle de acesso aos dados",
+              "cards": [
+                "RLS significa Row Level Security, ou segurança em nível de linha. É um recurso que permite controlar o acesso a registros individuais de uma tabela.",
+                "No Supabase, políticas de RLS podem determinar quais registros usuários autorizados conseguem consultar, inserir, atualizar ou excluir.",
+                "Ativar RLS não substitui a criação de políticas corretas, a revisão das permissões e os testes. Credenciais privilegiadas, como chaves secretas do Supabase, podem contornar essas políticas."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Qual é a finalidade do RLS?",
+                "RLS significa segurança em nível de ___.",
+                "Qual regra faz sentido para um aplicativo em que cada cliente possui seus próprios pedidos?",
+                "Organize a configuração planejada de controles por registro em um ambiente de testes.",
+                "Onde devem permanecer as chaves secretas privilegiadas do Supabase?",
+                "As políticas de RLS precisam passar por ___ para confirmar seu comportamento."
+              ]
+            },
+            {
+              "nome": "Chefão: Defensor dos bancos de dados",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Um sistema de agendamento possui clientes, funcionários e administradores. Qual estratégia de acesso é adequada?",
+                "Autenticação verifica a identidade. Autorização verifica as ___.",
+                "Uma aplicação possui login funcionando, mas não verifica as permissões de acesso aos dados privados. Qual conclusão é correta?",
+                "Organize a revisão de segurança de um banco pertencente ao seu próprio projeto.",
+                "Uma loja utiliza Supabase e precisa exibir um catálogo público. Qual configuração é mais adequada?",
+                "Uma política de segurança deve negar por padrão aquilo que não foi explicitamente ___.",
+                "Ativar RLS garante sozinho que todas as informações estão protegidas corretamente?",
+                "Uma empresa possui dois funcionários responsáveis apenas pelo atendimento. Quais permissões eles devem receber?",
+                "Organize a criação de uma matriz de permissões.",
+                "Qual princípio resume a proteção adequada de bancos de dados?"
+              ]
+            }
+          ],
+          "slug": "protegendo-bancos-de-dados-e-aplicacoes"
+        },
+        {
+          "nome": "Desenvolvimento seguro com inteligência artificial",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Os riscos do código gerado por IA",
+              "cards": [
+                "Ferramentas de vibe coding podem gerar interfaces, funcionalidades e integrações. Porém, o código produzido pode apresentar falhas de segurança.",
+                "Uma aplicação que funciona visualmente ainda pode possuir problemas de autenticação, autorização, validação de dados e proteção de credenciais.",
+                "O Papo avisa: peça que a IA explique suas decisões. Revise o código e consulte a documentação oficial antes de confiar em uma implementação."
+              ],
+              "ordem": 1,
+              "minutos": 5,
+              "perguntas": [
+                "Uma IA criou um painel administrativo funcional. Qual conclusão é adequada?",
+                "O código produzido por inteligência artificial precisa passar por ___ técnica.",
+                "Qual prompt estabelece requisitos de segurança mais adequados para um sistema de agendamento?",
+                "Organize um ciclo de desenvolvimento seguro assistido por IA.",
+                "Uma IA sugeriu desativar um controle de segurança para corrigir um erro. O que fazer?",
+                "Uma aplicação precisa atender aos requisitos funcionais e aos requisitos de ___."
+              ]
+            },
+            {
+              "nome": "Validação, dependências e ambientes de teste",
+              "cards": [
+                "Validar dados significa verificar se as informações recebidas atendem aos formatos e às regras esperadas. A validação no frontend não substitui a validação necessária no servidor.",
+                "Dependências são bibliotecas e outros componentes utilizados pelo projeto. Elas precisam de manutenção e revisão de segurança.",
+                "Separe ambientes de desenvolvimento, testes e produção sempre que possível. Utilize dados fictícios nos testes e mantenha credenciais separadas."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual é a finalidade da validação de dados?",
+                "Bibliotecas e componentes externos utilizados por um projeto podem ser chamados de ___.",
+                "Uma IA sugeriu instalar uma biblioteca desconhecida. O que verificar primeiro?",
+                "Organize uma atualização planejada de uma dependência.",
+                "Qual conjunto de informações é mais adequado para testar um sistema de cadastro?",
+                "O ambiente utilizado pelos usuários reais é normalmente chamado de ambiente de ___."
+              ]
+            },
+            {
+              "nome": "Treino: Revisando um projeto criado com IA",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: Desenvolvedor seguro com IA",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Qual conjunto de verificações deve fazer parte da revisão de um aplicativo criado com IA?",
+                "O código gerado pela IA não substitui a responsabilidade ___ pela segurança do projeto.",
+                "Uma aplicação valida os dados apenas no frontend. Qual melhoria deve ser considerada?",
+                "Organize este fluxo de preparação segura de uma aplicação antes da publicação.",
+                "Um sistema de IA utiliza uma chave secreta e processa solicitações de usuários. Qual cuidado adicional é importante?",
+                "Antes de compartilhar informações com uma ferramenta de IA, avalie sua necessidade e ___.",
+                "Uma aplicação foi aprovada em testes com uma conta administrativa. O que ainda deve ser verificado?",
+                "Você identificou um possível problema de segurança em um site que pertence a outra empresa. Qual atitude é adequada?",
+                "Organize uma revisão de segurança após receber uma alteração de código gerada por IA.",
+                "Qual princípio resume a criação responsável de aplicações com inteligência artificial?"
+              ]
+            }
+          ],
+          "slug": "desenvolvimento-seguro-com-inteligencia-artificial"
+        }
+      ]
+    },
+    {
+      "nome": "Protegendo o cliente",
+      "ordem": 3,
+      "unidades": [
+        {
+          "nome": "LGPD e proteção de dados pessoais",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Entendendo a LGPD",
+              "cards": [
+                "LGPD significa Lei Geral de Proteção de Dados Pessoais. É a Lei nº 13.709/2018, que estabelece regras para o tratamento de dados pessoais no Brasil.",
+                "Dados pessoais são informações relacionadas a uma pessoa natural identificada ou identificável. Nome, telefone e CPF podem ser exemplos.",
+                "O Papo avisa: pequenos negócios também precisam respeitar a LGPD quando suas atividades estão sujeitas à lei. Ter poucos clientes não elimina essa responsabilidade."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é um dos principais objetivos da LGPD?",
+                "A pessoa natural à qual determinados dados pessoais se referem é chamada de ___.",
+                "Qual informação representa um dado pessoal?",
+                "Organize uma revisão inicial de privacidade antes de criar um formulário de cadastro.",
+                "Uma barbearia armazena nomes e telefones de clientes para organizar agendamentos. Qual conclusão é adequada?",
+                "Coletar, armazenar, consultar e excluir dados são exemplos de operações de ___ de dados."
+              ]
+            },
+            {
+              "nome": "Dados pessoais, dados sensíveis e finalidade",
+              "cards": [
+                "Alguns dados pessoais recebem proteção especial. Informações sobre saúde, origem racial ou étnica, religião e biometria vinculada a uma pessoa são exemplos de dados sensíveis.",
+                "O princípio da necessidade orienta a coleta apenas dos dados pertinentes à finalidade pretendida.",
+                "O tratamento precisa de uma base legal adequada. Consentimento é uma possibilidade, mas não é a única. A base aplicável depende da situação e do tipo de dado."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual informação é classificada como dado pessoal sensível pela LGPD?",
+                "Coletar apenas os dados pertinentes ao objetivo está relacionado ao princípio da ___.",
+                "Uma pizzaria oferece retirada de pedidos no estabelecimento. Qual cadastro demonstra maior cuidado com a privacidade?",
+                "Organize o planejamento da coleta de dados para uma nova funcionalidade.",
+                "O consentimento é sempre a única base legal possível para tratar dados pessoais?",
+                "O tratamento de dados deve possuir uma ___ legítima e específica."
+              ]
+            },
+            {
+              "nome": "Direitos dos titulares e responsabilidades",
+              "cards": [
+                "O controlador toma as decisões sobre o tratamento de dados pessoais. O operador realiza o tratamento em nome do controlador, respeitando instruções legítimas.",
+                "O titular possui direitos previstos na LGPD, como solicitar acesso aos próprios dados e corrigir informações incorretas. A eliminação depende das condições legais aplicáveis.",
+                "Ao desenvolver um sistema para um cliente, esclareça as responsabilidades sobre coleta, acesso, armazenamento, compartilhamento e proteção dos dados."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Quem toma as decisões referentes às finalidades e ao tratamento dos dados pessoais?",
+                "O agente que trata dados pessoais em nome do controlador é chamado de ___.",
+                "Um consumidor percebeu que seu endereço está incorreto no cadastro de uma loja. Qual direito pode exercer?",
+                "Organize o atendimento de uma solicitação legítima de correção de dados.",
+                "Uma pessoa solicitou a eliminação de todos os seus dados. A empresa deve excluir imediatamente qualquer informação, sem avaliar outras obrigações?",
+                "As informações sobre a utilização de dados pessoais devem ser apresentadas com clareza e ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Guardião da privacidade",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Uma academia deseja criar um formulário simples para interessados em conhecer seus planos. Qual abordagem respeita melhor o princípio da necessidade?",
+                "Informações de saúde vinculadas a uma pessoa são dados pessoais ___.",
+                "Uma loja define como utilizar os dados de seus consumidores. Uma prestadora apenas processa essas informações conforme instruções legítimas da loja. Qual classificação é adequada nesse tratamento?",
+                "Organize este fluxo de planejamento de privacidade para um novo sistema.",
+                "Uma empresa deseja reutilizar dados coletados para agendamentos em uma finalidade comercial diferente. Qual atitude é adequada?",
+                "O titular pode solicitar a ___ de dados pessoais incorretos.",
+                "Uma empresa colocou um aviso de privacidade em seu site, mas mantém dados pessoais sem proteção. Qual conclusão é correta?",
+                "Você encontrou dados pessoais disponíveis publicamente. Isso permite utilizá-los livremente para qualquer finalidade?",
+                "Organize uma avaliação de privacidade de um formulário existente.",
+                "Qual princípio resume uma abordagem responsável de proteção de dados?"
+              ]
+            }
+          ],
+          "slug": "lgpd-e-protecao-de-dados-pessoais"
+        },
+        {
+          "nome": "Backups e recuperação de informações",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "O que é backup e por que ele importa?",
+              "cards": [
+                "Backup é uma cópia de segurança utilizada para recuperar informações após perdas, falhas ou alterações indesejadas.",
+                "Empresas podem perder informações por erros humanos, defeitos de equipamentos, problemas técnicos e incidentes de segurança.",
+                "Sincronização e backup não são necessariamente a mesma coisa. Uma exclusão pode ser sincronizada entre dispositivos se não existir um mecanismo adequado de recuperação."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é a principal finalidade de um backup?",
+                "Uma cópia preparada para recuperar informações perdidas é chamada de ___.",
+                "Uma loja mantém todos os seus pedidos em um único computador. Qual risco existe?",
+                "Organize a implantação inicial de um procedimento de backup.",
+                "Uma pasta sincronizada replica automaticamente a exclusão de arquivos entre dispositivos. Qual medida oferece proteção adicional?",
+                "O backup contribui principalmente para a ___ de informações."
+              ]
+            },
+            {
+              "nome": "A estratégia de backup 3-2-1",
+              "cards": [
+                "A estratégia 3-2-1 recomenda manter três cópias dos dados, contando a original, distribuídas em dois tipos de armazenamento, com uma cópia fora do local principal.",
+                "Também é importante manter pelo menos uma cópia protegida contra alterações indevidas, por exemplo, desconectada do ambiente principal.",
+                "O Papo avisa: backups também possuem informações importantes. Proteja suas cópias com controles de acesso e criptografia quando apropriado."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "O que representa o número 3 na estratégia de backup 3-2-1?",
+                "O número 2 da estratégia 3-2-1 representa dois tipos de ___.",
+                "Por que manter uma cópia fora do local principal?",
+                "Organize uma implantação de backup 3-2-1 a partir da informação original.",
+                "Uma empresa possui três cópias de um arquivo, todas no mesmo disco rígido. Qual problema permanece?",
+                "Cópias de segurança precisam receber controles de acesso e medidas de ___."
+              ]
+            },
+            {
+              "nome": "Frequência de backup e testes de recuperação",
+              "cards": [
+                "A frequência de backup depende da importância das informações, da frequência de suas alterações e da quantidade de dados que a empresa pode tolerar perder.",
+                "RPO representa a perda de dados aceitável expressa em tempo. RTO representa o tempo pretendido para restabelecer um serviço após uma interrupção.",
+                "Um backup só oferece confiança adequada quando sua recuperação é verificada. Realize testes controlados sem substituir informações reais desnecessariamente."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "O que deve orientar a frequência de criação dos backups?",
+                "O objetivo relacionado à perda aceitável de dados expressa em tempo é chamado de ___.",
+                "Um sistema precisa ser restabelecido em até duas horas após uma interrupção, conforme a meta da empresa. Qual conceito representa essa meta?",
+                "Organize um teste de recuperação em um ambiente separado.",
+                "Em um cenário fictício, o último backup recuperável foi realizado às 8h e uma falha ocorreu às 12h. Sem outras formas de recuperação, qual intervalo de alterações pode ser perdido?",
+                "A capacidade de recuperar informações precisa ser verificada por meio de testes de ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Especialista em recuperação de dados",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Qual cenário representa uma estratégia de backup mais resistente a falhas?",
+                "A estratégia 3-2-1 recomenda manter pelo menos uma cópia fora do ___ principal.",
+                "Uma empresa pretende recuperar seu sistema em até três horas após uma falha. Qual indicador representa essa meta?",
+                "Organize a elaboração de um plano de backup para uma pequena empresa.",
+                "Um backup foi criado automaticamente, mas apresentou erro durante a restauração. Qual conclusão é adequada?",
+                "O RPO estabelece um objetivo para a perda de ___ expressa em tempo.",
+                "Uma aplicação recebe novos pedidos continuamente, mas possui backups apenas semanais. O que deve ser avaliado?",
+                "Uma empresa possui backups com informações pessoais de clientes. Quem deve conseguir acessá-los?",
+                "Organize uma recuperação planejada após uma falha já controlada.",
+                "Qual princípio resume uma estratégia profissional de backup?"
+              ]
+            }
+          ],
+          "slug": "backups-e-recuperacao-de-informacoes"
+        },
+        {
+          "nome": "Permissões, segurança operacional e incidentes",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Menor privilégio e gerenciamento de acessos",
+              "cards": [
+                "O princípio do menor privilégio recomenda conceder apenas os acessos necessários para executar determinada atividade.",
+                "Controle de acesso baseado em funções, conhecido como RBAC, permite associar permissões a papéis como cliente, atendente e administrador.",
+                "Revise os acessos quando alguém muda de função ou deixa a empresa. Prefira contas individuais para facilitar o controle e a responsabilização."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "O que recomenda o princípio do menor privilégio?",
+                "O controle de acesso baseado em funções pode ser identificado pela sigla ___.",
+                "Um funcionário de uma barbearia precisa consultar e organizar agendamentos. Qual acesso é adequado?",
+                "Organize a configuração de acessos para um novo funcionário.",
+                "Um funcionário deixou de trabalhar em uma empresa. Qual medida deve fazer parte do desligamento?",
+                "As permissões devem ser revisadas quando as responsabilidades de um usuário são ___."
+              ]
+            },
+            {
+              "nome": "Criptografia, registros e resposta a incidentes",
+              "cards": [
+                "Criptografia transforma informações utilizando mecanismos matemáticos para protegê-las. HTTPS utiliza TLS para proteger a comunicação entre navegador e servidor.",
+                "Logs são registros de acontecimentos em um sistema. Eles podem ajudar a investigar falhas e atividades suspeitas, mas também precisam de proteção.",
+                "Ao identificar um incidente com dados pessoais, informe os responsáveis. Se puder causar risco ou dano relevante aos titulares, o controlador deve realizar as comunicações exigidas pela LGPD e pela regulamentação da ANPD."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual é uma função importante do HTTPS?",
+                "Registros de acontecimentos e atividades de um sistema são conhecidos como ___.",
+                "Qual informação deve ser evitada em registros comuns de atividades?",
+                "Organize uma resposta inicial simplificada a um possível incidente empresarial.",
+                "Um incidente com dados pessoais pode causar risco ou dano relevante aos titulares. Qual agente deve realizar as comunicações exigidas pela regulamentação aplicável?",
+                "A criptografia não substitui os controles de ___ aos dados."
+              ]
+            },
+            {
+              "nome": "Treino: Protegendo os dados de um cliente",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: Protetor dos dados do cliente",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Uma loja possui informações pessoais de clientes, contas administrativas compartilhadas e ausência de backups. Qual plano é mais adequado?",
+                "Conceder somente os acessos necessários corresponde ao princípio do menor ___.",
+                "Um aplicativo utiliza HTTPS, mas permite que qualquer cliente consulte informações privadas de outros usuários. Qual problema permanece?",
+                "Organize este plano inicial de proteção de um novo sistema empresarial.",
+                "Uma ferramenta de IA solicita a lista completa de consumidores para criar um relatório que precisa apenas de totais mensais. Qual alternativa é mais adequada?",
+                "As informações pessoais armazenadas em backups também precisam de ___.",
+                "Uma prestadora que atua como operadora identifica um incidente confirmado envolvendo dados pessoais de seu cliente. Qual providência é adequada?",
+                "Uma empresa adotou senhas fortes, backups e controles de acesso. É possível garantir conformidade integral com a LGPD somente com essas medidas?",
+                "Organize uma revisão periódica da segurança de um cliente.",
+                "Qual princípio resume a proteção profissional dos dados de um cliente?"
+              ]
+            }
+          ],
+          "slug": "permissoes-seguranca-operacional-e-incidentes"
+        }
+      ]
+    },
+    {
+      "nome": "Segurança como serviço",
+      "ordem": 4,
+      "unidades": [
+        {
+          "nome": "Diagnóstico de segurança para pequenas empresas",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Transformando segurança em um serviço",
+              "cards": [
+                "Pequenos negócios utilizam contas comerciais, sistemas de pagamento, bancos de dados e ferramentas digitais que precisam de proteção.",
+                "Uma consultoria de segurança ajuda a identificar riscos, organizar prioridades e recomendar medidas de proteção compatíveis com a realidade da empresa.",
+                "O Papo avisa: comece oferecendo orientações compatíveis com seu conhecimento. Serviços especializados exigem formação, experiência e autorização adequada."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é uma finalidade de uma consultoria defensiva de cibersegurança?",
+                "Um serviço de segurança precisa respeitar os limites da ___ do profissional.",
+                "Qual serviço é mais compatível com alguém que está começando a estudar cibersegurança?",
+                "Organize este fluxo simplificado de prestação de uma consultoria defensiva.",
+                "Uma pizzaria deseja melhorar a proteção de suas contas comerciais. Qual proposta atende melhor à necessidade?",
+                "Uma consultoria de segurança busca reduzir os ___ de uma organização."
+              ]
+            },
+            {
+              "nome": "Autorização, escopo e ética profissional",
+              "cards": [
+                "Escopo é a definição das atividades permitidas, dos sistemas envolvidos, das entregas e dos limites de um serviço.",
+                "Antes de avaliar sistemas de terceiros, obtenha autorização explícita do responsável e registre os limites da atuação.",
+                "Proteja as informações recebidas durante o trabalho. Não utilize dados, credenciais ou descobertas do cliente para outras finalidades."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual documento ou acordo deve estabelecer os limites de uma avaliação de segurança?",
+                "Uma avaliação técnica em sistemas de terceiros exige ___ do responsável.",
+                "Uma empresa autorizou somente uma revisão de suas práticas de backup. Você pode avaliar outros sistemas sem consultar o responsável?",
+                "Organize a preparação de uma avaliação de segurança autorizada.",
+                "Você produziu um relatório que contém informações confidenciais de uma empresa. Como utilizá-lo em seu portfólio?",
+                "A proteção de informações recebidas durante uma consultoria está relacionada à ___."
+              ]
+            },
+            {
+              "nome": "Construindo um diagnóstico inicial",
+              "cards": [
+                "Um diagnóstico inicial pode começar com entrevistas, questionários e revisão autorizada das práticas de segurança existentes.",
+                "Avalie contas, permissões, atualizações, backups, proteção de dados e preparação para incidentes. A ANPD disponibiliza orientações para agentes de tratamento de pequeno porte.",
+                "Registre separadamente fatos confirmados, informações relatadas pelo cliente e pontos ainda não verificados. Uma suspeita não equivale a uma falha comprovada."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Qual pergunta é adequada em uma entrevista inicial de segurança?",
+                "Uma informação ainda não confirmada deve ser registrada como pendente de ___.",
+                "Um proprietário afirma que realiza backups, mas não sabe informar se consegue restaurá-los. Como registrar a situação?",
+                "Organize este diagnóstico baseado em entrevistas e documentos autorizados.",
+                "Uma empresa informa que nunca sofreu um incidente de segurança. O que isso permite concluir?",
+                "Um diagnóstico profissional precisa apresentar conclusões sustentadas por ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Consultor de segurança responsável",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Uma academia procura ajuda para melhorar sua segurança digital. Qual deve ser a primeira atividade comercial?",
+                "Os sistemas e atividades permitidos devem estar definidos no ___ do serviço.",
+                "Durante uma entrevista, você identifica um problema que exige conhecimentos técnicos avançados. Qual atitude é profissional?",
+                "Organize este fluxo de diagnóstico autorizado.",
+                "Uma empresa pediu que você revise exclusivamente suas políticas de acesso. Outra atividade parece importante, mas está fora do acordo. Como proceder?",
+                "Informações relatadas pelo cliente e informações comprovadas devem ser registradas de maneira ___.",
+                "Uma IA solicita acesso completo aos arquivos internos do cliente para produzir um diagnóstico simples. Qual resposta é adequada?",
+                "Qual afirmação comercial é adequada para apresentar uma consultoria de segurança?",
+                "Organize a análise de uma informação ainda não verificada.",
+                "Qual princípio resume a atuação responsável de um consultor de segurança?"
+              ]
+            }
+          ],
+          "slug": "diagnostico-de-seguranca-para-pequenas-empresas"
+        },
+        {
+          "nome": "Relatórios, prioridades e planos de proteção",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Classificando riscos e definindo prioridades",
+              "cards": [
+                "Uma avaliação de risco considera fatores como probabilidade, impacto e importância dos recursos envolvidos.",
+                "Uma matriz de risco pode ajudar a organizar prioridades utilizando categorias como baixo, médio e alto. Os critérios devem ser definidos para cada contexto.",
+                "Priorize problemas que podem causar consequências relevantes. Considere também os recursos disponíveis e as medidas necessárias para reduzir os riscos."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Quais fatores ajudam a determinar a prioridade de um risco?",
+                "Uma matriz de risco auxilia na definição de ___.",
+                "Uma loja identificou uma credencial administrativa secreta exposta e um problema de alinhamento visual no site. Qual situação exige atenção de segurança mais imediata?",
+                "Organize uma avaliação de prioridades após receber uma lista de problemas confirmados.",
+                "Um problema possui baixo impacto financeiro imediato, mas pode expor informações pessoais de clientes. Como avaliá-lo?",
+                "O risco que permanece depois da aplicação de medidas de proteção é chamado de risco ___."
+              ]
+            },
+            {
+              "nome": "Criando relatórios de segurança",
+              "cards": [
+                "Um relatório pode apresentar objetivo, escopo, metodologia, evidências, problemas identificados, recomendações e limitações da avaliação.",
+                "Um resumo executivo apresenta os resultados mais importantes em linguagem compreensível para gestores e proprietários.",
+                "Não inclua senhas, chaves secretas ou dados pessoais desnecessários. Compartilhe o relatório somente com destinatários autorizados."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual é a função do resumo executivo de um relatório?",
+                "Um relatório deve informar aquilo que não foi avaliado, apresentando suas ___.",
+                "Qual descrição apresenta uma descoberta de maneira mais profissional?",
+                "Organize a elaboração de um relatório a partir de uma avaliação concluída.",
+                "Um relatório produzido com auxílio de IA apresenta uma falha que não foi identificada durante o diagnóstico. O que fazer?",
+                "As recomendações de um relatório precisam estar relacionadas aos ___ identificados."
+              ]
+            },
+            {
+              "nome": "Treino: Apresentando um diagnóstico ao cliente",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: Especialista em relatórios e gestão de riscos",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Qual conjunto representa a estrutura mais completa de um relatório de diagnóstico?",
+                "As recomendações devem considerar a probabilidade e o ___ dos riscos.",
+                "Um relatório afirma que não foram encontrados problemas dentro de uma avaliação limitada. Qual interpretação é correta?",
+                "Organize a transformação de um diagnóstico em um plano de melhorias.",
+                "Dois riscos receberam a mesma classificação, mas um deles afeta o sistema essencial de pedidos da empresa. Qual fator merece atenção adicional?",
+                "As informações que sustentam uma conclusão são chamadas de ___.",
+                "Uma empresa afirma ter corrigido um problema, mas não existem informações que confirmem o resultado. Como atualizar o relatório?",
+                "O proprietário de uma loja não compreende os termos técnicos apresentados no diagnóstico. Qual melhoria é adequada?",
+                "Organize a verificação de uma melhoria autorizada já implementada.",
+                "Qual princípio caracteriza um bom relatório de segurança?"
+              ]
+            }
+          ],
+          "slug": "relatorios-prioridades-e-planos-de-protecao"
+        },
+        {
+          "nome": "Precificação, manutenção e evolução profissional",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Construindo uma proposta de segurança",
+              "cards": [
+                "Uma proposta comercial deve explicar a necessidade identificada, as entregas, o escopo, os prazos, as responsabilidades e as condições de pagamento.",
+                "O preço pode considerar horas de trabalho, complexidade, ferramentas, custos operacionais e participação de especialistas.",
+                "Em um exemplo fictício, seis horas avaliadas em R$ 50 por hora e R$ 60 em recursos representam R$ 360 em custos considerados. Isso não é uma referência de mercado."
+              ],
+              "ordem": 1,
+              "minutos": 5,
+              "perguntas": [
+                "Qual informação precisa estar presente em uma proposta de consultoria?",
+                "O preço de uma consultoria precisa considerar o tempo de trabalho e os ___.",
+                "Em um exemplo fictício, uma consultoria exige oito horas avaliadas em R$ 40 por hora e R$ 80 em recursos. Qual é o custo considerado?",
+                "Organize a elaboração de uma proposta comercial de segurança.",
+                "Um cliente contratou um diagnóstico, mas solicita posteriormente a implementação das correções. Qual atitude é adequada?",
+                "Uma proposta deve apresentar condições comerciais com ___."
+              ]
+            },
+            {
+              "nome": "Segurança contínua e serviços recorrentes",
+              "cards": [
+                "Segurança é um processo contínuo. Novos usuários, atualizações e mudanças nos sistemas podem modificar os riscos existentes.",
+                "Um serviço recorrente pode incluir revisões planejadas de acessos, acompanhamento de backups, orientações educativas e atualização de relatórios.",
+                "Defina a frequência, os horários de atendimento, os canais de comunicação e os limites da manutenção. Não prometa monitoramento permanente sem possuir estrutura para oferecê-lo."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "Qual atividade pode integrar um serviço recorrente de segurança defensiva?",
+                "Um serviço recorrente deve possuir uma frequência de atendimento previamente ___.",
+                "Você oferece somente uma revisão mensal. O cliente acredita que existe monitoramento durante 24 horas por dia. O que fazer?",
+                "Organize um ciclo de manutenção defensiva previamente contratado.",
+                "Um cliente solicita atendimento imediato para um incidente complexo fora do serviço contratado. Qual resposta é profissional?",
+                "Os controles de segurança precisam ser revisados conforme as ___ no ambiente da empresa."
+              ]
+            },
+            {
+              "nome": "Treino: Vendendo uma consultoria de segurança",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão final: Profissional de cibersegurança responsável",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Uma empresa precisa proteger informações contra acessos indevidos, alterações não autorizadas e interrupções. Qual conjunto de princípios representa esses objetivos?",
+                "Mensagens fraudulentas utilizadas para induzir pessoas a compartilhar informações podem fazer parte de tentativas de ___.",
+                "Uma aplicação criada com IA possui uma chave secreta exposta no frontend. Qual orientação deve receber prioridade?",
+                "Organize este fluxo de prestação de uma consultoria defensiva.",
+                "Uma barbearia coleta informações pessoais desnecessárias e utiliza uma única conta administrativa. Qual plano atende aos dois problemas?",
+                "A segurança em nível de linha utilizada em bancos de dados pode ser identificada pela sigla ___.",
+                "Uma empresa mantém três cópias de seus dados, mas nunca testou a recuperação. Qual melhoria é necessária?",
+                "Em um exemplo fictício, um serviço foi contratado por R$ 600 e seus custos totais foram de R$ 420. Qual é a diferença entre receita e custos?",
+                "Organize a resposta inicial a uma suspeita de incidente que ultrapassa sua competência técnica.",
+                "Você concluiu a trilha de Cibersegurança da Lábia. Qual deve ser seu próximo objetivo profissional?"
+              ]
+            }
+          ],
+          "slug": "precificacao-manutencao-e-evolucao-profissional"
+        }
+      ]
+    }
+  ]
+}

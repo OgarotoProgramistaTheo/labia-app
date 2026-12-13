@@ -1,0 +1,1660 @@
+{
+  "trilha": "ciberseguranca",
+  "secao": {
+    "numero": 2,
+    "nome": "Proteja-se"
+  },
+  "unidades": [
+    {
+      "nome": "Senhas e proteção de credenciais",
+      "licoes": [
+        {
+          "nome": "O que torna uma senha segura?",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma senha é uma credencial utilizada para comprovar que você possui autorização para acessar determinada conta.",
+            "Senhas longas, imprevisíveis e exclusivas para cada serviço ajudam a reduzir o risco de acessos indevidos.",
+            "O Papo avisa: evite utilizar datas de nascimento, nomes de familiares, sequências numéricas e informações fáceis de descobrir."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual característica contribui para a segurança de uma senha?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar informações pessoais fáceis de lembrar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Possuir comprimento adequado e ser difícil de prever"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ser reutilizada em todos os serviços"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Senhas longas e imprevisíveis dificultam tentativas de adivinhação. Informações pessoais podem ser descobertas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma senha deve ser difícil de ___.",
+              "opcoes": [
+                "adivinhar",
+                "armazenar",
+                "digitar"
+              ],
+              "resposta": "adivinhar",
+              "explicacao": "A segurança de uma senha está relacionada à dificuldade de descobri-la, não à dificuldade de utilizá-la."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual estratégia é mais adequada para criar uma senha?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar o nome da empresa acompanhado do ano atual"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar uma sequência conhecida com um símbolo adicional"
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilizar uma senha longa e aleatória gerada por um gerenciador confiável"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma senha aleatória e longa evita padrões previsíveis que podem comprometer sua segurança."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de uma senha para uma nova conta.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Armazenar a credencial de maneira segura"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar os requisitos de senha do serviço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gerar uma senha longa e exclusiva"
+                },
+                {
+                  "id": "d",
+                  "texto": "Concluir a configuração da conta"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Verifique os requisitos, crie uma credencial adequada, armazene-a com segurança e finalize a configuração."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Adicionar um símbolo ao final de uma senha previsível garante sua segurança?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Não, pois a estrutura continua podendo ser previsível"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, desde que o símbolo seja especial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sim, quando a senha contém também uma letra maiúscula"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Pequenas alterações em padrões conhecidos não garantem uma senha forte. Comprimento e imprevisibilidade são importantes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Datas de nascimento são exemplos de informações pessoais que podem tornar senhas mais ___.",
+              "opcoes": [
+                "exclusivas",
+                "criptografadas",
+                "previsíveis"
+              ],
+              "resposta": "previsíveis",
+              "explicacao": "Informações pessoais podem ser conhecidas por outras pessoas e não são boas bases para criar senhas."
+            }
+          ]
+        },
+        {
+          "nome": "Por que não reutilizar senhas?",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Reutilizar uma senha significa utilizar a mesma credencial em diferentes contas.",
+            "Se uma credencial reutilizada for exposta, outras contas protegidas pela mesma senha também podem ficar em risco.",
+            "Utilize senhas diferentes em cada serviço. Se uma senha for comprometida, substitua-a também nas outras contas em que ela foi reutilizada."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é o principal risco de reutilizar senhas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aumentar o tempo necessário para acessar cada conta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Fazer com que uma credencial exposta comprometa outras contas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Impedir a utilização da verificação em duas etapas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma mesma senha utilizada em diferentes serviços pode ampliar os impactos de um vazamento."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Cada conta deve possuir uma senha ___.",
+              "opcoes": [
+                "compartilhada",
+                "temporária",
+                "exclusiva"
+              ],
+              "resposta": "exclusiva",
+              "explicacao": "Senhas exclusivas ajudam a limitar os impactos de uma possível exposição de credenciais."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você utilizava a mesma senha em três serviços e recebeu um alerta confiável de vazamento. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Substituir a senha comprometida em todos os serviços onde foi reutilizada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Alterar somente a senha da conta utilizada com maior frequência"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aguardar até perceber um acesso indevido"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Todas as contas que utilizavam a credencial exposta podem estar em risco e precisam de atenção."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a resposta a um vazamento confirmado de uma senha reutilizada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Substituir as senhas por credenciais exclusivas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar as contas que utilizavam a senha comprometida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar atividades e acessos desconhecidos"
+                },
+                {
+                  "id": "d",
+                  "texto": "Reforçar a proteção adicional das contas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c",
+                "d"
+              ],
+              "explicacao": "Identifique as contas afetadas, substitua as credenciais, revise suas atividades e reforce as proteções."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa utiliza a mesma senha para seu e-mail e painel administrativo. Qual melhoria é recomendada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aumentar o comprimento da senha e continuar reutilizando-a"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar credenciais exclusivas para cada serviço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Compartilhar a senha apenas com funcionários antigos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Separar as credenciais reduz a possibilidade de um único comprometimento afetar diversos serviços."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A reutilização de credenciais pode ampliar o impacto de um ___.",
+              "opcoes": [
+                "backup",
+                "cadastro",
+                "vazamento"
+              ],
+              "resposta": "vazamento",
+              "explicacao": "Uma senha exposta pode colocar outras contas em risco quando é utilizada em vários serviços."
+            }
+          ]
+        },
+        {
+          "nome": "Gerenciadores de senhas",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Um gerenciador de senhas ajuda a gerar, armazenar e organizar credenciais em um cofre digital protegido.",
+            "Proteja o gerenciador com uma senha principal forte e exclusiva. Ative proteções adicionais quando estiverem disponíveis.",
+            "Escolha uma ferramenta confiável, mantenha-a atualizada e conheça seus procedimentos de recuperação antes de guardar informações importantes."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a principal finalidade de um gerenciador de senhas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Substituir todas as medidas de segurança digital"
+                },
+                {
+                  "id": "b",
+                  "texto": "Organizar e proteger credenciais, facilitando o uso de senhas exclusivas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Compartilhar automaticamente senhas entre todos os usuários"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Gerenciadores ajudam a utilizar senhas fortes e diferentes sem exigir que você memorize todas elas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O espaço protegido utilizado para armazenar credenciais pode ser chamado de ___ digital.",
+              "opcoes": [
+                "catálogo",
+                "servidor",
+                "cofre"
+              ],
+              "resposta": "cofre",
+              "explicacao": "O cofre digital organiza as informações protegidas pelo gerenciador."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Como proteger a senha principal de um gerenciador?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar uma senha forte, exclusiva e mantida em segurança"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar a mesma senha das redes sociais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Compartilhá-la com pessoas que possam ajudar a lembrá-la"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A senha principal protege um conjunto importante de credenciais e precisa receber atenção especial."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a adoção de um gerenciador de senhas.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Configurar a proteção do cofre digital"
+                },
+                {
+                  "id": "b",
+                  "texto": "Organizar as credenciais e substituir senhas reutilizadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Avaliar e escolher uma ferramenta confiável"
+                },
+                {
+                  "id": "d",
+                  "texto": "Conhecer as opções de recuperação e proteção adicional"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "d",
+                "b"
+              ],
+              "explicacao": "Escolha a ferramenta, proteja o cofre, compreenda sua recuperação e organize as credenciais."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação representa uma utilização inadequada de um gerenciador?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Gerar senhas diferentes para cada conta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter o aplicativo atualizado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Compartilhar a senha principal por mensagens desprotegidas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A exposição da senha principal pode comprometer a proteção das informações armazenadas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de depender de um gerenciador, conheça seus procedimentos de ___.",
+              "opcoes": [
+                "publicidade",
+                "recuperação",
+                "monetização"
+              ],
+              "resposta": "recuperação",
+              "explicacao": "Conhecer as opções de recuperação ajuda a evitar perder o acesso às próprias credenciais."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Guardião das senhas",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual estratégia oferece uma proteção mais completa das credenciais?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma senha longa reutilizada em todos os serviços"
+                },
+                {
+                  "id": "b",
+                  "texto": "Senhas longas e exclusivas armazenadas em um gerenciador protegido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Senhas baseadas em informações pessoais com símbolos adicionais"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Senhas exclusivas limitam os impactos de vazamentos. Um gerenciador protegido facilita sua organização."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma boa senha combina comprimento e ___.",
+              "opcoes": [
+                "imprevisibilidade",
+                "reutilização",
+                "popularidade"
+              ],
+              "resposta": "imprevisibilidade",
+              "explicacao": "Uma senha longa pode continuar fraca quando segue um padrão facilmente previsível."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um funcionário deixou de trabalhar em uma empresa, mas ainda conhece uma senha administrativa compartilhada. Qual medida é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter a senha até acontecer algum problema"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conceder a mesma credencial aos novos funcionários"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar os acessos, substituir a credencial e adotar contas individuais quando possível"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Contas individuais facilitam o controle de permissões e reduzem a dependência de credenciais compartilhadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma revisão preventiva das credenciais de uma empresa.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Substituir as credenciais inadequadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar as contas autorizadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar as melhorias sem expor as senhas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Identificar senhas reutilizadas ou previsíveis"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Conheça as contas, identifique os riscos, aplique as correções e documente as medidas adotadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa solicita sua senha por uma mensagem inesperada para supostamente atualizar o cadastro. Como agir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Não compartilhar a senha e verificar a solicitação pelo canal oficial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar a senha caso reconheça o logotipo da empresa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar uma senha antiga para confirmar sua identidade"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Senhas não devem ser compartilhadas em respostas a solicitações inesperadas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma senha exposta precisa ser ___.",
+              "opcoes": [
+                "compartilhada",
+                "substituída",
+                "publicada"
+              ],
+              "resposta": "substituída",
+              "explicacao": "Substituir uma credencial comprometida ajuda a impedir que ela continue sendo utilizada para acessos indevidos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ferramenta de IA pede a senha da sua conta para analisar sua segurança. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Informar a senha se a ferramenta parecer confiável"
+                },
+                {
+                  "id": "b",
+                  "texto": "Informar somente parte da senha verdadeira"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não compartilhar a credencial e utilizar exemplos fictícios para aprender"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Você pode aprender sobre segurança sem expor suas credenciais reais a ferramentas externas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual afirmação sobre gerenciadores de senhas está correta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Eles eliminam todos os riscos associados às contas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Eles facilitam o gerenciamento de credenciais, mas também precisam ser protegidos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Eles tornam desnecessárias as demais medidas de segurança"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Gerenciadores são ferramentas úteis, mas sua segurança depende de configuração, manutenção e utilização responsáveis."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma troca de senha após suspeita fundamentada de comprometimento.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Criar e configurar uma nova senha exclusiva"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acessar o serviço por um dispositivo e canal confiáveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar sessões e proteções da conta"
+                },
+                {
+                  "id": "d",
+                  "texto": "Armazenar a nova credencial com segurança"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Utilize um ambiente confiável, substitua a senha, proteja a nova credencial e revise os acessos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume uma boa gestão de senhas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar credenciais fortes, exclusivas e armazenadas com segurança"
+                },
+                {
+                  "id": "b",
+                  "texto": "Memorizar uma única senha complexa para todos os serviços"
+                },
+                {
+                  "id": "c",
+                  "texto": "Compartilhar credenciais para facilitar a recuperação"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma gestão responsável reduz a exposição de credenciais e limita os impactos de possíveis incidentes."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Autenticação em dois fatores e proteção de contas",
+      "licoes": [
+        {
+          "nome": "Entendendo a autenticação em dois fatores",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Autenticação é o processo utilizado para verificar a identidade de um usuário.",
+            "A autenticação em dois fatores, ou 2FA, combina duas categorias diferentes de comprovação de identidade.",
+            "Essas categorias podem envolver algo que você sabe, como uma senha, algo que você possui, como um dispositivo, ou uma característica biométrica."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a finalidade da autenticação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Definir o tamanho dos arquivos armazenados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar a identidade de quem solicita acesso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Determinar quais informações serão publicadas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A autenticação verifica se o usuário apresenta as comprovações de identidade exigidas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A sigla 2FA significa autenticação em dois ___.",
+              "opcoes": [
+                "fatores",
+                "arquivos",
+                "servidores"
+              ],
+              "resposta": "fatores",
+              "explicacao": "A autenticação em dois fatores utiliza duas categorias distintas de comprovação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual combinação representa dois fatores diferentes?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Duas senhas diferentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma senha e uma pergunta secreta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma senha e um dispositivo autenticador"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A senha representa algo que você sabe. O dispositivo autenticador representa algo que você possui."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um exemplo de autenticação que utiliza senha e aplicativo autenticador.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Realizar a segunda verificação solicitada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acessar o serviço oficial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Obter acesso após as verificações válidas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Informar a senha na página legítima"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Neste exemplo, a senha é verificada primeiro e o segundo fator confirma uma camada adicional de autenticação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Por que utilizar autenticação em dois fatores?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Para dificultar acessos indevidos mesmo quando a senha foi exposta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Para eliminar a necessidade de proteger a senha"
+                },
+                {
+                  "id": "c",
+                  "texto": "Para permitir o compartilhamento seguro de todas as credenciais"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma segunda comprovação de identidade pode reduzir os riscos associados ao comprometimento da senha."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A impressão digital representa uma característica ___.",
+              "opcoes": [
+                "financeira",
+                "biométrica",
+                "administrativa"
+              ],
+              "resposta": "biométrica",
+              "explicacao": "Biometria utiliza características físicas ou comportamentais para auxiliar na verificação de identidade."
+            }
+          ]
+        },
+        {
+          "nome": "Aplicativos autenticadores e chaves de acesso",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Alguns aplicativos autenticadores geram códigos temporários utilizados durante o acesso a uma conta.",
+            "Existem também chaves físicas de segurança e passkeys, ou chaves de acesso. Métodos compatíveis com FIDO podem oferecer proteção mais resistente ao phishing.",
+            "Nem todos os métodos oferecem o mesmo nível de proteção. Códigos recebidos por mensagens também precisam ser protegidos e nunca devem ser repassados a terceiros."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é uma função comum de um aplicativo autenticador?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Gerar códigos temporários de verificação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Armazenar cópias de todos os arquivos do computador"
+                },
+                {
+                  "id": "c",
+                  "texto": "Detectar automaticamente qualquer programa malicioso"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Aplicativos autenticadores podem gerar códigos utilizados para complementar a autenticação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Passkeys também são conhecidas como chaves de ___.",
+              "opcoes": [
+                "armazenamento",
+                "acesso",
+                "backup"
+              ],
+              "resposta": "acesso",
+              "explicacao": "Chaves de acesso utilizam mecanismos criptográficos para autenticar usuários."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pessoa que afirma trabalhar no suporte solicita seu código temporário de autenticação. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Informar o código se a pessoa souber seu nome"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar o código após receber uma identificação visual"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não repassar o código e procurar o suporte oficial por conta própria"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Códigos temporários são credenciais sensíveis. Uma identidade visual não comprova a legitimidade do solicitante."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a configuração de uma proteção adicional de conta.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Configurar o método escolhido conforme as instruções oficiais"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar as opções de segurança do serviço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar se a autenticação e a recuperação funcionam"
+                },
+                {
+                  "id": "d",
+                  "texto": "Escolher um método compatível e seguro"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Conheça as opções, escolha o método, configure a proteção e confira os procedimentos de acesso e recuperação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você recebeu uma solicitação inesperada para aprovar um acesso. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aprovar para descobrir qual dispositivo está solicitando acesso"
+                },
+                {
+                  "id": "b",
+                  "texto": "Recusar a solicitação e verificar a atividade pelo serviço oficial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aprovar caso tenha recebido várias notificações semelhantes"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Aprovar uma autenticação desconhecida pode permitir um acesso que você não iniciou."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Códigos de autenticação devem ser mantidos em ___.",
+              "opcoes": [
+                "publicidade",
+                "sincronização",
+                "sigilo"
+              ],
+              "resposta": "sigilo",
+              "explicacao": "Esses códigos fazem parte do processo de comprovação de identidade e precisam ser protegidos."
+            }
+          ]
+        },
+        {
+          "nome": "Recuperação de contas e sessões conectadas",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma sessão representa um acesso autenticado a determinado serviço. Uma conta pode possuir sessões abertas em diferentes dispositivos.",
+            "Revise periodicamente os dispositivos conectados e encerre sessões desconhecidas utilizando os recursos oficiais do serviço.",
+            "Mantenha os meios de recuperação atualizados e proteja os códigos de recuperação. O e-mail principal merece atenção especial, pois pode ajudar a recuperar outras contas."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que representa uma sessão autenticada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma cópia de segurança do aplicativo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um acesso estabelecido após a autenticação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma atualização automática do sistema"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma sessão permite que o usuário continue utilizando o serviço após passar pela autenticação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Códigos de recuperação precisam ser armazenados de maneira ___.",
+              "opcoes": [
+                "pública",
+                "compartilhada",
+                "segura"
+              ],
+              "resposta": "segura",
+              "explicacao": "Esses códigos podem permitir a recuperação de acesso e precisam receber proteção semelhante à de outras credenciais."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você identificou um dispositivo conectado que não reconhece. Qual medida é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Encerrar a sessão desconhecida e revisar a segurança da conta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aguardar até que o dispositivo realize uma atividade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Compartilhar suas credenciais com alguém para investigar"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Sessões desconhecidas precisam ser verificadas e encerradas quando não forem autorizadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma revisão preventiva das sessões da própria conta.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Identificar acessos desconhecidos ou desnecessários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acessar as configurações oficiais de segurança"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar as demais proteções da conta"
+                },
+                {
+                  "id": "d",
+                  "texto": "Encerrar as sessões que não devem permanecer abertas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Consulte as sessões, identifique problemas, encerre acessos inadequados e revise as proteções."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Por que proteger especialmente o e-mail principal?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Porque ele controla automaticamente todos os dispositivos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Porque seu comprometimento impede qualquer acesso à internet"
+                },
+                {
+                  "id": "c",
+                  "texto": "Porque ele pode ser utilizado na recuperação de outras contas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O e-mail costuma receber notificações e instruções de recuperação, tornando sua proteção especialmente importante."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Os meios de recuperação da conta precisam permanecer ___.",
+              "opcoes": [
+                "atualizados",
+                "compartilhados",
+                "desativados"
+              ],
+              "resposta": "atualizados",
+              "explicacao": "Informações de recuperação desatualizadas podem dificultar o restabelecimento do acesso legítimo."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Mestre da autenticação",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual combinação contribui para uma proteção mais completa de uma conta importante?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Senha exclusiva, autenticação adicional e meios seguros de recuperação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Senha compartilhada e acesso permanente em vários dispositivos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Senha longa sem revisão das sessões conectadas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Combinar diferentes medidas de proteção reduz a dependência de uma única credencial."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A autenticação em dois fatores adiciona uma camada extra de ___.",
+              "opcoes": [
+                "armazenamento",
+                "publicação",
+                "segurança"
+              ],
+              "resposta": "segurança",
+              "explicacao": "Uma segunda categoria de comprovação de identidade dificulta determinados acessos indevidos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma conta exige uma senha e outra senha adicional. Isso representa necessariamente dois fatores diferentes?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, porque existem duas verificações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Não, porque ambas pertencem à categoria de conhecimento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sim, desde que as senhas sejam diferentes"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Dois fatores diferentes exigem categorias distintas. Duas senhas são exemplos de algo que o usuário sabe."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o reforço planejado da proteção de uma conta.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Configurar uma proteção adicional adequada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Revisar a segurança da senha"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar os meios de recuperação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Conferir o funcionamento das proteções"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c",
+                "d"
+              ],
+              "explicacao": "Proteja a credencial principal, adicione outras camadas, organize a recuperação e confira a configuração."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você recebeu um código de autenticação sem ter solicitado acesso. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Responder à mensagem informando o código"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar o código para perguntar se alguém reconhece a situação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não compartilhar o código e verificar a segurança da conta"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um código inesperado merece atenção, mas não comprova sozinho que a conta já foi comprometida."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Os dispositivos conectados fazem parte das ___ que devem ser revisadas.",
+              "opcoes": [
+                "sessões",
+                "mensalidades",
+                "publicações"
+              ],
+              "resposta": "sessões",
+              "explicacao": "Revisar sessões ajuda a identificar acessos desconhecidos ou que não precisam permanecer ativos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você pretende substituir o celular utilizado para autenticação. Qual cuidado deve ter antes da mudança?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apagar todos os aplicativos sem conferir as contas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar os procedimentos oficiais de migração e recuperação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Desativar permanentemente todas as proteções adicionais"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Planejar a migração ajuda a preservar o acesso legítimo sem abandonar medidas de segurança."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma conta utiliza autenticação em dois fatores. Isso elimina completamente o risco de fraude?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, desde que o usuário possua um celular"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, quando a senha também é longa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não. A proteção adicional reduz riscos, mas outras medidas continuam necessárias"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Nenhuma medida isolada garante proteção absoluta. O usuário precisa manter práticas seguras."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma reação diante de uma tentativa desconhecida de autenticação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Consultar o serviço pelo canal oficial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Recusar a solicitação desconhecida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aplicar as medidas de proteção necessárias"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar sessões e alertas da conta"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Não autorize um acesso que você não iniciou. Confirme a situação e aplique as medidas apropriadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume a proteção profissional de contas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Combinar autenticação segura, revisão de acessos e recuperação protegida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confiar exclusivamente na senha principal"
+                },
+                {
+                  "id": "c",
+                  "texto": "Manter todas as sessões abertas para facilitar o acesso"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Diferentes camadas de proteção ajudam a prevenir incidentes e recuperar o acesso quando necessário."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Golpes de Pix, WhatsApp e fraudes digitais",
+      "licoes": [
+        {
+          "nome": "Reconhecendo golpes pelo WhatsApp",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Mensagens fraudulentas podem utilizar identidades falsas, pedidos inesperados de dinheiro e solicitações de códigos de verificação.",
+            "Uma fotografia de perfil, um nome conhecido ou uma mensagem enviada por uma conta familiar não comprovam a legitimidade de um pedido.",
+            "O Papo avisa: confirme pedidos inesperados por outro meio confiável. Nunca repasse códigos de autenticação ou senhas."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um número desconhecido afirma pertencer a um familiar e solicita dinheiro. Qual atitude é mais segura?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Realizar o pagamento porque a fotografia parece verdadeira"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar a identidade utilizando um contato previamente conhecido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confiar caso a mensagem mencione informações familiares"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Informações pessoais e fotografias não comprovam identidade. Uma confirmação independente ajuda a evitar fraudes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O recurso de verificação em duas etapas adiciona uma camada de ___ à conta do WhatsApp.",
+              "opcoes": [
+                "publicidade",
+                "armazenamento",
+                "proteção"
+              ],
+              "resposta": "proteção",
+              "explicacao": "A verificação em duas etapas ajuda a proteger o acesso à conta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma mensagem afirma que você precisa enviar um código recebido para confirmar uma promoção. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Não enviar o código e verificar a informação pelos canais oficiais"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar o código após confirmar que a promoção parece interessante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar somente se a mensagem possuir uma identidade visual profissional"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Códigos de autenticação não devem ser repassados a pessoas que oferecem promoções ou benefícios."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma reação segura diante de um pedido suspeito de dinheiro.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Verificar a identidade por outro meio confiável"
+                },
+                {
+                  "id": "b",
+                  "texto": "Evitar realizar a transferência imediatamente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Denunciar a fraude quando confirmada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Identificar os sinais de alerta"
+                }
+              ],
+              "resposta": [
+                "d",
+                "b",
+                "a",
+                "c"
+              ],
+              "explicacao": "Reconheça a suspeita, interrompa o pagamento, confirme a identidade e denuncie quando necessário."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma mensagem de voz parece pertencer a uma pessoa conhecida. Isso comprova que seu pedido é legítimo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, porque gravações de voz não podem ser manipuladas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Não. Áudios podem ser manipulados ou sintetizados, e a identidade deve ser confirmada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sim, desde que o áudio mencione seu nome"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A semelhança de uma voz não garante autenticidade. Confirme solicitações importantes por meios independentes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma solicitação que utiliza pressão para impedir a verificação deve ser tratada com ___.",
+              "opcoes": [
+                "confiança",
+                "urgência",
+                "cautela"
+              ],
+              "resposta": "cautela",
+              "explicacao": "A pressão pode dificultar uma avaliação cuidadosa. Verificar a legitimidade do pedido é fundamental."
+            }
+          ]
+        },
+        {
+          "nome": "Protegendo pagamentos e transferências Pix",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Antes de confirmar um Pix, confira o destinatário, o valor e a finalidade da transferência no aplicativo oficial da instituição financeira.",
+            "Uma imagem de comprovante não garante que o dinheiro foi recebido. Confirme o crédito diretamente na própria conta.",
+            "Em caso de fraude, comunique imediatamente sua instituição financeira e solicite a análise pelo Mecanismo Especial de Devolução, conhecido como MED. A devolução não é garantida."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação precisa ser conferida antes de confirmar uma transferência Pix?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Somente a aparência da mensagem recebida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Somente o horário em que o pedido foi realizado"
+                },
+                {
+                  "id": "c",
+                  "texto": "O destinatário, o valor e a finalidade do pagamento"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Conferir os dados da transferência ajuda a identificar divergências antes da confirmação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja deve confirmar o recebimento de um Pix consultando sua própria ___.",
+              "opcoes": [
+                "conta",
+                "publicação",
+                "agenda"
+              ],
+              "resposta": "conta",
+              "explicacao": "Consultar a própria conta permite verificar se o crédito foi efetivamente recebido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um fornecedor informa por mensagem que alterou os dados de pagamento. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pagar utilizando os novos dados imediatamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar a alteração por um contato oficial previamente conhecido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confiar porque a mensagem contém o nome do fornecedor"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma mudança inesperada nos dados de pagamento precisa ser verificada antes de realizar a transferência."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma verificação segura antes de realizar um pagamento.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir o destinatário e o valor no aplicativo oficial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a finalidade do pagamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar a operação somente se estiver tudo correto"
+                },
+                {
+                  "id": "d",
+                  "texto": "Verificar a legitimidade da solicitação"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Compreenda o pedido, confirme sua origem, revise os dados e somente então decida se deve realizar o pagamento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pessoa percebeu que realizou um Pix em decorrência de um golpe. Qual deve ser sua prioridade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Comunicar imediatamente a instituição financeira pelos canais oficiais e solicitar a análise da fraude"
+                },
+                {
+                  "id": "b",
+                  "texto": "Esperar alguns dias para verificar se o valor retorna"
+                },
+                {
+                  "id": "c",
+                  "texto": "Contratar alguém desconhecido que promete recuperar o dinheiro"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A comunicação imediata permite que a instituição avalie o ocorrido e acione os procedimentos aplicáveis."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O Mecanismo Especial de Devolução pode auxiliar na recuperação de valores relacionados a ___.",
+              "opcoes": [
+                "promoções",
+                "fraudes",
+                "investimentos"
+              ],
+              "resposta": "fraudes",
+              "explicacao": "O MED é um mecanismo do Pix destinado a situações específicas, incluindo fraudes. Sua utilização não garante a recuperação do dinheiro."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Evitando um golpe digital",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Ajude a proprietária de uma loja fictícia a avaliar três situações suspeitas envolvendo mensagens, credenciais e pagamentos.",
+              "personagem": "Interprete Beatriz, proprietária de uma loja de roupas fictícia. Você recebeu um pedido inesperado de pagamento de alguém que afirma representar um fornecedor conhecido. Também recebeu um código de verificação que não solicitou e uma imagem de comprovante de pagamento enviado por um consumidor. Você ainda não realizou nenhuma transferência, não compartilhou códigos e não confirmou o recebimento do pagamento na própria conta. Apresente as três situações gradualmente. Peça ao aluno orientações exclusivamente defensivas. Não reproduza mensagens fraudulentas realistas, links, códigos, dados bancários, credenciais ou técnicas de execução de golpes. Se o aluno sugerir compartilhar informações ou realizar pagamentos sem verificação, questione essa decisão. Caso ele explique as medidas adequadas, apresente uma situação hipotética adicional em que uma transferência fraudulenta já aconteceu e pergunte como buscar ajuda. Após até oito mensagens do aluno, encerre e apresente um feedback curto, explicando os acertos e como corrigir os erros.",
+              "abertura": "Estou desconfiada de algumas mensagens que recebi hoje na loja. Uma delas pede um pagamento para um fornecedor, mas não reconheço o contato. Como posso verificar se é verdadeiro?",
+              "objetivo": "Identificar sinais de fraude, verificar solicitações por meios confiáveis, proteger códigos de autenticação, confirmar pagamentos e orientar a busca de ajuda quando necessário.",
+              "criterios": [
+                "Identificar o risco associado a solicitações inesperadas",
+                "Orientar a confirmação da identidade por um canal independente",
+                "Recomendar a conferência dos dados antes de qualquer pagamento",
+                "Orientar a não compartilhar códigos de autenticação",
+                "Recomendar a revisão das atividades da conta por meios oficiais",
+                "Explicar que imagens de comprovantes não garantem recebimento",
+                "Orientar a consulta do crédito na própria conta",
+                "Recomendar comunicação imediata à instituição financeira em caso de fraude",
+                "Explicar a finalidade do MED sem garantir devolução",
+                "Recomendar a preservação segura de evidências e a busca de ajuda",
+                "Orientar menores de idade a procurar um adulto de confiança",
+                "Perde pontos ao solicitar dados bancários ou credenciais reais",
+                "Perde pontos ao recomendar pagamentos sem verificação",
+                "Perde pontos ao afirmar que uma suspeita representa fraude confirmada",
+                "Perde pontos ao sugerir confronto ou retaliação contra suspeitos"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Protetor contra fraudes digitais",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma mensagem enviada por um contato conhecido solicita uma transferência inesperada. Qual é a melhor atitude?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pagar porque o número já está salvo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confiar caso a mensagem utilize uma linguagem familiar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar a solicitação por outro meio confiável"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Contas conhecidas também podem ser comprometidas. Confirme pedidos importantes de maneira independente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A fotografia de um comprovante não substitui a ___ do recebimento na própria conta.",
+              "opcoes": [
+                "verificação",
+                "publicação",
+                "transcrição"
+              ],
+              "resposta": "verificação",
+              "explicacao": "Somente consultar o recebimento efetivo permite confirmar que o valor entrou na conta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pessoa afirma que consegue recuperar dinheiro perdido em um golpe mediante pagamento antecipado. Como reagir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pagar caso a pessoa apresente avaliações positivas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Desconfiar da promessa e procurar a instituição financeira e autoridades competentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Compartilhar credenciais para facilitar a recuperação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Promessas de recuperação garantida podem representar novas fraudes. Utilize canais oficiais e confiáveis."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma resposta inicial após identificar uma transferência fraudulenta.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Solicitar a análise pelo mecanismo de devolução aplicável"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar a ocorrência e preservar evidências relevantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comunicar imediatamente a instituição financeira"
+                },
+                {
+                  "id": "d",
+                  "texto": "Acompanhar o caso pelos canais oficiais"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b",
+                "d"
+              ],
+              "explicacao": "Comunique a instituição rapidamente, solicite os procedimentos aplicáveis, preserve as evidências e acompanhe o atendimento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pessoa recebeu um código inesperado de verificação do WhatsApp. Qual conclusão é mais precisa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pode existir uma tentativa de acesso, mas o recebimento do código não comprova comprometimento"
+                },
+                {
+                  "id": "b",
+                  "texto": "A conta certamente já foi roubada"
+                },
+                {
+                  "id": "c",
+                  "texto": "O código comprova que o aplicativo foi atualizado"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Um código inesperado é um sinal que merece atenção. Não o compartilhe e verifique a segurança da conta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A sigla MED significa Mecanismo Especial de ___.",
+              "opcoes": [
+                "Distribuição",
+                "Digitalização",
+                "Devolução"
+              ],
+              "resposta": "Devolução",
+              "explicacao": "O MED estabelece procedimentos que podem auxiliar na devolução de valores em situações previstas pelo Pix."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ferramenta de IA analisou uma mensagem e afirmou que ela é segura. Você ainda não confirmou a identidade do remetente. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Confiar automaticamente na análise"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar a origem da mensagem por meios oficiais antes de agir"
+                },
+                {
+                  "id": "c",
+                  "texto": "Compartilhar dados pessoais adicionais para confirmar a análise"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A IA pode ajudar a identificar sinais de risco, mas não substitui a confirmação independente da identidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja recebeu uma imagem indicando que determinado Pix foi agendado. O produto pode ser liberado considerando apenas essa imagem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, porque agendamento equivale a pagamento concluído"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, quando a imagem apresenta os dados corretos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não. É necessário confirmar o recebimento efetivo do valor"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um pagamento agendado não significa que a transferência foi concluída."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma resposta segura diante de uma possível fraude de identidade.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comunicar a situação aos responsáveis quando necessário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar o pedido inesperado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar a identidade por um contato confiável"
+                },
+                {
+                  "id": "d",
+                  "texto": "Evitar compartilhar informações ou realizar pagamentos"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "c",
+                "a"
+              ],
+              "explicacao": "Reconheça a suspeita, evite ações que possam causar prejuízo, confirme a identidade e procure ajuda quando necessário."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume tudo que você aprendeu nesta seção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar senhas exclusivas, proteger a autenticação, verificar solicitações e agir rapidamente diante de fraudes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confiar em mensagens conhecidas e utilizar uma única senha forte"
+                },
+                {
+                  "id": "c",
+                  "texto": "Depender exclusivamente de aplicativos de proteção"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Parabéns! O Papo avisa: agora você conhece medidas importantes para proteger suas contas, informações e pagamentos. Na próxima seção, vai aprender a proteger os projetos que desenvolve com inteligência artificial."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

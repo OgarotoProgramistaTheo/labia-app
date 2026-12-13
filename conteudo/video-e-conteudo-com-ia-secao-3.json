@@ -1,0 +1,1684 @@
+{
+  "trilha": "video-e-conteudo-com-ia",
+  "secao": {
+    "numero": 3,
+    "nome": "Criando com IA"
+  },
+  "unidades": [
+    {
+      "nome": "Gerando imagens com inteligência artificial",
+      "licoes": [
+        {
+          "nome": "Transformando palavras em imagens",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma IA generativa de imagens pode criar representações visuais a partir de instruções escritas, conhecidas como prompts.",
+            "Descreva o objeto principal, o cenário, o estilo visual, a iluminação e a composição desejada.",
+            "O Papo avisa: uma imagem bonita não significa que ela está correta. Confira os detalhes antes de utilizá-la."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a função de um prompt na geração de imagens?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Determinar exclusivamente o tamanho do arquivo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Orientar a IA sobre a imagem que deve ser criada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Garantir que a imagem não apresente erros"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O prompt descreve o resultado desejado, mas não garante que todos os detalhes serão produzidos corretamente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O ambiente em que os elementos de uma imagem aparecem é chamado de ___.",
+              "opcoes": [
+                "cenário",
+                "resolução",
+                "formato"
+              ],
+              "resposta": "cenário",
+              "explicacao": "O cenário representa o ambiente visual em que os objetos ou personagens estão inseridos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prompt descreve melhor uma imagem ilustrativa para uma pizzaria?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Crie uma imagem bonita de comida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Crie uma fotografia interessante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Crie uma imagem ilustrativa de uma pizza sobre uma mesa de madeira, com iluminação quente e fundo desfocado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa instrução descreve o objeto, o cenário, a iluminação e a apresentação visual."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um processo básico de geração de imagens com IA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Gerar a imagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o objetivo visual"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escrever o prompt"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar o resultado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Defina o objetivo antes de escrever a instrução. Depois gere a imagem e confira se ela atende ao pedido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma imagem gerada por IA apresenta um logotipo com letras incorretas. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Corrigir ou substituir o logotipo utilizando o material oficial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar a imagem porque o cenário está bonito"
+                },
+                {
+                  "id": "c",
+                  "texto": "Alterar o nome da marca para combinar com a imagem"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A identidade visual precisa ser preservada. A geração de imagens pode apresentar erros em textos e logotipos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A distribuição dos elementos dentro de uma imagem é chamada de ___.",
+              "opcoes": [
+                "exportação",
+                "animação",
+                "composição"
+              ],
+              "resposta": "composição",
+              "explicacao": "A composição determina como os elementos são organizados no espaço visual."
+            }
+          ]
+        },
+        {
+          "nome": "Estilo visual, iluminação e composição",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "O estilo visual determina a aparência de uma imagem. Fotografia realista, ilustração vetorial, desenho 2D e renderização 3D são exemplos.",
+            "A iluminação influencia a atmosfera. Uma luz suave pode criar uma aparência acolhedora, enquanto contrastes intensos podem produzir um efeito dramático.",
+            "Organize a composição para destacar o elemento principal. Deixe espaço suficiente para textos quando a imagem fizer parte de uma peça publicitária."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual estilo é adequado para criar um mascote com formas simples e cores chapadas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Fotografia documental"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ilustração vetorial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Fotografia macro"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Ilustrações vetoriais são adequadas para mascotes com formas definidas e identidade visual consistente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A ___ influencia as sombras, o contraste e a atmosfera de uma imagem.",
+              "opcoes": [
+                "iluminação",
+                "duração",
+                "narração"
+              ],
+              "resposta": "iluminação",
+              "explicacao": "A iluminação modifica a percepção visual dos elementos e do ambiente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você deseja adicionar um título à parte superior de uma imagem publicitária. Qual instrução ajuda na composição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Preencha todos os espaços com objetos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Distribua elementos importantes por toda a superfície"
+                },
+                {
+                  "id": "c",
+                  "texto": "Deixe uma área visualmente limpa na parte superior"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Reservar espaço permite adicionar o título sem prejudicar os elementos principais da imagem."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o planejamento visual de uma imagem comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir iluminação e composição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a mensagem principal"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gerar e avaliar a imagem"
+                },
+                {
+                  "id": "d",
+                  "texto": "Escolher o estilo visual"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "A mensagem orienta o estilo e a composição. Depois, a imagem pode ser gerada e avaliada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cafeteria deseja transmitir uma atmosfera acolhedora em uma imagem ilustrativa. Qual descrição está mais alinhada ao objetivo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ambiente confortável, iluminação suave e tons quentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ambiente industrial com iluminação fria e sombras intensas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Composição abstrata com elementos visuais desconectados"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A iluminação suave e os tons quentes podem contribuir para a atmosfera acolhedora pretendida."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O elemento que recebe maior destaque em uma composição pode ser chamado de ponto ___.",
+              "opcoes": [
+                "comercial",
+                "digital",
+                "focal"
+              ],
+              "resposta": "focal",
+              "explicacao": "O ponto focal direciona a atenção do observador para uma parte importante da imagem."
+            }
+          ]
+        },
+        {
+          "nome": "Formatos e consistência de identidade visual",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Proporção de imagem é a relação entre sua largura e altura. Exemplos comuns são 1:1, quadrado, 9:16, vertical, e 16:9, horizontal.",
+            "Para manter uma identidade visual consistente, defina cores, estilo, tipografia e características dos elementos principais.",
+            "Quando utilizar referências visuais, tenha as permissões necessárias. Compare os resultados gerados com a identidade original."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual proporção representa uma imagem vertical adequada para ocupar a tela de um celular na orientação retrato?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "16:9"
+                },
+                {
+                  "id": "b",
+                  "texto": "1:1"
+                },
+                {
+                  "id": "c",
+                  "texto": "9:16"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Na proporção 9:16, a altura é maior que a largura, formando uma composição vertical."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um conjunto de cores utilizadas regularmente por uma marca é chamado de ___ de cores.",
+              "opcoes": [
+                "paleta",
+                "camada",
+                "legenda"
+              ],
+              "resposta": "paleta",
+              "explicacao": "A paleta reúne cores que ajudam a manter a identidade visual de uma marca."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você precisa gerar várias imagens do mascote Papo. Como aumentar a consistência visual?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Alterar completamente a descrição do mascote em cada geração"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter uma descrição fixa e utilizar referências visuais autorizadas quando possível"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolher um estilo diferente para cada imagem"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Descrições consistentes e referências ajudam a preservar as características do personagem, embora ainda seja necessário revisar os resultados."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de uma coleção de imagens para uma marca.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Gerar as variações necessárias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar a identidade visual da marca"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comparar os resultados e corrigir inconsistências"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir um conjunto de características visuais fixas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Conheça a identidade, estabeleça características consistentes, gere as imagens e revise as diferenças."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja deseja divulgar uma roupa real, mas a IA alterou detalhes do produto. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Corrigir a representação ou utilizar uma fotografia fiel ao produto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar a imagem porque ficou visualmente mais atraente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Considerar a imagem uma comprovação das características do produto"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma imagem comercial não deve apresentar características inexistentes como se pertencessem ao produto real."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Manter características semelhantes em diferentes peças ajuda a preservar a ___ visual.",
+              "opcoes": [
+                "resolução",
+                "identidade",
+                "exportação"
+              ],
+              "resposta": "identidade",
+              "explicacao": "A identidade visual facilita o reconhecimento da marca em diferentes materiais."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Dominando a geração de imagens",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prompt oferece a descrição visual mais completa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Crie uma propaganda moderna"
+                },
+                {
+                  "id": "b",
+                  "texto": "Crie uma ilustração 2D vertical de um mascote laranja, com fundo azul, iluminação suave e espaço superior para um título"
+                },
+                {
+                  "id": "c",
+                  "texto": "Crie uma imagem profissional e interessante"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Essa instrução define estilo, formato, personagem, cores, iluminação e composição."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma imagem quadrada possui proporção ___.",
+              "opcoes": [
+                "1:1",
+                "9:16",
+                "16:9"
+              ],
+              "resposta": "1:1",
+              "explicacao": "A proporção 1:1 indica que largura e altura possuem a mesma medida."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA criou uma imagem publicitária com textos ilegíveis. Qual solução é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar porque a imagem possui boa composição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Diminuir o tamanho dos textos incorretos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir os textos em uma ferramenta de edição e revisar a peça"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A edição permite inserir textos corretos e preservar a legibilidade da comunicação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a produção de uma imagem para uma campanha comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Gerar a primeira versão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o objetivo e o público"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar detalhes e identidade visual"
+                },
+                {
+                  "id": "d",
+                  "texto": "Preparar o prompt e as referências autorizadas"
+                },
+                {
+                  "id": "e",
+                  "texto": "Finalizar a peça"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c",
+                "e"
+              ],
+              "explicacao": "O planejamento orienta a geração. A revisão e os ajustes precisam acontecer antes da finalização."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cafeteria ainda não possui determinado produto, mas deseja utilizar uma imagem gerada para ilustrar uma ideia futura. Como apresentar o material?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Como uma representação ilustrativa de um conceito futuro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como fotografia de um produto disponível para compra"
+                },
+                {
+                  "id": "c",
+                  "texto": "Como prova de que o produto já foi produzido"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Identificar o material como ilustrativo evita criar uma expectativa incorreta sobre a disponibilidade do produto."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A consistência visual depende da manutenção de características ___ entre diferentes imagens.",
+              "opcoes": [
+                "aleatórias",
+                "incompatíveis",
+                "semelhantes"
+              ],
+              "resposta": "semelhantes",
+              "explicacao": "Características semelhantes ajudam a preservar a identidade de personagens e marcas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você deseja utilizar a fotografia de uma pessoa como referência em uma campanha. Qual cuidado deve priorizar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar a fotografia apenas porque está disponível publicamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar as autorizações necessárias para utilizar e transformar sua imagem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Modificar a fotografia sem consultar suas condições de utilização"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma fotografia disponível na internet não representa automaticamente autorização para utilização comercial."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma imagem apresenta proporção incorreta para a publicação planejada. Qual ajuste faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Esticar todos os elementos sem considerar suas proporções"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar sem verificar possíveis cortes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Adaptar a composição ao formato desejado preservando os elementos importantes"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Adaptar a composição permite aproveitar o formato sem distorcer elementos ou cortar informações essenciais."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a correção de uma imagem gerada com inconsistências.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Realizar a correção ou gerar uma nova versão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar os detalhes incorretos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comparar novamente com a referência"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir quais elementos precisam ser preservados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Identifique os problemas, estabeleça o que deve permanecer e confira se a correção resolveu as inconsistências."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio representa uma utilização profissional de imagens geradas por IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Combinar direção visual, revisão, identidade e transparência"
+                },
+                {
+                  "id": "b",
+                  "texto": "Priorizar imagens realistas independentemente da veracidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Publicar automaticamente todas as imagens geradas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A qualidade visual precisa estar acompanhada de precisão, responsabilidade e respeito às permissões de utilização."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Gerando vídeos e animações com IA",
+      "licoes": [
+        {
+          "nome": "Do texto e da imagem ao vídeo",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Text-to-video é a geração de vídeo a partir de instruções textuais. Image-to-video utiliza uma imagem como referência para gerar uma sequência em movimento.",
+            "Um prompt de vídeo pode descrever o personagem, o cenário, os movimentos, a iluminação e o comportamento da câmera.",
+            "O Papo avisa: gerar um vídeo é diferente de gerar uma imagem. Você também precisa acompanhar o que acontece ao longo do tempo."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que significa text-to-video?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Transformar uma gravação em um texto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Gerar um vídeo a partir de instruções escritas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Adicionar legendas a um vídeo existente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Text-to-video utiliza descrições textuais para orientar a geração de conteúdo audiovisual."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Na geração image-to-video, uma ___ pode servir de referência inicial.",
+              "opcoes": [
+                "imagem",
+                "planilha",
+                "transcrição"
+              ],
+              "resposta": "imagem",
+              "explicacao": "A imagem fornece elementos visuais que podem orientar a geração da sequência em movimento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você possui uma ilustração do Papo e deseja fazê-lo acenar. Qual abordagem é diretamente relacionada ao objetivo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Transcrever a descrição do mascote"
+                },
+                {
+                  "id": "b",
+                  "texto": "Gerar uma narração sem elementos visuais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilizar a ilustração como referência para uma geração image-to-video"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A geração baseada em imagem pode ajudar a transformar a ilustração existente em uma sequência animada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a geração de uma cena animada baseada em uma imagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Descrever os movimentos desejados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Selecionar a imagem de referência"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar a animação produzida"
+                },
+                {
+                  "id": "d",
+                  "texto": "Gerar a sequência de vídeo"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Selecione a referência, descreva os movimentos, gere a cena e confira sua qualidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual instrução é mais adequada para gerar uma cena de vídeo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mostre uma xícara sobre uma mesa, com vapor subindo lentamente e câmera aproximando-se suavemente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Crie uma imagem bonita de uma cafeteria"
+                },
+                {
+                  "id": "c",
+                  "texto": "Faça uma propaganda que garanta muitas vendas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa instrução descreve os elementos visuais e o comportamento da cena ao longo do tempo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Em um vídeo gerado por IA, também é necessário avaliar a qualidade dos ___.",
+              "opcoes": [
+                "contratos",
+                "pagamentos",
+                "movimentos"
+              ],
+              "resposta": "movimentos",
+              "explicacao": "Movimentos incoerentes ou deformações podem comprometer a qualidade de uma cena."
+            }
+          ]
+        },
+        {
+          "nome": "Direção de cena e movimentos de câmera",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Direção de cena é o planejamento do que acontece visualmente durante uma sequência de vídeo.",
+            "A câmera pode permanecer estática, aproximar-se do objeto ou deslocar-se pelo ambiente. Cada movimento deve contribuir para a mensagem.",
+            "Descreva separadamente o movimento dos personagens e o movimento da câmera. Isso ajuda a comunicar melhor sua intenção à IA."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você deseja apresentar detalhes de uma xícara em uma cena publicitária. Qual movimento de câmera pode ajudar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma aproximação suave em direção à xícara"
+                },
+                {
+                  "id": "b",
+                  "texto": "Movimentos rápidos em direções aleatórias"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um deslocamento que retire a xícara do enquadramento"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A aproximação pode destacar os detalhes do objeto sem retirar o foco da mensagem principal."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma câmera que permanece na mesma posição e orientação pode ser descrita como ___.",
+              "opcoes": [
+                "dinâmica",
+                "estática",
+                "narrativa"
+              ],
+              "resposta": "estática",
+              "explicacao": "Uma câmera estática mantém o enquadramento sem realizar movimentos intencionais."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prompt diferencia claramente o movimento do personagem e o movimento da câmera?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Faça tudo se movimentar bastante"
+                },
+                {
+                  "id": "b",
+                  "texto": "Crie uma animação dinâmica e profissional"
+                },
+                {
+                  "id": "c",
+                  "texto": "O mascote acena com uma asa enquanto a câmera permanece estática"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa instrução especifica o comportamento do personagem e da câmera separadamente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o planejamento de uma cena com movimento.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir o comportamento da câmera"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a mensagem da cena"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir a ação dos elementos principais"
+                },
+                {
+                  "id": "d",
+                  "texto": "Reunir as instruções no prompt"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "A mensagem orienta a ação. Depois, escolha o enquadramento e organize as instruções."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cena gerada apresenta movimentos tão intensos que dificultam visualizar o produto. Qual ajuste vale testar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Adicionar ainda mais movimentos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Simplificar os movimentos e manter o produto em destaque"
+                },
+                {
+                  "id": "c",
+                  "texto": "Remover o produto da composição"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O movimento deve ajudar a comunicação. Reduzir estímulos desnecessários pode melhorar a apresentação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O movimento de câmera deve possuir um ___ dentro da cena.",
+              "opcoes": [
+                "pagamento",
+                "contrato",
+                "propósito"
+              ],
+              "resposta": "propósito",
+              "explicacao": "Movimentos planejados podem destacar informações, acompanhar ações ou construir uma atmosfera."
+            }
+          ]
+        },
+        {
+          "nome": "Criando cenas consistentes",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Uma produção com várias cenas precisa manter continuidade visual. Personagens, objetos, cores e ambientes devem permanecer coerentes quando necessário.",
+            "Dividir um roteiro em cenas menores permite gerar, revisar e substituir partes específicas do conteúdo.",
+            "Revise deformações, mudanças inesperadas e movimentos incoerentes. Nem toda sequência gerada será adequada para utilização."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O mascote de uma marca aparece com cores diferentes em duas cenas que deveriam representar o mesmo momento. Qual problema ocorreu?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Problema de transcrição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Problema de continuidade visual"
+                },
+                {
+                  "id": "c",
+                  "texto": "Problema de chamada para ação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A continuidade visual preserva características importantes entre cenas relacionadas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Dividir um vídeo em cenas facilita a produção e a ___ de trechos específicos.",
+              "opcoes": [
+                "correção",
+                "monetização",
+                "contratação"
+              ],
+              "resposta": "correção",
+              "explicacao": "Cenas separadas podem ser substituídas ou ajustadas sem refazer necessariamente todo o vídeo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cena mostra um produto mudando de formato sem motivo. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar porque o movimento chama atenção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aumentar a velocidade para esconder a mudança"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir ou substituir a cena antes da publicação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Mudanças não planejadas podem prejudicar a coerência e representar incorretamente o produto."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a produção de um vídeo composto por várias cenas.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Gerar as cenas separadamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Dividir o roteiro em cenas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar a continuidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir referências e características fixas"
+                },
+                {
+                  "id": "e",
+                  "texto": "Montar a sequência final"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c",
+                "e"
+              ],
+              "explicacao": "Planeje as cenas, estabeleça referências, gere as sequências e confira a continuidade antes da montagem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prática ajuda a manter a aparência de um personagem ao longo de diferentes cenas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Reutilizar descrições e referências consistentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Modificar o estilo visual a cada geração"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gerar cenas sem informar características do personagem"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Referências consistentes podem reduzir variações, mas a revisão continua necessária."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma sequência de cenas relacionadas precisa preservar sua ___ visual.",
+              "opcoes": [
+                "mensalidade",
+                "continuidade",
+                "publicidade"
+              ],
+              "resposta": "continuidade",
+              "explicacao": "A continuidade permite que o público reconheça personagens, objetos e acontecimentos ao longo do vídeo."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Diretor de vídeos com IA",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa possui uma ilustração autorizada de seu mascote e deseja animá-la. Qual técnica corresponde diretamente ao projeto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Text-to-speech"
+                },
+                {
+                  "id": "b",
+                  "texto": "Image-to-video"
+                },
+                {
+                  "id": "c",
+                  "texto": "Speech-to-text"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Image-to-video utiliza uma imagem como referência para orientar a criação de uma sequência de vídeo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Text-to-video utiliza instruções em formato de ___ para orientar a geração.",
+              "opcoes": [
+                "áudio",
+                "planilha",
+                "texto"
+              ],
+              "resposta": "texto",
+              "explicacao": "As instruções textuais descrevem o conteúdo, os movimentos e outras características desejadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual instrução é mais completa para gerar uma cena animada do Papo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mascote laranja em estilo 2D, acenando suavemente, com fundo azul e câmera estática"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mascote divertido fazendo alguma coisa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Animação profissional com muitos efeitos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa alternativa especifica personagem, estilo, ação, cenário e comportamento da câmera."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a direção de um vídeo gerado por IA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Gerar os trechos planejados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Revisar o roteiro aprovado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir movimentos e continuidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Preparar os prompts de cada cena"
+                },
+                {
+                  "id": "e",
+                  "texto": "Montar o material aprovado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c",
+                "e"
+              ],
+              "explicacao": "O roteiro orienta as instruções. As cenas geradas precisam ser revisadas antes da montagem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um vídeo mostra uma funcionalidade de um aplicativo que ainda não existe. Como utilizar essa cena em uma apresentação de projeto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentá-la como prova de que o aplicativo está funcionando"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicá-la como demonstração de uma funcionalidade disponível"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificá-la claramente como simulação de uma funcionalidade planejada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma simulação visual não comprova o funcionamento real de uma funcionalidade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma cena gerada que apresenta movimentos incoerentes precisa passar por ___.",
+              "opcoes": [
+                "revisão",
+                "monetização",
+                "divulgação"
+              ],
+              "resposta": "revisão",
+              "explicacao": "A revisão permite identificar erros e decidir se a cena precisa ser corrigida ou substituída."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você precisa produzir uma animação com cinco cenas. Apenas uma apresenta problemas. Qual estratégia reduz o retrabalho?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Gerar novamente todas as cenas sem analisar o problema"
+                },
+                {
+                  "id": "b",
+                  "texto": "Corrigir ou substituir especificamente a cena problemática"
+                },
+                {
+                  "id": "c",
+                  "texto": "Retirar toda a sequência do projeto"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Trabalhar com cenas separadas permite corrigir problemas específicos e aproveitar o material aprovado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação exige atenção especial antes de publicar um vídeo gerado por IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma animação abstrata identificada como conteúdo artístico"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um mascote fictício realizando uma ação educativa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma representação realista que pode ser confundida com um acontecimento verdadeiro"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Representações sintéticas realistas precisam de contexto e identificação adequada quando puderem enganar o público."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a revisão de uma sequência animada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Identificar deformações e inconsistências"
+                },
+                {
+                  "id": "b",
+                  "texto": "Assistir à sequência completa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir novamente a versão corrigida"
+                },
+                {
+                  "id": "d",
+                  "texto": "Realizar os ajustes necessários"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Assista ao resultado, encontre os problemas, corrija e verifique se os ajustes funcionaram."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume uma boa produção de vídeos com IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Planejar cenas, orientar movimentos, preservar continuidade e revisar os resultados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Gerar todas as cenas sem consultar o roteiro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Priorizar movimentos complexos independentemente da mensagem"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma produção profissional depende de direção criativa, organização e controle de qualidade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Narração, vozes e avatares digitais",
+      "licoes": [
+        {
+          "nome": "Criando narrações com inteligência artificial",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Text-to-speech, ou TTS, é uma tecnologia que transforma textos escritos em fala sintetizada.",
+            "A escolha da voz, do ritmo e da entonação deve considerar o público e o objetivo do conteúdo.",
+            "Leia e revise a narração gerada. Nomes, siglas, palavras estrangeiras e pausas podem precisar de ajustes."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a função da tecnologia text-to-speech?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Converter imagens em animações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Transformar textos escritos em fala sintetizada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Converter gravações de voz em texto"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Text-to-speech transforma conteúdo textual em áudio falado. Speech-to-text realiza a conversão inversa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A variação da voz utilizada para comunicar emoções e intenções é chamada de ___.",
+              "opcoes": [
+                "entonação",
+                "resolução",
+                "composição"
+              ],
+              "resposta": "entonação",
+              "explicacao": "A entonação influencia a maneira como o público interpreta a fala."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual narração é mais adequada para um tutorial destinado a iniciantes?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma narração acelerada e sem pausas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma narração com mudanças de volume que dificultam a compreensão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma narração clara, com ritmo compreensível e pausas adequadas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A narração deve facilitar o acompanhamento das informações, principalmente em conteúdos educativos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de uma narração sintetizada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Gerar o áudio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar e revisar o texto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir pronúncia, ritmo e duração"
+                },
+                {
+                  "id": "d",
+                  "texto": "Selecionar uma voz adequada e autorizada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Prepare o texto, escolha a voz, gere o áudio e revise sua qualidade antes da utilização."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma voz sintetizada pronuncia incorretamente o nome de uma marca. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ajustar a instrução ou o texto de pronúncia, se possível, e gerar novamente o trecho"
+                },
+                {
+                  "id": "b",
+                  "texto": "Alterar o nome da marca"
+                },
+                {
+                  "id": "c",
+                  "texto": "Manter o áudio porque foi produzido automaticamente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Corrigir a pronúncia preserva a identidade da marca e melhora a qualidade da comunicação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O ritmo da narração precisa favorecer a ___ da mensagem.",
+              "opcoes": [
+                "exportação",
+                "contratação",
+                "compreensão"
+              ],
+              "resposta": "compreensão",
+              "explicacao": "Uma narração compreensível ajuda o público a acompanhar as informações apresentadas."
+            }
+          ]
+        },
+        {
+          "nome": "Avatares, vozes sintéticas e consentimento",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Um avatar digital é uma representação visual que pode atuar como personagem ou apresentador em conteúdos.",
+            "Algumas tecnologias permitem sincronizar movimentos da boca com uma narração. Esse processo é conhecido como lip sync.",
+            "Não reproduza a identidade ou a voz de uma pessoa real sem as autorizações necessárias. Nunca utilize um avatar para fabricar depoimentos ou fingir ser outra pessoa."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que é um avatar digital?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um formato de compressão de áudio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma representação visual que pode atuar como personagem ou apresentador"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma ferramenta utilizada exclusivamente para editar legendas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Avatares digitais representam personagens ou apresentadores em ambientes e conteúdos digitais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A sincronização dos movimentos da boca com uma fala é conhecida como lip ___.",
+              "opcoes": [
+                "sound",
+                "video",
+                "sync"
+              ],
+              "resposta": "sync",
+              "explicacao": "Lip sync busca alinhar visualmente os movimentos labiais ao áudio correspondente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual utilização de um avatar é adequada para a Lábia?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar o mascote fictício Papo para apresentar uma explicação educativa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Imitar um professor real sem autorização"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criar um depoimento falso de um estudante satisfeito"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Um mascote fictício pode atuar como apresentador sem fingir representar uma pessoa real ou inventar experiências de clientes."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a produção de um vídeo com um avatar fictício.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Gerar a apresentação do avatar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o personagem e sua finalidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar voz, movimentos e sincronização"
+                },
+                {
+                  "id": "d",
+                  "texto": "Preparar o roteiro e a narração autorizada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Defina o personagem, prepare o conteúdo, gere sua apresentação e revise o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa pede que você reproduza a voz de uma pessoa famosa para fazer parecer que ela recomenda um produto. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aceitar porque a voz pode ser sintetizada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar a voz e identificar a recomendação como verdadeira"
+                },
+                {
+                  "id": "c",
+                  "texto": "Recusar a falsa recomendação e oferecer uma voz sintética autorizada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A capacidade técnica de reproduzir uma voz não autoriza criar recomendações falsas ou utilizar a identidade de terceiros."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A utilização comercial da identidade de uma pessoa deve respeitar as ___ necessárias.",
+              "opcoes": [
+                "resoluções",
+                "autorizações",
+                "transições"
+              ],
+              "resposta": "autorizações",
+              "explicacao": "Respeitar as permissões de utilização ajuda a proteger a identidade e os direitos das pessoas representadas."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Produzindo um vídeo completo com IA",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Planeje a produção de um vídeo comercial utilizando imagens, animações, narração sintetizada e um personagem fictício. Converse com o cliente e apresente um plano de produção.",
+              "personagem": "Interprete Renata, proprietária de uma cafeteria fictícia. Você deseja produzir um vídeo vertical de aproximadamente 30 segundos para apresentar o ambiente e os produtos disponíveis. Possui fotografias próprias e autorizadas do estabelecimento, uma identidade visual definida e informações reais sobre os produtos. Você não deseja aparecer diante da câmera. Aceita utilizar um mascote fictício e uma voz sintética com permissão para uso comercial. Deseja preservar a aparência real dos produtos e não quer utilizar depoimentos inventados. Revele as informações conforme o aluno fizer perguntas. Solicite um plano contendo cenas, recursos visuais, movimentos e narração. Questione sugestões que distorçam os produtos ou utilizem identidades de terceiros sem autorização. Não invente preços, descontos ou resultados financeiros. Após até oito mensagens do aluno, encerre e apresente um feedback curto com os acertos e as correções necessárias.",
+              "abertura": "Quero criar um vídeo diferente para apresentar minha cafeteria. Gostaria de usar inteligência artificial, mas sem aparecer e sem mostrar produtos que não existem. Como você faria?",
+              "objetivo": "Construir um plano de produção audiovisual com inteligência artificial, considerando referências autorizadas, identidade visual, narração, movimentos e revisão humana.",
+              "criterios": [
+                "Identificar o público e o objetivo da produção",
+                "Investigar os materiais autorizados disponíveis",
+                "Respeitar a identidade visual da cafeteria",
+                "Planejar uma sequência coerente de cenas",
+                "Descrever imagens e movimentos relevantes",
+                "Preservar a representação fiel dos produtos",
+                "Selecionar uma voz sintética autorizada",
+                "Utilizar personagens fictícios de maneira transparente",
+                "Considerar o formato vertical e a duração aproximada",
+                "Prever uma etapa de revisão antes da publicação",
+                "Perde pontos ao inventar produtos, preços ou promoções",
+                "Perde pontos ao utilizar identidades de terceiros sem autorização",
+                "Perde pontos ao sugerir depoimentos falsos",
+                "Perde pontos ao garantir resultados comerciais"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Produtor audiovisual com IA",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você precisa transformar um roteiro escrito em uma narração. Qual tecnologia atende diretamente à necessidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Text-to-video"
+                },
+                {
+                  "id": "b",
+                  "texto": "Text-to-speech"
+                },
+                {
+                  "id": "c",
+                  "texto": "Image-to-video"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Text-to-speech transforma instruções textuais em fala sintetizada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de utilizar uma voz sintetizada comercialmente, confira suas condições de ___.",
+              "opcoes": [
+                "utilização",
+                "resolução",
+                "composição"
+              ],
+              "resposta": "utilização",
+              "explicacao": "As permissões e condições de utilização variam conforme a ferramenta, a voz e a finalidade do conteúdo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja deseja criar um apresentador digital para explicar seus produtos. Qual alternativa é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Reproduzir a aparência de um influenciador sem autorização"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar um personagem e apresentá-lo como cliente real satisfeito"
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilizar um avatar fictício e comunicar sua função de apresentador"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um avatar fictício pode apresentar informações comerciais sem enganar o público sobre sua identidade ou experiência."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize este fluxo completo de produção audiovisual com IA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Gerar a narração"
+                },
+                {
+                  "id": "b",
+                  "texto": "Revisar o roteiro e as referências"
+                },
+                {
+                  "id": "c",
+                  "texto": "Montar e sincronizar os materiais"
+                },
+                {
+                  "id": "d",
+                  "texto": "Gerar as imagens e cenas planejadas"
+                },
+                {
+                  "id": "e",
+                  "texto": "Revisar e aprovar o vídeo final"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c",
+                "e"
+              ],
+              "explicacao": "Neste fluxo, a narração orienta a duração das cenas. Depois, os materiais são montados, sincronizados e revisados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um avatar apresenta movimentos labiais incompatíveis com a narração. Qual etapa precisa ser ajustada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A sincronização labial"
+                },
+                {
+                  "id": "b",
+                  "texto": "A proporção da imagem"
+                },
+                {
+                  "id": "c",
+                  "texto": "A definição do público-alvo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A sincronização labial alinha os movimentos da boca ao áudio falado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um vídeo sintético que possa ser confundido com uma gravação real exige atenção à ___.",
+              "opcoes": [
+                "monetização",
+                "popularidade",
+                "transparência"
+              ],
+              "resposta": "transparência",
+              "explicacao": "O público precisa compreender a natureza do material quando existe risco de confundi-lo com acontecimentos ou pessoas reais."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma narração gerada por IA possui boa qualidade sonora, mas apresenta uma informação incorreta sobre o produto. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter o áudio para evitar retrabalho"
+                },
+                {
+                  "id": "b",
+                  "texto": "Corrigir o roteiro e gerar novamente o trecho necessário"
+                },
+                {
+                  "id": "c",
+                  "texto": "Adicionar música para reduzir a percepção do erro"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A qualidade técnica do áudio não compensa informações falsas ou incorretas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você produziu um vídeo utilizando fotografias, voz sintetizada e animações. Qual verificação deve acontecer antes da entrega comercial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Verificar exclusivamente a duração"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar apenas se a imagem inicial chama atenção"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir qualidade, precisão das informações e permissões de utilização dos materiais"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma entrega comercial exige qualidade visual e sonora, informações corretas e respeito às permissões."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a aprovação de um vídeo produzido para um cliente.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Corrigir os problemas identificados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Comparar o vídeo com os requisitos acordados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar a versão revisada ao cliente"
+                },
+                {
+                  "id": "d",
+                  "texto": "Realizar a revisão técnica e visual"
+                },
+                {
+                  "id": "e",
+                  "texto": "Registrar a aprovação final"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c",
+                "e"
+              ],
+              "explicacao": "Confira o cumprimento dos requisitos, revise a qualidade, realize correções e obtenha a aprovação da versão final."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume a produção profissional de imagens, vídeos, vozes e avatares com IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Combinar criatividade, direção técnica, consistência, revisão e respeito às permissões"
+                },
+                {
+                  "id": "b",
+                  "texto": "Gerar materiais automaticamente sem verificar sua origem ou qualidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Priorizar resultados realistas mesmo quando possam enganar o público"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Parabéns! O Papo avisa: você aprendeu a transformar roteiros em materiais audiovisuais utilizando inteligência artificial. Na próxima seção, vai aprender a combinar esses materiais por meio de cortes, legendas, ritmo, trilhas sonoras e técnicas de edição."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

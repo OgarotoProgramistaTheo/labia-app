@@ -1,0 +1,107 @@
+/* Páginas simples (em breve, não encontrada, erro). Mesma linguagem da página inicial. */
+.pagina-simples {
+  background: var(--papel);
+  min-height: calc(100svh - 72px - 112px);
+  display: grid;
+  place-items: center;
+  padding: 64px 0;
+  text-align: center;
+}
+.pagina-simples .container {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+}
+.pagina-simples svg {
+  width: 120px;
+  height: auto;
+}
+.pagina-simples h1 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(2rem, 1.4rem + 2.4vw, 3rem);
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  max-width: 18ch;
+  text-wrap: balance;
+}
+.pagina-simples p {
+  font-size: 1.125rem;
+  color: var(--texto-2);
+  max-width: 36ch;
+  margin-bottom: 8px;
+}
+
+/* Login (EntrarPage) */
+.form-entrar {
+  display: grid;
+  gap: 12px;
+  width: min(100%, 360px);
+  text-align: left;
+}
+.form-entrar label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+.form-entrar input {
+  min-height: 52px;
+  padding: 0 14px;
+  border: 2px solid var(--linha);
+  border-radius: var(--r-controle);
+  background: var(--branco);
+  font: 400 1.0625rem var(--corpo);
+  color: var(--texto);
+}
+.form-entrar input:focus-visible {
+  outline: 3px solid var(--azul);
+  outline-offset: 1px;
+}
+.pagina-simples button.link-entrar {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  justify-self: center;
+}
+.pagina-simples .form-erro {
+  color: #b42318;
+  font-size: 1rem;
+  margin: 0;
+}
+.form-entrar .btn-google {
+  justify-content: center;
+  border: 2px solid var(--linha);
+  background: var(--branco);
+  color: var(--texto);
+  box-shadow: 0 4px 0 var(--linha);
+  text-decoration: none;
+}
+/* Cadastro: caixinha dos Termos e o "ou" entre Google e e-mail */
+.cadastro-aceite {
+  display: flex !important;
+  grid-template-columns: none;
+  align-items: flex-start;
+  gap: 10px !important;
+  font-weight: 400 !important;
+  line-height: 1.4;
+}
+.cadastro-aceite input {
+  flex: none;
+  width: 22px;
+  height: 22px;
+  min-height: 0 !important;
+  margin-top: 2px;
+  accent-color: var(--laranja);
+}
+.cadastro-aceite a {
+  color: var(--laranja-texto);
+}
+.cadastro-ou {
+  margin: 0;
+  text-align: center;
+  color: var(--texto-2);
+  font-size: 0.9375rem;
+}
+.pagina-simples a.link-entrar {
+  justify-self: center;
+}

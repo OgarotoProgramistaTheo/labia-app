@@ -1,0 +1,1123 @@
+{
+  "slug": "vibe-coding",
+  "nome": "Vibe coding",
+  "resumo": "Cria site e app pedindo pra IA, sem saber programar.",
+  "categoria": "criar",
+  "ordem": 3,
+  "secoes": [
+    {
+      "nome": "Fundamentos",
+      "ordem": 1,
+      "unidades": [
+        {
+          "nome": "Da ideia ao primeiro teste",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "O que a IA faz no vibe coding",
+              "cards": [
+                "No vibe coding, você descreve em palavras o que quer criar. A IA pode transformar esse pedido em código e sugerir ajustes.",
+                "A prévia te ajuda a ver o resultado. Pra saber se ele serve, tente fazer nela o que uma pessoa faria no site."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "A dona de uma barbearia pediu um site pra facilitar o agendamento. O que vale descobrir antes de pedir o código?",
+                "O botão Ver cardápio aparece na prévia de uma pizzaria. Que evidência mostra que ele cumpre a função?",
+                "A IA entregou uma página que ainda vai passar por revisão. Por enquanto, trate a página como um ___.",
+                "A oficina só vai aprovar o orçamento online depois de ver um teste. Organize essa rodada.",
+                "Na página de uma academia, a IA adicionou planos que a gerente nunca mencionou. O que fazer com esses planos?",
+                "O dono da loja testou o site no computador e agora quer saber se dá pra usar no celular. Que teste responde à dúvida dele?"
+              ]
+            },
+            {
+              "nome": "Escolha o projeto pelo problema",
+              "cards": [
+                "Uma página pública ajuda quem procura informações. Uma área interna ajuda a equipe a lidar com dados e tarefas do dia a dia.",
+                "O Papo avisa: conversa com quem vai usar a primeira versão. Uma função que parece óbvia pra você pode dar trabalho sem ajudar ninguém."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "No salão, clientes vivem pedindo pra ver trabalhos anteriores antes de marcar. Qual entrega cabe nesse pedido?",
+                "A clínica quer que o público veja o endereço, enquanto só a equipe consulta a lista de horários marcados. A lista fica numa área de acesso ___.",
+                "Uma oficina quer descobrir, sem procurar no grupo de mensagens, se uma moto já está pronta. O que você mostraria numa primeira demonstração?",
+                "A loja está em dúvida entre mostrar o estoque online e montar uma vitrine de modelos. Organize o teste antes de escolher.",
+                "A padaria já recebe encomendas por telefone. Agora quer só divulgar quais bolos aceita por encomenda. O que pode ficar pra outra versão?",
+                "A academia quer reduzir perguntas sobre horários. Que relato indica que a página ajudou alguém?"
+              ]
+            },
+            {
+              "nome": "Faça uma primeira versão testável",
+              "cards": [
+                "Uma primeira versão pode ser pequena e ainda resolver uma tarefa inteira. Combine com o negócio o que a pessoa precisa conseguir fazer.",
+                "Teste também uma situação fora do caminho ideal. Um campo vazio ou um link indisponível pode mudar o resultado."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "A primeira versão do site de um banho e tosa precisa levar ao agendamento por mensagem. O que basta pra ensaiar esse caminho?",
+                "Ao testar um formulário de orçamento sem o telefone obrigatório, o comportamento esperado é ___ o envio.",
+                "Uma pessoa aceita testar o cardápio da lanchonete. Que convite deixa você observar se ela encontra o que procura sem receber a resposta?",
+                "Num teste da página de uma floricultura, o botão de contato levou a um número antigo. Organize a correção desse defeito.",
+                "No teste da vitrine de uma papelaria, uma foto demora a aparecer, mas o nome do produto está legível. Já o link de encomenda não abre. O que você corrige primeiro?",
+                "A cliente preencheu uma solicitação no site de uma marmitaria, viu a mensagem de sucesso e ficou sem retorno. O que falta checar pra separar falha no site de atraso no atendimento?"
+              ]
+            },
+            {
+              "nome": "Chefão: uma ideia que vira entrega",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma vidraçaria recebe pedidos vagos. Pra cotar, precisa das medidas e de um contato. O primeiro site deve ajudar em quê?",
+                "Uma costureira vai demonstrar uma página de ajustes de roupa. Ela só quer aprovar depois de checar o atendimento. Monte o teste.",
+                "O rascunho de uma loja de instrumentos promete entrega no mesmo dia. A equipe confirmou só retirada no balcão. Qual texto dá pra liberar?",
+                "Uma casa de ração quer que o público veja marcas e tamanhos, sem comprar pelo site. A entrega inicial pode ser um ___.",
+                "Um estúdio de tatuagem quer receber ideias iniciais por contato. Na prévia, os estilos aparecem bem no celular, mas o link abre a conversa de outro estúdio. A página já pode ir ao ar?",
+                "Num site de conserto de celulares, o pedido chega à bancada, mas o campo Modelo do aparelho veio vazio. Com o teste que você tem, o que dá pra concluir?",
+                "A primeira pessoa que usou o site de uma sapataria não achou o serviço de troca de sola. Organize uma revisão que permita saber se a mudança ajudou.",
+                "Uma doceria combinou divulgar sabores e receber consultas. No meio do teste, o dono sugeriu um clube de assinatura. Como tratar a ideia sem atrasar a validação?",
+                "Pra testar a fila de reparos de uma relojoaria sem expor clientes, crie registros ___.",
+                "Uma bicicletaria quer divulgar os acessórios disponíveis. A IA gerou um painel interno bonito, e consultar um item exige login. O que você muda na entrega?"
+              ]
+            }
+          ],
+          "slug": "da-ideia-ao-primeiro-teste"
+        },
+        {
+          "nome": "Use as ferramentas sem se perder",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Assistente, editor e navegador",
+              "cards": [
+                "Um assistente de IA ajuda a pensar, escrever ou revisar código. O editor é onde você trabalha nos arquivos do projeto.",
+                "Algumas ferramentas juntam essas funções. Mesmo assim, uma sugestão no chat, uma alteração salva e o resultado no navegador são três coisas diferentes."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "A IA escreveu um título novo pro site de uma borracharia. Na prévia, ainda aparece o antigo. O que você verifica antes de pedir outro título?",
+                "Pra observar como o botão de uma floricultura funciona ao clicar, abra a página no ___.",
+                "O site de uma banca de jornal tem duas páginas. Você quer pedir ajuda pra entender um erro que aparece só na página de revistas. O que torna a conversa com a IA mais útil?",
+                "Uma loja de artigos de festa aprovou um texto novo. A sugestão está no chat e a página ainda não foi publicada. Organize a atualização.",
+                "O dono de uma loja de móveis quer ver a sugestão de layout sem mexer no site público. Onde você apresenta a mudança?",
+                "Ao revisar o site de uma loja de bolsas, o assistente sugere trocar o menu, embora a cliente tenha pedido só a mudança de uma foto. Que parte faz sentido aplicar agora?"
+              ]
+            },
+            {
+              "nome": "Leia o resultado na prévia",
+              "cards": [
+                "Uma página pode carregar com um problema escondido. Se um pedido precisa chegar à equipe, confira também onde ele deveria aparecer.",
+                "Quando vir algo estranho, anote o que fez, o que esperava e o que apareceu. Isso ajuda outra pessoa a encontrar a mesma situação."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Na prévia de uma loja de informática, a confirmação do orçamento aparece. No teste, nenhuma solicitação chega à caixa da equipe. Qual relato ajuda a investigar?",
+                "As fotos de uma marcenaria cabem no computador, mas cortam o texto no celular. Onde vale repetir o teste depois do ajuste?",
+                "Um botão só falha depois de escolher o serviço de afiação. Pra repetir o defeito, a escolha do serviço faz parte da ___.",
+                "A página de um brechó mostra preço antigo em uma peça. Organize a conferência sem mudar o preço das outras.",
+                "Uma escola de dança quer que o site seja navegável pelo teclado. O menu funciona com mouse. Como continuar o teste?",
+                "A prévia de uma fabricante de uniformes usa fotos e nomes fictícios. O cliente gostou da organização. Qual parte foi aprovada nesse teste?"
+              ]
+            },
+            {
+              "nome": "Separe o que funciona do que está em teste",
+              "cards": [
+                "Uma versão registrada guarda um estado do projeto. Se a próxima tentativa quebrar algo, você tem um ponto conhecido pra comparar ou recuperar.",
+                "Uma captura ajuda a conversar sobre o visual. Pra voltar a uma versão funcional, guarde também o trabalho que produz aquela tela."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "O menu de uma pastelaria funciona. Você quer testar um menu experimental sem perder o caminho atual. Como se prepara?",
+                "A loja de tintas quer marcar o ponto que passou no teste de contato. Esse estado pode ficar registrado como uma ___.",
+                "O catálogo de uma loja de discos sumiu na prévia depois de uma alteração. A versão anterior ainda abre. Qual comparação ajuda a encontrar a causa?",
+                "Um serralheiro só quer trocar o link de orçamento. A versão funcional será a base do teste. Organize o trabalho.",
+                "O site público de uma loja de bicicletas está estável. A cópia em teste ganhou um filtro, mas perdeu o link de contato. O que você libera hoje?",
+                "A equipe de uma sorveteria quer poder encontrar a última atualização aprovada. Qual nome de versão ajuda mais?"
+              ]
+            },
+            {
+              "nome": "Chefão: do arquivo à prévia certa",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Um hortifrúti vai testar um menu novo. Mesmo com o menu em revisão, as pessoas precisam ver no site público os horários já aprovados. Qual arranjo atende aos dois pedidos?",
+                "O logotipo novo de uma loja de tecidos apareceu no editor. Antes de concluir que o visitante vai vê-lo, abra a ___ da página.",
+                "Uma loja de pranchas aprovou o catálogo atual. A próxima versão vai separar pranchas novas e usadas. Organize um teste sem comprometer a versão aprovada.",
+                "O site de uma loja de capas mostra a foto de um modelo diferente só ao selecionar a cor azul. Que informação você manda pra IA primeiro?",
+                "O endereço da loja de bordados foi corrigido no código. Na prévia, a página inicial está certa, mas o rodapé do catálogo ainda mostra o endereço antigo. O que você faz?",
+                "Você perdeu o formulário funcional de uma empresa de dedetização depois de uma alteração. Tem uma captura da tela antiga e os arquivos salvos antes da mudança. O que serve pra recuperar a funcionalidade?",
+                "No site de uma loja de brinquedos educativos, a imagem falha em uma categoria. Você tem uma versão boa e outra com o defeito. Organize a investigação.",
+                "Uma assistência de impressoras pediu pra atualizar o horário. Na revisão, você percebeu que a IA mudou também o número de contato. Que versão você prepara?",
+                "Na loja de molduras, o arquivo já foi salvo, mas ninguém abriu o site pra verificar a troca. A mudança foi aplicada ao projeto e ainda precisa de ___.",
+                "Uma lavanderia quer comparar duas propostas de página. O que ajuda mais a escolher qual facilita o pedido de retirada?"
+              ]
+            }
+          ],
+          "slug": "use-as-ferramentas-sem-se-perder"
+        },
+        {
+          "nome": "Coloque o primeiro site no ar",
+          "ordem": 3,
+          "licoes": [
+            { "nome": "Combine o que entra no site", "cards": [], "ordem": 1, "minutos": 5, "perguntas": [] },
+            {
+              "nome": "Prepare a página pra quem chega pelo celular",
+              "cards": [
+                "Num celular, há menos espaço lado a lado. Confira se o texto continua legível e se o visitante encontra a ação principal sem brigar com a tela.",
+                "Um botão útil tem um rótulo que faz sentido antes do toque. Depois do toque, a pessoa precisa chegar ao destino que o rótulo prometeu."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Num celular, o preço dos salgados de uma lanchonete fica fora da tela porque a tabela é muito larga. Qual ajuste vale testar?",
+                "Ao tocar em Como chegar, o visitante de uma loja de artesanato espera abrir um ___ com a localização.",
+                "O botão de uma loja de fantasias diz Reservar, mas só abre uma conversa pra perguntar a disponibilidade. Qual rótulo descreve melhor essa ação?",
+                "A imagem de capa de uma peixaria cobre o horário no celular. A equipe quer verificar se o horário volta a aparecer depois do ajuste. Organize o teste.",
+                "Um estúdio de ioga tem duas versões da página. Na primeira, o visitante precisa dar zoom pra ler os horários. Na segunda, lê os horários sem zoom, mas a foto ocupa menos espaço. Qual vale aprovar pra consulta de horários?",
+                "O dono de uma loja de tapetes testou o botão no próprio celular. A colega abriu o link e encontrou outro número. Qual dado os dois precisam comparar?"
+              ]
+            },
+            {
+              "nome": "Publique e confira pelo endereço final",
+              "cards": [
+                "A hospedagem disponibiliza o site pela internet. O domínio é o nome que pode levar até ele. Um site também pode ser acessado por um endereço fornecido pela hospedagem.",
+                "Depois da publicação, teste o endereço que vai pro público. A prévia e o site publicado podem mostrar versões diferentes."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de lâmpadas já tem um nome de domínio, mas ainda não enviou o site para nenhum lugar que o sirva. O que falta?",
+                "O cliente de uma loja de redes tem o endereço público do site, mas recebeu um caminho que começa na pasta do seu computador. Esse caminho aponta para um arquivo ___.",
+                "A nova página da casa de sucos abre na prévia. No endereço do público ainda aparece a página antiga. O que investigar antes de mexer de novo no texto?",
+                "Uma casa de ração aprovou a página e vai divulgar o link no balcão. Organize a entrega que protege os clientes de receber um endereço quebrado.",
+                "Na revisão final de uma página de uma casa de ferragens, o telefone aprovado está certo no texto, mas um toque abre outro número. O que falta liberar?",
+                "Uma loja de plantas aprovou fotos dos produtos. Antes de divulgar a página, você vê na galeria de teste uma foto em que aparece o rosto de uma cliente sem autorização. Qual é a saída direta?"
+              ]
+            },
+            {
+              "nome": "Chefão: pronto pra receber visitas",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Um sebo quer mostrar livros disponíveis e receber dúvidas por telefone. Uma das fotos do rascunho mostra uma ficha com nome e contato de um cliente. Qual proposta você leva para aprovação?",
+                "Uma escola de capoeira confirmou o horário das turmas, mas o contato da página ainda está em revisão. Monte a sequência até divulgar o endereço.",
+                "A página de uma farmácia de manipulação abre pelo endereço fornecido pela hospedagem. O endereço com o nome da empresa abre outra versão. O que verificar primeiro?",
+                "Uma associação publicou um site de adoção. Antes de divulgar o link, abra o endereço fora da conta de edição pra conferir o acesso de um ___.",
+                "Uma escola de reforço aprovou uma página com matérias, turnos e contato. No site publicado, as matérias aparecem, mas a lista de turnos some no celular. A escola quer divulgar hoje. O que você combina?",
+                "Uma loja de materiais hidráulicos quer reduzir dúvidas sobre retirada. A página funciona bem, mas o responsável ainda não confirmou se abre no sábado. Qual texto dá pra publicar?",
+                "O site de uma casa de bolos perdeu o link de encomenda numa atualização. Existe uma versão pronta em que o link funciona. A equipe quer recuperar o atendimento enquanto investiga. Em que ordem agir?",
+                "Uma agência de turismo do bairro testou a página em dois celulares. Num deles, o botão Falar sobre roteiros abre uma conversa no número certo, mas já preenche uma mensagem sobre outro passeio. A página passou no teste de contato?",
+                "Uma empresa de fretes vai trocar o botão Peça seu orçamento por Consulte as regiões atendidas. Se o novo botão continuar abrindo o formulário antigo, o rótulo e o ___ ficaram em desacordo.",
+                "O dono de uma loja de colchões perguntou se o site já pode ir no cartão da loja. Qual retorno mostra que você verificou a entrega de ponta a ponta?"
+              ]
+            }
+          ],
+          "slug": "coloque-o-primeiro-site-no-ar"
+        }
+      ]
+    },
+    {
+      "nome": "Pedindo do jeito certo",
+      "ordem": 2,
+      "unidades": [
+        {
+          "nome": "Transforme pedidos vagos em instruções claras",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Dê contexto pra IA decidir menos no escuro",
+              "cards": [
+                "“Melhora a página” deixa muita decisão na mão da IA. Conte quem usa a tela e o que essa pessoa tenta fazer ali.",
+                "Um exemplo ajuda quando mostra o comportamento desejado. Se você só gostou de uma parte da referência, diga qual."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma oficina pediu pra deixar a página mais prática. Você descobriu que os clientes ligam porque não sabem se a oficina atende motos. Qual pedido aproveita a descoberta?",
+                "A dona de uma papelaria mostrou um site de referência e disse: “Gosto de como dá pra comparar os cadernos”. Que parte da referência vale descrever no pedido?",
+                "“Quem acessa são moradores do bairro procurando a farmácia de plantão.” Esse trecho dá ___ ao pedido.",
+                "Na página de uma loja de tecidos, “amostra” pode significar uma foto ou um retalho enviado pelo correio. A IA escolheu a segunda opção. Que pergunta evita refazer a tela no chute?",
+                "Uma clínica quer reduzir ligações sobre documentos pra primeira consulta. O site vai usar uma lista aprovada pela recepção. Organize a preparação do pedido à IA.",
+                "Uma escola de música quer que a IA ajude a escolher entre um filtro por instrumento e uma lista única. Você ainda não sabe como os alunos procuram as aulas. Como formular o pedido?"
+              ]
+            },
+            {
+              "nome": "Especifique a mudança e o que fica como está",
+              "cards": [
+                "Aponte onde a mudança deve acontecer. Duas telas podem usar o mesmo nome pra coisas diferentes ou compartilhar um componente.",
+                "Se algo já foi aprovado, cite no pedido o que precisa ser preservado. Assim você tem um jeito de conferir se a alteração passou do combinado."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "O salão vai trocar a foto de hidratação, que aparece na capa e na lista de serviços. A gerente aprovou a troca só na lista. Qual instrução evita mexer na capa?",
+                "“Pode mudar a cor do botão, mas mantenha o link atual.” A segunda parte do pedido define uma ___.",
+                "Uma escola de dança usa o mesmo rodapé em todas as páginas. A recepção quer um aviso de feriado só na página de matrícula. Onde pedir a inclusão?",
+                "Uma loja de óculos pediu pra encurtar apenas o texto de garantia. Antes de publicar, quer ter certeza de que nenhum prazo foi alterado. Organize a revisão.",
+                "Na vitrine de uma loja de brinquedos, a cliente pediu que o filtro comece em Todas as idades. A IA também removeu a faixa De 6 a 8 anos. O que entra na entrega?",
+                "Um café quer atualizar o cardápio sem mexer nos preços confirmados. A IA encontrou duas listas com valores diferentes. Que instrução é mais segura?"
+              ]
+            },
+            {
+              "nome": "Treino: descubra o que significa melhorar",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: do pedido solto ao teste de aceite",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma vidraçaria quer “mais pedidos certos”. No balcão, a equipe explica que precisa saber se o serviço é instalação ou troca antes de dar retorno. Que instrução dá à IA um alvo claro?",
+                "“No celular, quem toca em Ver modalidades deve abrir a lista de aulas da escola de natação.” Essa frase descreve um critério de ___.",
+                "A dona de uma loja de calçados pediu “um site como o da referência”. O site mostrado tem busca, login e compra online. Qual resposta ajuda a decidir o que entra no projeto?",
+                "Uma associação de moradores pediu que o calendário fique fácil de encontrar. A equipe ainda não sabe se o problema está no rótulo ou no lugar do link. Organize uma rodada antes de aprovar a mudança.",
+                "Uma loja de relógios quer colocar a garantia também nas páginas de produto. Ela já aprovou o texto na página de atendimento. Qual acordo reduz a chance de o visitante ver duas regras diferentes?",
+                "A direção de um cursinho aprovou uma página com inscrições fechadas e pediu só que a próxima data apareça. A IA reativou o botão Inscreva-se. Que retorno você dá?",
+                "Uma distribuidora de bebidas quer trocar o link de cotação. Há dois links candidatos e só um está liberado pra pedidos externos. Organize o trabalho.",
+                "Uma confeitaria diz que quer “menos mensagens sem informação”. Ela precisa do sabor e da data pra responder. Qual teste mostra se a alteração ajudou?",
+                "Uma loja de raquetes não confirmou se o visitante pode retirar na unidade do centro. Antes de colocar isso no pedido à IA como fato, trate a retirada como uma ___.",
+                "O dono de um estúdio de fotografia aprovou mudar o atalho Ver ensaios. Qual frase você usa pra fechar o combinado antes da edição?"
+              ]
+            }
+          ],
+          "slug": "transforme-pedidos-vagos-em-instrucoes-claras"
+        },
+        {
+          "nome": "Faça alterações que dê pra revisar",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Trabalhe em mudanças pequenas",
+              "cards": [
+                "Quando uma rodada mexe em muita coisa, fica difícil ligar um problema ao que mudou. Uma mudança pequena pode ser testada sem esperar o restante.",
+                "Mudança pequena ainda pode depender de outra. Se uma tela precisa de um dado novo, descubra de onde ele vem antes de prometer que a tela vai funcionar."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de iluminação quer trocar as fotos e corrigir um filtro que esconde luminárias de mesa. O catálogo já está no ar. O que vale fazer primeiro?",
+                "Pra mostrar “próxima aula” no site de um estúdio de pilates, o horário atualizado é uma ___ da nova tela.",
+                "Uma banca de flores quer adicionar a opção Retirada hoje. A equipe ainda não definiu quais arranjos participam. O que dá pra preparar sem anunciar disponibilidade errada?",
+                "Uma escola de idiomas vai adicionar o nível a cada turma. O filtro por nível só pode excluir turmas depois que todas receberem um nível válido. Organize a implementação.",
+                "Uma hamburgueria pediu pra trocar o texto do botão de delivery. Você também encontrou um espaço estranho no rodapé. Como deixa a revisão do botão independente?",
+                "Uma fábrica de móveis precisa de uma galeria por material e quer orçamento com anexo. Qual divisão permite aprovar a galeria sem depender de uma função ainda não testada?"
+              ]
+            },
+            {
+              "nome": "Compare o antes e o depois",
+              "cards": [
+                "A comparação entre versões, também chamada de diff, mostra o que entrou, saiu ou foi editado. Ela ajuda a pegar mudanças que você não pediu.",
+                "Conferir o diff e usar a tela respondem a perguntas diferentes. Um mostra a alteração feita, o outro mostra o efeito dela."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de bolsas pediu pra ajustar o espaçamento das fotos. Na comparação, você vê que uma foto foi excluída. Antes de aprovar, o que faz?",
+                "O sebo quer saber se uma correção da busca também mexeu no rodapé. Pra identificar quais trechos foram alterados, abra o ___.",
+                "O diff da página de uma peixaria mostra que só o endereço do mapa mudou. Qual teste ainda falta?",
+                "Uma assistência de computadores pediu só a troca do horário. O diff também mostra outro telefone. Organize a revisão até o aceite.",
+                "Numa marcenaria, a IA renomeou um arquivo de textura e atualizou a referência na página. O que vale checar antes de decidir se a alteração é necessária?",
+                "Uma loja de peças pediu uma troca no texto de retirada. A IA mexeu em vários arquivos, e você não consegue dizer quais alterações atendem ao pedido. O que fazer pra conseguir revisar?"
+              ]
+            },
+            {
+              "nome": "Volte a uma versão que você conhece",
+              "cards": [
+                "Se uma alteração quebra uma função importante, voltar a uma versão testada pode recuperar o serviço enquanto você trabalha na correção.",
+                "A última versão que abriu pode não ser a última que funcionou. Procure um registro de que a tarefa afetada passou no teste."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Depois de um ajuste no menu de uma marmitaria, o link de encomenda parou. A versão da manhã tem um pedido de teste registrado. A do almoço só foi aberta na prévia. Qual usar pra recuperar o atendimento?",
+                "Voltar deliberadamente à versão que funcionava antes de um problema é fazer uma ___.",
+                "Uma loja de quadros voltou à versão em que o catálogo abre. O novo contato, publicado depois daquela versão, já foi aprovado pela loja. O que precisa ser conferido após a volta?",
+                "Uma locadora de ferramentas precisa reabrir o formulário. Há uma versão em que o envio foi testado e uma cópia da mudança que causou a falha. Organize a recuperação.",
+                "A página de uma escola de tênis ficou com o texto novo espremido no celular, mas a falha existe só na prévia. O site público segue funcionando. Quem precisa receber uma reversão agora?",
+                "Uma loja de camisetas perdeu o botão de compra depois de uma mudança. A equipe voltou à versão anterior. O que registra melhor o resultado?"
+              ]
+            },
+            {
+              "nome": "Chefão: mude sem perder o que já funciona",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma loja de videogames quer novo menu e busca por plataforma. Parte dos produtos ainda está sem plataforma cadastrada. O que pode avançar sem esconder produtos?",
+                "Um restaurante por quilo pediu só uma faixa com os horários do almoço. A nova versão mexeu também no mapa. Organize uma revisão que proteja o endereço.",
+                "Uma loja de violões atualizou fotos e categorias juntas. A categoria Usados sumiu. Você tem a versão anterior e precisa descobrir qual ajuste teve esse efeito. Qual investigação ajuda?",
+                "A equipe de uma adega precisa de um ponto de retorno antes de trocar o menu. Guarde a versão cujo caminho até o catálogo foi ___.",
+                "Um estacionamento mudou o formulário pra receber reservas. O fluxo novo quebrou o contato e o antigo funciona, mas não oferece reserva. A equipe quer voltar a atender enquanto testa o fluxo novo. Qual plano cabe?",
+                "Uma revenda de bicicletas pediu um selo Revisada apenas nos modelos autorizados. O diff mostra que o selo foi colocado num componente usado por todos. Que teste pode pegar o efeito indesejado?",
+                "A agenda pública de uma escola de teatro ficou vazia após uma publicação. Uma referência anterior foi validada e a versão com problema está guardada. Ordene a resposta se a prioridade for recuperar a consulta.",
+                "Numa loja de rede de descanso, os filtros passaram no teste, mas um botão ganhou sem querer o link de demonstração. Qual comparação vale guardar antes de publicar?",
+                "Uma banca de temperos alterou a foto de um produto, mas o diff também marcou uma mudança no horário de retirada. Essa segunda edição está fora do ___ combinado.",
+                "A página de uma fábrica de sorvetes foi restaurada e voltou a mostrar os sabores. Nessa versão, o atendimento de domingo ainda aparece com o horário antigo. Qual é a menor próxima mudança útil?"
+              ]
+            }
+          ],
+          "slug": "faca-alteracoes-que-de-pra-revisar"
+        },
+        {
+          "nome": "Investigue e corrija erros",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Mostre exatamente como o erro aparece",
+              "cards": [
+                "Um relato útil dá a outra pessoa condições de ver o problema. Nomeie a tela e inclua a ação que fez a falha aparecer.",
+                "Separe o que aconteceu do que você acha que causou o erro. O horário em que o site falhou pode ser uma pista, mas ainda não explica a causa."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Num site de conserto de bicicletas, o botão de orçamento só para de responder quando você escolhe Buscar em casa. Qual relato ajuda a IA a reproduzir o erro?",
+                "“Ao tocar em Ver turmas, eu deveria abrir a lista de turmas.” Num relato de erro, essa frase registra o resultado ___.",
+                "Um sistema de teste de uma clínica falha num formulário que alguém preencheu com nome e telefone reais. Você precisa mostrar o defeito ao assistente de IA. Como prepara o relato?",
+                "Uma loja de artigos esportivos diz que o tamanho selecionado muda quando o cliente volta à lista. Monte um roteiro pra outra pessoa verificar a troca.",
+                "Uma barbearia relata que o mapa não abre em um celular. No seu computador ele funciona. Que pergunta faz a conversa avançar?",
+                "Uma gráfica suspeita que a internet caiu porque o envio demorou. Qual anotação registra uma observação sem apresentá-la como causa?"
+              ]
+            },
+            {
+              "nome": "Teste um palpite de cada vez",
+              "cards": [
+                "Uma hipótese é uma explicação possível. Ela precisa prever algo que você consiga observar numa tentativa.",
+                "Compare casos parecidos que só mudam em um ponto relevante. Se você muda várias coisas ao mesmo tempo, fica difícil saber qual delas influenciou o resultado."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Um pet shop suspeita que o cadastro falha quando o telefone tem espaços. Que teste investiga essa suspeita?",
+                "“Talvez a página de promoções esteja lendo a lista errada.” Até comparar a origem dos itens, isso é uma ___.",
+                "O catálogo de uma sapataria abre no computador, mas fica vazio no celular. Foram usados endereços diferentes nos dois testes. O que você iguala pra investigar o efeito do tamanho da tela?",
+                "Uma loja de tábuas suspeita que o filtro Madeira maciça falha porque um item está classificado na categoria errada. Organize um teste com uma cópia do catálogo.",
+                "Num formulário de uma escola de circo, o envio falhou com comentário longo e também com comentário curto. Que conclusão cabe com esses testes?",
+                "Uma lavanderia suspeita que a mensagem automática está errada só quando o cliente escolhe Retirada no balcão. Que resultado reforça essa hipótese?"
+              ]
+            },
+            {
+              "nome": "Confirme a correção e cheque o que funcionava",
+              "cards": [
+                "Corrigir um erro pode quebrar um caminho vizinho. Esse tipo de quebra depois de uma mudança se chama regressão.",
+                "O teste de correção precisa conseguir pegar o erro antigo. Se antes ele aparecia em um aparelho ou com um valor específico, mantenha essa condição na checagem."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de lustres corrigiu o filtro de teto. O seletor de parede usa a mesma lógica. O que testar antes de liberar?",
+                "Depois de corrigir o cadastro de alunos, uma escola de patinação percebeu que a busca, antes funcional, ficou vazia. A quebra da busca após a alteração é uma ___.",
+                "O catálogo de uma doceria falhava ao buscar maçã com acento. A IA sugeriu uma correção. O primeiro teste foi buscar bolo, e deu certo. Qual caso falta repetir?",
+                "A academia corrigiu a inscrição na aula experimental de sábado. A inscrição de segunda já funcionava. Organize uma rodada que termine com uma decisão de liberar ou segurar a mudança.",
+                "O orçamento de uma empresa de toldos passou a aceitar uma medida com vírgula. No mesmo teste, também aceitou uma medida vazia. Qual retorno faz sentido?",
+                "Uma loja de instrumentos de sopro quer anotar como verificar no futuro uma falha que só aparecia ao trocar o modelo selecionado. O que vale guardar?"
+              ]
+            },
+            {
+              "nome": "Chefão: encontre a causa e prove a correção",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Na página de uma escola de vela, o preço certo aparece ao abrir a turma, mas muda para o valor de outra turma depois que a pessoa troca o horário. Qual relato você manda?",
+                "Um florista suspeita que a busca falha com nomes compostos. Organize um teste que termine com uma conclusão limitada ao que foi observado.",
+                "Uma loja de ferramentas tem um menu que para de abrir depois que a pessoa aplica um filtro. Abrir o menu funciona em todas as telas antes de filtrar. Qual investigação evita corrigir a coisa errada?",
+                "Na página de uma escola de dança de salão, o horário da turma A aparece ao abrir a turma B. “Apareceu o horário da turma A” é o resultado ___.",
+                "Após uma correção, a página de encomendas de uma queijaria aceita entrega na cidade. A retirada na loja usa o mesmo formulário e já funcionava. Qual situação justifica segurar a atualização?",
+                "O formulário de uma vidraçaria só falhou num pedido com três medidas, mas você ainda não sabe se o problema foi a quantidade ou o uso de vírgulas. Qual par de testes separa o efeito das vírgulas?",
+                "Uma loja de uniformes viu que a troca de cor apaga o tamanho selecionado. A equipe combinou manter o tamanho se ele existir na nova cor. Monte uma rodada pra verificar também quando ele não existir.",
+                "Um hotel para pets viu duas falhas depois da mesma atualização: o calendário não abre em uma tela e o botão de contato mudou de destino. Qual pedido dá uma primeira correção que você consegue conferir?",
+                "O formulário de uma oficina de costura falhava só quando a pessoa anexava uma foto. Enviar sem foto depois da correção testa outro ___, mas não comprova que o defeito sumiu.",
+                "Uma feira de produtores corrigiu a busca por mel. Agora a busca encontra o item, mas sumiram produtos que antes apareciam na lista sem busca. Como registrar a situação?"
+              ]
+            }
+          ],
+          "slug": "investigue-e-corrija-erros"
+        }
+      ]
+    },
+    {
+      "nome": "Sites que vendem",
+      "ordem": 3,
+      "unidades": [
+        {
+          "nome": "Monte uma página com uma ação clara",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Escolha o que o visitante deve fazer",
+              "cards": [
+                "Uma landing page é uma página montada em torno de um objetivo. A conversão acontece quando a pessoa completa a ação que você queria facilitar.",
+                "O botão que chama pra essa ação é o CTA. O rótulo ajuda o visitante a prever o que vai acontecer depois do toque."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma vidraçaria quer receber pedidos de cotação. Ela atende pelo WhatsApp e não vende vidro direto na página. Qual botão combina com o atendimento?",
+                "Uma academia quer marcar aulas experimentais. Dez pessoas abriram a agenda, mas o relatório só conta conversão quando alguém marca um horário. Qual evento entra nessa conta?",
+                "Num site de conserto de fogões, o botão já tem um nome claro, mas abre o contato de outra empresa. O problema está no ___ do botão.",
+                "Uma pizzaria quer divulgar a retirada no balcão. O cardápio de retirada já foi aprovado, mas ainda não tem link. Organize a preparação do botão.",
+                "Uma oficina quer receber pedidos de revisão. Na capa, o botão de revisão, o Instagram e a história da oficina têm o mesmo destaque. Como você orienta o olhar do visitante?",
+                "Um salão promete consulta de horários no botão, mas o toque abre uma conversa vazia. A recepção consulta as vagas por mensagem. Qual ajuste deixa claro o que a cliente pode fazer?"
+              ]
+            },
+            {
+              "nome": "Organize a página pelas dúvidas do cliente",
+              "cards": [
+                "O visitante pode chegar sem conhecer o negócio. Título, texto e imagens ajudam a responder o que é oferecido e se aquilo serve pra ele.",
+                "A ordem das seções depende da decisão de quem visita. Uma informação que elimina uma dúvida importante merece aparecer antes de um detalhe que pode esperar."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma floricultura recebe muitos pedidos de fora da área de entrega. O título já explica o que a loja vende. Que informação vale aproximar do botão de encomenda?",
+                "A primeira tela de uma escola de música diz “Seu talento começa aqui”. Os visitantes perguntam se há aulas pra quem nunca tocou. Qual título responde melhor?",
+                "Numa página de marcenaria, o título tem mais destaque que as notas sobre acabamento. Essa diferença cria uma ___ visual.",
+                "Uma loja de mudas quer orientar quem nunca comprou dela. A equipe pediu que a pessoa entenda a oferta, confirme onde pode retirar e só depois reserve. Monte esse trecho da página.",
+                "Uma página de locação de mesas mostra fotos, mas esconde o que vem no conjunto numa seção de perguntas. A maioria das dúvidas é sobre a quantidade de cadeiras. Onde a informação ajuda mais?",
+                "A foto de capa de uma lavanderia mostra a fachada e ocupa a tela inteira. Quem chega pra pedir coleta demora a descobrir que o serviço existe. O que você testa?"
+              ]
+            },
+            {
+              "nome": "Peça só o necessário no formulário",
+              "cards": [
+                "Cada campo pede tempo e informação de quem preenche. Um campo obrigatório deve ter uma função naquela etapa do atendimento.",
+                "Se o envio travar, ajude a pessoa a continuar. Uma mensagem ao lado do campo costuma ser mais fácil de usar quando diz o que falta corrigir."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Uma confeitaria precisa da data da festa e de um contato pra retornar. O endereço só é combinado se houver entrega. Que campos entram no primeiro pedido?",
+                "Uma escola de idiomas aceita inscrição sem o campo “Como nos conheceu?”. Na tela, esse campo pode ser marcado como ___.",
+                "No formulário de uma bicicletaria, a pessoa esqueceu o telefone. Qual aviso ajuda a corrigir o erro?",
+                "Uma escola de capoeira vai testar o cadastro de aula aberta. A equipe quer verificar se alguém consegue corrigir um campo vazio sem perder os outros dados. Organize a simulação.",
+                "Uma locadora de brinquedos pede uma foto da festa pra calcular a proposta. A equipe explica que consegue responder só com a data e o tipo de brinquedo. O que você sugere?",
+                "Num orçamento de toldos, o formulário diz “Enviado com sucesso”. A equipe precisa demonstrar que recebeu o pedido fictício. O que vale mostrar?"
+              ]
+            },
+            {
+              "nome": "Chefão: facilite a decisão de quem chega",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma empresa de fretes só analisa mudanças dentro da cidade. Na página atual, a região atendida fica depois de um formulário longo. Que mudança evita pedidos que a equipe não pode atender?",
+                "Uma barbearia tem como meta receber pedidos de agendamento. Abrir a página foi uma visita. Enviar o pedido foi uma ___.",
+                "Uma escola de costura aceita interessados numa lista de espera porque a turma lotou. A página ainda destaca “Garanta sua vaga”. Que CTA entra agora?",
+                "Uma loja de aquários promete responder cotações. A tela atual confirma envio mesmo sem contato. Organize um teste de recuperação com dados fictícios.",
+                "Uma oficina de máquinas quer uma página pra receber consultas sobre conserto. Pra fazer a triagem, basta saber o tipo de máquina e ter um canal de retorno. Qual par de campos entra?",
+                "Um estúdio de tatuagem quer facilitar a consulta aos trabalhos feitos pela equipe. O botão de contato domina a capa e o portfólio só aparece no rodapé. Onde você testa o acesso ao portfólio?",
+                "Uma loja de tintas quer medir pedidos de amostras. Hoje ela conta cliques, mas não confere registros. Organize a verificação de um pedido de teste.",
+                "Uma loja de bolos de casamento quer que o casal consulte os modelos antes de pedir cotação. O botão atual diz “Comprar agora”. Qual rótulo atende à próxima decisão?",
+                "No orçamento de uma serralheria, a altura é necessária e não foi informada. Em vez de mostrar “algo deu errado”, indique o ___ que ficou vazio.",
+                "A página de um espaço de festas tem dois botões: “Ver capacidade” e “Pedir visita”. A equipe quer reduzir pedidos de quem precisa de um lugar maior. Qual teste dá uma pista melhor?"
+              ]
+            }
+          ],
+          "slug": "monte-uma-pagina-com-uma-acao-clara"
+        },
+        {
+          "nome": "Crie uma interface que dá pra usar",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Deixe texto e ações fáceis de enxergar",
+              "cards": [
+                "Contraste é a diferença que ajuda a distinguir texto e fundo. Um fundo com foto pode ter partes claras e escuras, mesmo quando o texto usa sempre a mesma cor.",
+                "Cor sozinha pode não ser suficiente pra comunicar estado. Uma palavra ou um símbolo com rótulo também pode mostrar o que mudou."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "O horário de uma farmácia aparece em branco sobre a foto clara da fachada. A equipe quer manter a imagem. Qual ajuste resolve a leitura sem tirar a foto?",
+                "No catálogo de uma loja de tênis, o tamanho esgotado aparece só em vermelho. Qual mudança esclarece a situação pra quem não distingue bem as cores?",
+                "Na tela de uma padaria, a diferença entre o preço em cinza claro e o fundo branco ficou pequena. Falta ___ para ler o preço com facilidade.",
+                "A equipe de uma loja de cortinas quer corrigir o botão que some atrás de algumas fotos. Organize uma revisão que confira o ajuste em mais de uma imagem.",
+                "O erro de CEP no site de uma loja de móveis só deixa a borda vermelha. A pessoa percebe a cor, mas não entende o que fazer. O que você adiciona?",
+                "O menu de um restaurante japonês ficou legível no monitor do estúdio, mas é difícil de ler no celular da gerente. Que checagem pesa mais antes da publicação?"
+              ]
+            },
+            {
+              "nome": "Teste o caminho pelo teclado",
+              "cards": [
+                "Quem navega com o teclado precisa saber onde está. O foco visível indica qual controle vai receber a próxima ação.",
+                "Uma sequência de foco pode seguir o fluxo da página. Se ela salta um botão importante ou vai parar num lugar inesperado, completar a tarefa fica mais difícil."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "No site de uma escola de inglês, o botão Pedir aula experimental abre com o mouse. Ao usar Tab, ele nunca recebe foco. Que ajuste resolve a barreira?",
+                "Ao navegar com Tab na página de uma bicicletaria, uma marca aparece em volta do link selecionado. Essa marca indica o ___.",
+                "Num cadastro de aulas de judô, o teclado passa do campo Nome direto para Enviar, pulando o campo Turma. O que vale investigar primeiro?",
+                "Uma loja de material elétrico quer confirmar que dá pra abrir o formulário de orçamento sem mouse. Organize o teste pela página inicial.",
+                "O dono de uma loja de colchões acha a borda de foco feia. Como melhorar o visual sem deixar a pessoa sem referência ao navegar pelo teclado?",
+                "No site de uma escola de artes, dá pra avançar pelos links com Tab. Em “Ver oficinas”, o foco aparece, mas apertar Enter não abre nada. Qual parte do teste falhou?"
+              ]
+            },
+            {
+              "nome": "Dê uma função pra cada imagem",
+              "cards": [
+                "Uma imagem informativa pode precisar de texto alternativo. Descreva o que ela acrescenta à página, levando em conta o motivo de estar ali.",
+                "Se a informação precisa ser consultada ou copiada, pode valer colocá-la direto no texto da página. Imagens de enfeite não precisam repetir o conteúdo que já está escrito."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "O cardápio de uma tapiocaria aparece só como foto. A equipe quer facilitar a consulta dos recheios e preços no celular. O que você acrescenta à página?",
+                "Uma loja de tintas usa manchas coloridas só pra enfeitar um título que já está em texto. Nesse lugar, as manchas têm função ___.",
+                "Uma fábrica de mochilas usa uma foto pra mostrar que o bolso de notebook abre pela lateral. Qual descrição ajuda quem não vê a imagem?",
+                "Uma oficina de cerâmica recebeu fotos autorizadas pra mostrar o antes e o depois de um reparo. Organize a revisão antes de publicar a comparação.",
+                "Na página de uma casa de ração, as orientações de retirada já estão em texto. Ao lado aparece uma foto decorativa do balcão. O que merece mais atenção nessa revisão?",
+                "O cartaz de um curso de padaria tem três datas e um endereço. Qual teste mostra se as informações continuam disponíveis quando a imagem não carrega?"
+              ]
+            },
+            {
+              "nome": "Chefão: a página funciona de mais de um jeito",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma loja de frutas junta duas informações num mesmo banner: preço da cesta e prazo de pedidos. O texto some em parte da foto. O que resolve a consulta mesmo sem carregar o banner?",
+                "No catálogo de uma loja de ceras, os links recebem Tab, mas nenhuma indicação aparece. Falta um foco ___.",
+                "Uma serralheria usa uma foto pra mostrar a diferença entre portão de correr e portão de abrir. Que descrição cumpre a função da comparação?",
+                "Uma loja de artigos para bebês corrigiu um link que não aparecia na navegação por teclado. Organize a checagem numa página de produto.",
+                "No cardápio de uma creperia, a opção indisponível tem o mesmo texto de uma opção disponível e só muda de cor. Qual ajuste comunica o estado?",
+                "Uma loja de colchões mudou a foto da capa. Em algumas versões da imagem, o botão branco fica invisível e a borda de foco também. O que merece revisão junto?",
+                "O cartaz de uma feira de orgânicos é a única fonte de horário e local. A organização quer que alguém confira esses dados sem ver o cartaz. Organize a publicação.",
+                "No site de uma escola de vôlei, o foco passa pelo formulário e chega ao rodapé sem visitar “Escolher turma”. Qual teste diferencia um problema de teclado de um link para a página errada?",
+                "Na loja de bolsas artesanais, a descrição “Bolsa com fecho magnético” explica uma foto que mostra como a bolsa fecha. Essa informação faz sentido como texto ___.",
+                "Uma barbearia quer publicar a página de serviços. Pelo mouse tudo funciona, o horário está só numa imagem e o link de contato não recebe foco. Que ajuste cobre os dois problemas?"
+              ]
+            }
+          ],
+          "slug": "crie-uma-interface-que-da-pra-usar"
+        },
+        {
+          "nome": "Escreva pra ajudar a pessoa a escolher",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Explique o benefício com fatos do negócio",
+              "cards": [
+                "Uma característica descreve o serviço. O benefício explica o que essa característica muda pra quem vai usar.",
+                "Uma oferta clara mostra o que está disponível e em quais condições. Se a equipe ainda não confirmou prazo, preço ou cobertura, pergunte antes de escrever como fato."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma lavanderia confirmou que coleta roupas em horários combinados. Qual frase traduz isso pra quem visita?",
+                "Uma loja de instrumentos entrega apenas no município. Esse limite é uma ___ da oferta.",
+                "Uma padaria aceita reservar pão pra retirada, mas o horário precisa ser combinado. Qual chamada cabe na página?",
+                "Uma oficina de afiação quer trocar “Serviço de qualidade” por uma chamada útil. A equipe precisa validar que a frase descreve algo que oferece. Organize a revisão.",
+                "Um ateliê faz bainha e pequenos ajustes. Na chamada, “Ajuste perfeito em qualquer peça” soa melhor, mas a equipe não aceita certos tecidos. Como corrigir?",
+                "O anúncio de uma esmalteria leva a uma página de agendamento. A página abre com um parágrafo sobre a fundadora. Que primeira frase ajuda quem veio do anúncio?"
+              ]
+            },
+            {
+              "nome": "Use provas que o cliente pode sustentar",
+              "cards": [
+                "Fotos de trabalhos e relatos reais ajudam o visitante a entender o que pode esperar. Use material autorizado e mantenha o sentido original.",
+                "Se o negócio ainda não tem depoimentos pra publicar, descreva o serviço com fatos e mostre exemplos que você pode identificar com clareza."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de molduras não tem depoimentos autorizados. O dono quer mostrar a qualidade dos acabamentos. O que dá pra colocar na página?",
+                "Pra usar a foto de uma instalação na casa de um morador, a loja precisa confirmar se tem ___ pra publicar aquela imagem.",
+                "Um cliente de uma bicicletaria autorizou a frase “A revisão resolveu o barulho”. A IA reescreveu como “A revisão deixou a bicicleta nova”. Qual versão você publica?",
+                "Uma gráfica tem uma foto antiga de um trabalho que quer destacar. A pessoa fotografada ainda não aprovou o uso. Organize a preparação da publicação.",
+                "O projeto de uma cozinha veio de uma demonstração fictícia feita pra explicar o orçamento. Como apresentar as imagens no site da marcenaria?",
+                "Uma escola de reforço quer divulgar “a turma com maior aprovação da cidade”, mas não tem dados pra comparar. Qual linha pode entrar agora?"
+              ]
+            },
+            {
+              "nome": "Treino: alinhe a oferta com a cliente",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: uma oferta clara que o negócio cumpre",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma loja de salgados vende caixas sob encomenda. A equipe confirma quantidade e data caso a caso. Que chamada dá pra publicar?",
+                "A serralheria incluiu uma foto de instalação que ela realmente fez e tem permissão pra mostrar. A foto serve como ___ do trabalho.",
+                "Uma oficina quer divulgar diagnóstico com hora marcada. A IA sugeriu “Seu carro pronto na hora”. Qual texto preserva a vantagem sem prometer o conserto?",
+                "Uma escola de teatro quer destacar uma fala real de um aluno. Ele liberou uma versão que está num documento e não aprovou a adaptação feita depois. Organize a publicação.",
+                "Uma loja de cadernos artesanais vende capas personalizadas. A pessoa escolhe a cor ao conversar com a loja. Qual botão explica o que acontece depois do toque?",
+                "Uma clínica odontológica confirmou que a recepção recebe mensagens sobre horários. A versão de capa diz “Garanta o resultado que você quer”. Que troca aproveita o que a clínica confirmou?",
+                "Uma empresa de limpeza mudou as regiões atendidas. A equipe suspeita que a capa e o formulário mostrem áreas diferentes. Organize a atualização.",
+                "Uma assistência de videogames conseguiu autorização pra mostrar duas fotos de reparos, mas o texto ao lado afirma que todos os aparelhos voltam a funcionar. O que fica na página?",
+                "Uma loja de vasos tem peças prontas e aceita retirada no balcão. “Escolha o vaso antes de sair de casa” descreve um ___ pra pessoa que vai retirar.",
+                "Uma pet shop vai divulgar banho com horário marcado. Tem fotos autorizadas, mas a IA inventou relatos e escreveu “vagas hoje para todos”. Qual proposta você manda pra revisão final?"
+              ]
+            }
+          ],
+          "slug": "escreva-pra-ajudar-a-pessoa-a-escolher"
+        }
+      ]
+    },
+    {
+      "nome": "Do site ao app",
+      "ordem": 4,
+      "unidades": [
+        {
+          "nome": "Login e permissões",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Decida onde o login faz sentido",
+              "cards": [
+                "Autenticar é confirmar quem está usando o app. Uma conta individual ajuda a recuperar a atividade daquela pessoa quando ela volta.",
+                "Antes de pedir cadastro, pense na tarefa. Uma informação feita pra todo mundo pode ficar pública. Uma área com registros pessoais precisa de outra regra."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "No app de uma academia, qualquer visitante pode ver as modalidades. Cada aluno deve consultar apenas suas próprias inscrições. Onde o login entra?",
+                "Uma costureira quer que duas funcionárias entrem com contas próprias. Verificar a identidade de cada uma no login é fazer a ___.",
+                "Numa rede de salões, as recepcionistas usam um login compartilhado. A gerente precisa saber quem alterou cada horário. O que vale mudar?",
+                "Uma locadora de ferramentas quer verificar se um cliente fictício consegue acessar o próprio histórico. Organize o teste sem usar a conta de ninguém da loja.",
+                "Um aplicativo de marmitas criou o botão “Meus pedidos”. Depois do login, ele pede que a pessoa digite o nome de quem quer consultar. Qual regra faz sentido?",
+                "Uma escola de dança quer demonstrar o login sem abrir cadastros reais. Qual preparo dá uma prova útil do funcionamento?"
+              ]
+            },
+            {
+              "nome": "Defina quem pode ver e alterar",
+              "cards": [
+                "Autorização é a decisão sobre o que uma conta pode fazer depois de entrar. Ver um registro e editar esse registro são permissões diferentes.",
+                "Esconder um botão melhora a interface, mas a regra também precisa valer onde a ação é executada. Em testes, use contas fictícias com papéis diferentes."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Num estúdio de pilates, alunos podem consultar suas aulas. Só a recepção pode mudar os horários das turmas. O que entra no pedido à IA?",
+                "Uma loja de calçados confirmou quem entrou no app. Agora precisa decidir se essa conta pode editar os preços. Essa segunda decisão é de ___.",
+                "Num painel de oficina, mecânicos atualizam o andamento do reparo. A dona é a única que pode cancelar uma ordem. Que teste diferencia esses papéis?",
+                "Uma livraria vai separar a consulta de estoque da edição de quantidades. Organize a preparação da regra e de seus testes.",
+                "Uma loja de uniformes quer que cada escola veja só os pedidos feitos pela própria escola. Todas usam o mesmo papel “Cliente”. O que mais o app precisa verificar?",
+                "Uma pet shop contratou alguém pra responder mensagens, sem cuidar de cobrança. Qual acesso atende à nova função?"
+              ]
+            },
+            {
+              "nome": "Cuide da entrada e da saída",
+              "cards": [
+                "A sessão mantém a conta reconhecida enquanto a pessoa usa o app. Depois de sair, ela precisa se autenticar de novo pra abrir áreas privadas.",
+                "Recuperar acesso faz parte do login. Combine um caminho que confirme quem pode recuperar a conta e que não dependa de pedir a senha antiga em mensagem."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Num balcão de retirada, duas atendentes usam o mesmo computador em turnos diferentes. O que a primeira faz ao encerrar o expediente?",
+                "Uma vendedora da loja de plantas entra uma vez e continua reconhecida ao mudar de tela. Enquanto isso, o app mantém a ___.",
+                "Um aluno de música esqueceu a senha. O sistema já tem um canal de recuperação confirmado pra conta dele. Qual orientação cabe no atendimento?",
+                "Uma academia de bairro quer saber se o botão Sair funciona. Organize a checagem em uma conta de teste que tem uma área privada.",
+                "Uma vendedora saiu da loja de roupas, mas ainda tem acesso ao painel. O restante da equipe continua trabalhando. Qual ação atende ao caso?",
+                "Uma escola de natação quer confirmar a troca de turno no computador da recepção. Qual resultado mostra que a segunda atendente entrou com a própria conta?"
+              ]
+            },
+            {
+              "nome": "Chefão: cada conta no seu lugar",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma ótica quer mostrar armações ao público e deixar a equipe registrar a retirada de pedidos. Qual desenho separa os dois usos?",
+                "No app de uma escola de teatro, a entrada foi reconhecida, mas o aluno recebeu acesso negado ao painel de cobrança. A restrição vem da regra de ___.",
+                "Numa distribuidora, vendedores veem as próprias vendas e a gerente vê as vendas do time. Os dois tipos de conta entram normalmente. Que teste de acesso ajuda a aprovar a regra?",
+                "Um estúdio de fotografia vai liberar fotos de ensaio apenas pro cliente correspondente. Organize o teste de dois clientes fictícios.",
+                "Uma locadora de mesas tem um tablet no balcão. Clientes consultam disponibilidade e a equipe confirma reservas. Como usar o aparelho sem entregar acesso de edição aos clientes?",
+                "No app de um pet shop, o botão de alterar preço sumiu pra equipe de banho e tosa. Qual evidência ainda falta antes de aprovar a restrição?",
+                "Uma gráfica vai desligar a conta de um prestador que usava o painel. Organize a retirada de acesso e a conferência.",
+                "Uma aluna de uma escola de culinária não consegue entrar. A coordenação já tem o e-mail dela como canal cadastrado. Qual saída protege a conta e permite retomar o acesso?",
+                "Ao sair do painel de um estacionamento, a atendente deve encerrar a ___, mesmo que o computador continue ligado.",
+                "Na assistência de computadores, técnicos veem ordens atribuídas a eles. A recepção vê os horários de retirada de todas as ordens. Um técnico agora vê todas as ordens completas. Qual ajuste reflete o acordo?"
+              ]
+            }
+          ],
+          "slug": "login-e-permissoes"
+        },
+        {
+          "nome": "Guarde dados que o app consegue usar",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Separe tipos de registro",
+              "cards": [
+                "No banco de dados, uma tabela reúne registros de um mesmo tipo. Cada registro tem campos que guardam informações sobre ele.",
+                "Pense no que muda independentemente. Se um cadastro continua existindo quando uma tarefa termina, pode fazer sentido separar o cadastro da tarefa."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma oficina registra várias revisões da mesma bicicleta ao longo do ano. Como guardar as revisões sem cadastrar a bicicleta de novo a cada visita?",
+                "Na tabela de produtos de uma papelaria, um modelo de caderno aparece em um registro. A quantidade de folhas fica em um ___ desse registro.",
+                "Uma floricultura quer filtrar encomendas pela data de retirada. Hoje a data aparece misturada à descrição do arranjo. Que mudança ajuda?",
+                "Uma academia quer registrar turmas e inscrições. Monte um primeiro teste que mostre se duas inscrições podem ficar ligadas à mesma turma.",
+                "Uma loja de móveis quer consultar o preço que foi combinado num orçamento antigo. Se o preço do catálogo mudar amanhã, qual dado deve continuar no orçamento?",
+                "Uma escola de idiomas quer saber quais aulas foram repostas. Hoje ela sobrescreve a aula original com o novo dia. Qual mudança preserva a informação que a coordenação procura?"
+              ]
+            },
+            {
+              "nome": "Ligue registros pela identidade certa",
+              "cards": [
+                "Um identificador distingue um registro dos outros. Nomes e descrições podem se repetir ou mudar sem que o registro vire outra coisa.",
+                "Pra relacionar duas tabelas, um registro pode guardar o identificador de outro. Essa referência é chamada de chave estrangeira."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Duas clientes de uma esmalteria têm o mesmo nome. Qual informação liga cada agendamento à ficha certa?",
+                "Numa padaria, o pedido guarda o identificador do cliente em uma coluna da tabela de pedidos. Essa referência funciona como chave ___.",
+                "Uma locadora tem três furadeiras do mesmo modelo. Cada retirada deve indicar qual unidade saiu. Qual vínculo registra isso?",
+                "Uma clínica veterinária quer testar se consultas de dois gatos chamados Mingau aparecem nas fichas certas. Organize o teste.",
+                "Um curso trocou o nome “Inglês 1” por “Inglês inicial”. As matrículas continuam sendo da mesma turma. Qual alteração é suficiente?",
+                "Uma loja de bicicletas quer listar todas as peças de uma ordem de serviço. Que dado cada item da lista precisa guardar?"
+              ]
+            },
+            {
+              "nome": "Valide o registro antes de salvar",
+              "cards": [
+                "Validar é conferir se o dado atende à regra da tarefa. Um campo pode ter o formato certo e ainda trazer um valor que não faz sentido pro negócio.",
+                "O aviso na tela ajuda a pessoa a corrigir. A regra de gravação também precisa impedir que o app salve um registro inválido."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Uma lanchonete recebe encomendas com a quantidade zero. O campo aceita esse valor porque ele é um número. Que regra atende ao pedido?",
+                "Uma escola de dança só pode registrar inscrições em turmas cadastradas. A checagem dessa regra antes de salvar é uma ___.",
+                "Uma loja de móveis aceita orçamento sem endereço completo. Para confirmar entrega, o endereço passa a ser necessário. Em que momento o campo vira obrigatório?",
+                "Um campo de devolução aceita uma data anterior à retirada numa locadora de carpetes. Organize um teste que prove tanto o bloqueio quanto a possibilidade de corrigir.",
+                "O app de uma oficina mostrou “Placa obrigatória”, mas apareceu uma ordem nova sem placa na fila. Qual parte precisa de correção?",
+                "Uma loja de roupas permite vender só itens em estoque. No teste, alguém escolhe uma camiseta com estoque zero. Qual resultado deve ser aceito?"
+              ]
+            },
+            {
+              "nome": "Chefão: dados que batem com a operação",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma assistência de celulares recebe aparelhos iguais de pessoas diferentes. Ao retirar, a equipe precisa encontrar a ordem exata. Que dado pode identificar a ordem?",
+                "Pra mostrar apenas encomendas de sábado, uma doceria usa a data de retirada como ___.",
+                "Uma loja de plantas quer guardar duas compras do mesmo cliente sem duplicar a ficha. Organize o teste com dados fictícios.",
+                "Uma revenda de máquinas quer impedir que uma ordem seja criada para uma máquina que ainda não está cadastrada. Qual checagem atende à regra?",
+                "Uma escola de circo altera o nome das oficinas no catálogo. Ela quer preservar as inscrições antigas sem misturar oficinas com nomes parecidos. Que vínculo usa?",
+                "Uma distribuidora quer guardar caixas por pedido, sem aceitar uma quantidade negativa. Organize a verificação de um caso inválido e de um válido.",
+                "Um estúdio de aluguel de figurinos precisa listar as peças devolvidas e as ainda em uso. Hoje guarda tudo como um parágrafo por cliente. Qual mudança facilita essa consulta?",
+                "Uma loja de aquários registra a quantidade no pedido, mas quando alguém edita o produto, um pedido antigo ganha a descrição de outro modelo. O que a revisão precisa confirmar primeiro?",
+                "A loja de bijuterias tem duas peças chamadas “Argola pequena”. Pra distinguir os registros mesmo com a descrição igual, o app precisa de um ___ diferente pra cada peça.",
+                "Um cursinho confirma que uma turma foi cancelada. A coordenação quer preservar as inscrições anteriores, mas impedir novas entradas. Como lidar com a turma?"
+              ]
+            }
+          ],
+          "slug": "guarde-dados-que-o-app-consegue-usar"
+        },
+        {
+          "nome": "Conecte o pagamento ao pedido",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Use um checkout e teste sem cobrar",
+              "cards": [
+                "Checkout é a etapa em que a pessoa revisa o pedido e inicia o pagamento. Uma integração pode usar o checkout de um provedor pra receber os dados de pagamento.",
+                "Quando houver um ambiente de testes do provedor, use-o pra ensaiar com pedidos fictícios. A equipe pode conferir o fluxo sem depender de uma compra real."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja de camisetas quer aceitar cartão, mas não precisa guardar os dados do cartão no app. Que caminho você propõe?",
+                "Antes de iniciar o pagamento numa loja de canecas, o cliente confere os itens e o total no ___.",
+                "Uma escola de desenho quer testar a compra da primeira aula. O provedor oferece um ambiente de testes. Que pedido usar na demonstração?",
+                "Uma loja de adesivos vai testar se o checkout de duas cartelas mostra o total certo. Organize a verificação antes de simular o pagamento.",
+                "Uma loja de acessórios calcula o frete após a escolha do endereço. O checkout de teste abriu com o preço dos produtos, mas sem o frete já calculado. O que investigar?",
+                "O checkout de uma papelaria já foi testado com aprovação simulada. A equipe também quer saber se o comprador consegue voltar após desistir. Que cenário falta?"
+              ]
+            },
+            {
+              "nome": "Trate confirmação, espera e repetição",
+              "cards": [
+                "Voltar do checkout mostra que a pessoa retornou ao app. Use a confirmação do provedor, conferida pela integração, pra decidir se o pedido foi pago.",
+                "Um aviso de pagamento pode chegar mais de uma vez. Se ele confirma a mesma operação, baixar o estoque ou enviar a confirmação outra vez pode criar efeitos duplicados."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma pessoa voltou do checkout de uma loja de discos. O provedor ainda mostra o pagamento em análise. Que estado aparece no pedido?",
+                "No app de uma sorveteria, processar duas vezes a mesma confirmação sem baixar o estoque duas vezes é um caso de ___.",
+                "Uma loja de livros recebeu uma confirmação válida, mas ela se refere a outro pedido. Como tratar o pedido que a equipe está revisando?",
+                "Uma loja de brinquedos vai simular a chegada de dois avisos iguais. O teste deve verificar se o estoque muda uma vez só. Organize a rodada.",
+                "Uma confecção confirmou o pagamento, mas o pacote ainda está na bancada. O app mostra “Enviado”. Qual estado descreve melhor o momento?",
+                "O provedor informou que uma cobrança de aula avulsa foi recusada. A escola tem vagas, mas a reserva só é confirmada após o pagamento. O que o app informa?"
+              ]
+            },
+            {
+              "nome": "Treino: alinhe quando o pedido pode sair",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: do checkout ao pedido pronto",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma loja de velas vai testar o pagamento com a equipe. Ela tem um ambiente de testes e quer mostrar uma compra aprovada sem cobrar. Qual proposta atende?",
+                "A cobrança de uma cesta de café está em análise. Na tela da loja, o pagamento continua ___.",
+                "O comprador de uma aula de cerâmica voltou do checkout e mostrou uma captura da tela de retorno. A integração ainda não confirmou a cobrança. O que a equipe faz?",
+                "Uma loja de pranchas só libera retirada após pagamento. Organize o fluxo desde o pedido até a ação da bancada.",
+                "Uma doceria recebeu o mesmo aviso de aprovação três vezes. O primeiro já marcou o pedido como pago e baixou o produto. O que as outras duas ocorrências devem mudar?",
+                "Uma loja de skates tem dois pedidos com o mesmo valor. Chegou um aviso confirmado que corresponde apenas ao segundo. Qual decisão mantém os registros corretos?",
+                "Uma loja de quadros ajustou o app porque o estoque baixava duas vezes. Organize o teste que demonstra a correção.",
+                "Uma loja de peças mostrou pagamento confirmado no painel. A caixa ainda não foi embalada. Que mensagem dá ao cliente uma informação precisa?",
+                "A cliente de uma loja de bordados desistiu antes de pagar. Voltar do checkout, por si só, não é uma ___ de pagamento.",
+                "Uma loja de doces quer aprovar o fluxo antes de liberar compras. Qual demonstração cobre os dois riscos que a equipe apontou: preparar pedido sem pagamento e baixar estoque mais de uma vez?"
+              ]
+            }
+          ],
+          "slug": "conecte-o-pagamento-ao-pedido"
+        }
+      ]
+    },
+    {
+      "nome": "Publicar e entregar",
+      "ordem": 5,
+      "unidades": [
+        {
+          "nome": "Publique no endereço certo",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Conecte domínio e hospedagem",
+              "cards": [
+                "O domínio é o nome usado pra chegar ao site. A hospedagem disponibiliza o site. Você pode trocar o lugar onde o site roda e continuar usando o mesmo domínio.",
+                "O apontamento liga o nome ao destino. Antes de mudar alguma configuração, descubra o que ela controla. Um negócio pode usar o mesmo domínio pro site e pro e-mail."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma padaria vai trocar de hospedagem, mas já imprimiu o endereço do site nas embalagens. O que vale manter?",
+                "Uma oficina já publicou a página nova. Falta fazer o nome que ela divulga levar até essa página. O ajuste fica no ___ do domínio.",
+                "O site novo de uma loja de tapetes abre no endereço temporário. O domínio da loja abre a página antiga. Por onde começa a investigação?",
+                "Uma livraria quer mudar apenas o site. O e-mail continuará no serviço atual. Organize a alteração e a checagem.",
+                "A marca de uma barbearia mudou, mas os clientes ainda usam o endereço antigo. A dona quer testar o endereço novo antes de divulgá-lo. Qual plano atende ao pedido?",
+                "Uma escola de dança pediu o link final pra colocar na bio. Você tem um link de prévia que exige login e o endereço público aprovado. Qual entrega faz sentido?"
+              ]
+            },
+            {
+              "nome": "Teste antes de trocar a versão pública",
+              "cards": [
+                "Homologação é um espaço pra revisar uma versão antes de liberar pro público. Use dados de teste e verifique as tarefas que a atualização deve atender.",
+                "Registre qual versão recebeu o aceite. Depois de publicar, abra o endereço público e teste o caminho principal de novo."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma pizzaria vai conferir o cardápio da semana que vem. O cardápio atual ainda recebe pedidos. Onde você apresenta a mudança pra aprovação?",
+                "Uma gráfica quer testar o formulário sem mandar orçamentos falsos pra fila real. A equipe separou um ambiente de ___.",
+                "A loja de roupas aprovou a revisão 3 do catálogo. A revisão 4 chegou depois e ainda não foi conferida. Qual vai ao ar?",
+                "Uma vidraçaria aprovou, na prévia, um botão que abre a solicitação de orçamento. Organize a publicação e a verificação final.",
+                "Uma marmitaria vai ensaiar um pedido em homologação. O formulário de teste está configurado pra enviar mensagens à cozinha real. O que você ajusta primeiro?",
+                "O novo horário de uma pet shop aparecia na prévia aprovada. Depois da publicação, o endereço público ainda mostra o antigo. O que convém conferir?"
+              ]
+            },
+            {
+              "nome": "Planeje como voltar se algo falhar",
+              "cards": [
+                "Rollback é a volta a uma versão anterior quando a publicação causa um problema. Antes de mudar o site, identifique uma versão funcional que você consiga restaurar.",
+                "Voltar o código e voltar os dados são decisões diferentes. Se entraram pedidos depois da mudança, restaurar uma cópia antiga dos dados pode apagar registros recentes."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "O menu novo de uma sorveteria quebrou o caminho até o pedido de retirada. A versão de ontem passou nesse teste. A equipe precisa retomar o atendimento agora. Qual ação faz sentido?",
+                "Uma loja de tintas voltou à publicação que já funcionava depois que a atualização bloqueou as cotações. Essa volta planejada é um ___.",
+                "Uma loja de bicicletas quer recuperar a versão anterior da vitrine. Durante a atualização, entraram pedidos novos no banco. A versão anterior é compatível com os dados atuais. Qual restauração cabe aqui?",
+                "Uma costureira pediu pra definir um plano de retorno antes da troca do formulário. Organize um ensaio sem mexer no site que recebe pedidos.",
+                "Uma escola de música restaurou o site após uma falha na inscrição. A página inicial voltou a abrir. Qual evidência falta pra dizer que o problema principal foi resolvido?",
+                "A versão nova de uma escola de teatro tem um erro de cor numa seção, mas inscrições e horários funcionam. A equipe precisa decidir se volta imediatamente. Que critério ajuda mais?"
+              ]
+            },
+            {
+              "nome": "Chefão: libere a versão certa sem parar o balcão",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma loja de instrumentos quer trocar a hospedagem do site e manter o e-mail do domínio. O fornecedor novo enviou configurações separadas pra site e e-mail. O que entra na mudança?",
+                "Um estúdio de tatuagem já tem um site ativo. Vai liberar uma galeria por outro endereço. Monte uma sequência até enviar o link aos clientes.",
+                "Uma loja de iluminação aprovou a nova vitrine, mas a prévia ainda contém números de telefone fictícios. O que falta antes de pôr a versão no ar?",
+                "Uma casa de festas fez a revisão da tabela no ambiente de teste. Depois de publicar, o teste final precisa usar o endereço ___.",
+                "A página nova de um sebo abre na hospedagem, mas o domínio usado nos cartões abre a loja antiga. O que você compara antes de tentar publicar de novo?",
+                "Uma escola de esportes publicou um painel novo. O código pode voltar pra versão anterior, mas o painel também passou a guardar registros num formato diferente. O que precisa ser verificado antes da volta?",
+                "Uma lanchonete derrubou o link de pedidos numa atualização. Há uma versão validada que funciona com os dados atuais. A prioridade é retomar os pedidos. Em que ordem agir?",
+                "O horário de feriado de uma clínica está em revisão. A pessoa responsável pediu um link pra avaliar, mas a página pública ainda deve mostrar o horário atual. Que link você manda?",
+                "Depois de trocar o site de uma padaria, a equipe quer manter o mesmo nome nos cartões. Ela preserva o ___ e atualiza apenas o destino necessário.",
+                "Uma floricultura fará uma publicação no dia em que recebe mais encomendas. O caminho novo foi revisado e há uma versão anterior guardada. Qual aceite final dá mais informação à equipe?"
+              ]
+            }
+          ],
+          "slug": "publique-no-endereco-certo"
+        },
+        {
+          "nome": "Proteja o projeto e prepare a recuperação",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Guarde chaves e limite acessos",
+              "cards": [
+                "Uma credencial pode dar acesso a outro serviço, como um calendário. Guarde credenciais privadas fora do código que vai pro navegador e fora de conversas ou documentos de entrega.",
+                "Dê a cada pessoa e integração só o acesso que a tarefa pede. Quando uma chave privada tiver sido exposta, revogue ou substitua a chave e verifique o impacto."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "A página de uma escola de dança precisa mostrar horários consultados com uma chave privada de calendário. O que pode chegar ao navegador de quem visita?",
+                "Uma integração privada de uma oficina usa um código que autoriza consultas na agenda. Esse código funciona como uma ___.",
+                "A equipe de uma padaria achou uma chave privada numa versão que já esteve pública. Tirar a linha do arquivo novo não invalida a chave antiga. Qual ação atende a esse problema?",
+                "Uma loja de adesivos vai integrar o site a uma tabela que só precisa receber pedidos de teste. Organize a preparação do acesso.",
+                "Uma loja de fantasias contratou alguém pra atualizar fotos do catálogo. Que papel atende à função?",
+                "Uma loja de material elétrico vai mostrar a arquitetura do site no manual de entrega. O que pôr no lugar de uma chave real?"
+              ]
+            },
+            {
+              "nome": "Teste se o backup recupera o que importa",
+              "cards": [
+                "Uma cópia de segurança precisa cobrir o que o negócio quer recuperar. Guardar o código pode trazer a tela de volta, mas os registros do app podem estar em outro lugar.",
+                "Faça um teste de restauração em ambiente separado. Verifique se os dados abrem e se a tarefa que depende deles pode ser repetida."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma escola de culinária tem cópias do código, mas perdeu as últimas inscrições. Qual parte precisa entrar no plano de backup?",
+                "Um sebo tem um arquivo de backup e quer verificar se consegue abrir o catálogo a partir dele. O ensaio é de ___.",
+                "Uma escola de inglês quer testar a cópia da lista de turmas sem apagar matrículas atuais. Onde restaurar?",
+                "Uma oficina de costura precisa provar que ordens antigas podem ser consultadas caso a base falhe. Organize o ensaio.",
+                "Uma loja de roupas tem um backup de segunda e precisa de um pedido criado na quarta. O que a cópia de segunda comprova sobre esse pedido?",
+                "O backup de uma floricultura restaurou os produtos, mas a página ficou sem fotos. Qual conclusão ajuda a corrigir o plano?"
+              ]
+            },
+            {
+              "nome": "Perceba falhas sem expor clientes",
+              "cards": [
+                "Monitorar é acompanhar sinais do que acontece no site. Escolha um sinal ligado a uma tarefa importante, como envio de orçamento ou abertura da agenda.",
+                "Um alerta precisa ajudar alguém a agir. Inclua o necessário pra localizar a falha e envie pra quem pode verificar, sem repassar os dados completos de clientes."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Na página de uma oficina, as visitas continuam normais, mas orçamentos param de entrar quando o formulário falha. Qual sinal vale acompanhar?",
+                "Uma escola de vôlei quer avisar a pessoa de suporte quando a inscrição de teste parar de funcionar. Esse aviso é um ___.",
+                "Uma clínica quer que o alerta ajude a localizar uma falha no formulário, sem mandar fichas pelo grupo da equipe. O que entra na mensagem?",
+                "Uma confeitaria quer checar se a pessoa de suporte recebe o aviso quando uma encomenda falha. Organize o ensaio sem usar pedido real.",
+                "Um restaurante recebe muitos avisos toda vez que alguém corrige um campo vazio. A equipe passou a ignorar a caixa onde chegam falhas de envio. Qual ajuste ajuda?",
+                "Uma loja de bicicletas recebeu um alerta de orçamento, mas ninguém sabe de qual ambiente veio. Qual detalhe vale acrescentar?"
+              ]
+            },
+            {
+              "nome": "Chefão: proteja sem deixar a equipe no escuro",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Um painel de uma loja de discos consulta estoque com uma credencial privada. O estagiário só precisa alterar fotos. Qual arranjo dá acesso suficiente?",
+                "O app de uma loja de ferramentas precisa recuperar tanto os arquivos do site quanto as ordens guardadas no sistema. Além do código, a cópia deve incluir os ___.",
+                "Uma confecção quer testar a recuperação depois de perder um arquivo de foto. Há uma cópia antiga do catálogo e das imagens. Organize o ensaio sem alterar a vitrine ativa.",
+                "Uma clínica de fisioterapia recebeu um alerta num canal compartilhado. O aviso trouxe detalhes de atendimento que a pessoa de suporte não precisava ver. O que revisar primeiro?",
+                "Uma loja de canecas encontrou uma credencial antiga no material distribuído a fornecedores. Ela ainda está ativa. A loja pode emitir outra. Qual medida trata a exposição?",
+                "Um estacionamento quer perceber se a reserva online quebrou. O site continua abrindo, mas o botão de reserva pode falhar depois do clique. O que vale monitorar?",
+                "Uma assistência de celulares quer revisar o alerta da fila de reparos. A verificação precisa mostrar se o aviso chega ao plantão e se não inclui ficha de cliente.",
+                "Uma escola de canto tem um backup recente, mas ninguém nunca tentou abrir os dados que ele contém. A direção quer saber se dá pra recuperar as turmas. Qual resposta vem do teste certo?",
+                "No site de uma oficina de skate, a chave da tabela só deve permitir inserir pedidos na fila. Esse cuidado limita a ___ da integração.",
+                "Uma loja de costura quer saber se está pronta pra acompanhar o catálogo após a publicação. Qual combinação dá evidência de que a equipe consegue detectar e recuperar uma falha?"
+              ]
+            }
+          ],
+          "slug": "proteja-o-projeto-e-prepare-a-recuperacao"
+        },
+        {
+          "nome": "Entregue o site pra quem vai cuidar dele",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Passe os acessos com responsabilidade",
+              "cards": [
+                "Na entrega, confirme quem controla o domínio, a hospedagem e as cobranças. O negócio precisa saber quais contas usar se outra pessoa assumir o projeto.",
+                "Dê acessos individuais e compatíveis com a função. Quem atualiza textos pode não precisar controlar pagamentos ou remover outras contas."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma cafeteria quer trocar a pessoa que cuida do cardápio sem depender de quem criou o site. Que arranjo ajuda?",
+                "A dona de uma loja de tecidos quer saber em nome de quem ficou o domínio. Ela está conferindo a ___ do endereço.",
+                "Numa papelaria, a pessoa do estoque atualiza os produtos. Quem cuida das cobranças é a dona. Qual permissão entrega pra pessoa do estoque?",
+                "Um restaurante vai assumir o site. A equipe quer testar se a gerente atualiza horários antes de retirar o acesso temporário usado na entrega. Organize a passagem.",
+                "Uma sorveteria tem conta no painel do site, mas a cobrança da hospedagem ainda fica numa conta pessoal de quem criou o projeto. O que falta alinhar na entrega?",
+                "O gerente de uma lanchonete foi convidado pro painel. Ele consegue entrar, mas não consegue editar o cardápio, que será sua tarefa. Que ajuste resolve o problema?"
+              ]
+            },
+            {
+              "nome": "Ensine a tarefa e combine o suporte",
+              "cards": [
+                "Um manual curto deve ajudar alguém a fazer a tarefa que aparece na rotina. Inclua como conferir o resultado e o que fazer se algo der errado.",
+                "Suporte tem canal, responsável e cobertura combinada. Corrigir uma falha na entrega e construir uma função nova podem exigir acordos diferentes."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma pizzaria muda os sabores toda sexta. Qual trecho do manual ajuda mais a pessoa que acabou de assumir o cardápio?",
+                "Uma academia combinou que problemas com inscrições serão enviados ao e-mail da equipe responsável pelo site. Esse endereço é o canal de ___.",
+                "Uma barbearia quer saber se o ajudante aprendeu a atualizar os feriados. Qual checagem dá a melhor evidência?",
+                "Uma loja de plantas quer ensaiar a atualização de um preço antes de entregar a tarefa a outra atendente. Organize um exercício com produto fictício em homologação.",
+                "Uma marcenaria recebeu um site de vitrines. Agora quer um painel de estoque. O suporte combinado cobre falhas no site entregue. Como enquadrar o pedido?",
+                "A escola de ioga diz só “quebrou aqui” no canal de suporte. Que pedido ajuda a equipe a investigar sem pedir dados de alunos?"
+              ]
+            },
+            {
+              "nome": "Treino: entregue o site e ensaie um problema",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: o negócio consegue seguir depois da entrega",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma ótica vai trocar de prestador no próximo mês. A equipe edita produtos, mas o domínio está ligado à conta particular do prestador atual. O que precisa entrar na passagem?",
+                "Uma loja de tênis precisa que a equipe se lembre de como cadastrar um modelo e conferir o tamanho na vitrine. A tarefa deve estar descrita no ___.",
+                "Uma distribuidora vai dar a uma funcionária temporária a tarefa de atualizar horários de retirada. A conta atual permite editar cobranças. Qual entrega faz sentido?",
+                "Uma oficina de motos quer que a recepção saiba atualizar o texto de retirada sem ajuda externa. Organize um teste de entrega.",
+                "Uma peixaria entregou o site e combinou suporte pra falhas de contato. O botão que funcionava deixou de abrir a conversa. Qual relato ajuda a acionar o atendimento?",
+                "Uma academia recebeu a página de modalidades com contato. Agora pede pagamentos online. Que resposta preserva o acordo de suporte?",
+                "Uma locadora de brinquedos vai ficar com o painel após a entrega. A equipe quer conferir operação e suporte antes de encerrar o acesso temporário do prestador. Organize a passagem.",
+                "O salão quer publicar horários de feriado sem chamar o prestador. No teste, a gerente salva o horário e vê a alteração na prévia, mas não sabe se o público já recebeu a mudança. O que acrescentar ao manual?",
+                "Uma escola de artes quer saber se a hospedagem continuará ativa após a entrega. Além de testar a página, precisa definir quem cuida da ___.",
+                "Na entrega de uma confeitaria, a equipe já tem acesso individual, mas ainda não enviou um pedido de teste nem sabe a quem relatar uma falha. Qual fechamento completa a passagem?"
+              ]
+            }
+          ],
+          "slug": "entregue-o-site-pra-quem-vai-cuidar-dele"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1757 @@
+{
+  "trilha": "video-e-conteudo-com-ia",
+  "secao": {
+    "numero": 1,
+    "nome": "Fundamentos"
+  },
+  "unidades": [
+    {
+      "nome": "Ganchos que despertam atenção",
+      "licoes": [
+        {
+          "nome": "O que é um gancho?",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Gancho é o elemento inicial de um conteúdo que desperta a atenção do público e apresenta um motivo para continuar assistindo.",
+            "Um gancho pode ser uma pergunta, uma situação interessante, uma demonstração visual ou a apresentação de um problema.",
+            "O Papo avisa: chamar atenção é importante, mas entregar aquilo que você prometeu é ainda mais."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a principal função de um gancho?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar todos os detalhes do conteúdo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Despertar atenção e incentivar a continuidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Solicitar uma compra imediatamente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O gancho apresenta um motivo para continuar assistindo. Os detalhes podem ser desenvolvidos ao longo do vídeo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O elemento inicial que desperta a atenção do público é chamado de ___.",
+              "opcoes": [
+                "gancho",
+                "legenda",
+                "transição"
+              ],
+              "resposta": "gancho",
+              "explicacao": "O gancho introduz o conteúdo de maneira interessante e relevante."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual gancho é mais adequado para um vídeo sobre agendamento online?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Olá, hoje vamos conversar sobre tecnologia."
+                },
+                {
+                  "id": "b",
+                  "texto": "Este vídeo apresenta algumas ferramentas digitais."
+                },
+                {
+                  "id": "c",
+                  "texto": "Veja como marcar um horário na barbearia sem precisar trocar várias mensagens."
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa alternativa apresenta uma situação específica e um benefício compreensível."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de um gancho começando pelo objetivo do vídeo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Escrever uma abertura interessante"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar o objetivo do conteúdo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolher uma informação relevante para o público"
+                },
+                {
+                  "id": "d",
+                  "texto": "Conferir se o vídeo entrega o que a abertura promete"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "O gancho deve nascer do objetivo do conteúdo e apresentar uma promessa que possa ser cumprida."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual característica torna um gancho inadequado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Prometer uma informação que não aparece no vídeo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentar uma pergunta relevante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Demonstrar uma funcionalidade real"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma promessa não cumprida pode frustrar o público e prejudicar a credibilidade do criador."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um bom gancho combina atenção e ___.",
+              "opcoes": [
+                "exagero",
+                "relevância",
+                "complexidade"
+              ],
+              "resposta": "relevância",
+              "explicacao": "Chamar atenção sem apresentar algo relevante pode atrair visualizações que não correspondem ao objetivo do conteúdo."
+            }
+          ]
+        },
+        {
+          "nome": "Tipos de ganchos",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um gancho de curiosidade apresenta uma pergunta ou informação que será desenvolvida durante o vídeo.",
+            "Um gancho de problema mostra uma dificuldade conhecida pelo público. Um gancho de benefício apresenta uma melhoria possível.",
+            "Um gancho visual utiliza imagens, movimentos ou demonstrações para despertar atenção. Diferentes tipos podem ser combinados."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual alternativa representa um gancho de curiosidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conheça os planos da nossa agência."
+                },
+                {
+                  "id": "b",
+                  "texto": "Nosso catálogo possui diversas funcionalidades."
+                },
+                {
+                  "id": "c",
+                  "texto": "Você sabe por que alguns formulários são abandonados antes do envio?"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A pergunta desperta curiosidade sobre uma explicação que poderá ser apresentada durante o vídeo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um gancho que apresenta uma dificuldade do público é chamado de gancho de ___.",
+              "opcoes": [
+                "problema",
+                "edição",
+                "autoridade"
+              ],
+              "resposta": "problema",
+              "explicacao": "Esse tipo de gancho parte de uma dificuldade que o conteúdo pretende explorar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual abertura utiliza principalmente um gancho visual?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma narração explicando a história da empresa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma demonstração imediata de um catálogo funcionando"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma apresentação escrita sobre os serviços disponíveis"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Mostrar o funcionamento da solução utiliza a imagem e a ação para despertar atenção."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a escolha de um gancho baseado no público.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Escolher o tipo de gancho"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar o público"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criar a abertura"
+                },
+                {
+                  "id": "d",
+                  "texto": "Identificar o assunto relevante para esse público"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Conhecer o público e o assunto ajuda a escolher um tipo de abertura adequado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual frase representa um gancho de benefício?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aprenda a organizar seus produtos em um catálogo digital."
+                },
+                {
+                  "id": "b",
+                  "texto": "Você conhece a origem dos catálogos digitais?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sua equipe recebe perguntas repetidas sobre produtos?"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa frase apresenta diretamente uma habilidade ou melhoria que o público poderá obter."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um gancho visual utiliza elementos como imagens e ___.",
+              "opcoes": [
+                "contratos",
+                "orçamentos",
+                "movimentos"
+              ],
+              "resposta": "movimentos",
+              "explicacao": "Movimentos e imagens podem comunicar uma ideia antes mesmo da apresentação verbal."
+            }
+          ]
+        },
+        {
+          "nome": "Criando ganchos para diferentes públicos",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "O mesmo assunto pode receber diferentes ganchos dependendo de quem está assistindo.",
+            "Um empresário pode se interessar pelos benefícios de um site. Um estudante de programação pode preferir entender como o site foi desenvolvido.",
+            "Crie diferentes versões da abertura e compare seus resultados em condições semelhantes. Não existe um gancho universalmente perfeito."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você quer apresentar um sistema de agendamento para donos de barbearias. Qual gancho é mais direcionado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aprenda os fundamentos da programação web."
+                },
+                {
+                  "id": "b",
+                  "texto": "Veja como seus clientes podem consultar horários disponíveis pelo celular."
+                },
+                {
+                  "id": "c",
+                  "texto": "Conheça diferentes linguagens utilizadas em sistemas modernos."
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Esse gancho apresenta uma funcionalidade relevante para a rotina dos donos de barbearias."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A escolha da abertura deve considerar os interesses do público-___.",
+              "opcoes": [
+                "alvo",
+                "interno",
+                "geral"
+              ],
+              "resposta": "alvo",
+              "explicacao": "O público-alvo representa o grupo de pessoas para o qual o conteúdo foi planejado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual gancho seria mais adequado para estudantes interessados em inteligência artificial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conheça as condições comerciais do nosso serviço."
+                },
+                {
+                  "id": "b",
+                  "texto": "Contrate uma solução digital para sua empresa."
+                },
+                {
+                  "id": "c",
+                  "texto": "Veja como transformar uma ideia em um primeiro roteiro utilizando IA."
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Esse gancho apresenta uma experiência de aprendizagem alinhada aos interesses dos estudantes."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um teste de duas versões de gancho.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar os indicadores disponíveis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar duas aberturas diferentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir o público e o objetivo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Testar as versões em condições semelhantes"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a"
+              ],
+              "explicacao": "Defina o objetivo, prepare as versões, realize o teste e analise os resultados considerando suas limitações."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma abertura obteve mais visualizações, mas o público abandonou rapidamente o vídeo. Qual hipótese merece investigação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O gancho pode não estar alinhado ao conteúdo apresentado"
+                },
+                {
+                  "id": "b",
+                  "texto": "O vídeo certamente precisa ter uma duração maior"
+                },
+                {
+                  "id": "c",
+                  "texto": "O assunto não possui nenhum público interessado"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma diferença entre a expectativa criada e o conteúdo entregue pode contribuir para o abandono."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um teste isolado não comprova que determinado gancho sempre terá o melhor ___.",
+              "opcoes": [
+                "roteiro",
+                "desempenho",
+                "formato"
+              ],
+              "resposta": "desempenho",
+              "explicacao": "Resultados podem variar conforme o público, a distribuição e as características de cada publicação."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Mestre dos ganchos",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria quer divulgar seu novo cardápio digital. Qual abertura apresenta um benefício concreto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Estamos trazendo novidades tecnológicas."
+                },
+                {
+                  "id": "b",
+                  "texto": "Nossa empresa está entrando em uma nova fase."
+                },
+                {
+                  "id": "c",
+                  "texto": "Agora você pode consultar sabores e preços pelo celular."
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa abertura apresenta uma melhoria específica que os consumidores podem compreender."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O gancho precisa estar alinhado ao ___ apresentado durante o vídeo.",
+              "opcoes": [
+                "conteúdo",
+                "algoritmo",
+                "equipamento"
+              ],
+              "resposta": "conteúdo",
+              "explicacao": "A abertura cria expectativas. O restante do vídeo precisa atender a essas expectativas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual alternativa representa uma promessa inadequada para um vídeo educativo sobre IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aprenda a criar seu primeiro roteiro com IA."
+                },
+                {
+                  "id": "b",
+                  "texto": "Fique rico automaticamente utilizando esta inteligência artificial."
+                },
+                {
+                  "id": "c",
+                  "texto": "Conheça três formas de revisar textos gerados por IA."
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Prometer riqueza automática apresenta um resultado financeiro sem fundamentos e cria expectativas enganosas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o desenvolvimento de uma abertura personalizada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Revisar se a promessa pode ser cumprida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o objetivo do vídeo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conhecer o público"
+                },
+                {
+                  "id": "d",
+                  "texto": "Escrever o gancho"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "d",
+                "a"
+              ],
+              "explicacao": "O objetivo e o público orientam a abertura. A revisão garante coerência entre promessa e entrega."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um vídeo começa mostrando um sistema funcionando antes de explicar como foi desenvolvido. Qual recurso está sendo utilizado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Gancho visual por demonstração"
+                },
+                {
+                  "id": "b",
+                  "texto": "Gancho baseado em depoimento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gancho exclusivamente textual"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A demonstração apresenta o resultado visualmente e pode despertar interesse pela explicação posterior."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma abertura que exagera ou distorce informações pode prejudicar a ___.",
+              "opcoes": [
+                "resolução",
+                "duração",
+                "credibilidade"
+              ],
+              "resposta": "credibilidade",
+              "explicacao": "O público pode perder confiança quando percebe que a abertura não corresponde à realidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você está produzindo um vídeo para iniciantes em programação. Qual linguagem é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma abertura com diversos termos técnicos sem explicação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma abertura simples que apresenta o assunto de forma compreensível"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma abertura genérica que evita mencionar o assunto"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A linguagem deve considerar o conhecimento do público sem esconder o tema apresentado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação caracteriza um clickbait enganoso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar um resultado real no início do vídeo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Fazer uma pergunta que será respondida no conteúdo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Prometer uma revelação que nunca será apresentada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O clickbait enganoso utiliza uma promessa exagerada ou falsa para atrair atenção sem entregar o conteúdo anunciado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a melhoria de um gancho com desempenho abaixo do esperado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Criar uma versão ajustada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Analisar os resultados disponíveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "Testar e comparar novamente"
+                },
+                {
+                  "id": "d",
+                  "texto": "Identificar uma possível causa"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Analise os dados, formule uma hipótese, ajuste a abertura e avalie o novo resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume a criação de bons ganchos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Despertar atenção com relevância e cumprir a promessa apresentada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar afirmações cada vez mais exageradas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Repetir a mesma abertura em todos os conteúdos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Um bom gancho conecta atenção, relevância e entrega. O público precisa encontrar aquilo que foi apresentado na abertura."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Retenção e estrutura de conteúdo",
+      "licoes": [
+        {
+          "nome": "Entendendo a retenção",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Retenção é uma forma de acompanhar quanto do conteúdo o público continua assistindo ao longo do vídeo.",
+            "O tempo médio de visualização indica quanto tempo, em média, o público assistiu. Ele pode ajudar a avaliar o desempenho do conteúdo.",
+            "O Papo avisa: o gancho conquista a atenção inicial. O desenvolvimento precisa oferecer motivos reais para continuar assistindo."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que a retenção de público ajuda a analisar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O custo de produção de um vídeo"
+                },
+                {
+                  "id": "b",
+                  "texto": "A permanência do público ao longo do conteúdo"
+                },
+                {
+                  "id": "c",
+                  "texto": "A quantidade de vídeos publicados pelo criador"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A retenção ajuda a compreender como o público permanece assistindo ao longo do vídeo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O tempo médio de visualização mede a duração média em que o conteúdo foi ___.",
+              "opcoes": [
+                "editado",
+                "publicado",
+                "assistido"
+              ],
+              "resposta": "assistido",
+              "explicacao": "Essa métrica informa o tempo médio de consumo do conteúdo conforme os critérios da plataforma."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em um exemplo fictício, um vídeo possui 40 segundos e tempo médio de visualização de 20 segundos. Qual porcentagem da duração esses 20 segundos representam?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "50%"
+                },
+                {
+                  "id": "b",
+                  "texto": "20%"
+                },
+                {
+                  "id": "c",
+                  "texto": "40%"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Divida 20 por 40 e multiplique por 100. O resultado é 50% da duração do vídeo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma análise simples de retenção.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Identificar momentos de possível abandono"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar os indicadores disponíveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "Planejar melhorias para o conteúdo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Investigar o que acontece nesses momentos do vídeo"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Os indicadores ajudam a localizar dificuldades. A análise do conteúdo permite formular hipóteses sobre suas causas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um vídeo recebeu muitas visualizações, mas apresenta baixo tempo médio de visualização. O que isso sugere?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O vídeo necessariamente gerou muitas vendas"
+                },
+                {
+                  "id": "b",
+                  "texto": "O conteúdo precisa obrigatoriamente ser mais longo"
+                },
+                {
+                  "id": "c",
+                  "texto": "O conteúdo atraiu visualizações, mas pode ter dificuldades para manter a atenção"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Visualizações e permanência são indicadores diferentes. É necessário analisar ambos dentro do contexto."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma queda na retenção ajuda a formular uma ___ sobre o conteúdo.",
+              "opcoes": [
+                "garantia",
+                "hipótese",
+                "contratação"
+              ],
+              "resposta": "hipótese",
+              "explicacao": "A queda mostra uma mudança no comportamento do público, mas não revela automaticamente sua causa."
+            }
+          ]
+        },
+        {
+          "nome": "Começo, desenvolvimento e conclusão",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma estrutura simples de vídeo possui três partes: abertura, desenvolvimento e conclusão.",
+            "A abertura apresenta o assunto. O desenvolvimento explica ou demonstra a ideia. A conclusão entrega o resultado principal e pode indicar um próximo passo.",
+            "Cada parte deve contribuir para o objetivo do vídeo. Evite introduções longas e informações que não ajudam o público."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a função principal do desenvolvimento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar informações e desenvolver a ideia principal"
+                },
+                {
+                  "id": "b",
+                  "texto": "Repetir a abertura sem acrescentar informações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar somente a chamada para ação"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O desenvolvimento explica, demonstra ou aprofunda aquilo que foi introduzido na abertura."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A parte que encerra a ideia principal do vídeo é chamada de ___.",
+              "opcoes": [
+                "transição",
+                "introdução",
+                "conclusão"
+              ],
+              "resposta": "conclusão",
+              "explicacao": "A conclusão finaliza o assunto e pode apresentar uma ação relacionada ao conteúdo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um vídeo promete ensinar como criar um catálogo digital. O que deve aparecer no desenvolvimento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma apresentação extensa sobre a história do criador"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma explicação ou demonstração do processo de criação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Somente uma divulgação de serviços comerciais"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O desenvolvimento precisa entregar o conteúdo educativo anunciado no início."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a estrutura básica de um vídeo educativo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar a conclusão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Introduzir o assunto com um gancho"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar ou demonstrar a ideia"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Apresente o assunto, desenvolva a explicação e finalize a ideia principal."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação pode ser retirada de um vídeo sobre agendamento online?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma demonstração de como escolher horários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma explicação sobre a confirmação do agendamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma história longa sem relação com o funcionamento do sistema"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Informações sem relação com o objetivo podem dificultar a compreensão e tornar o conteúdo cansativo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Cada parte do vídeo deve contribuir para seu ___ principal.",
+              "opcoes": [
+                "objetivo",
+                "equipamento",
+                "orçamento"
+              ],
+              "resposta": "objetivo",
+              "explicacao": "Uma estrutura organizada mantém o conteúdo direcionado ao resultado pretendido."
+            }
+          ]
+        },
+        {
+          "nome": "Mantendo o interesse do público",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Manter o interesse exige apresentar informações úteis, desenvolver a ideia e evitar repetições desnecessárias.",
+            "Exemplos visuais, mudanças de enquadramento, demonstrações e legendas podem facilitar a compreensão quando utilizados com propósito.",
+            "Não confunda ritmo com excesso de estímulos. Um vídeo organizado e compreensível pode ser mais adequado do que uma sequência de efeitos sem necessidade."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual recurso pode ajudar a manter o interesse em um vídeo sobre criação de sites?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Repetir a mesma informação em diferentes frases"
+                },
+                {
+                  "id": "b",
+                  "texto": "Adicionar efeitos sonoros continuamente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mostrar exemplos visuais relacionados à explicação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Exemplos visuais ajudam a compreender conceitos e demonstram a aplicação prática do assunto."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Os recursos visuais devem facilitar a ___ do conteúdo.",
+              "opcoes": [
+                "contratação",
+                "compreensão",
+                "cobrança"
+              ],
+              "resposta": "compreensão",
+              "explicacao": "Imagens e movimentos devem contribuir para a mensagem, não apenas decorar o vídeo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um vídeo possui várias pausas longas que não acrescentam significado. Qual melhoria vale testar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Remover as pausas desnecessárias preservando a compreensão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acelerar toda a narração independentemente da clareza"
+                },
+                {
+                  "id": "c",
+                  "texto": "Adicionar uma introdução mais longa"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Remover pausas desnecessárias pode melhorar o ritmo sem comprometer a compreensão."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a revisão do ritmo de um vídeo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Realizar os ajustes necessários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Assistir à versão inicial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir novamente a clareza do conteúdo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Identificar repetições e trechos desnecessários"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Assista ao material, identifique dificuldades, faça ajustes e verifique se o resultado continua compreensível."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação representa uma utilização adequada de legendas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Inserir palavras aleatórias para ocupar a tela"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentar legendas legíveis e sincronizadas com a fala"
+                },
+                {
+                  "id": "c",
+                  "texto": "Exibir textos tão rápidos que dificultam a leitura"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Legendas corretas e legíveis podem melhorar a compreensão e a acessibilidade do conteúdo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um vídeo deve manter um ritmo adequado sem prejudicar sua ___.",
+              "opcoes": [
+                "popularidade",
+                "monetização",
+                "clareza"
+              ],
+              "resposta": "clareza",
+              "explicacao": "Manter o interesse não exige sacrificar a capacidade do público de compreender a mensagem."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Dominando a retenção",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um vídeo fictício possui 60 segundos e tempo médio de visualização de 30 segundos. Qual porcentagem da duração isso representa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "30%"
+                },
+                {
+                  "id": "b",
+                  "texto": "50%"
+                },
+                {
+                  "id": "c",
+                  "texto": "60%"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Trinta dividido por sessenta, multiplicado por 100, corresponde a 50%."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O desenvolvimento precisa entregar aquilo que foi prometido na ___.",
+              "opcoes": [
+                "abertura",
+                "exportação",
+                "publicação"
+              ],
+              "resposta": "abertura",
+              "explicacao": "A coerência entre abertura e desenvolvimento ajuda a manter as expectativas alinhadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um tutorial apresenta uma grande queda de retenção durante uma explicação técnica. Qual ação é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Concluir que o público não gosta de tecnologia"
+                },
+                {
+                  "id": "b",
+                  "texto": "Remover todas as explicações técnicas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Investigar se o trecho pode ser explicado de maneira mais simples"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A dificuldade pode estar relacionada à linguagem ou à estrutura. A métrica indica onde investigar, não uma causa definitiva."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o desenvolvimento de um conteúdo que apresenta um problema e sua solução.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Demonstrar a solução"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentar o problema na abertura"
+                },
+                {
+                  "id": "c",
+                  "texto": "Concluir com o aprendizado principal"
+                },
+                {
+                  "id": "d",
+                  "texto": "Explicar o contexto do problema"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Apresente a dificuldade, contextualize, demonstre uma solução e finalize com o resultado principal."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual afirmação sobre duração de vídeos está correta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A duração adequada depende do assunto, do público e do objetivo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Vídeos mais curtos sempre apresentam melhores resultados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Vídeos mais longos sempre geram maior retenção percentual"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Não existe uma duração ideal para todos os conteúdos. A escolha depende da finalidade e das necessidades do público."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Elementos visuais devem possuir uma ___ dentro da comunicação.",
+              "opcoes": [
+                "mensalidade",
+                "função",
+                "garantia"
+              ],
+              "resposta": "função",
+              "explicacao": "Utilize recursos visuais para explicar, demonstrar, contextualizar ou destacar informações relevantes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um vídeo educativo entrega sua explicação principal rapidamente. O que fazer depois?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Repetir toda a explicação para aumentar a duração"
+                },
+                {
+                  "id": "b",
+                  "texto": "Adicionar informações aleatórias sobre o assunto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Concluir ou complementar com informações realmente úteis"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Depois de cumprir o objetivo, acrescente apenas informações que contribuam para a experiência do público."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Dois vídeos possuem durações diferentes. Qual cuidado deve existir ao comparar o tempo médio de visualização?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Considerar somente qual possui o maior número de segundos assistidos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Considerar também a duração total e as condições de publicação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Presumir que ambos foram assistidos pelo mesmo público"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A duração total e o contexto influenciam a interpretação das métricas. Segundos assistidos não contam toda a história."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma melhoria de conteúdo baseada em indicadores de retenção.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar uma versão ajustada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Comparar os novos indicadores"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar um momento de queda"
+                },
+                {
+                  "id": "d",
+                  "texto": "Investigar possíveis motivos"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "Identifique a dificuldade, formule hipóteses, teste uma melhoria e acompanhe os resultados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual estratégia contribui para uma retenção construída de maneira responsável?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Oferecer informações relevantes com clareza e ritmo adequado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Esconder informações essenciais apenas para prolongar o vídeo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilizar efeitos intensos independentemente do assunto"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A atenção deve ser mantida pela qualidade e relevância do conteúdo, não por promessas vazias ou estímulos desnecessários."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Formatos e estratégias de conteúdo",
+      "licoes": [
+        {
+          "nome": "Conhecendo os formatos de vídeo",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Existem diferentes formatos de conteúdo: tutoriais, demonstrações, histórias, comparações, explicações e conteúdos de entretenimento.",
+            "Talking head é um formato em que uma pessoa fala diretamente para a câmera. Motion graphics utiliza elementos gráficos animados para comunicar ideias.",
+            "Também existem vídeos sem apresentação pessoal, conhecidos como faceless. Eles podem utilizar narração, imagens, animações e gravações de tela."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual formato é mais adequado para ensinar uma pessoa a utilizar determinada ferramenta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Tutorial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Depoimento comercial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentação institucional"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Tutoriais apresentam explicações e etapas que ajudam o público a aprender determinada tarefa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um conteúdo em que o criador não precisa aparecer diante da câmera pode ser chamado de ___.",
+              "opcoes": [
+                "talking head",
+                "faceless",
+                "podcast"
+              ],
+              "resposta": "faceless",
+              "explicacao": "Conteúdos faceless utilizam outros recursos para comunicar a mensagem sem depender da imagem do apresentador."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um vídeo explica um serviço utilizando textos, ícones e elementos gráficos animados. Qual formato está sendo utilizado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Entrevista"
+                },
+                {
+                  "id": "b",
+                  "texto": "Talking head"
+                },
+                {
+                  "id": "c",
+                  "texto": "Motion graphics"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Motion graphics utiliza elementos gráficos em movimento para transmitir informações e ideias."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a escolha de um formato de conteúdo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Planejar a produção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o objetivo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Selecionar o formato adequado"
+                },
+                {
+                  "id": "d",
+                  "texto": "Avaliar o público e os recursos disponíveis"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "c",
+                "a"
+              ],
+              "explicacao": "O formato precisa considerar o objetivo, o público e os recursos disponíveis antes da produção."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia deseja apresentar o funcionamento de seu novo sistema de agendamento. Qual formato é mais diretamente adequado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma história sem relação com os agendamentos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma demonstração do processo de agendamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma entrevista sobre assuntos gerais de tecnologia"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma demonstração permite apresentar o funcionamento da solução de maneira concreta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O formato talking head apresenta uma pessoa falando diretamente para a ___.",
+              "opcoes": [
+                "legenda",
+                "narração",
+                "câmera"
+              ],
+              "resposta": "câmera",
+              "explicacao": "Esse formato utiliza a presença e a comunicação direta do apresentador."
+            }
+          ]
+        },
+        {
+          "nome": "Conteúdo educativo, entretenimento e vendas",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Conteúdo educativo busca ensinar algo. Conteúdo de entretenimento busca divertir ou despertar interesse por uma experiência.",
+            "Conteúdo comercial apresenta produtos, serviços ou benefícios relacionados a uma possível contratação.",
+            "Esses objetivos podem coexistir. Um vídeo pode ensinar algo útil, entreter o público e apresentar um serviço relacionado ao assunto."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual conteúdo possui um objetivo principalmente educativo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um anúncio que apresenta planos de criação de sites"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um tutorial sobre como organizar um catálogo digital"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma história de humor sobre atendimento comercial"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O tutorial possui como objetivo principal ensinar uma habilidade ou processo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um conteúdo que apresenta serviços e incentiva uma possível contratação possui finalidade ___.",
+              "opcoes": [
+                "comercial",
+                "documental",
+                "administrativa"
+              ],
+              "resposta": "comercial",
+              "explicacao": "Conteúdos comerciais ajudam o público a conhecer e avaliar uma oferta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual vídeo combina educação e divulgação comercial de maneira transparente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um anúncio que finge ser uma avaliação independente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma promessa de resultados financeiros garantidos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um tutorial sobre agendamento que apresenta ao final o serviço oferecido pelo criador"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Esse exemplo entrega conhecimento e identifica claramente a oferta comercial."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o planejamento de um conteúdo educativo com finalidade comercial secundária.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Desenvolver a explicação educativa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar uma necessidade do público"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar uma oferta relacionada, quando apropriado"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir o aprendizado que será entregue"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "O conteúdo deve entregar o aprendizado prometido antes de apresentar uma oferta relacionada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia deseja ensinar seus alunos a utilizar seu aplicativo de agendamento. Qual objetivo deve orientar o vídeo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ensinar o processo de utilização"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentar exclusivamente novos planos comerciais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Produzir entretenimento sem explicar o aplicativo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A necessidade apresentada é ensinar os alunos a utilizar determinada funcionalidade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um conteúdo comercial deve comunicar sua oferta com ___.",
+              "opcoes": [
+                "anonimato",
+                "urgência",
+                "transparência"
+              ],
+              "resposta": "transparência",
+              "explicacao": "O público precisa conseguir identificar o caráter comercial do conteúdo e compreender a oferta."
+            }
+          ]
+        },
+        {
+          "nome": "Planejando conteúdo com inteligência artificial",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "A inteligência artificial pode ajudar a encontrar ideias, criar versões de ganchos, organizar roteiros e sugerir formatos de conteúdo.",
+            "Informe o objetivo, o público, o assunto, o tom e as limitações do projeto. Quanto mais relevante for o contexto, mais direcionada poderá ser a resposta.",
+            "O Papo avisa: revise tudo. A IA pode inventar informações, reproduzir ideias genéricas ou sugerir materiais que você não possui autorização para utilizar."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual instrução apresenta contexto suficiente para uma IA sugerir ideias de vídeo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Crie cinco ideias de vídeos educativos para donos de barbearias sobre agendamento online."
+                },
+                {
+                  "id": "b",
+                  "texto": "Crie algum conteúdo interessante."
+                },
+                {
+                  "id": "c",
+                  "texto": "Faça um vídeo que certamente viralize."
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa instrução informa quantidade, público, finalidade e assunto."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Informar o público e o objetivo fornece mais ___ para a inteligência artificial.",
+              "opcoes": [
+                "hospedagem",
+                "contexto",
+                "monetização"
+              ],
+              "resposta": "contexto",
+              "explicacao": "O contexto ajuda a IA a compreender as características do conteúdo solicitado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A IA sugeriu uma estatística sobre vendas que você não conseguiu verificar. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar porque a estatística parece convincente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Modificar o número para parecer mais realista"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar a informação ou removê-la do conteúdo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma informação não verificada pode ser incorreta. Alterar o número não resolve esse problema."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um planejamento de conteúdo com auxílio de IA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Revisar as sugestões produzidas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o objetivo e o público"
+                },
+                {
+                  "id": "c",
+                  "texto": "Selecionar e adaptar uma ideia"
+                },
+                {
+                  "id": "d",
+                  "texto": "Escrever uma instrução contextualizada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Defina o conteúdo desejado, prepare a instrução, revise as sugestões e selecione uma ideia compatível."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA sugeriu utilizar uma gravação de outra pessoa sem autorização. Qual alternativa é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar a gravação porque foi recomendada por IA"
+                },
+                {
+                  "id": "b",
+                  "texto": "Produzir material próprio ou utilizar conteúdo com as permissões necessárias"
+                },
+                {
+                  "id": "c",
+                  "texto": "Modificar a velocidade da gravação para evitar identificação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma sugestão de IA não concede autorização para utilizar o conteúdo de outras pessoas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As sugestões produzidas por inteligência artificial precisam passar por uma ___ humana.",
+              "opcoes": [
+                "exportação",
+                "cobrança",
+                "revisão"
+              ],
+              "resposta": "revisão",
+              "explicacao": "A revisão humana ajuda a verificar informações, qualidade, adequação e possíveis problemas."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Criador de conteúdo inteligente",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de roupas quer ensinar seus clientes a consultar produtos pelo catálogo digital. Qual formato combina melhor com esse objetivo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma entrevista sobre a história da inteligência artificial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um tutorial visual demonstrando a consulta aos produtos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma animação institucional sem mostrar o catálogo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O tutorial visual ensina diretamente a tarefa que os consumidores precisam realizar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A escolha do formato deve considerar o público e o ___ do conteúdo.",
+              "opcoes": [
+                "objetivo",
+                "contrato",
+                "algoritmo"
+              ],
+              "resposta": "objetivo",
+              "explicacao": "O formato é um meio de comunicação. Ele precisa ajudar a atingir a finalidade planejada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você deseja produzir um vídeo educativo sem aparecer diante da câmera. Qual abordagem é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar gravações de outros criadores sem autorização"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar um depoimento falso utilizando um avatar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilizar narração, gravações próprias de tela e elementos gráficos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um conteúdo faceless pode ser produzido com recursos próprios e adequados sem depender da imagem do apresentador."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a produção inicial de um conteúdo digital.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Escolher o formato"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o objetivo e o público"
+                },
+                {
+                  "id": "c",
+                  "texto": "Planejar o desenvolvimento e a conclusão"
+                },
+                {
+                  "id": "d",
+                  "texto": "Criar um gancho relevante"
+                },
+                {
+                  "id": "e",
+                  "texto": "Revisar a coerência do planejamento"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c",
+                "e"
+              ],
+              "explicacao": "O planejamento começa pela finalidade e pelo público. Depois organize o formato, a abertura, o desenvolvimento e a revisão."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual instrução para uma IA produzir sugestões de conteúdo é mais responsável?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Crie ideias originais para o público informado, sem inventar estatísticas ou prometer resultados."
+                },
+                {
+                  "id": "b",
+                  "texto": "Copie exatamente os roteiros dos criadores mais populares."
+                },
+                {
+                  "id": "c",
+                  "texto": "Invente fatos surpreendentes para aumentar as visualizações."
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa instrução estabelece critérios de originalidade, precisão e adequação ao público."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um conteúdo que utiliza uma sequência de acontecimentos para comunicar uma ideia pode adotar o formato de ___.",
+              "opcoes": [
+                "tutorial",
+                "entrevista",
+                "história"
+              ],
+              "resposta": "história",
+              "explicacao": "Histórias organizam acontecimentos em uma narrativa que pode transmitir informações, experiências ou mensagens."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa quer divulgar um serviço, mas o vídeo foi planejado para ensinar uma habilidade sem relação com sua oferta. Qual melhoria faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Adicionar várias chamadas para compra durante a explicação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reavaliar o assunto para alinhar o aprendizado ao objetivo comercial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Retirar o conteúdo educativo e manter apenas frases promocionais"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Um assunto alinhado ao público e à oferta permite combinar educação e divulgação de maneira coerente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um vídeo produzido com auxílio de IA possui uma abertura interessante, mas apresenta informações incorretas. O que deve ser priorizado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar rapidamente para aproveitar a abertura"
+                },
+                {
+                  "id": "b",
+                  "texto": "Adicionar efeitos visuais para melhorar a apresentação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir as informações antes da publicação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A qualidade visual não compensa informações incorretas. A precisão do conteúdo precisa ser preservada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um ciclo de criação e melhoria de conteúdo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Analisar os indicadores disponíveis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Planejar o conteúdo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar melhorias para a próxima produção"
+                },
+                {
+                  "id": "d",
+                  "texto": "Produzir e revisar o vídeo"
+                },
+                {
+                  "id": "e",
+                  "texto": "Publicar o material aprovado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "e",
+                "a",
+                "c"
+              ],
+              "explicacao": "A criação profissional combina planejamento, produção, revisão, publicação e aprendizagem com os resultados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume os fundamentos da criação de conteúdo com IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Produzir a maior quantidade possível de vídeos automaticamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar somente formatos populares sem considerar o público"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conhecer o público, criar ganchos relevantes, entregar valor e revisar a produção"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Parabéns! O Papo avisa: você já conhece os fundamentos da criação de conteúdo. Na próxima seção, vai aprender a transformar ideias em roteiros completos utilizando inteligência artificial."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

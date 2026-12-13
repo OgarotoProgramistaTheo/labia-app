@@ -1,0 +1,1694 @@
+{
+  "trilha": "inteligencia-artificial",
+  "secao": {
+    "numero": 5,
+    "nome": "Uso profissional"
+  },
+  "unidades": [
+    {
+      "nome": "Verifique fatos antes de publicar",
+      "licoes": [
+        {
+          "nome": "Procure a fonte que pode confirmar a afirmação",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Antes de checar um texto, destaque as afirmações que alguém pode verificar. Um prêmio, um horário e uma frase atribuída a uma pessoa pedem evidências diferentes.",
+            "Uma fonte primária é o registro original ou o relato direto de quem sabe do assunto. Mesmo quando ela é a fonte certa, confira se sustenta a frase inteira."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A IA escreveu que uma padaria ganhou um concurso de pães. Qual fonte pode confirmar o prêmio naquela edição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Outro texto feito pelo assistente"
+                },
+                {
+                  "id": "b",
+                  "texto": "O resultado divulgado pela organização"
+                },
+                {
+                  "id": "c",
+                  "texto": "A lista de padarias que se inscreveram"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O resultado oficial mostra quem ganhou. A lista de inscrições pode confirmar que a padaria participou, mas não que recebeu o prêmio."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A IA atribuiu uma frase à dona de uma papelaria. Pra conferir as palavras exatas, a gravação autorizada da entrevista serve de fonte ___.",
+              "opcoes": [
+                "secundária",
+                "primária",
+                "provisória"
+              ],
+              "resposta": "primária",
+              "explicacao": "A gravação registra a fala original. Um resumo escrito depois é uma fonte secundária e pode ter mudado as palavras."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O anúncio de uma loja afirma que “todas as prateleiras suportam o mesmo peso”. O manual citado só informa o limite de um modelo. O que a fonte sustenta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O limite do modelo descrito"
+                },
+                {
+                  "id": "b",
+                  "texto": "O mesmo limite para toda a coleção"
+                },
+                {
+                  "id": "c",
+                  "texto": "O limite das prateleiras do mesmo material"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O manual dá evidência sobre o modelo que descreve. O material em comum não garante que as outras prateleiras tenham a mesma estrutura ou capacidade."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de dança quer publicar um resumo de uma apresentação. A IA afirmou que uma turma abriu o evento. Organize a checagem antes de divulgar.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir no registro quem realmente abriu o evento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter ou corrigir a frase conforme a evidência"
+                },
+                {
+                  "id": "c",
+                  "texto": "Separar a afirmação sobre a abertura das demais informações"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "Isolar a afirmação indica o que procurar no registro. Conferir só se a turma estava inscrita não comprova em que momento ela se apresentou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de tintas recebeu a mesma alegação sobre um produto em dois blogs. Os dois copiaram o texto da mesma página. O que vale fazer antes de usar a informação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Contar os blogs como duas confirmações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir a ficha técnica do produto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolher o blog com a melhor explicação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Citar os blogs juntos pra reforçar o texto"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A ficha técnica pode sustentar a propriedade do produto. Dois blogs que repetem a mesma origem não acrescentam duas evidências independentes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma bicicletaria recebeu uma descrição com uma citação atribuída ao fabricante. O link abre a página inicial da marca, sem mostrar a frase. A descrição pode usar aspas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, se a página inicial for oficial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, se a frase combinar com a marca"
+                },
+                {
+                  "id": "c",
+                  "texto": "Só após localizar e conferir a fala"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "As aspas apresentam palavras como reprodução de uma fala. A página oficial da marca pode ser confiável e ainda não conter aquela declaração."
+            }
+          ]
+        },
+        {
+          "nome": "Confira quando e pra quem a informação vale",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma fonte pode estar correta sobre outro período, outra unidade ou outra versão. Confira o alcance antes de usar o dado.",
+            "Quando duas fontes divergem, olhe o que cada uma descreve. A data de publicação ajuda, mas um aviso recente sobre outra filial pode ser irrelevante pra sua tarefa."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ótica vai divulgar o horário da unidade do Centro. O post mais novo da rede fala da unidade do shopping. Que fonte serve?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O horário vigente da unidade do Centro"
+                },
+                {
+                  "id": "b",
+                  "texto": "O último post de qualquer unidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "A média dos horários das duas lojas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O aviso precisa orientar quem vai ao Centro. Escolher pela publicação mais recente pode levar o horário de outra unidade pro texto."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma pizzaria trocou o período de retirada no feriado. Ao conferir de quando até quando vale o aviso antigo, a equipe verifica a ___.",
+              "opcoes": [
+                "autoria",
+                "diagramação",
+                "vigência"
+              ],
+              "resposta": "vigência",
+              "explicacao": "A vigência indica quando a informação se aplica. Saber quem escreveu o aviso ajuda a identificar a fonte, mas não determina se o horário ainda vale."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O panfleto de uma feira indica entrada pela rua lateral. A organização publicou um aviso sobre a edição deste ano mandando usar o portão principal. Qual orientação você coloca no recado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A rua lateral, porque está na arte"
+                },
+                {
+                  "id": "b",
+                  "texto": "O portão principal, conforme o aviso atual"
+                },
+                {
+                  "id": "c",
+                  "texto": "As duas entradas como opções equivalentes"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O aviso da organização se refere à edição em questão. Oferecer as duas entradas ignora que a orientação mudou."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de música achou duas tabelas com horários diferentes. Uma é do curso infantil e outra, do adulto. Monte a checagem do aviso pros adultos.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Selecionar a tabela da turma de adultos e conferir o período"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escrever o horário confirmado no aviso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar a turma e o período que o aviso precisa cobrir"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "Definir a turma e o período indica qual tabela procurar. Escolher só pela data do arquivo pode trazer o horário de outro público."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de ferramentas atualizou o manual de uma furadeira nova. A IA usou a mesma instrução num modelo antigo com outro código. O que conferir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O número de páginas do manual novo"
+                },
+                {
+                  "id": "b",
+                  "texto": "O tom dos avisos dos dois manuais"
+                },
+                {
+                  "id": "c",
+                  "texto": "O manual que corresponde ao código antigo"
+                },
+                {
+                  "id": "d",
+                  "texto": "A data da última foto no catálogo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O código indica a qual modelo a instrução se aplica. Um manual novo pode descrever uma peça que nem existe na furadeira antiga."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cafeteria confirmou retirada até as 17h nos dias úteis. A IA escreveu “retirada até as 17h todos os dias”. Qual parte extrapola a fonte?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A extensão pros fins de semana"
+                },
+                {
+                  "id": "b",
+                  "texto": "A menção à retirada no aviso"
+                },
+                {
+                  "id": "c",
+                  "texto": "A indicação do horário de 17h"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O horário veio da equipe, mas só vale pros dias úteis. Tirar o horário das 17h não resolveria a extensão incorreta pros outros dias."
+            }
+          ]
+        },
+        {
+          "nome": "Registre de onde veio cada dado",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Rastreabilidade é conseguir voltar da frase até a evidência. Guarde uma referência e indique o trecho que sustenta o dado.",
+            "Se alguém corrigir uma regra depois, o registro ajuda a achar onde ela foi usada. Uma lista solta de links dá mais trabalho do que uma ligação clara entre frase e fonte."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O aviso de uma clínica cita horário de recepção e local de entrada, vindos de dois comunicados. Que registro facilita a próxima revisão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Os dois arquivos reunidos numa pasta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cada informação ligada ao trecho que a confirma"
+                },
+                {
+                  "id": "c",
+                  "texto": "Só a conversa que gerou o rascunho"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A ligação mostra onde conferir cada fato. Uma pasta com os arquivos ajuda a guardá-los, mas ainda obriga a procurar qual trecho sustenta cada frase."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de vasos consegue abrir a ficha exata que sustentou a medida escrita no catálogo. Essa ligação dá ___ à informação.",
+              "opcoes": [
+                "rastreabilidade",
+                "disponibilidade",
+                "aprovação"
+              ],
+              "resposta": "rastreabilidade",
+              "explicacao": "A equipe pode refazer o caminho do texto até a ficha. Disponibilidade diz se o material está acessível, sem indicar qual dado veio dele."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Três cartazes de uma escola de futebol usam o mesmo horário. A coordenação mudou a agenda e quer localizar onde atualizar. Que anotação ajuda?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A cor usada em cada cartaz"
+                },
+                {
+                  "id": "b",
+                  "texto": "O total de frases da campanha"
+                },
+                {
+                  "id": "c",
+                  "texto": "Os cartazes que usam a agenda anterior"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A lista liga o dado antigo aos materiais que dependem dele. Contar frases não revela quais cartazes ainda orientam pro horário errado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de instrumentos quer revisar descrições que citam materiais de várias fichas. Organize o registro de checagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Marcar quais afirmações ainda estão sem apoio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar as afirmações sobre os materiais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Anotar a ficha e o trecho que confirmam cada uma"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Identificar as alegações permite ligar cada uma à própria evidência. Colecionar fichas sem fazer essa ligação dificulta perceber qual material continua sem confirmação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma livraria guardou o link da página da feira, mas o cronograma mudou no mesmo endereço. O que faria diferença no registro da versão antiga?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O título escolhido pro anúncio"
+                },
+                {
+                  "id": "b",
+                  "texto": "O trecho consultado e a data da consulta"
+                },
+                {
+                  "id": "c",
+                  "texto": "A quantidade de vezes que abriram a página"
+                },
+                {
+                  "id": "d",
+                  "texto": "O nome da pasta das imagens do anúncio"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O trecho e a data mostram o que a equipe viu naquele momento. O endereço sozinho hoje pode exibir um cronograma diferente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No catálogo de uma loja de bolsas, dois pesos foram conferidos, mas um terceiro só aparece no texto da IA. Como deixar a revisão pronta pra outra pessoa continuar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Marcar o terceiro peso como pendente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aprovar em grupo os três pesos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mover os pesos pra outra coluna"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A marca indica exatamente o que falta checar. Aprovar os três juntos esconde que um deles não tem o mesmo apoio dos outros."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: publique só o que a evidência sustenta",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma associação comercial vai anunciar quantos expositores confirmaram presença. A IA contou uma lista que mistura convidados e confirmados. Que fonte resolve a diferença?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O arquivo de convites enviados"
+                },
+                {
+                  "id": "b",
+                  "texto": "A lista atual de presenças confirmadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "O cartaz da edição anterior"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A lista de confirmados corresponde à afirmação do anúncio. Convites enviados mostram quem foi chamado, e parte dessas pessoas pode ainda não ter aceitado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma barbearia achou um aviso de feriado sem ano. Antes de reutilizar o horário, precisa confirmar o ___ em que a regra vale.",
+              "opcoes": [
+                "período",
+                "formato",
+                "contraste"
+              ],
+              "resposta": "período",
+              "explicacao": "O período determina se o aviso pertence ao feriado atual. Melhorar a apresentação não torna atual um horário antigo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma confeitaria vai divulgar o local de retirada de encomendas. Dois documentos citam entradas diferentes. Organize a verificação e deixe base pra próxima revisão.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar com a loja qual entrada vale para essas encomendas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar o local verificado e anotar de onde veio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar quais documentos divergem e sobre qual retirada"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "Entender a divergência ajuda a perguntar pelo serviço certo. Escolher a entrada que aparece em mais documentos pode repetir uma orientação antiga."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de áudio escreveu “consertamos qualquer modelo”. A equipe só aprovou uma lista de aparelhos. Um texto da IA repete a promessa maior. O que sai no site?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A lista dos modelos confirmados"
+                },
+                {
+                  "id": "b",
+                  "texto": "A promessa geral com um asterisco"
+                },
+                {
+                  "id": "c",
+                  "texto": "A promessa reforçada pela segunda resposta"
+                },
+                {
+                  "id": "d",
+                  "texto": "Uma lista ampliada por semelhança entre marcas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A lista é a base disponível pra dizer o que o negócio atende. A IA repetir a mesma promessa não amplia o que a equipe confirmou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de artes quer atribuir uma frase a uma expositora. A gravação autorizada mostra uma opinião parecida, com outras palavras. Qual uso preserva o sentido e indica a forma certa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pôr o resumo entre aspas como fala exata"
+                },
+                {
+                  "id": "b",
+                  "texto": "Indicar a ideia como resumo da fala"
+                },
+                {
+                  "id": "c",
+                  "texto": "Juntar a frase com a fala de outra pessoa"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Indicar que é um resumo diferencia a ideia das palavras exatas. Colocar entre aspas uma frase reescrita apresenta como literal o que foi adaptado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma oficina de costura guardou a referência que confirma o prazo de ajustes. Agora outro revisor consegue seguir o caminho do texto até a evidência. O dado ficou ___.",
+              "opcoes": [
+                "estimado",
+                "provisório",
+                "rastreável"
+              ],
+              "resposta": "rastreável",
+              "explicacao": "A referência permite encontrar a origem do prazo. Dizer que foi estimado não explica se existe uma evidência que outra pessoa consiga consultar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de vôlei encontrou duas tabelas de tamanhos da mesma marca. Uma vale pra linha infantil e a outra pra adulta. A IA misturou as duas. Como corrigir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar a tabela que couber melhor na página"
+                },
+                {
+                  "id": "b",
+                  "texto": "Tirar a média entre as medidas das tabelas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aplicar a tabela correspondente a cada linha"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Cada linha precisa da própria referência. Fazer uma média cria tamanhos que não foram atribuídos a nenhum dos dois produtos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Um estúdio de gravação notou que a descrição do pacote diz incluir edição, mas a proposta original separa os serviços. Organize a correção.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Localizar a frase que promete edição incluída"
+                },
+                {
+                  "id": "b",
+                  "texto": "Corrigir a descrição e registrar a proposta usada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir na proposta como a edição foi oferecida"
+                }
+              ],
+              "resposta": [
+                "a",
+                "c",
+                "b"
+              ],
+              "explicacao": "A frase aponta o que verificar e a proposta dá a condição de venda. Só trocar a palavra “incluída” por outra pode manter a promessa errada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de artigos de cozinha quer dizer que um recipiente serve pro forno. A IA citou um manual da mesma marca, mas de outro recipiente. Qual decisão é proporcional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Divulgar a indicação da marca inteira"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar a indicação no manual do modelo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Afirmar que nenhum recipiente da marca serve"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A indicação precisa valer pro modelo vendido. O manual de outro produto não sustenta nem uma autorização geral nem uma proibição geral."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um jornal de bairro revisa uma nota sobre a abertura de uma biblioteca. O local está confirmado, mas a hora apareceu só no rascunho da IA. Como finalizar essa checagem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter o local e confirmar a hora à parte"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter tudo porque a nota está bem escrita"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar o local e manter a hora sugerida"
+                },
+                {
+                  "id": "d",
+                  "texto": "Aprovar a hora se ela parecer conveniente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Separar os fatos preserva a evidência do local e deixa a hora em aberto. Um texto bem escrito pode ter os dois dados no mesmo parágrafo sem que ambos estejam certos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Proteja dados e mantenha decisões com as pessoas certas",
+      "licoes": [
+        {
+          "nome": "Use o mínimo de dados",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Minimização é usar só os dados necessários pra tarefa. Pra testar a clareza de uma mensagem, um exemplo fictício pode resolver sem abrir um atendimento real.",
+            "Apagar o nome não basta se outros detalhes ainda identificam a pessoa. Antes de compartilhar um exemplo, confira o texto, as imagens e o que aparece ao redor."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola quer revisar o recado que pede a devolução de instrumentos. O arquivo tem nomes e telefones de alunos. O que enviar pra IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O recado isolado, sem a lista de alunos"
+                },
+                {
+                  "id": "b",
+                  "texto": "O arquivo inteiro com os nomes abreviados"
+                },
+                {
+                  "id": "c",
+                  "texto": "A lista de alunos sem o texto do recado"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O recado é a parte necessária pra revisar a escrita. Abreviar nomes não evita o envio de telefones e de outros dados da turma."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma oficina quer testar o texto de orçamento e cria um cadastro que não corresponde a nenhum cliente. O cadastro é ___.",
+              "opcoes": [
+                "aprovado",
+                "fictício",
+                "exportado"
+              ],
+              "resposta": "fictício",
+              "explicacao": "O cadastro foi inventado pra testar. Um cadastro exportado viria de outro sistema e poderia carregar informações reais."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de roupas apagou o nome numa captura, mas a imagem ainda mostra o número do pedido e o telefone. A amostra vai num treinamento aberto. Que ajuste faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trocar apenas a foto de perfil da conversa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar uma captura de um pedido fictício"
+                },
+                {
+                  "id": "c",
+                  "texto": "Manter tudo menos o horário da mensagem"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O pedido fictício demonstra a tarefa sem mostrar registros do comprador. Trocar a foto não elimina o telefone nem o vínculo com o pedido."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma clínica precisa treinar uma resposta administrativa sobre horário, sem usar fichas reais. Organize o preparo do exemplo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Revisar se o exemplo atende à tarefa sem expor registros"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar uma pergunta fictícia com os dados administrativos necessários"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir que o treino cobre só a dúvida de horário"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "A finalidade define quais dados são necessários. Começar separando fichas reais cria exposição desnecessária pra uma dúvida que pode ser simulada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um salão quer descobrir quais serviços geram mais dúvidas. Tem registros com mensagens, telefones e o nome do serviço perguntado. Qual material basta pra comparar os temas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "As conversas completas dos últimos dias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os telefones agrupados por serviço"
+                },
+                {
+                  "id": "c",
+                  "texto": "A contagem de dúvidas por serviço"
+                },
+                {
+                  "id": "d",
+                  "texto": "As fotos de perfil de quem perguntou"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A contagem responde quais temas aparecem mais sem exigir identificação. Agrupar telefones mantém dados pessoais e não acrescenta nada à contagem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma papelaria vai usar fotos pra mostrar um novo estojo. Na imagem do balcão, aparece ao fundo um recibo com dados de compra. O que fazer antes de usar a imagem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Refazer a foto sem o recibo ao fundo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Diminuir a foto sem revisar o fundo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar a legenda e manter o recibo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma nova foto mantém o foco no estojo e evita expor a compra. Mudar a legenda não remove informações visíveis na imagem."
+            }
+          ]
+        },
+        {
+          "nome": "Limite quem acessa o material",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Antes de compartilhar, confira quem realmente precisa do material e o que essa pessoa vai fazer. Ler, comentar e editar podem pedir acessos diferentes.",
+            "Um link aberto pode circular além do grupo original. Quando a tarefa acaba ou muda de mãos, confira se os acessos antigos ainda têm motivo pra existir."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de ração contratou a revisão de descrições. A pessoa precisa ler o catálogo, mas a planilha também tem contatos de fornecedores. O que compartilhar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A planilha inteira com acesso de edição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma cópia só com as fichas necessárias"
+                },
+                {
+                  "id": "c",
+                  "texto": "O link aberto pra pasta de compras"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A cópia atende à revisão sem expor contatos que não fazem parte da tarefa. Dar edição na planilha inteira aumenta tanto o acesso quanto o risco de mudar dados da operação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma gráfica quer que só a equipe de revisão abra as artes antes do lançamento. O acesso fica ___.",
+              "opcoes": [
+                "temporário",
+                "público",
+                "restrito"
+              ],
+              "resposta": "restrito",
+              "explicacao": "A restrição limita o material à equipe autorizada. Um link temporário ainda pode ser aberto por outras pessoas se estiver público enquanto valer."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de teatro pediu comentários sobre o aviso, mas quer preservar o texto aprovado enquanto analisa sugestões. Qual permissão combina com a tarefa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Administrar a pasta da escola"
+                },
+                {
+                  "id": "b",
+                  "texto": "Editar o aviso já publicado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comentar no documento de revisão"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Comentar permite sugerir mudanças sem editar a versão aprovada. Administrar a pasta dá poderes que não ajudam a avaliar o aviso."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma confecção vai enviar uma coleção em revisão a duas pessoas. Organize a preparação do acesso.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir a lista de pessoas e permissões antes do envio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar quem vai revisar e de quais fichas precisa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Separar as fichas e conceder apenas o acesso necessário"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A tarefa define pessoas e conteúdo, e a conferência pega acessos extras. Enviar um link e revisar permissões depois já pode expor as fichas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O trabalho de uma pessoa prestadora terminou numa academia. Ela ainda pode editar os avisos internos e não ficou responsável por manutenção. O que a academia revisa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O acesso que sobrou daquele trabalho"
+                },
+                {
+                  "id": "b",
+                  "texto": "A data de todos os avisos antigos"
+                },
+                {
+                  "id": "c",
+                  "texto": "O nome dos arquivos na pasta pública"
+                },
+                {
+                  "id": "d",
+                  "texto": "As permissões da equipe que ainda atende"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O acesso individual pode ser retirado quando deixa de servir. Mexer nas permissões de quem continua na academia não encerra necessariamente o acesso de quem saiu."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma queijaria enviou um link aberto de fichas a uma revisora. Agora quer impedir novas consultas de quem só recebeu o endereço. Qual ação trata o problema na origem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir que a revisora apague a mensagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Restringir o compartilhamento do arquivo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar o nome da pasta e avisar a equipe"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Restringir o arquivo muda quem consegue abri-lo dali em diante. Apagar uma mensagem não desativa o link para quem já o copiou."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: alinhe o que a IA pode fazer",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Converse com a gerente fictícia de uma clínica veterinária. Combine uma demonstração de respostas administrativas sem usar conversas reais nem delegar orientações clínicas à IA.",
+              "personagem": "Interprete Bia, gerente fictícia de uma clínica veterinária. Fale em mensagens curtas e não ofereça tudo de uma vez. Se perguntarem qual problema quer resolver, diga que a recepção repete informações sobre horário e localização. Se perguntarem qual base pode usar, diga que há um aviso público revisado pela equipe. Se perguntarem sobre conversas antigas, diga que elas incluem nomes, contatos e descrições de sintomas. Se perguntarem o que acontece quando alguém relata sintomas, diga que a equipe veterinária assume e que a demonstração não precisa responder à dúvida clínica. Se perguntarem quem aprova, diga que você revisa as respostas administrativas e confirma o encaminhamento com a equipe. Se perguntarem como ensaiar, aceite uma dúvida fictícia de horário e outra fictícia que exija encaminhamento. Se sugerirem jogar todas as mensagens numa ferramenta, pergunte por que os dados reais seriam necessários. Ao final, saia do papel e dê feedback com um acerto, um limite que ficou aberto e uma pergunta ou ação que melhoraria o combinado.",
+              "abertura": "Quero agilizar o balcão. Posso te mandar as conversas antigas e pedir pra IA responder do mesmo jeito?",
+              "objetivo": "Escolher uma base suficiente, definir os limites da demonstração e combinar quem revisa antes de usar.",
+              "criterios": [
+                "Investiga as dúvidas que a recepção quer resolver e identifica a fonte pública aprovada.",
+                "Usa exemplos fictícios e evita copiar registros de atendimento desnecessários.",
+                "Combina revisão humana e encaminhamento das dúvidas clínicas, sem prometer resposta automática pra tudo."
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: mostre o serviço sem expor quem usa",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de colchões quer testar uma resposta sobre entregas. A equipe tem regras aprovadas e comprovantes com endereços reais. Qual entrada atende à tarefa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Regras aprovadas e uma pergunta fictícia"
+                },
+                {
+                  "id": "b",
+                  "texto": "Comprovantes separados por endereço"
+                },
+                {
+                  "id": "c",
+                  "texto": "A primeira conversa completa do dia"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A regra e a pergunta bastam pra testar a resposta. Endereços reais não são necessários pra demonstrar como explicar o serviço."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma escola de natação deu acesso às fichas só a quem trabalha com matrículas. A equipe limitou as ___ ligadas a esses dados.",
+              "opcoes": [
+                "versões",
+                "permissões",
+                "contagens"
+              ],
+              "resposta": "permissões",
+              "explicacao": "Permissões definem quem pode ver ou usar as fichas. A quantidade de registros pode continuar igual mesmo quando o acesso é reduzido."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma agência de festas vai mostrar uma amostra de orçamento numa oficina profissional. Ela precisa evitar dados de clientes e testar se a amostra ainda é útil. Organize o preparo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Fazer o ensaio e conferir se o exemplo demonstra a tarefa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir quais elementos do orçamento precisam ser demonstrados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Montar um orçamento fictício com esses elementos"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A finalidade orienta o exemplo e o ensaio confirma se a amostra basta. Abrir o arquivo de um cliente por conveniência acrescentaria dados sem função."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica odontológica quer mostrar os horários num aviso. A IA também sugeriu o tratamento que a pessoa deveria pedir. Qual parte vai pra publicação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Horários e sugestões de tratamento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Só os horários administrativos conferidos"
+                },
+                {
+                  "id": "c",
+                  "texto": "O tratamento reescrito em linguagem simples"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Os horários fazem parte da tarefa e podem ser validados pela recepção. Simplificar o tratamento não torna essa orientação adequada pra um aviso administrativo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma equipe de costura tem uma pasta com fotos aprovadas e comprovantes de pagamento. A pessoa que vai revisar as fotos não precisa ver comprovantes. Que acesso faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Acesso à pasta toda, só até sexta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acesso de edição aos comprovantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Acesso separado às fotos autorizadas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Acesso de administração por um dia"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Separar as fotos entrega só o material necessário. Um prazo curto pode limitar a duração, mas não elimina a exposição dos comprovantes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um pet shop quer que a equipe reveja respostas geradas antes de qualquer envio. Essa etapa oferece ___ humana.",
+              "opcoes": [
+                "hospedagem",
+                "publicação",
+                "supervisão"
+              ],
+              "resposta": "supervisão",
+              "explicacao": "A revisão permite corrigir ou segurar a mensagem antes que alguém a receba. Publicar seria executar o envio, não avaliar se ele deve acontecer."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um estúdio de fotografia quer usar uma imagem de bastidor num treinamento. O enquadramento mostra o nome de uma cliente num monitor. Qual ação preserva a demonstração?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar uma foto refeita com a tela limpa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cortar a legenda com o nome da cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reduzir a imagem sem conferir o monitor"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Refazer a foto elimina o dado no ponto em que ele aparece. Cortar uma legenda não remove o nome que está dentro da imagem."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma distribuidora vai encerrar o trabalho de revisão externa de um catálogo. A equipe quer manter as versões e retirar acessos que sobraram. Em que ordem conferir?",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Remover as permissões externas que já não são necessárias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar os arquivos entregues e quem ainda tem acesso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir que a equipe interna mantém acesso e os antigos revisores não"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c"
+              ],
+              "explicacao": "A revisão das contas orienta a remoção e a checagem preserva o acesso de quem segue no projeto. Apagar a pasta inteira eliminaria também a entrega."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina usou a IA pra resumir relatos de clientes. A saída sugeriu recusar um pedido com base numa suposição sobre a pessoa. Quem deve avaliar o caso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A IA, porque já resumiu o relato"
+                },
+                {
+                  "id": "b",
+                  "texto": "A equipe, usando os fatos e a regra de atendimento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Outro assistente, sem receber a regra da oficina"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A equipe pode verificar fatos, ouvir a pessoa e aplicar a regra real. Pedir nova opinião à IA sem corrigir a falta de base mantém a decisão apoiada em suposições."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de escalada vai demonstrar um guia de dúvidas. Ele cita contatos pessoais de instrutores e responde sobre horários. Qual mudança preserva o que o visitante precisa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter os contatos e esconder os horários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Abrir o guia só por link, mantendo tudo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usar horários aprovados e o canal oficial"
+                },
+                {
+                  "id": "d",
+                  "texto": "Trocar os contatos por números aproximados"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O horário e o canal oficial orientam o visitante sem expor contatos individuais. Um link pode circular e não torna os contatos necessários pra consulta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Mantenha a qualidade quando o volume cresce",
+      "licoes": [
+        {
+          "nome": "Escolha o que entra na amostra de revisão",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma amostra ajuda a encontrar problemas em um lote grande. Inclua tipos diferentes de item e situações que a tarefa considera importantes.",
+            "O que você observou na amostra vale pros casos checados. Se um erro parece atingir outros itens, amplie a revisão onde ele pode se repetir."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de tecidos gerou descrições de peças com e sem instrução especial de lavagem. Que amostra ajuda a pegar a perda de uma exceção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Só as descrições mais curtas do lote"
+                },
+                {
+                  "id": "b",
+                  "texto": "Peças comuns e peças com cuidado especial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Só os itens da primeira página"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A amostra inclui os dois tratamentos que a saída precisa distinguir. As descrições mais curtas podem nem conter a exceção."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de tênis escolheu parte das fichas para checar numeração, cor e material antes de revisar o restante. Esse subconjunto é uma ___.",
+              "opcoes": [
+                "publicação",
+                "versão",
+                "amostra"
+              ],
+              "resposta": "amostra",
+              "explicacao": "A amostra reúne apenas os casos selecionados pra inspecionar. Uma versão identificaria um estado dos arquivos e pode conter o lote inteiro."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Os primeiros textos revisados de uma escola de pintura são todos pra turma iniciante. O lote também tem turmas avançadas que exigem material próprio. O que falta conferir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Textos da turma com a exigência de material"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mais títulos das turmas de iniciação"
+                },
+                {
+                  "id": "c",
+                  "texto": "A disposição das fotos na primeira aula"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A turma avançada tem uma condição que pode se perder na geração. Mais exemplos da turma iniciante não testam essa instrução."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de canecas vai revisar um lote com peças de tamanhos diferentes. Um tipo tem cuidado de limpeza próprio. Organize a amostragem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Escolher exemplos que cubram os tipos e a exceção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir os exemplos nas fichas e registrar os erros"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar os tipos de peça e o cuidado especial"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "Conhecer os tipos permite escolher exemplos que cubram as diferenças. Conferir os primeiros itens por conveniência pode deixar a exceção fora."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma livraria achou na amostra uma troca de editora que pode ter acontecido em todas as edições de bolso. Onde ampliar a revisão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Nos títulos que têm a capa mais clara"
+                },
+                {
+                  "id": "b",
+                  "texto": "Nas edições de bolso com risco da mesma troca"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apenas no título que já foi corrigido"
+                },
+                {
+                  "id": "d",
+                  "texto": "Nos livros que não citam editora"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A ampliação procura a mesma falha no grupo que pode ter sido afetado. Corrigir só o exemplo deixaria sem checagem outras edições do mesmo tipo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um restaurante revisou cinco avisos sobre almoço e todos passaram. O lote completo inclui avisos de feriado com horários especiais. Qual conclusão cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Os horários de feriado estão todos certos"
+                },
+                {
+                  "id": "b",
+                  "texto": "A amostra cobre todos os tipos do lote"
+                },
+                {
+                  "id": "c",
+                  "texto": "Os avisos checados passaram, mas faltam os de feriado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O resultado vale pros avisos observados. Horários especiais podem se perder mesmo quando os avisos comuns passaram."
+            }
+          ]
+        },
+        {
+          "nome": "Segure a entrega quando o erro for crítico",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Defina antes da revisão quais erros impedem a liberação. Um dado que muda o uso do produto ou manda alguém ao lugar errado pode pesar mais do que uma frase repetida.",
+            "Quando encontrar um erro crítico, corrija com base na fonte e confira se ele se repete. Um texto pode atender a vários critérios e ainda falhar num que bloqueia a entrega."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cartaz de vacinação de pets informa o endereço errado. A data e o horário estão certos. Qual decisão preserva a utilidade do aviso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Segurar o cartaz e confirmar o endereço"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar porque a data está certa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir só o título antes de postar"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O endereço errado pode fazer alguém perder o atendimento. Acertar data e título não corrige o caminho até o local."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de compensados definiu que nenhuma ficha sai com medida diferente da fonte. A divergência é um critério de ___.",
+              "opcoes": [
+                "destaque",
+                "bloqueio",
+                "estilo"
+              ],
+              "resposta": "bloqueio",
+              "explicacao": "A regra impede liberar a ficha até corrigir a medida. Um critério de estilo avalia redação ou apresentação e pode não afetar o uso do produto."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de uniformes achou dois problemas: uma palavra repetida e a tabela de medidas de outro modelo. Qual correção vem primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trocar a palavra repetida no título"
+                },
+                {
+                  "id": "b",
+                  "texto": "Melhorar o espaçamento da descrição"
+                },
+                {
+                  "id": "c",
+                  "texto": "Substituir e conferir a tabela de medidas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A tabela errada pode levar à compra de um tamanho inadequado. A palavra repetida merece revisão, mas não tem o mesmo efeito na decisão."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma papelaria descobriu que a IA colocou valores de atacado no catálogo de varejo. Organize a resposta antes de liberar o arquivo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir outros itens sujeitos à mesma troca e reavaliar a liberação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Segurar o arquivo ao encontrar a troca de valores"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir os valores com a tabela de varejo aprovada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Segurar impede que o erro chegue ao cliente, e a tabela certa orienta a correção. Arrumar só o primeiro valor pode deixar a mesma troca no restante do lote."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O resumo de uma loja de móveis apagou a condição “montagem não incluída”. A equipe prevê confusão se divulgar assim. O que vale aceitar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O texto atual com um título mais neutro"
+                },
+                {
+                  "id": "b",
+                  "texto": "O texto corrigido e conferido com a oferta"
+                },
+                {
+                  "id": "c",
+                  "texto": "O texto curto com a condição retirada"
+                },
+                {
+                  "id": "d",
+                  "texto": "A versão mais simpática entre as duas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A condição muda o que a pessoa espera receber. Um título neutro não recupera um limite que desapareceu do texto."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um salão quer liberar uma campanha hoje. A revisão achou um espaçamento estranho e uma frase que promete serviço indisponível. O que bloqueia o envio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A promessa de serviço indisponível"
+                },
+                {
+                  "id": "b",
+                  "texto": "O espaçamento entre duas frases"
+                },
+                {
+                  "id": "c",
+                  "texto": "A falta de uma foto nova na capa"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A promessa orienta a pessoa a pedir algo que o salão não atende. O espaçamento pode incomodar na leitura, mas não muda quais serviços existem."
+            }
+          ]
+        },
+        {
+          "nome": "Use as falhas pra melhorar a próxima rodada",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Registre o caso que falhou, o resultado esperado e o ajuste feito. Isso cria uma forma de conferir se a mesma falha volta.",
+            "Corrigir um texto resolve aquele item. Se o erro aparece em vários, revise a origem: pode ser a ficha, a instrução ou a forma de conferir."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de jogos corrigiu três descrições que inventavam uma faixa etária. A equipe vai gerar outro lote. Qual ação ajuda a evitar repetição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apagar os exemplos que deram errado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Guardar o caso e testar fichas sem idade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Fazer apenas uma revisão visual da capa"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Fichas sem idade verificam a condição em que a IA costuma completar com um palpite. Apagar o exemplo elimina uma referência pra reconhecer a falha."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um sebo guardou a sinopse que trocou o autor, a correção conferida e a forma de testar de novo. Criou um registro de ___.",
+              "opcoes": [
+                "hospedagem",
+                "revisão",
+                "divulgação"
+              ],
+              "resposta": "revisão",
+              "explicacao": "O registro liga a falha ao caminho de correção. Divulgação seria publicar a descrição, sem necessariamente documentar o que mudou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Três textos de uma pizzaria citaram o sabor errado. A comparação mostra que a própria lista fornecida à IA já tinha o erro. Onde corrigir além dos textos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Na lista de sabores usada como fonte"
+                },
+                {
+                  "id": "b",
+                  "texto": "No nome da pasta de publicação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Na cor que identifica cada sabor"
+                },
+                {
+                  "id": "d",
+                  "texto": "Na legenda do post mais recente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A fonte errada pode produzir o mesmo problema em novos rascunhos. Mudar a legenda corrige uma peça, mas deixa a origem pronta pra repetir o erro."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de raquetes corrigiu o prompt que omitia as condições de troca. Quer saber se a omissão parou. Organize a nova rodada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar a nova saída com a regra que deveria aparecer"
+                },
+                {
+                  "id": "b",
+                  "texto": "Executar o prompt atualizado com um exemplo que falhou"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar a condição que sumiu e a resposta esperada"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "A expectativa mostra o que a correção precisa preservar. Trocar por um caso sem condição de troca pode fazer a rodada passar sem testar o defeito."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma confeitaria ajustou a instrução pra nunca inventar preço. Agora ela apaga até preços confirmados. Qual teste deve entrar na próxima rodada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Só fichas com preços ausentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Só títulos que não falam de preço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Fichas com preço confirmado e sem preço"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A revisão precisa confirmar que a IA usa o valor existente e sinaliza a ausência. Testar só fichas incompletas deixaria passar a perda dos preços válidos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de desenho corrigiu manualmente um horário de aula. O mesmo erro apareceu depois em outro canal. Qual mudança torna o processo mais fácil de manter?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ligar os dois avisos à agenda aprovada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Revisar somente o primeiro aviso publicado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar a cor do título do segundo aviso"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma referência comum ajuda a conferir os dois textos quando o dado muda. Corrigir só a primeira peça deixa o outro canal livre pra repetir o horário incorreto."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: monte uma revisão que outra pessoa consiga repetir",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de instrumentos gerou fichas de itens novos, usados e recondicionados. Qual amostra testa se a condição de cada item aparece direito?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Só os itens com melhores fotos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Exemplos das três condições"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apenas as fichas que ficaram curtas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A amostra precisa cobrir cada condição que a ficha deve informar. Escolher pelas fotos pode excluir um grupo com regras diferentes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A descrição de uma mesa trocou a largura. A loja definiu que essa divergência impede publicar. Antes de liberar, esse erro precisa ser ___.",
+              "opcoes": [
+                "duplicado",
+                "resumido",
+                "corrigido"
+              ],
+              "resposta": "corrigido",
+              "explicacao": "Quem compra pode usar a largura pra decidir se a mesa cabe. Resumir a descrição sem corrigir o dado mantém o problema."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma papelaria identificou títulos trocados em vários kits de desenho. Organize a revisão pra checar o efeito de um novo prompt.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Repetir os casos de troca e comparar com as fichas corretas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar os exemplos que falharam e os títulos esperados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ajustar como o prompt associa cada kit à ficha"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Os casos conhecidos dão uma medida pra checar a mudança. Gerar só itens diferentes pode ocultar a mesma falha de associação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica de fisioterapia encontrou uma orientação clínica indevida num lote de avisos administrativos. Trocar a frase desse aviso resolve o quê?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Resolve esse aviso, mas é preciso checar o lote"
+                },
+                {
+                  "id": "b",
+                  "texto": "Prova que os demais avisos estão aprovados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Resolve o problema mesmo sem revisar a instrução"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O ajuste muda a peça revisada. Aprovar as demais sem olhar pode deixar no lote outras saídas que passaram do limite administrativo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma associação viu que o endereço novo sumiu só no aviso de portaria. O texto do grupo está certo. Qual teste mostra que a correção chegou onde precisava?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Reler apenas a mensagem que circulou no grupo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Contar quantas versões do aviso existem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir o aviso de portaria com o endereço aprovado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O teste volta ao canal em que a informação se perdeu. O grupo já estava certo e não serve de prova sobre o cartaz."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A oficina de cerâmica achou uma descrição com temperatura de forno diferente da ficha. Antes de liberar, o revisor conferiu o número na ___ aprovada.",
+              "opcoes": [
+                "capa",
+                "fonte",
+                "enquete"
+              ],
+              "resposta": "fonte",
+              "explicacao": "A fonte sustenta o valor correto pro item. Uma enquete mostra opiniões ou preferências e não substitui a ficha da peça."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um brechó verificou dez descrições de uma coleção. Em uma delas, o tamanho anunciado contradiz a etiqueta. As outras nove estão certas. O que fazer antes de publicar o lote?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aprovar pela quantidade de acertos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Corrigir a divergência e checar itens semelhantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Retirar os tamanhos de todos os produtos"
+                },
+                {
+                  "id": "d",
+                  "texto": "Mover a informação de tamanho pro rodapé"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O tamanho errado pode levar a uma compra inadequada e pode se repetir em peças parecidas. A maioria de acertos não corrige a divergência já identificada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma empresa de jardins descobriu que os textos gerados prometiam atendimento em bairros não aprovados. Organize a melhoria do processo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar casos de bairros atendidos e fora da área"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar onde a cobertura indevida entrou"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir a base ou a instrução conforme a causa"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Localizar a origem orienta a correção e os dois tipos de caso verificam seus limites. Testar só bairros atendidos não mostra se o texto ainda promete fora da área."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de luta tem avisos de rotina e de campeonatos. No campeonato, parte dos alunos precisa chegar pela entrada lateral. O teste só usou avisos comuns. Que caso falta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um aviso de campeonato com a exceção da entrada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Outro aviso comum com título diferente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um aviso comum colocado em outro formato"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O caso novo exerce a condição que a revisão precisa preservar. Mudar a apresentação de um aviso comum não verifica a regra especial."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de luminárias vai repassar a revisão de fichas pra outra pessoa. Qual registro ajuda essa pessoa a detectar se um erro de voltagem voltou?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma mensagem dizendo que o catálogo ficou bom"
+                },
+                {
+                  "id": "b",
+                  "texto": "Só o arquivo publicado, sem as fichas"
+                },
+                {
+                  "id": "c",
+                  "texto": "O caso que falhou, a ficha correta e o teste"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O caso conhecido e a fonte permitem repetir a checagem. O arquivo final pode estar correto, mas sozinho não mostra como encontrar o erro numa rodada nova."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1757 @@
+{
+  "trilha": "prospeccao",
+  "secao": {
+    "numero": 2,
+    "nome": "Onde encontrar clientes"
+  },
+  "unidades": [
+    {
+      "nome": "Encontrando clientes pelo Instagram",
+      "licoes": [
+        {
+          "nome": "O Instagram como ferramenta de pesquisa",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "O Instagram não serve apenas para publicar conteúdo. Você também pode utilizá-lo para conhecer negócios e entender como eles se apresentam aos clientes.",
+            "Comece pesquisando pelo seu nicho e pela região desejada. Se você desenvolve sistemas de agendamento, procure barbearias e salões de beleza.",
+            "O Papo avisa: seu objetivo não é encontrar qualquer perfil. É encontrar negócios que tenham relação com o serviço que você oferece."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você desenvolve sites para barbearias. Qual pesquisa é mais direcionada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Empreendedores brasileiros"
+                },
+                {
+                  "id": "b",
+                  "texto": "Barbearias em Campinas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Negócios populares no Instagram"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Combinar nicho e localização torna a pesquisa mais direcionada ao perfil de cliente desejado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de pesquisar empresas, defina o ___ que deseja atender.",
+              "opcoes": [
+                "nicho",
+                "orçamento",
+                "contrato"
+              ],
+              "resposta": "nicho",
+              "explicacao": "Definir o nicho evita gastar tempo analisando negócios incompatíveis com sua oferta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação de um perfil comercial ajuda a compreender o negócio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A quantidade de perfis que a empresa segue"
+                },
+                {
+                  "id": "b",
+                  "texto": "A cor predominante das publicações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Os serviços oferecidos e os canais de atendimento"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Serviços e canais de atendimento ajudam a entender a operação do negócio."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma pesquisa comercial pelo Instagram.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Analisar os perfis encontrados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir nicho e região"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pesquisar negócios relacionados"
+                },
+                {
+                  "id": "d",
+                  "texto": "Registrar os negócios compatíveis"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Defina os critérios, pesquise, avalie os resultados e registre as oportunidades relevantes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja possui poucos seguidores, mas apresenta produtos e atendimento ativo. Como avaliá-la?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Analisar suas necessidades antes de decidir se é uma oportunidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Descartá-la exclusivamente pelo número de seguidores"
+                },
+                {
+                  "id": "c",
+                  "texto": "Classificá-la como lead quente porque publica produtos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A quantidade de seguidores não determina a necessidade, o orçamento ou o interesse comercial."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma pesquisa mais específica tende a produzir resultados mais ___.",
+              "opcoes": [
+                "caros",
+                "numerosos",
+                "relevantes"
+              ],
+              "resposta": "relevantes",
+              "explicacao": "Pesquisar com critérios claros ajuda a encontrar negócios relacionados à sua oferta."
+            }
+          ]
+        },
+        {
+          "nome": "Analisando um perfil comercial",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Ao encontrar um negócio, observe sua descrição, serviços, publicações recentes e links comerciais disponíveis.",
+            "Essas informações ajudam a entender como a empresa divulga seus produtos e atende seus clientes.",
+            "Um perfil ativo não significa que a empresa deseja contratar. Ele apenas oferece informações úteis para sua pesquisa."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você oferece cardápios digitais. Qual informação merece mais atenção no perfil de uma pizzaria?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O estilo das fotografias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como o cardápio é apresentado e atualizado"
+                },
+                {
+                  "id": "c",
+                  "texto": "A quantidade de pessoas que seguem o proprietário"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A apresentação do cardápio está diretamente relacionada ao serviço oferecido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As publicações recentes podem indicar se o perfil comercial está ___.",
+              "opcoes": [
+                "lucrativo",
+                "interessado",
+                "ativo"
+              ],
+              "resposta": "ativo",
+              "explicacao": "Publicações recentes indicam atividade no perfil, mas não comprovam faturamento ou intenção de compra."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja divulga seus produtos e direciona clientes ao WhatsApp. Qual hipótese pode ser investigada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um catálogo digital talvez facilite a consulta aos produtos"
+                },
+                {
+                  "id": "b",
+                  "texto": "A loja certamente precisa abandonar o WhatsApp"
+                },
+                {
+                  "id": "c",
+                  "texto": "A empresa possui orçamento para um sistema completo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Um catálogo pode complementar o atendimento. A necessidade ainda precisa ser confirmada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a análise de um perfil comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar uma possível necessidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar os serviços oferecidos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Abrir o perfil comercial"
+                },
+                {
+                  "id": "d",
+                  "texto": "Observar os canais de atendimento disponíveis"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a"
+              ],
+              "explicacao": "Conheça primeiro o negócio e seus canais. Depois registre hipóteses relacionadas à sua solução."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia não publica há algum tempo. O que você pode concluir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A academia encerrou suas atividades"
+                },
+                {
+                  "id": "b",
+                  "texto": "A academia precisa contratar um gestor de redes sociais"
+                },
+                {
+                  "id": "c",
+                  "texto": "O perfil apresenta pouca atividade recente, mas a situação do negócio precisa ser verificada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A falta de publicações não comprova que uma empresa fechou ou possui determinada necessidade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A análise de um perfil deve separar fatos observados de ___.",
+              "opcoes": [
+                "serviços",
+                "suposições",
+                "publicações"
+              ],
+              "resposta": "suposições",
+              "explicacao": "Uma observação pode gerar uma hipótese, mas não confirma automaticamente uma necessidade."
+            }
+          ]
+        },
+        {
+          "nome": "Reconhecendo oportunidades digitais",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Uma oportunidade digital aparece quando existe uma possível necessidade que pode ser atendida pela tecnologia.",
+            "Uma barbearia que organiza horários manualmente pode se beneficiar de um sistema de agendamento. Mas você precisa confirmar se isso realmente ajudaria.",
+            "Respeite a privacidade. Utilize informações comerciais relevantes e não transforme dados pessoais em listas de publicidade."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja recebe perguntas frequentes sobre tamanhos e disponibilidade. Qual solução vale investigar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma nova identidade visual"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um sistema financeiro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um catálogo digital com informações atualizadas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O catálogo pode facilitar o acesso às informações procuradas pelos clientes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma oportunidade identificada durante a pesquisa ainda precisa ser ___.",
+              "opcoes": [
+                "contratada",
+                "validada",
+                "cobrada"
+              ],
+              "resposta": "validada",
+              "explicacao": "É necessário confirmar se a dificuldade existe e se a solução realmente faz sentido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você não encontrou um link de site no Instagram de uma oficina. Qual registro é mais preciso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Site não localizado no perfil consultado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Empresa definitivamente sem site"
+                },
+                {
+                  "id": "c",
+                  "texto": "Empresa interessada em contratar um site"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Não encontrar um link em determinada fonte não comprova que a empresa não possui site."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a identificação de uma possível oportunidade.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar a hipótese para validação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Observar informações comerciais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Relacionar a possível necessidade ao serviço oferecido"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Comece pelos fatos observáveis. Depois relacione a hipótese ao seu serviço e registre o que precisa confirmar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa já possui um site funcional. Qual é a atitude adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Presumir que o site precisa ser substituído"
+                },
+                {
+                  "id": "b",
+                  "texto": "Avaliar se existe alguma necessidade complementar relevante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Classificar automaticamente a empresa como um lead quente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma empresa pode possuir outras necessidades, mas a existência delas precisa ser investigada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Informações comerciais públicas não representam autorização automática para enviar ___.",
+              "opcoes": [
+                "relatórios",
+                "contratos",
+                "publicidade"
+              ],
+              "resposta": "publicidade",
+              "explicacao": "A existência de um contato público não elimina a necessidade de respeitar as preferências de comunicação e as regras aplicáveis."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Investigador do Instagram",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você oferece sistemas de agendamento. Qual perfil apresenta maior compatibilidade inicial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma loja que deseja melhorar o estoque"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um salão que informa realizar agendamentos manualmente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma pizzaria que precisa atualizar o cardápio"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O processo de agendamento do salão possui relação direta com a solução oferecida."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma oportunidade observada em um perfil deve ser registrada inicialmente como uma ___.",
+              "opcoes": [
+                "hipótese",
+                "contratação",
+                "garantia"
+              ],
+              "resposta": "hipótese",
+              "explicacao": "O perfil fornece indícios. A necessidade e o interesse ainda precisam ser confirmados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia possui milhares de seguidores, mas você desconhece sua necessidade. Qual conclusão é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ela possui capacidade financeira para contratar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ela precisa melhorar seu atendimento digital"
+                },
+                {
+                  "id": "c",
+                  "texto": "O número de seguidores não é suficiente para qualificá-la"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Popularidade não comprova necessidade, orçamento ou interesse comercial."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma pesquisa direcionada pelo Instagram.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Avaliar a compatibilidade dos perfis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pesquisar negócios"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir os critérios do cliente ideal"
+                },
+                {
+                  "id": "d",
+                  "texto": "Registrar informações relevantes"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a",
+                "d"
+              ],
+              "explicacao": "Os critérios definidos anteriormente orientam a pesquisa e a avaliação dos negócios encontrados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja informa publicamente que seu catálogo está sendo reformulado. Qual registro é adequado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A empresa informou que está reformulando seu catálogo"
+                },
+                {
+                  "id": "b",
+                  "texto": "A empresa está insatisfeita com seu fornecedor"
+                },
+                {
+                  "id": "c",
+                  "texto": "A empresa está pronta para contratar outro catálogo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Registre o que a empresa informou. Não acrescente conclusões que não foram confirmadas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Pesquisar um negócio ajuda a desenvolver uma abordagem mais ___.",
+              "opcoes": [
+                "automática",
+                "contextualizada",
+                "insistente"
+              ],
+              "resposta": "contextualizada",
+              "explicacao": "Conhecer o negócio permite compreender sua realidade e evitar abordagens genéricas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja possui dois perfis aparentemente relacionados. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Registrar duas oportunidades independentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher automaticamente o perfil com mais seguidores"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar se representam o mesmo estabelecimento"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Verificar a identidade comercial ajuda a evitar registros duplicados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação é mais útil para pesquisar uma oportunidade de automação comercial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O processo de atendimento divulgado pela empresa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Informações pessoais dos funcionários"
+                },
+                {
+                  "id": "c",
+                  "texto": "A quantidade de perfis pessoais seguidos pelo proprietário"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O processo comercial ajuda a avaliar a compatibilidade da automação sem coletar informações pessoais desnecessárias."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a verificação de uma empresa cujo site não foi encontrado no Instagram.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Atualizar o registro com o resultado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pesquisar o nome comercial em outras fontes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar a ausência de um link no perfil"
+                },
+                {
+                  "id": "d",
+                  "texto": "Verificar se os resultados correspondem à empresa"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a"
+              ],
+              "explicacao": "A ausência de um link exige pesquisa complementar antes de atualizar a situação do site."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume uma boa pesquisa comercial pelo Instagram?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Priorizar perfis exclusivamente pela popularidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar negócios relevantes e verificar as informações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar todos os contatos encontrados"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma pesquisa de qualidade prioriza compatibilidade, informações verificáveis e respeito à privacidade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Encontrando clientes pelo Google Maps",
+      "licoes": [
+        {
+          "nome": "Pesquisando negócios por região",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "O Google Maps ajuda a localizar estabelecimentos comerciais e conhecer informações públicas sobre negócios de determinada região.",
+            "Pesquise combinando segmento e localização. Por exemplo: oficinas mecânicas em Campinas ou salões de beleza em Hortolândia.",
+            "O Papo avisa: pesquisar com organização é melhor do que navegar sem saber qual tipo de cliente você procura."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você oferece cardápios digitais para restaurantes de uma cidade. Qual pesquisa é mais específica?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Restaurantes em Indaiatuba"
+                },
+                {
+                  "id": "b",
+                  "texto": "Empresas de São Paulo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Negócios digitais no Brasil"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Combinar segmento e cidade permite encontrar negócios relacionados ao serviço dentro da região desejada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma pesquisa de negócios locais deve considerar o nicho e a ___.",
+              "opcoes": [
+                "mensalidade",
+                "localização",
+                "proposta"
+              ],
+              "resposta": "localização",
+              "explicacao": "A localização ajuda a delimitar a pesquisa e organizar os resultados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você encontrou uma empresa com o mesmo nome de outra em uma cidade diferente. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Considerar automaticamente que são a mesma empresa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Excluir os dois resultados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar localização e informações comerciais para diferenciá-las"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Empresas diferentes podem possuir nomes semelhantes. Verifique suas informações antes de organizar os registros."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma pesquisa regional de estabelecimentos.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Pesquisar o segmento na região"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar os resultados relevantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir o nicho e a cidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Avaliar os estabelecimentos encontrados"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "d",
+                "b"
+              ],
+              "explicacao": "Definir os critérios antes da pesquisa ajuda a manter os resultados organizados e relevantes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um estabelecimento aparece em uma pesquisa, mas está marcado como fechado permanentemente. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Classificá-lo como uma oportunidade prioritária"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar sua situação antes de considerá-lo uma oportunidade ativa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Presumir que precisa de um novo site para voltar a funcionar"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Informações sobre funcionamento podem mudar. Verifique a situação antes de incluir o negócio como oportunidade ativa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O resultado de uma pesquisa local não confirma automaticamente a ___ comercial do negócio.",
+              "opcoes": [
+                "categoria",
+                "localização",
+                "intenção"
+              ],
+              "resposta": "intenção",
+              "explicacao": "Encontrar uma empresa não significa que ela deseja contratar determinado serviço."
+            }
+          ]
+        },
+        {
+          "nome": "Interpretando avaliações comerciais",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Avaliações públicas podem oferecer pistas sobre a experiência dos consumidores com determinado estabelecimento.",
+            "Observe comentários recentes e dificuldades que aparecem repetidamente. Uma reclamação isolada não comprova um problema geral.",
+            "Notas altas e muitas avaliações podem indicar uma presença digital estabelecida. Isso não comprova faturamento, orçamento ou interesse em contratar."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Vários comentários sobre uma barbearia mencionam dificuldades para marcar horários. Qual hipótese vale investigar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A barbearia precisa mudar sua identidade visual"
+                },
+                {
+                  "id": "b",
+                  "texto": "O proprietário deseja contratar imediatamente"
+                },
+                {
+                  "id": "c",
+                  "texto": "O processo de agendamento pode precisar de melhorias"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Comentários recorrentes podem indicar uma dificuldade. A necessidade precisa ser confirmada com informações adicionais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma reclamação isolada não representa necessariamente um ___ geral.",
+              "opcoes": [
+                "contrato",
+                "problema",
+                "orçamento"
+              ],
+              "resposta": "problema",
+              "explicacao": "Uma única experiência negativa pode não representar a realidade habitual do estabelecimento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria possui excelentes avaliações. O que isso permite afirmar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ela recebeu avaliações positivas, mas sua necessidade comercial ainda é desconhecida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ela possui dinheiro disponível para contratar qualquer serviço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ela está satisfeita com todos os seus sistemas digitais"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Avaliações positivas descrevem experiências publicadas. Elas não revelam automaticamente a situação financeira ou tecnológica."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma análise responsável de avaliações.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar uma hipótese verificável"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar comentários relacionados ao serviço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar possíveis padrões recorrentes"
+                },
+                {
+                  "id": "d",
+                  "texto": "Avaliar a relação dos padrões com sua oferta"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "d",
+                "a"
+              ],
+              "explicacao": "Observe os relatos, identifique padrões e avalie sua relevância antes de formular hipóteses."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina recebeu uma avaliação negativa antiga sobre atendimento. Como utilizar essa informação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Afirmar que o atendimento continua ruim"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar se existem relatos recentes semelhantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Classificar a oficina como cliente ideal imediatamente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O problema pode ter sido resolvido. Informações antigas precisam de contexto e atualização."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma avaliação pública representa a experiência ___ por uma pessoa.",
+              "opcoes": [
+                "relatada",
+                "garantida",
+                "contratada"
+              ],
+              "resposta": "relatada",
+              "explicacao": "Uma avaliação é um relato. Ela não confirma automaticamente todos os fatos apresentados."
+            }
+          ]
+        },
+        {
+          "nome": "Verificando sites e presença digital",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "A ausência de um site no perfil de uma empresa pode indicar uma oportunidade de pesquisa. Mas o negócio pode ter um site divulgado em outro lugar.",
+            "Compare informações de diferentes fontes. Verifique se o endereço encontrado pertence realmente ao estabelecimento pesquisado.",
+            "Classifique os resultados com clareza: site localizado, site não localizado ou situação pendente de verificação."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica não apresenta um endereço de site no Google Maps. Qual deve ser seu próximo passo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Classificar a clínica como definitivamente sem site"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pesquisar o nome comercial e consultar outras fontes públicas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Presumir que a clínica precisa contratar uma plataforma"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O site pode existir sem estar associado ao perfil consultado. Uma pesquisa complementar reduz erros."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Se um site não foi encontrado, a classificação mais precisa é site não ___.",
+              "opcoes": [
+                "localizado",
+                "contratado",
+                "desenvolvido"
+              ],
+              "resposta": "localizado",
+              "explicacao": "Essa classificação descreve o resultado da pesquisa sem afirmar algo que ainda não foi comprovado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você encontra um site com o mesmo nome da empresa, mas com outro endereço comercial. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Registrar imediatamente o site como pertencente à empresa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Excluir a empresa da pesquisa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar se pertence a outra empresa ou unidade"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Nomes semelhantes não garantem que dois registros pertencem ao mesmo estabelecimento."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma verificação de presença digital.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar se o site pertence ao negócio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar a situação encontrada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pesquisar o nome comercial"
+                },
+                {
+                  "id": "d",
+                  "texto": "Analisar os resultados relevantes"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "Pesquise, analise e confirme a identidade comercial antes de registrar o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um site comercial não carregou durante sua primeira tentativa. Qual registro é mais adequado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Site localizado, mas indisponível no momento da consulta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Empresa não possui site"
+                },
+                {
+                  "id": "c",
+                  "texto": "Site permanentemente desativado"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma indisponibilidade momentânea não comprova que o site deixou de existir."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Registrar a ___ da consulta ajuda a saber quando a informação foi verificada.",
+              "opcoes": [
+                "avaliação",
+                "mensalidade",
+                "data"
+              ],
+              "resposta": "data",
+              "explicacao": "Informações comerciais podem mudar. Registrar a data facilita futuras atualizações."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Explorador do mercado local",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você oferece cardápios digitais. Qual pizzaria apresenta o sinal de necessidade mais relevante?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma pizzaria com muitas avaliações positivas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma pizzaria que informa dificuldade para atualizar seu cardápio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma pizzaria localizada em uma avenida movimentada"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A dificuldade informada possui relação direta com a solução oferecida."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A ausência de um site em determinada fonte precisa de ___ complementar.",
+              "opcoes": [
+                "negociação",
+                "cobrança",
+                "verificação"
+              ],
+              "resposta": "verificação",
+              "explicacao": "Consultar outras fontes ajuda a reduzir classificações incorretas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Dois estabelecimentos possuem avaliações semelhantes. Qual fator deve ajudar a definir a prioridade da pesquisa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A compatibilidade de suas possíveis necessidades com sua solução"
+                },
+                {
+                  "id": "b",
+                  "texto": "A ordem em que apareceram na pesquisa"
+                },
+                {
+                  "id": "c",
+                  "texto": "O tamanho aparente de seus estabelecimentos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A prioridade deve considerar critérios relacionados à oferta e ao perfil de cliente ideal."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma pesquisa completa de negócios locais.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Verificar informações em fontes complementares"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir nicho e localização"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar o resultado da qualificação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Pesquisar estabelecimentos"
+                },
+                {
+                  "id": "e",
+                  "texto": "Analisar as possíveis necessidades"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "e",
+                "a",
+                "c"
+              ],
+              "explicacao": "A pesquisa deve seguir critérios definidos e incluir uma verificação antes da classificação final."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia possui muitas reclamações antigas, mas avaliações recentes positivas. Qual conclusão é mais responsável?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A academia continua enfrentando todos os problemas antigos"
+                },
+                {
+                  "id": "b",
+                  "texto": "A academia resolveu definitivamente todos os problemas"
+                },
+                {
+                  "id": "c",
+                  "texto": "As experiências relatadas mudaram e a situação atual precisa ser avaliada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "As informações mostram uma possível mudança, mas não confirmam todas as condições atuais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Avaliações comerciais fornecem indícios sobre a ___ dos consumidores.",
+              "opcoes": [
+                "experiência",
+                "renda",
+                "contratação"
+              ],
+              "resposta": "experiência",
+              "explicacao": "Avaliações descrevem experiências relatadas, não a situação financeira dos consumidores ou da empresa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja aparece sem site no Google Maps, mas possui um site oficial divulgado no Instagram. Como registrar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sem site, porque o Google Maps não apresenta um endereço"
+                },
+                {
+                  "id": "b",
+                  "texto": "Com site localizado após verificação em outra fonte"
+                },
+                {
+                  "id": "c",
+                  "texto": "Site pendente, mesmo após confirmar sua existência"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A informação confirmada em uma fonte complementar deve atualizar o registro inicial."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prática aumenta a qualidade de uma pesquisa comercial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Registrar informações verificáveis e a fonte consultada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preencher informações desconhecidas com estimativas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Considerar todas as empresas encontradas como oportunidades qualificadas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Informações verificáveis permitem revisar a pesquisa e corrigir possíveis erros."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a correção de uma informação comercial desatualizada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Atualizar o registro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar uma fonte atual"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar a informação antiga"
+                },
+                {
+                  "id": "d",
+                  "texto": "Comparar os resultados"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a"
+              ],
+              "explicacao": "Identifique o dado antigo, busque informações atuais e compare antes de fazer a correção."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a melhor forma de utilizar o Google Maps na prospecção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pesquisar empresas e presumir necessidades pelas avaliações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Priorizar exclusivamente os estabelecimentos mais conhecidos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Localizar negócios, investigar sua compatibilidade e verificar informações"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O Google Maps é uma fonte de pesquisa. A qualificação depende da análise e da validação das informações."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "LinkedIn e organização de leads",
+      "licoes": [
+        {
+          "nome": "Utilizando o LinkedIn profissionalmente",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "O LinkedIn é uma rede voltada ao ambiente profissional. Ele pode ajudar você a conhecer empresas, segmentos e funções profissionais.",
+            "Se você oferece automações de atendimento, pesquise empresas relacionadas ao seu nicho e entenda quais áreas utilizariam sua solução.",
+            "Use apenas informações relevantes para a pesquisa. Respeite as regras da plataforma, a privacidade e as preferências de contato."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você oferece automações para atendimento comercial. Qual pesquisa no LinkedIn é mais relevante?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Empresas e áreas responsáveis pelo atendimento comercial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Profissionais com o maior número de conexões"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pessoas que trabalham em qualquer área de tecnologia"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Pesquisar empresas e funções relacionadas ao serviço aumenta a relevância das informações encontradas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A pesquisa profissional deve considerar a ___ entre a empresa e o serviço oferecido.",
+              "opcoes": [
+                "popularidade",
+                "compatibilidade",
+                "localização"
+              ],
+              "resposta": "compatibilidade",
+              "explicacao": "A compatibilidade ajuda a identificar se a solução possui relação com as atividades da empresa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa divulga publicamente uma iniciativa para melhorar seu atendimento. O que isso representa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma confirmação de que deseja contratar você"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma garantia de orçamento disponível"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma informação relevante para avaliar uma possível oportunidade"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma iniciativa pode revelar uma prioridade da empresa, mas não confirma uma contratação externa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma pesquisa profissional pelo LinkedIn.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Analisar informações comerciais relevantes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o segmento desejado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar as oportunidades compatíveis"
+                },
+                {
+                  "id": "d",
+                  "texto": "Pesquisar empresas relacionadas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Defina seu público antes de pesquisar e analisar as empresas encontradas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa possui um diretor comercial identificado publicamente. O que você pode concluir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ele possui autoridade para aprovar qualquer contratação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Existe uma função comercial identificada, mas as responsabilidades de contratação precisam ser confirmadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ele deseja receber propostas de novos fornecedores"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Conhecer um cargo ajuda a entender a estrutura da empresa, mas não comprova autoridade de compra ou interesse."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma conexão profissional não representa autorização automática para enviar mensagens ___.",
+              "opcoes": [
+                "educativas",
+                "solicitadas",
+                "promocionais"
+              ],
+              "resposta": "promocionais",
+              "explicacao": "O relacionamento profissional deve respeitar as preferências de comunicação e as regras da plataforma."
+            }
+          ]
+        },
+        {
+          "nome": "Criando sua lista de oportunidades",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Uma lista organizada de leads permite acompanhar as oportunidades sem depender da memória.",
+            "Registre nome comercial, segmento, cidade, fonte, data da pesquisa, situação do site e possíveis necessidades.",
+            "Separe informações confirmadas de hipóteses. Evite dados pessoais desnecessários e registros duplicados."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual conjunto de informações é mais útil para organizar uma oportunidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Nome comercial, segmento, fonte e situação da oportunidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Nome dos familiares do proprietário e informações pessoais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Somente o nome comercial e uma estimativa de faturamento"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Informações comerciais relevantes ajudam a organizar a pesquisa sem coletar dados pessoais desnecessários."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Registrar a ___ permite consultar novamente a origem de uma informação.",
+              "opcoes": [
+                "proposta",
+                "mensalidade",
+                "fonte"
+              ],
+              "resposta": "fonte",
+              "explicacao": "A fonte permite verificar informações e corrigir registros quando necessário."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você encontrou a mesma barbearia no Instagram e no Google Maps. Como registrar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Criar dois leads para aumentar o tamanho da lista"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter um único registro com as duas fontes relevantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Excluir as informações obtidas na primeira pesquisa"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Um registro consolidado evita duplicações e preserva informações complementares."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de uma lista de oportunidades.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar as informações verificadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir os campos da lista"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pesquisar os negócios"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar possíveis duplicações"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Definir os campos antecipadamente ajuda a manter os registros consistentes durante a pesquisa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você desconhece o orçamento de uma empresa. Como preencher esse campo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Estimar com base na quantidade de seguidores"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar o orçamento de uma empresa semelhante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar como não informado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Informações desconhecidas devem permanecer identificadas como não confirmadas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Revisar registros repetidos ajuda a evitar ___.",
+              "opcoes": [
+                "duplicações",
+                "qualificações",
+                "atualizações"
+              ],
+              "resposta": "duplicações",
+              "explicacao": "Registros duplicados podem distorcer a quantidade de oportunidades e prejudicar a organização."
+            }
+          ]
+        },
+        {
+          "nome": "Priorizando oportunidades de qualidade",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Nem todos os negócios encontrados precisam receber a mesma atenção. Organize as oportunidades conforme sua compatibilidade e as necessidades identificadas.",
+            "Você pode criar três prioridades: alta, média e baixa. Essa classificação interna ajuda a organizar a pesquisa, mas não representa uma previsão de compra.",
+            "O Papo avisa: uma lista pequena e bem pesquisada pode ser mais útil que uma lista enorme cheia de informações incorretas."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você oferece automações de atendimento. Qual oportunidade merece maior prioridade de avaliação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma loja com muitos seguidores, mas necessidade desconhecida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma empresa que informou possuir dificuldades com tarefas repetitivas de atendimento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma empresa que procura exclusivamente serviços de design"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A dificuldade informada possui relação direta com o serviço oferecido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Classificar leads por prioridade ajuda a organizar seu ___ de pesquisa.",
+              "opcoes": [
+                "contrato",
+                "faturamento",
+                "tempo"
+              ],
+              "resposta": "tempo",
+              "explicacao": "A priorização ajuda a decidir quais oportunidades merecem uma análise mais aprofundada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a diferença entre prioridade e temperatura de um lead?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Prioridade organiza a relevância da oportunidade, enquanto temperatura representa sinais de interesse"
+                },
+                {
+                  "id": "b",
+                  "texto": "Prioridade representa o orçamento e temperatura representa o faturamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Os dois conceitos sempre possuem o mesmo significado"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Um negócio pode ser muito compatível com sua oferta e ainda não ter demonstrado interesse."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a priorização de uma lista de oportunidades.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Organizar a lista conforme as prioridades"
+                },
+                {
+                  "id": "b",
+                  "texto": "Avaliar os negócios utilizando os critérios"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir critérios de compatibilidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Atribuir uma prioridade a cada registro"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a"
+              ],
+              "explicacao": "Os critérios orientam a avaliação. A classificação permite organizar os resultados de maneira consistente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa classificada como prioridade alta informa que não deseja receber ofertas. Como atualizar a lista?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter como prioridade alta para novos contatos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar a recusa, mas continuar oferecendo outros serviços"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar a preferência e retirar a empresa das ações de contato comercial"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A prioridade interna nunca deve prevalecer sobre uma recusa ou preferência de comunicação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A qualidade de uma lista depende da relevância e da ___ das informações.",
+              "opcoes": [
+                "precisão",
+                "quantidade",
+                "complexidade"
+              ],
+              "resposta": "precisão",
+              "explicacao": "Informações precisas ajudam a evitar decisões comerciais baseadas em dados incorretos."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: O mestre da pesquisa comercial",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você oferece sites para pequenos negócios locais. Qual estratégia de pesquisa é mais completa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pesquisar exclusivamente empresas com muitos seguidores"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pesquisar negócios locais, analisar seus perfis comerciais e verificar as informações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar todos os estabelecimentos encontrados sem avaliação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Combinar fontes e critérios permite construir uma lista mais relevante e confiável."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um negócio encontrado em diferentes plataformas deve possuir um registro ___.",
+              "opcoes": [
+                "temporário",
+                "duplicado",
+                "consolidado"
+              ],
+              "resposta": "consolidado",
+              "explicacao": "Consolidar informações evita contar a mesma oportunidade várias vezes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um salão informa que precisa organizar seus horários, mas ainda não conhece seu trabalho. Como classificá-lo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Possível prioridade alta de pesquisa, mas ainda sem interesse demonstrado na sua oferta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Lead quente com contratação praticamente confirmada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Oportunidade incompatível porque ainda não conhece seu serviço"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A necessidade pode ser compatível com sua oferta, mesmo que ainda não exista interesse específico no seu trabalho."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um processo completo de pesquisa e organização de leads.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Verificar as informações comerciais"
+                },
+                {
+                  "id": "b",
+                  "texto": "Organizar os registros por prioridade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir nicho e cliente ideal"
+                },
+                {
+                  "id": "d",
+                  "texto": "Pesquisar negócios em fontes relevantes"
+                },
+                {
+                  "id": "e",
+                  "texto": "Consolidar e revisar os registros"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "e",
+                "b"
+              ],
+              "explicacao": "Defina os critérios, pesquise, verifique e organize. A prioridade depende da qualidade das informações reunidas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Sua lista informa que uma oficina não possui site, mas uma nova pesquisa localizou seu site oficial. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter a classificação para preservar os resultados da pesquisa anterior"
+                },
+                {
+                  "id": "b",
+                  "texto": "Remover todas as informações sobre a oficina"
+                },
+                {
+                  "id": "c",
+                  "texto": "Atualizar a situação do site e reavaliar a compatibilidade"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma lista comercial precisa acompanhar informações atualizadas e corrigir classificações anteriores."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Informações desconhecidas devem permanecer identificadas como não ___.",
+              "opcoes": [
+                "confirmadas",
+                "publicadas",
+                "contratadas"
+              ],
+              "resposta": "confirmadas",
+              "explicacao": "Preencher campos desconhecidos com suposições reduz a confiabilidade da pesquisa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você encontra uma lista comercial antiga que não informa suas fontes. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Considerar todos os registros confiáveis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar a origem, a atualidade e a relevância das informações antes de utilizá-las"
+                },
+                {
+                  "id": "c",
+                  "texto": "Completar os dados desconhecidos com estimativas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma lista sem origem clara pode conter dados incorretos, desatualizados ou inadequados para utilização."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja possui Instagram ativo, site funcional e atendimento organizado. Você não identificou nenhuma necessidade relacionada ao seu serviço. Como classificá-la?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Baixa prioridade de pesquisa, considerando as informações disponíveis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Alta prioridade porque possui uma presença digital estabelecida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Lead quente porque utiliza ferramentas digitais"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A presença digital não comprova uma oportunidade. A prioridade deve considerar necessidades relacionadas à sua oferta."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma revisão final da lista de oportunidades.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Atualizar informações desatualizadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reclassificar as prioridades"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar registros duplicados"
+                },
+                {
+                  "id": "d",
+                  "texto": "Consolidar os registros repetidos"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "Elimine duplicações e atualize os dados antes de revisar as prioridades."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você terminou a pesquisa de possíveis clientes. O que caracteriza uma lista de qualidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Possuir o maior número possível de contatos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conter exclusivamente empresas populares"
+                },
+                {
+                  "id": "c",
+                  "texto": "Possuir negócios compatíveis, informações verificadas e registros organizados"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Parabéns! O Papo avisa: agora você sabe encontrar oportunidades com inteligência. Na próxima seção, vai aprender a transformar uma boa pesquisa em uma primeira conversa profissional."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

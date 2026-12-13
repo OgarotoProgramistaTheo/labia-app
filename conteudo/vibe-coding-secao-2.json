@@ -1,0 +1,1727 @@
+{
+  "trilha": "vibe-coding",
+  "secao": {
+    "numero": 2,
+    "nome": "Pedindo do jeito certo"
+  },
+  "unidades": [
+    {
+      "nome": "Transforme pedidos vagos em instruções claras",
+      "licoes": [
+        {
+          "nome": "Dê contexto pra IA decidir menos no escuro",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "“Melhora a página” deixa muita decisão na mão da IA. Conte quem usa a tela e o que essa pessoa tenta fazer ali.",
+            "Um exemplo ajuda quando mostra o comportamento desejado. Se você só gostou de uma parte da referência, diga qual."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina pediu pra deixar a página mais prática. Você descobriu que os clientes ligam porque não sabem se a oficina atende motos. Qual pedido aproveita a descoberta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Deixe a página de serviços mais moderna e fácil de usar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Troque o menu por atalhos e reorganize a página"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mostre no início da página quais veículos a oficina atende, usando a lista aprovada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O pedido leva a informação confirmada até quem procura por ela. Reorganizar o menu pode facilitar a navegação e ainda deixar a dúvida sobre motos sem resposta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A dona de uma papelaria mostrou um site de referência e disse: “Gosto de como dá pra comparar os cadernos”. Que parte da referência vale descrever no pedido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "As fichas exibem tamanho e número de folhas no mesmo lugar"
+                },
+                {
+                  "id": "b",
+                  "texto": "As cores do site de referência devem virar as cores da papelaria"
+                },
+                {
+                  "id": "c",
+                  "texto": "O catálogo deve ter a mesma quantidade de itens da referência"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Campos nas mesmas posições facilitam a comparação. Copiar as cores pode reproduzir o visual sem trazer a facilidade que a dona pediu."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "“Quem acessa são moradores do bairro procurando a farmácia de plantão.” Esse trecho dá ___ ao pedido.",
+              "opcoes": [
+                "contexto",
+                "prazo",
+                "gabarito"
+              ],
+              "resposta": "contexto",
+              "explicacao": "O trecho informa quem chega e o que procura. Ele não diz quando o trabalho precisa ficar pronto, então não é um prazo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Na página de uma loja de tecidos, “amostra” pode significar uma foto ou um retalho enviado pelo correio. A IA escolheu a segunda opção. Que pergunta evita refazer a tela no chute?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A palavra amostra fica melhor no singular?"
+                },
+                {
+                  "id": "b",
+                  "texto": "A loja oferece imagens dos tecidos, retalhos físicos ou os dois?"
+                },
+                {
+                  "id": "c",
+                  "texto": "O botão de amostra deve ficar ao lado do preço?"
+                },
+                {
+                  "id": "d",
+                  "texto": "A página de amostras precisa ter o mesmo fundo do catálogo?"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A resposta define o serviço que a página deve representar. Escolher a posição do botão antes disso só resolve onde vai aparecer uma ação ainda indefinida."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma clínica quer reduzir ligações sobre documentos pra primeira consulta. O site vai usar uma lista aprovada pela recepção. Organize a preparação do pedido à IA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Pedir que a IA apresente a lista confirmada na página da primeira consulta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Anotar a dúvida que gera as ligações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar com a recepção quais documentos entram na lista"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A dúvida define o assunto e a recepção fornece os dados. Pedir uma lista antes dessa confirmação deixaria a IA preencher informações que a clínica ainda não aprovou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de música quer que a IA ajude a escolher entre um filtro por instrumento e uma lista única. Você ainda não sabe como os alunos procuram as aulas. Como formular o pedido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Implemente o filtro porque o catálogo vai crescer"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolha a opção com o visual mais limpo e já aplique no site"
+                },
+                {
+                  "id": "c",
+                  "texto": "Compare os dois caminhos e diga que informações faltam pra escolher"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A comparação ajuda a descobrir o que perguntar antes de implementar. Supor que o catálogo vai crescer já favorece o filtro sem evidência de que ele seria útil hoje."
+            }
+          ]
+        },
+        {
+          "nome": "Especifique a mudança e o que fica como está",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Aponte onde a mudança deve acontecer. Duas telas podem usar o mesmo nome pra coisas diferentes ou compartilhar um componente.",
+            "Se algo já foi aprovado, cite no pedido o que precisa ser preservado. Assim você tem um jeito de conferir se a alteração passou do combinado."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O salão vai trocar a foto de hidratação, que aparece na capa e na lista de serviços. A gerente aprovou a troca só na lista. Qual instrução evita mexer na capa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Use a foto nova em todo lugar que menciona hidratação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Troque a foto no item Hidratação da lista de serviços. Preserve a imagem da capa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Atualize a foto antiga pela nova na pasta de imagens"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Nomear o item e preservar a capa limita a edição. Substituir o arquivo na pasta pode trocar também a imagem da capa se os dois lugares usam o mesmo arquivo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "“Pode mudar a cor do botão, mas mantenha o link atual.” A segunda parte do pedido define uma ___.",
+              "opcoes": [
+                "estimativa",
+                "dependência",
+                "restrição"
+              ],
+              "resposta": "restrição",
+              "explicacao": "Preservar o link limita o que pode ser alterado. Uma estimativa diria quanto trabalho ou tempo o ajuste pode exigir."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de dança usa o mesmo rodapé em todas as páginas. A recepção quer um aviso de feriado só na página de matrícula. Onde pedir a inclusão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Dentro da página de matrícula, fora do rodapé compartilhado"
+                },
+                {
+                  "id": "b",
+                  "texto": "No rodapé compartilhado, abaixo dos horários"
+                },
+                {
+                  "id": "c",
+                  "texto": "Num aviso global que abre ao entrar no site"
+                },
+                {
+                  "id": "d",
+                  "texto": "Na página inicial, com um link para a matrícula"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Colocar o aviso dentro da página limita a exibição à matrícula. Mexer no rodapé compartilhado pode espalhar o aviso por todas as páginas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de óculos pediu pra encurtar apenas o texto de garantia. Antes de publicar, quer ter certeza de que nenhum prazo foi alterado. Organize a revisão.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir se os prazos na nova redação batem com o texto aprovado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Marcar no original os prazos que precisam ficar iguais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir uma redação mais curta que mantenha os prazos marcados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Marcar os dados fixa o que a revisão deve preservar. Confiar só no pedido de encurtar pode deixar passar um número alterado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Na vitrine de uma loja de brinquedos, a cliente pediu que o filtro comece em Todas as idades. A IA também removeu a faixa De 6 a 8 anos. O que entra na entrega?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A remoção da faixa, já que Todas as idades lista os produtos"
+                },
+                {
+                  "id": "b",
+                  "texto": "A seleção inicial nova com todas as faixas ainda disponíveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "O filtro antigo e um aviso explicando a mudança proposta"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Mudar a seleção inicial atende ao pedido sem apagar escolhas existentes. A opção Todas as idades não substitui o filtro específico que ajuda a encontrar brinquedos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um café quer atualizar o cardápio sem mexer nos preços confirmados. A IA encontrou duas listas com valores diferentes. Que instrução é mais segura?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Use os valores que aparecem primeiro no código"
+                },
+                {
+                  "id": "b",
+                  "texto": "Faça uma média entre as duas listas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mantenha a lista com mais itens"
+                },
+                {
+                  "id": "d",
+                  "texto": "Mostre as diferenças e espere a confirmação da lista válida"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "A diferença precisa ser resolvida por quem conhece o cardápio. Uma lista mais completa pode ser antiga e não comprova que os valores estejam valendo."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: descubra o que significa melhorar",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Converse com o dono de uma loja de instrumentos e transforme um pedido vago em uma alteração que dê pra testar.",
+              "personagem": "Interprete Rui, dono fictício de uma loja de instrumentos usados. Responda em mensagens curtas e revele cada fato só quando a pergunta tratar dele. Se perguntarem o que incomoda, conte que clientes não acham os instrumentos usados pelo celular. Se perguntarem onde as pessoas travam, diga que a categoria Usados fica dentro do menu, com o nome Oportunidades. Se perguntarem o que precisa continuar igual, diga que a loja usa o link de contato atual e já aprovou o visual do cabeçalho. Se perguntarem como aceita a entrega, diga que quer abrir a página inicial no celular e chegar à lista de usados por um link com nome claro. Se perguntarem sobre preços, diga que a mudança é na navegação e que os valores já estão corretos. Se a pessoa propuser redesenhar tudo sem investigar, pergunte o que isso mudaria pra quem quer ver os usados. Depois do resumo final ou de uma tentativa clara de fechar o combinado, saia do papel. Dê feedback sobre o que foi descoberto, o que ainda ficou ambíguo e qual pergunta ou ajuste melhoraria o pedido.",
+              "abertura": "Queria dar uma melhorada no site. No celular parece que o pessoal não acha nada.",
+              "objetivo": "Descobrir a tarefa que trava, combinar uma mudança pequena e transformar o aceite em um teste que Rui consiga fazer.",
+              "criterios": [
+                "Investiga o que os clientes procuram e onde o caminho fica confuso antes de sugerir a edição.",
+                "Propõe um acesso claro à lista de usados e registra o que deve ser preservado.",
+                "Combina um teste no celular com ponto de partida, ação e resultado esperado."
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: do pedido solto ao teste de aceite",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma vidraçaria quer “mais pedidos certos”. No balcão, a equipe explica que precisa saber se o serviço é instalação ou troca antes de dar retorno. Que instrução dá à IA um alvo claro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Inclua no formulário a escolha entre instalação e troca"
+                },
+                {
+                  "id": "b",
+                  "texto": "Redesenhe a página de contato pra destacar o formulário"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escreva uma página separada pra cada tipo de vidro"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A escolha registra a informação de que a equipe precisa. Dar destaque ao formulário pode trazer mais envios sem resolver o motivo dos pedidos incompletos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "“No celular, quem toca em Ver modalidades deve abrir a lista de aulas da escola de natação.” Essa frase descreve um critério de ___.",
+              "opcoes": [
+                "cobrança",
+                "aceite",
+                "identidade visual"
+              ],
+              "resposta": "aceite",
+              "explicacao": "A frase define algo que dá pra verificar na entrega. O visual pode ser avaliado também, mas aqui o teste é abrir a lista certa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A dona de uma loja de calçados pediu “um site como o da referência”. O site mostrado tem busca, login e compra online. Qual resposta ajuda a decidir o que entra no projeto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Vou usar o mesmo conjunto de funções e ajustar as cores"
+                },
+                {
+                  "id": "b",
+                  "texto": "Vou fazer a parte visual primeiro e deixo as funções pra depois"
+                },
+                {
+                  "id": "c",
+                  "texto": "Vou assumir que o principal é a compra porque o botão tem destaque"
+                },
+                {
+                  "id": "d",
+                  "texto": "O que você gostou na referência e o que quer que a pessoa consiga fazer aqui?"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "A pergunta separa preferência visual da ação que a loja precisa oferecer. Copiar as funções pode incluir login e pagamento sem que ninguém tenha pedido."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma associação de moradores pediu que o calendário fique fácil de encontrar. A equipe ainda não sabe se o problema está no rótulo ou no lugar do link. Organize uma rodada antes de aprovar a mudança.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Pedir a mudança que responde ao problema observado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir a um morador que encontre a próxima reunião e observar onde ele procura"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir a outro morador que faça a mesma tarefa na versão ajustada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c"
+              ],
+              "explicacao": "A primeira tentativa revela o ponto de dúvida e a segunda verifica a mudança. Alterar rótulo e posição sem observar o uso dificulta saber o que ajudou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de relógios quer colocar a garantia também nas páginas de produto. Ela já aprovou o texto na página de atendimento. Qual acordo reduz a chance de o visitante ver duas regras diferentes?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Gerar uma versão curta por produto com liberdade pra adaptar as condições"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar o texto aprovado também nos produtos e conferir as duas exibições"
+                },
+                {
+                  "id": "c",
+                  "texto": "Manter a garantia onde está e acrescentar espaço nos produtos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Usar o texto aprovado mantém a regra igual nos lugares combinados. Adaptar as condições por produto pode introduzir diferenças que a loja não autorizou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A direção de um cursinho aprovou uma página com inscrições fechadas e pediu só que a próxima data apareça. A IA reativou o botão Inscreva-se. Que retorno você dá?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mantenha o botão e escreva que as vagas podem acabar rápido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Retire a data e deixe só o botão para a próxima turma"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mostre a data aprovada e mantenha a inscrição fechada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A data atende ao pedido e preserva o estado da inscrição. Manter o botão ativo sugere que a pessoa já pode se inscrever."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma distribuidora de bebidas quer trocar o link de cotação. Há dois links candidatos e só um está liberado pra pedidos externos. Organize o trabalho.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar o botão como visitante e conferir o destino aberto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir à distribuidora que identifique o link liberado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aplicar o link confirmado apenas ao botão de cotação"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Confirmar o destino evita editar com um link reservado à equipe. Olhar o texto do botão depois da troca não mostra se um visitante consegue abrir a página de cotação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma confeitaria diz que quer “menos mensagens sem informação”. Ela precisa do sabor e da data pra responder. Qual teste mostra se a alteração ajudou?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Contar se há dois campos na tela sem enviar nada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir se o botão ficou mais visível no celular"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comparar o texto novo com o de outra confeitaria"
+                },
+                {
+                  "id": "d",
+                  "texto": "Simular um pedido e conferir se sabor e data chegaram à equipe"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "O recebimento dos dois dados verifica o que a equipe precisa. Contar campos só mostra que eles aparecem e não que as respostas são entregues."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de raquetes não confirmou se o visitante pode retirar na unidade do centro. Antes de colocar isso no pedido à IA como fato, trate a retirada como uma ___.",
+              "opcoes": [
+                "pendência",
+                "restrição de tela",
+                "referência visual"
+              ],
+              "resposta": "pendência",
+              "explicacao": "A informação fica pendente até a loja confirmar. Uma referência visual ajudaria no layout, sem responder se a retirada acontece naquela unidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O dono de um estúdio de fotografia aprovou mudar o atalho Ver ensaios. Qual frase você usa pra fechar o combinado antes da edição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Na capa, o atalho vai abrir a galeria de ensaios. Vamos conferir no celular e manter o menu atual"
+                },
+                {
+                  "id": "b",
+                  "texto": "Vou revisar toda a navegação e você me diz depois se ficou melhor"
+                },
+                {
+                  "id": "c",
+                  "texto": "Vou deixar o atalho mais chamativo e escolher a galeria que combinar melhor"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O combinado identifica a mudança, o destino, o teste e o que fica igual. Deixar a revisão inteira em aberto atrasa decisões que já poderiam estar claras."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Faça alterações que dê pra revisar",
+      "licoes": [
+        {
+          "nome": "Trabalhe em mudanças pequenas",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Quando uma rodada mexe em muita coisa, fica difícil ligar um problema ao que mudou. Uma mudança pequena pode ser testada sem esperar o restante.",
+            "Mudança pequena ainda pode depender de outra. Se uma tela precisa de um dado novo, descubra de onde ele vem antes de prometer que a tela vai funcionar."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de iluminação quer trocar as fotos e corrigir um filtro que esconde luminárias de mesa. O catálogo já está no ar. O que vale fazer primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trocar todas as fotos e o filtro no mesmo pedido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Corrigir e testar o filtro antes de abrir a rodada de fotos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Recomeçar o catálogo com outro modelo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A correção isolada recupera a consulta e permite testar o filtro diretamente. Juntar as fotos à mesma rodada aumenta o que precisa ser revisado sem ajudar a encontrar as luminárias."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Pra mostrar “próxima aula” no site de um estúdio de pilates, o horário atualizado é uma ___ da nova tela.",
+              "opcoes": [
+                "preferência",
+                "regressão",
+                "dependência"
+              ],
+              "resposta": "dependência",
+              "explicacao": "A tela depende do horário pra informar a próxima aula. Uma preferência seria, por exemplo, escolher em que lugar da página o horário aparece."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma banca de flores quer adicionar a opção Retirada hoje. A equipe ainda não definiu quais arranjos participam. O que dá pra preparar sem anunciar disponibilidade errada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar a opção pra todos os arranjos e corrigir conforme os pedidos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Deixar a opção pública com a seleção padrão em Sim"
+                },
+                {
+                  "id": "c",
+                  "texto": "Testar a opção com produtos fictícios numa prévia"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A prévia permite experimentar a interação sem prometer retirada ao público. Ativar a opção pra todo o catálogo assume uma regra que a equipe ainda não definiu."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de idiomas vai adicionar o nível a cada turma. O filtro por nível só pode excluir turmas depois que todas receberem um nível válido. Organize a implementação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Ligar o filtro e testar turmas de níveis diferentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cadastrar e conferir os níveis das turmas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar com a escola quais níveis serão usados"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "As categorias aprovadas orientam o cadastro. Ativar o filtro antes de preencher os dados pode esconder turmas que ainda estão sem classificação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma hamburgueria pediu pra trocar o texto do botão de delivery. Você também encontrou um espaço estranho no rodapé. Como deixa a revisão do botão independente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Entrego a troca do texto e anoto o rodapé pra outra rodada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Peço que a IA revise todos os espaçamentos junto com o texto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Seguro a troca até montar uma nova página inteira"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Separar o rodapé mantém fácil de revisar o pedido atual. Revisar todos os espaços junto abre chance de mudar telas sem relação com o botão."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma fábrica de móveis precisa de uma galeria por material e quer orçamento com anexo. Qual divisão permite aprovar a galeria sem depender de uma função ainda não testada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aprovar só quando fotos, navegação e envio de anexos estiverem juntos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Colocar os anexos primeiro e usar o formulário pra testar as fotos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar o contato atual por um botão de anexo que ainda não envia"
+                },
+                {
+                  "id": "d",
+                  "texto": "Testar a galeria com o contato atual e tratar anexos em outra entrega"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "A galeria pode ser testada com os materiais organizados e o canal atual ativo. Trocar o contato antes de validar anexos interromperia uma rota que já funciona."
+            }
+          ]
+        },
+        {
+          "nome": "Compare o antes e o depois",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "A comparação entre versões, também chamada de diff, mostra o que entrou, saiu ou foi editado. Ela ajuda a pegar mudanças que você não pediu.",
+            "Conferir o diff e usar a tela respondem a perguntas diferentes. Um mostra a alteração feita, o outro mostra o efeito dela."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de bolsas pediu pra ajustar o espaçamento das fotos. Na comparação, você vê que uma foto foi excluída. Antes de aprovar, o que faz?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Recupero a foto e confiro se o espaçamento funciona com ela"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mantenho a exclusão porque a galeria ficou alinhada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Troco todo o conjunto de fotos por um novo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A foto faz parte do conteúdo que deveria continuar lá. Uma galeria alinhada com um item faltando pode esconder um erro em vez de mostrar que o espaçamento foi resolvido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O sebo quer saber se uma correção da busca também mexeu no rodapé. Pra identificar quais trechos foram alterados, abra o ___.",
+              "opcoes": [
+                "endereço público",
+                "diff",
+                "cadastro de produtos"
+              ],
+              "resposta": "diff",
+              "explicacao": "O diff mostra os trechos que mudaram, inclusive fora da busca. O endereço público mostra o resultado publicado e não lista as alterações por arquivo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O diff da página de uma peixaria mostra que só o endereço do mapa mudou. Qual teste ainda falta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trocar temporariamente a cor do mapa na página"
+                },
+                {
+                  "id": "b",
+                  "texto": "Comparar o nome do arquivo com o nome da loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Recontar quantas linhas do projeto são novas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Abrir o mapa pelo botão e conferir o ponto marcado"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "Abrir o mapa confirma se a mudança leva à localização certa. Uma única linha alterada ainda pode apontar para o lugar errado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma assistência de computadores pediu só a troca do horário. O diff também mostra outro telefone. Organize a revisão até o aceite.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir na página o horário novo e tocar no contato pra verificar o número"
+                },
+                {
+                  "id": "b",
+                  "texto": "Comparar a alteração com o pedido original"
+                },
+                {
+                  "id": "c",
+                  "texto": "Retirar a troca de telefone que ficou fora do pedido"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Comparar com o pedido mostra por que a troca do telefone deve sair. Só rever o diff depois da correção não garante que o botão abre o número esperado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa marcenaria, a IA renomeou um arquivo de textura e atualizou a referência na página. O que vale checar antes de decidir se a alteração é necessária?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Só se o novo nome parece mais profissional"
+                },
+                {
+                  "id": "b",
+                  "texto": "Se o pedido exigia mexer na textura e se ela ainda carrega nas telas que a usam"
+                },
+                {
+                  "id": "c",
+                  "texto": "Se o arquivo novo ficou no topo da lista do editor"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O pedido diz se a mudança faz sentido e a prévia mostra o efeito dela. Um nome mais claro não prova que as telas ainda encontram a textura."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de peças pediu uma troca no texto de retirada. A IA mexeu em vários arquivos, e você não consegue dizer quais alterações atendem ao pedido. O que fazer pra conseguir revisar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aceitar o conjunto se a primeira página abrir"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apagar todos os arquivos alterados e testar de novo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir uma alteração isolada e uma lista dos trechos que precisaram mudar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma mudança isolada facilita conferir o texto e as áreas afetadas. A primeira página carregar não diz o que mudou em outras telas."
+            }
+          ]
+        },
+        {
+          "nome": "Volte a uma versão que você conhece",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Se uma alteração quebra uma função importante, voltar a uma versão testada pode recuperar o serviço enquanto você trabalha na correção.",
+            "A última versão que abriu pode não ser a última que funcionou. Procure um registro de que a tarefa afetada passou no teste."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Depois de um ajuste no menu de uma marmitaria, o link de encomenda parou. A versão da manhã tem um pedido de teste registrado. A do almoço só foi aberta na prévia. Qual usar pra recuperar o atendimento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A do almoço, porque é mais recente"
+                },
+                {
+                  "id": "b",
+                  "texto": "A da manhã, seguida de um teste no endereço público"
+                },
+                {
+                  "id": "c",
+                  "texto": "A atual, trocando de novo o texto do menu"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A versão da manhã tem evidência de que o pedido funcionou. A do almoço ser mais recente não garante que o link passe pelo mesmo teste."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Voltar deliberadamente à versão que funcionava antes de um problema é fazer uma ___.",
+              "opcoes": [
+                "migração",
+                "simulação",
+                "reversão"
+              ],
+              "resposta": "reversão",
+              "explicacao": "A reversão recupera um estado anterior. Uma simulação permite ensaiar um comportamento, mas não restaura por si só a versão em uso."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de quadros voltou à versão em que o catálogo abre. O novo contato, publicado depois daquela versão, já foi aprovado pela loja. O que precisa ser conferido após a volta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Se o catálogo abre e qual contato ficou disponível"
+                },
+                {
+                  "id": "b",
+                  "texto": "Só o contato, porque o catálogo já abriu antes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Só o nome da versão no histórico"
+                },
+                {
+                  "id": "d",
+                  "texto": "Se o catálogo de outra loja tem o mesmo estilo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A reversão pode recuperar o catálogo e trazer de volta o contato antigo. O histórico indica a versão escolhida, mas não substitui o teste das funções no site."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma locadora de ferramentas precisa reabrir o formulário. Há uma versão em que o envio foi testado e uma cópia da mudança que causou a falha. Organize a recuperação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar o envio no endereço usado pelos clientes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Selecionar a versão com envio comprovado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Restaurar a versão selecionada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Investigar o defeito na cópia separada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Escolher a base certa e testar a restauração recupera o canal primeiro. Investigar na publicação em uso prolongaria o problema para os clientes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A página de uma escola de tênis ficou com o texto novo espremido no celular, mas a falha existe só na prévia. O site público segue funcionando. Quem precisa receber uma reversão agora?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O site público, mesmo sem ter recebido a mudança"
+                },
+                {
+                  "id": "b",
+                  "texto": "O domínio, que precisa voltar ao nome anterior"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apenas a cópia em teste, se você decidir descartar a alteração"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A falha está na cópia, então é nela que cabe ajustar ou descartar a mudança. Reverter o site público mexeria numa versão que não recebeu o erro."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de camisetas perdeu o botão de compra depois de uma mudança. A equipe voltou à versão anterior. O que registra melhor o resultado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A página carregou depois da volta"
+                },
+                {
+                  "id": "b",
+                  "texto": "O editor mostrou uma versão antiga"
+                },
+                {
+                  "id": "c",
+                  "texto": "As fotos continuaram com o mesmo tamanho"
+                },
+                {
+                  "id": "d",
+                  "texto": "O botão voltou a abrir o destino de compra em um teste"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "O teste confirma a função que motivou a reversão. A página carregar pode acontecer mesmo se o botão continuar quebrado."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: mude sem perder o que já funciona",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de videogames quer novo menu e busca por plataforma. Parte dos produtos ainda está sem plataforma cadastrada. O que pode avançar sem esconder produtos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Testar o menu separadamente e preparar os dados antes de ativar a busca"
+                },
+                {
+                  "id": "b",
+                  "texto": "Lançar a busca já e retirar os itens sem cadastro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Preencher a plataforma pelo nome do produto sem revisão"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A navegação pode ser testada enquanto a loja completa os dados. Retirar itens incompletos faz o catálogo perder produtos como efeito de um filtro ainda em preparação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Um restaurante por quilo pediu só uma faixa com os horários do almoço. A nova versão mexeu também no mapa. Organize uma revisão que proteja o endereço.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir na prévia a faixa e a abertura do mapa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ver no diff onde o mapa foi alterado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Recuperar no teste a configuração aprovada do mapa"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O diff localiza a mudança indevida e o teste confirma os dois resultados. Aprovar a faixa só pelo visual deixaria o endereço sem verificação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de violões atualizou fotos e categorias juntas. A categoria Usados sumiu. Você tem a versão anterior e precisa descobrir qual ajuste teve esse efeito. Qual investigação ajuda?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir de uma vez fotos menores e categorias novas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ordenar todas as fotos por tamanho e publicar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comparar as versões e testar separadamente a mudança nas categorias"
+                },
+                {
+                  "id": "d",
+                  "texto": "Atualizar o título da página e checar se o catálogo abre"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Isolar a alteração que controla as categorias reduz as causas possíveis. Pedir outra rodada com fotos e categorias misturadas torna a origem da falha ainda mais difícil de localizar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A equipe de uma adega precisa de um ponto de retorno antes de trocar o menu. Guarde a versão cujo caminho até o catálogo foi ___.",
+              "opcoes": [
+                "renomeado",
+                "prometido",
+                "testado"
+              ],
+              "resposta": "testado",
+              "explicacao": "O teste dá evidência de que a versão permite chegar ao catálogo. Renomear a versão ajuda a identificá-la, mas não diz se o caminho funciona."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um estacionamento mudou o formulário pra receber reservas. O fluxo novo quebrou o contato e o antigo funciona, mas não oferece reserva. A equipe quer voltar a atender enquanto testa o fluxo novo. Qual plano cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mantenho a reserva no ar e mando os clientes tentarem depois"
+                },
+                {
+                  "id": "b",
+                  "texto": "Recupero o contato antigo e continuo testando a reserva numa cópia"
+                },
+                {
+                  "id": "c",
+                  "texto": "Retiro o contato e deixo só a descrição do estacionamento"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Recuperar o canal antigo devolve uma forma de atendimento sem descartar o trabalho novo. Manter a reserva com falha deixa a pessoa sem saber se conseguiu falar com a equipe."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma revenda de bicicletas pediu um selo Revisada apenas nos modelos autorizados. O diff mostra que o selo foi colocado num componente usado por todos. Que teste pode pegar o efeito indesejado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Abrir um modelo autorizado e outro sem autorização pro selo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Abrir apenas o modelo que já deveria mostrar o selo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir se o selo tem a mesma cor do logotipo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Os dois modelos mostram se o selo aparece quando deve e fica ausente quando não deve. Testar só o autorizado deixaria passar um selo aparecendo em toda a vitrine."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "A agenda pública de uma escola de teatro ficou vazia após uma publicação. Uma referência anterior foi validada e a versão com problema está guardada. Ordene a resposta se a prioridade for recuperar a consulta.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Examinar a mudança que esvaziou a agenda numa cópia"
+                },
+                {
+                  "id": "b",
+                  "texto": "Restaurar a versão cuja agenda foi validada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Abrir uma turma no site público e conferir o horário"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Restaurar e conferir devolve a consulta antes do diagnóstico. Seguir editando primeiro deixaria a agenda sem horários por mais tempo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa loja de rede de descanso, os filtros passaram no teste, mas um botão ganhou sem querer o link de demonstração. Qual comparação vale guardar antes de publicar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A versão inicial e a versão com todos os ajustes, incluindo o link de demonstração"
+                },
+                {
+                  "id": "b",
+                  "texto": "Só uma captura dos filtros em uso"
+                },
+                {
+                  "id": "c",
+                  "texto": "A versão com filtros testados e o link público recuperado, comparada à base"
+                },
+                {
+                  "id": "d",
+                  "texto": "Só o horário em que o link foi trocado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A comparação mostra o ajuste desejado e permite verificar a preservação do destino. Uma captura dos filtros não registra onde o botão leva."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma banca de temperos alterou a foto de um produto, mas o diff também marcou uma mudança no horário de retirada. Essa segunda edição está fora do ___ combinado.",
+              "opcoes": [
+                "escopo",
+                "domínio",
+                "contraste"
+              ],
+              "resposta": "escopo",
+              "explicacao": "O escopo delimita a alteração pedida. O domínio é o nome usado pra acessar o site e não define quais mudanças foram autorizadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A página de uma fábrica de sorvetes foi restaurada e voltou a mostrar os sabores. Nessa versão, o atendimento de domingo ainda aparece com o horário antigo. Qual é a menor próxima mudança útil?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Republicar de uma vez o ajuste que tinha derrubado a lista"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar só o horário aprovado e revalidar a consulta aos sabores"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gerar outra página inteira com os horários novos"
+                },
+                {
+                  "id": "d",
+                  "texto": "Manter os horários como estão porque a lista voltou"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma edição isolada corrige o dado que ficou antigo e protege a consulta que acabou de voltar. Republicar o conjunto anterior pode trazer de volta a falha."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Investigue e corrija erros",
+      "licoes": [
+        {
+          "nome": "Mostre exatamente como o erro aparece",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um relato útil dá a outra pessoa condições de ver o problema. Nomeie a tela e inclua a ação que fez a falha aparecer.",
+            "Separe o que aconteceu do que você acha que causou o erro. O horário em que o site falhou pode ser uma pista, mas ainda não explica a causa."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num site de conserto de bicicletas, o botão de orçamento só para de responder quando você escolhe Buscar em casa. Qual relato ajuda a IA a reproduzir o erro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O site falha às vezes. Faça um formulário novo"
+                },
+                {
+                  "id": "b",
+                  "texto": "O orçamento deve estar com erro no servidor"
+                },
+                {
+                  "id": "c",
+                  "texto": "No orçamento, selecione Buscar em casa e toque em Enviar. O toque não gera resposta"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O relato indica por onde passar e o que observar. Atribuir a falha ao servidor ainda é um palpite e deixa de fora a condição que faz o botão falhar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "“Ao tocar em Ver turmas, eu deveria abrir a lista de turmas.” Num relato de erro, essa frase registra o resultado ___.",
+              "opcoes": [
+                "esperado",
+                "observado",
+                "medido"
+              ],
+              "resposta": "esperado",
+              "explicacao": "A frase diz o que deveria ocorrer. O resultado observado seria o que apareceu de verdade depois do toque."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um sistema de teste de uma clínica falha num formulário que alguém preencheu com nome e telefone reais. Você precisa mostrar o defeito ao assistente de IA. Como prepara o relato?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Recrio o teste com dados fictícios e descrevo o resultado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Envio a ficha inteira porque ela é o exemplo original"
+                },
+                {
+                  "id": "c",
+                  "texto": "Troco só o primeiro nome e deixo o contato no print"
+                },
+                {
+                  "id": "d",
+                  "texto": "Mostro apenas a tela inicial, sem os passos que causam a falha"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O exemplo fictício pode preservar a condição do teste sem expor a pessoa. Trocar só o primeiro nome ainda deixa um contato real visível."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de artigos esportivos diz que o tamanho selecionado muda quando o cliente volta à lista. Monte um roteiro pra outra pessoa verificar a troca.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Voltar à lista e reabrir o mesmo produto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Comparar o tamanho exibido com o que foi escolhido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Abrir um produto de teste e selecionar um tamanho conhecido"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "A escolha inicial dá uma referência. Conferir sem voltar à lista pula justamente a ação após a qual a troca aparece."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia relata que o mapa não abre em um celular. No seu computador ele funciona. Que pergunta faz a conversa avançar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Você quer que eu troque o desenho do botão?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Qual página abriu, que aparelho usou e o que apareceu após tocar?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Posso tirar o mapa do site e deixar só o endereço?"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A pergunta reúne as condições em que o teste divergiu. Trocar o desenho do botão pode não influenciar a abertura do mapa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma gráfica suspeita que a internet caiu porque o envio demorou. Qual anotação registra uma observação sem apresentá-la como causa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A internet caiu e causou a falha"
+                },
+                {
+                  "id": "b",
+                  "texto": "O servidor está fora do ar"
+                },
+                {
+                  "id": "c",
+                  "texto": "O formulário ficou carregando e não exibiu confirmação"
+                },
+                {
+                  "id": "d",
+                  "texto": "O cadastro precisa ser refeito"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Carregamento sem confirmação é algo que a pessoa observou. Dizer que a internet caiu aponta uma causa que ainda precisaria ser testada."
+            }
+          ]
+        },
+        {
+          "nome": "Teste um palpite de cada vez",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma hipótese é uma explicação possível. Ela precisa prever algo que você consiga observar numa tentativa.",
+            "Compare casos parecidos que só mudam em um ponto relevante. Se você muda várias coisas ao mesmo tempo, fica difícil saber qual delas influenciou o resultado."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um pet shop suspeita que o cadastro falha quando o telefone tem espaços. Que teste investiga essa suspeita?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Repetir o cadastro com outro nome, outro telefone e outro navegador"
+                },
+                {
+                  "id": "b",
+                  "texto": "Repetir com os mesmos dados de teste, alternando apenas os espaços no telefone"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar o campo de telefone por e-mail e conferir o envio"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Ao mudar só os espaços, você pode observar se eles influenciam o envio. Trocar também nome e navegador cria outras explicações pra qualquer diferença."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "“Talvez a página de promoções esteja lendo a lista errada.” Até comparar a origem dos itens, isso é uma ___.",
+              "opcoes": [
+                "correção",
+                "confirmação",
+                "hipótese"
+              ],
+              "resposta": "hipótese",
+              "explicacao": "É uma causa possível que ainda precisa ser verificada. Uma confirmação exigiria evidência de qual lista a página realmente usa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O catálogo de uma sapataria abre no computador, mas fica vazio no celular. Foram usados endereços diferentes nos dois testes. O que você iguala pra investigar o efeito do tamanho da tela?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Abro o mesmo endereço, na mesma versão, com larguras de tela diferentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Troco o tema do site no celular pra igualar as cores"
+                },
+                {
+                  "id": "c",
+                  "texto": "Testo outra coleção no celular e mantenho a atual no computador"
+                },
+                {
+                  "id": "d",
+                  "texto": "Abro uma versão antiga no computador e a atual no celular"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Manter endereço e versão fixa evita confundir diferenças de publicação com o tamanho da tela. Trocar de coleção adiciona uma diferença de conteúdo ao teste."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de tábuas suspeita que o filtro Madeira maciça falha porque um item está classificado na categoria errada. Organize um teste com uma cópia do catálogo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Aplicar o mesmo filtro e conferir se o item passou a aparecer"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar a categoria atual do item e observar o resultado do filtro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir a categoria só daquele item na cópia"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Observar a situação inicial permite comparar com o resultado após a correção. Trocar várias categorias antes disso dificultaria saber qual delas influenciou o filtro."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num formulário de uma escola de circo, o envio falhou com comentário longo e também com comentário curto. Que conclusão cabe com esses testes?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A falha foi causada pelo tamanho do comentário"
+                },
+                {
+                  "id": "b",
+                  "texto": "O tamanho do comentário não explica sozinho a falha observada"
+                },
+                {
+                  "id": "c",
+                  "texto": "O site funciona se o comentário for apagado"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Como os dois tamanhos falharam, a diferença entre curto e longo não explica o resultado. Apagar o comentário seria outro teste, e ainda não dá pra dizer que funcionaria."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma lavanderia suspeita que a mensagem automática está errada só quando o cliente escolhe Retirada no balcão. Que resultado reforça essa hipótese?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A mensagem sai errada em qualquer opção"
+                },
+                {
+                  "id": "b",
+                  "texto": "O teste muda de assunto e nenhum envio gera mensagem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Com pedidos iguais, a mensagem errada aparece só na retirada"
+                },
+                {
+                  "id": "d",
+                  "texto": "O botão de retirada carrega mais rápido"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O erro acompanhar só a opção de retirada liga a falha à condição testada. Se a mensagem saísse errada em qualquer opção, seria preciso buscar uma causa mais geral."
+            }
+          ]
+        },
+        {
+          "nome": "Confirme a correção e cheque o que funcionava",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Corrigir um erro pode quebrar um caminho vizinho. Esse tipo de quebra depois de uma mudança se chama regressão.",
+            "O teste de correção precisa conseguir pegar o erro antigo. Se antes ele aparecia em um aparelho ou com um valor específico, mantenha essa condição na checagem."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de lustres corrigiu o filtro de teto. O seletor de parede usa a mesma lógica. O que testar antes de liberar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O filtro de teto e o de parede, com itens conhecidos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Só o filtro de teto, porque foi o que falhou"
+                },
+                {
+                  "id": "c",
+                  "texto": "Só a troca de imagem da capa, que é visível na primeira tela"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O primeiro teste verifica a correção e o segundo cobre um caminho que pode ter sido afetado. Testar só o teto pode deixar passar uma quebra no filtro de parede."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Depois de corrigir o cadastro de alunos, uma escola de patinação percebeu que a busca, antes funcional, ficou vazia. A quebra da busca após a alteração é uma ___.",
+              "opcoes": [
+                "validação",
+                "regressão",
+                "estimativa"
+              ],
+              "resposta": "regressão",
+              "explicacao": "Uma função que antes servia parou depois de uma mudança. Validação seria a checagem capaz de encontrar esse problema."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O catálogo de uma doceria falhava ao buscar maçã com acento. A IA sugeriu uma correção. O primeiro teste foi buscar bolo, e deu certo. Qual caso falta repetir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A busca por bolo em um navegador com tema diferente"
+                },
+                {
+                  "id": "b",
+                  "texto": "A abertura da capa sem preencher a busca"
+                },
+                {
+                  "id": "c",
+                  "texto": "A busca pelo nome da doceria"
+                },
+                {
+                  "id": "d",
+                  "texto": "A busca por maçã nas condições em que falhava"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "Repetir maçã verifica o cenário problemático. Bolo já pode funcionar mesmo que a busca continue errando com acentos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "A academia corrigiu a inscrição na aula experimental de sábado. A inscrição de segunda já funcionava. Organize uma rodada que termine com uma decisão de liberar ou segurar a mudança.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Decidir se libera com base nos resultados dos dois testes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Repetir a inscrição fictícia de sábado que falhava"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar também a inscrição de segunda que usava a mesma tela"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Os dois testes dão evidência de correção e de preservação do caminho conhecido. Liberar após ver só o sábado deixaria sem resposta o efeito sobre a turma de segunda."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O orçamento de uma empresa de toldos passou a aceitar uma medida com vírgula. No mesmo teste, também aceitou uma medida vazia. Qual retorno faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pode publicar porque a vírgula já funciona"
+                },
+                {
+                  "id": "b",
+                  "texto": "Retire qualquer validação até chegar um orçamento de cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mantenha a aceitação da vírgula e corrija o bloqueio do campo vazio"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A regra precisa aceitar uma medida válida com vírgula e impedir pedidos sem medida. Publicar depois de um acerto ignoraria o caso incompleto que também foi encontrado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de instrumentos de sopro quer anotar como verificar no futuro uma falha que só aparecia ao trocar o modelo selecionado. O que vale guardar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Os modelos usados, a ordem da troca e o preço que deveria aparecer"
+                },
+                {
+                  "id": "b",
+                  "texto": "A mensagem Resolvido no grupo, sem detalhes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma foto da capa depois da publicação"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O registro guarda as condições e o resultado esperado pra repetir o teste. Uma mensagem de resolvido não ensina ninguém a observar se o defeito voltou."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: encontre a causa e prove a correção",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Na página de uma escola de vela, o preço certo aparece ao abrir a turma, mas muda para o valor de outra turma depois que a pessoa troca o horário. Qual relato você manda?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Os preços estão confusos. Refaça a tabela"
+                },
+                {
+                  "id": "b",
+                  "texto": "A troca de horário provavelmente perdeu a conexão com o banco"
+                },
+                {
+                  "id": "c",
+                  "texto": "Abra a turma de teste, troque o horário e compare o preço exibido com o preço confirmado daquela turma"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O relato permite reproduzir a falha e comparar o valor com uma referência. Culpar a conexão antes de investigar não registra o que a troca fez na tela."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Um florista suspeita que a busca falha com nomes compostos. Organize um teste que termine com uma conclusão limitada ao que foi observado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Rodar as duas buscas na mesma versão do catálogo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar um nome simples e um composto, ambos de itens cadastrados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Anotar qual busca falhou e quais condições ficaram iguais"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c"
+              ],
+              "explicacao": "Saber que os dois itens existem ajuda a separar falha de busca de ausência no catálogo. Testar com um produto sem cadastro deixaria uma segunda explicação pro resultado vazio."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de ferramentas tem um menu que para de abrir depois que a pessoa aplica um filtro. Abrir o menu funciona em todas as telas antes de filtrar. Qual investigação evita corrigir a coisa errada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Comparar o menu antes e depois de aplicar o mesmo filtro, na mesma página"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar o estilo do menu antes de repetir o teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "Atualizar a lista de categorias e o menu juntos"
+                },
+                {
+                  "id": "d",
+                  "texto": "Testar só a tela inicial sem usar filtros"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A comparação isola a condição em que o menu muda de comportamento. Testar apenas a tela inicial repete um caso que já funciona."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Na página de uma escola de dança de salão, o horário da turma A aparece ao abrir a turma B. “Apareceu o horário da turma A” é o resultado ___.",
+              "opcoes": [
+                "previsto",
+                "observado",
+                "aprovado"
+              ],
+              "resposta": "observado",
+              "explicacao": "O trecho registra o que de fato apareceu. O previsto seria ver o horário da turma B, que foi a turma aberta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Após uma correção, a página de encomendas de uma queijaria aceita entrega na cidade. A retirada na loja usa o mesmo formulário e já funcionava. Qual situação justifica segurar a atualização?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A mensagem de sucesso manteve a cor antiga"
+                },
+                {
+                  "id": "b",
+                  "texto": "O pedido de entrega chegou com a cidade correta"
+                },
+                {
+                  "id": "c",
+                  "texto": "O teste de retirada passou sem pedir endereço de entrega"
+                },
+                {
+                  "id": "d",
+                  "texto": "A retirada passou a exigir um endereço de entrega"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "Exigir endereço pra retirada cria um novo bloqueio em um caminho que funcionava. A entrega ter passado não compensa a falha na outra modalidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O formulário de uma vidraçaria só falhou num pedido com três medidas, mas você ainda não sabe se o problema foi a quantidade ou o uso de vírgulas. Qual par de testes separa o efeito das vírgulas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um pedido curto sem vírgula e outro maior com vírgula"
+                },
+                {
+                  "id": "b",
+                  "texto": "Dois pedidos de três medidas iguais, mudando só a escrita com vírgula ou ponto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um pedido no celular e outro no computador com quantidades diferentes"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Manter as medidas e o total fixos isola a forma de escrever. Mudar o tamanho do pedido junto com a pontuação deixa as duas causas misturadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de uniformes viu que a troca de cor apaga o tamanho selecionado. A equipe combinou manter o tamanho se ele existir na nova cor. Monte uma rodada pra verificar também quando ele não existir.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar a troca para uma cor em que o tamanho escolhido existe e outra em que não existe"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar exemplos de cores com e sem o tamanho disponível"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aplicar a mudança que preserva o tamanho apenas quando ele continua disponível"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Os exemplos definem os dois resultados que o teste precisa distinguir. Preservar qualquer tamanho seria fácil de testar num caso só, mas permitiria uma escolha indisponível."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um hotel para pets viu duas falhas depois da mesma atualização: o calendário não abre em uma tela e o botão de contato mudou de destino. Qual pedido dá uma primeira correção que você consegue conferir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Corrija tudo que puder e deixe a página mais rápida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Refaça calendário, contato e navegação no mesmo pedido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Restaure só o destino aprovado do contato e deixe o calendário para uma rodada separada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O destino aprovado dá um alvo direto pra edição e pro teste. Refazer três áreas de uma vez dificulta saber o que resolveu cada falha e o que pode ter quebrado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O formulário de uma oficina de costura falhava só quando a pessoa anexava uma foto. Enviar sem foto depois da correção testa outro ___, mas não comprova que o defeito sumiu.",
+              "opcoes": [
+                "domínio",
+                "cenário",
+                "endereço"
+              ],
+              "resposta": "cenário",
+              "explicacao": "Sem anexo, a condição que causava a falha não foi exercitada. O endereço pode ser o mesmo nos dois testes e não distingue os comportamentos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma feira de produtores corrigiu a busca por mel. Agora a busca encontra o item, mas sumiram produtos que antes apareciam na lista sem busca. Como registrar a situação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O caso do mel passou, mas há uma regressão na lista geral que bloqueia a liberação"
+                },
+                {
+                  "id": "b",
+                  "texto": "A busca passou. A lista geral pode ficar pra depois da divulgação"
+                },
+                {
+                  "id": "c",
+                  "texto": "O erro de busca continua igual, porque nem todos os produtos aparecem"
+                },
+                {
+                  "id": "d",
+                  "texto": "O resultado é inconclusivo até trocar o visual da lista"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O registro separa o que foi corrigido da função que acabou de quebrar. Marcar tudo como resolvido esconde a perda de produtos na lista que o público já usava."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

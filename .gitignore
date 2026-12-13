@@ -1,0 +1,31 @@
+# Chaves e senhas: nunca vão pro GitHub
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Gerados
+node_modules/
+dist/
+dev-dist/
+.wrangler/
+coverage/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Gerados por script (dá pra refazer)
+supabase/seed/*.sql
+Videos/motion/quadros/
+Videos/motion/trilha.wav
+Videos/motion/voz.wav
+Videos/motion/folha-final.png
+
+# Painel de admin local: registro de ações
+admin/registro.log

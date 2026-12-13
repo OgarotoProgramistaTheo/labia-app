@@ -1,0 +1,934 @@
+/* ===== Por que a Lábia: cenas desenhadas que se mexem, com a turma e o Papo ===== */
+.porque {
+  padding: 72px 0 24px;
+  overflow-x: clip;
+}
+.porque-linha {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 64px;
+  padding: 40px 0;
+}
+.porque-linha:nth-child(even) .cena-viva {
+  order: 2;
+}
+.porque-texto h2 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(2rem, 1.3rem + 2.4vw, 3.25rem);
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+  margin-bottom: 16px;
+  max-width: 13ch;
+  text-wrap: balance;
+}
+.porque-texto.laranja h2 {
+  color: var(--laranja-texto);
+}
+.porque-texto.azul h2 {
+  color: var(--azul-texto);
+}
+.porque-texto p {
+  font-size: 1.125rem;
+  color: var(--texto-2);
+  max-width: 40ch;
+}
+.cena-viva {
+  width: min(100%, 460px);
+  justify-self: center;
+}
+.cena-viva svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.cena-viva [class] {
+  transform-box: fill-box;
+}
+.sv-t {
+  font-family: var(--corpo);
+  font-weight: 600;
+  font-size: 11.5px;
+  fill: var(--texto);
+}
+.sv-d {
+  font-family: var(--display);
+  font-weight: 600;
+}
+.sv-cinza {
+  fill: var(--texto-3);
+}
+.sv-branco {
+  fill: #fff;
+}
+.sv-verde {
+  fill: #0b6b3f;
+}
+.sv-verde-escuro {
+  fill: #0b4d2f;
+}
+.sv-claro {
+  fill: var(--texto-escuro-2);
+}
+.sv-laranja {
+  fill: var(--laranja-texto);
+}
+
+/* Papo voando: chega de longe batendo asa */
+.pv-asa-d,
+.pv-asa-d2,
+.f-asa {
+  transform-origin: 20% 8%;
+}
+.pv-asa-e,
+.pv-asa-e2 {
+  transform-origin: 80% 8%;
+}
+.pv-festa {
+  transform-origin: 50% 100%;
+}
+.mov .cena-viva .pv-entra {
+  animation: chega-voando 1.5s var(--ease) 0.25s both;
+}
+@keyframes chega-voando {
+  from {
+    transform: translate(1400px, -1000px) rotate(-18deg);
+  }
+  to {
+    transform: none;
+  }
+}
+.mov .voando .pv-asa-d {
+  animation: asa-d 0.3s ease-in-out infinite alternate;
+}
+.mov .voando .pv-asa-e {
+  animation: asa-e 0.3s ease-in-out infinite alternate;
+}
+.mov .voando .pv-paira {
+  animation: paira 1.8s ease-in-out infinite;
+}
+.mov .pousa .pv-asa-d {
+  animation: asa-d 0.26s ease-in-out 0.25s 6 alternate;
+}
+.mov .pousa .pv-asa-e {
+  animation: asa-e 0.26s ease-in-out 0.25s 6 alternate;
+}
+@keyframes asa-d {
+  from {
+    transform: rotate(12deg);
+  }
+  to {
+    transform: rotate(-58deg);
+  }
+}
+@keyframes asa-e {
+  from {
+    transform: rotate(-12deg);
+  }
+  to {
+    transform: rotate(58deg);
+  }
+}
+@keyframes paira {
+  0%,
+  100% {
+    transform: none;
+  }
+  50% {
+    transform: translateY(-40px);
+  }
+}
+@keyframes festa {
+  0%,
+  42%,
+  60%,
+  100% {
+    transform: none;
+  }
+  47% {
+    transform: translateY(-150px);
+  }
+  52% {
+    transform: scale(1.08, 0.92);
+  }
+  56% {
+    transform: translateY(-60px);
+  }
+}
+@keyframes asa-festa-d {
+  0%,
+  42%,
+  60%,
+  100% {
+    transform: none;
+  }
+  45%,
+  51%,
+  57% {
+    transform: rotate(-60deg);
+  }
+  48%,
+  54% {
+    transform: none;
+  }
+}
+@keyframes asa-festa-e {
+  0%,
+  42%,
+  60%,
+  100% {
+    transform: none;
+  }
+  45%,
+  51%,
+  57% {
+    transform: rotate(60deg);
+  }
+  48%,
+  54% {
+    transform: none;
+  }
+}
+
+/* Cena 1: o João pensa (mexe a sobrancelha), acerta e o Papo comemora. Ciclo de 6s */
+.a-sobr-d,
+.a-sobr-e,
+.a-certo,
+.a-braco-d {
+  transform-origin: 50% 50%;
+}
+.a-cabeca {
+  transform-origin: 50% 100%;
+}
+.a-prog {
+  transform: scaleX(0.7);
+  transform-origin: 0 50%;
+}
+.a-boca-pensa {
+  opacity: 0;
+}
+.mov .cena-a .a-sobr-d {
+  animation: a-sobr 6s ease-in-out infinite;
+}
+.mov .cena-a .a-sobr-e {
+  animation: a-sobr2 6s ease-in-out infinite;
+}
+@keyframes a-sobr {
+  0%,
+  5%,
+  15%,
+  23%,
+  100% {
+    transform: none;
+  }
+  10%,
+  19% {
+    transform: translateY(-8px) rotate(-12deg);
+  }
+}
+@keyframes a-sobr2 {
+  0%,
+  4%,
+  32%,
+  100% {
+    transform: none;
+  }
+  8%,
+  28% {
+    transform: translateY(3px) rotate(8deg);
+  }
+}
+.mov .cena-a .a-cabeca {
+  animation: a-cab 6s ease-in-out infinite;
+}
+@keyframes a-cab {
+  0%,
+  100% {
+    transform: none;
+  }
+  8%,
+  30% {
+    transform: rotate(-6deg);
+  }
+  44% {
+    transform: translateY(-8px) rotate(3deg);
+  }
+  50%,
+  92% {
+    transform: none;
+  }
+}
+.mov .cena-a .a-boca-pensa {
+  animation: pensa 6s infinite;
+}
+.mov .cena-a .a-boca-ri {
+  animation: ri 6s infinite;
+}
+@keyframes pensa {
+  0%,
+  38% {
+    opacity: 1;
+  }
+  40%,
+  94% {
+    opacity: 0;
+  }
+  96%,
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes ri {
+  0%,
+  38% {
+    opacity: 0;
+  }
+  40%,
+  94% {
+    opacity: 1;
+  }
+  96%,
+  100% {
+    opacity: 0;
+  }
+}
+.mov .cena-a .a-certo {
+  animation: a-certo 6s var(--ease) infinite;
+}
+@keyframes a-certo {
+  0%,
+  36% {
+    opacity: 0;
+    transform: scale(0.92);
+  }
+  40% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  44%,
+  92% {
+    opacity: 1;
+    transform: none;
+  }
+  96%,
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+.mov .cena-a .a-braco-d {
+  animation: a-toque 6s ease-in-out infinite;
+}
+@keyframes a-toque {
+  0%,
+  30%,
+  44%,
+  100% {
+    transform: none;
+  }
+  35% {
+    transform: translate(-8px, -2px);
+  }
+  39% {
+    transform: translate(4px, 0);
+  }
+}
+.mov .cena-a .a-prog {
+  animation: a-prog 6s var(--ease) infinite;
+}
+@keyframes a-prog {
+  0%,
+  40% {
+    transform: scaleX(0.4);
+  }
+  50%,
+  92% {
+    transform: scaleX(0.7);
+  }
+  100% {
+    transform: scaleX(0.4);
+  }
+}
+.mov .cena-a .pv-festa {
+  animation: festa 6s ease-in-out infinite;
+}
+.mov .cena-a .pv-asa-d2 {
+  animation: asa-festa-d 6s infinite;
+}
+.mov .cena-a .pv-asa-e2 {
+  animation: asa-festa-e 6s infinite;
+}
+
+/* Cena 2: o Léo digita, o site se monta sozinho e chega um cliente. Ciclo de 7s */
+.b1,
+.b2,
+.b3,
+.b4,
+.b-notif,
+.b-brilho {
+  transform-origin: 50% 50%;
+}
+.b-cabeca {
+  transform-origin: 50% 100%;
+}
+.b-boca-foco {
+  opacity: 0;
+}
+.mov .cena-b .b-braco1 {
+  animation: digita 0.22s ease-in-out infinite alternate;
+}
+.mov .cena-b .b-braco2 {
+  animation: digita 0.22s ease-in-out 0.11s infinite alternate;
+}
+@keyframes digita {
+  to {
+    transform: translateY(4px);
+  }
+}
+.mov .cena-b .b1 {
+  animation: b-1 7s var(--ease) infinite;
+}
+.mov .cena-b .b2 {
+  animation: b-2 7s var(--ease) infinite;
+}
+.mov .cena-b .b3 {
+  animation: b-3 7s var(--ease) infinite;
+}
+.mov .cena-b .b4 {
+  animation: b-4 7s var(--ease) infinite;
+}
+@keyframes b-1 {
+  0%,
+  4% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  9% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  12%,
+  90% {
+    opacity: 1;
+    transform: none;
+  }
+  95%,
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+@keyframes b-2 {
+  0%,
+  14% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  19% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  22%,
+  90% {
+    opacity: 1;
+    transform: none;
+  }
+  95%,
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+@keyframes b-3 {
+  0%,
+  24% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  29% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  32%,
+  90% {
+    opacity: 1;
+    transform: none;
+  }
+  95%,
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+@keyframes b-4 {
+  0%,
+  34% {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+  39% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  42%,
+  90% {
+    opacity: 1;
+    transform: none;
+  }
+  95%,
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+.mov .cena-b .b-notif {
+  animation: b-notif 7s var(--ease) infinite;
+}
+@keyframes b-notif {
+  0%,
+  48% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.9);
+  }
+  53% {
+    opacity: 1;
+    transform: translateY(-3px) scale(1.03);
+  }
+  57%,
+  90% {
+    opacity: 1;
+    transform: none;
+  }
+  95%,
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+.mov .cena-b .b-boca-foco {
+  animation: foco 7s infinite;
+}
+.mov .cena-b .b-boca-ri {
+  animation: foco-ri 7s infinite;
+}
+@keyframes foco {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  52%,
+  93% {
+    opacity: 0;
+  }
+  96%,
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes foco-ri {
+  0%,
+  50% {
+    opacity: 0;
+  }
+  52%,
+  93% {
+    opacity: 1;
+  }
+  96%,
+  100% {
+    opacity: 0;
+  }
+}
+.mov .cena-b .b-sobr {
+  animation: b-sobr 7s ease-in-out infinite;
+}
+@keyframes b-sobr {
+  0%,
+  50%,
+  62%,
+  100% {
+    transform: none;
+  }
+  54%,
+  58% {
+    transform: translateY(-6px);
+  }
+}
+.mov .cena-b .b-cabeca {
+  animation: b-cab 7s ease-in-out infinite;
+}
+@keyframes b-cab {
+  0%,
+  50%,
+  64%,
+  100% {
+    transform: none;
+  }
+  54% {
+    transform: translateY(-10px);
+  }
+  58% {
+    transform: none;
+  }
+  61% {
+    transform: translateY(-4px);
+  }
+}
+.mov .cena-b .b-janela {
+  animation: boia-leve 4s ease-in-out infinite;
+}
+@keyframes boia-leve {
+  0%,
+  100% {
+    transform: none;
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+.mov .cena-b .b-brilho {
+  animation: brilha 1.6s ease-in-out infinite;
+}
+@keyframes brilha {
+  0%,
+  100% {
+    transform: scale(0.7);
+  }
+  50% {
+    transform: scale(1.1) rotate(45deg);
+  }
+}
+
+/* Cena 3: a Tia vende marmita pelo zap e fecha o pedido. Ciclo de 7s */
+.c-b1,
+.c-b2,
+.c-b3,
+.c-ok,
+.c-moeda {
+  transform-origin: 50% 100%;
+}
+.c-cabeca {
+  transform-origin: 50% 100%;
+}
+.c-boca {
+  opacity: 0;
+}
+.mov .cena-c .c-b1 {
+  animation: c-1 7s var(--ease) infinite;
+}
+.mov .cena-c .c-b2 {
+  animation: c-2 7s var(--ease) infinite;
+}
+.mov .cena-c .c-b3 {
+  animation: c-3 7s var(--ease) infinite;
+}
+.mov .cena-c .c-ok {
+  animation: c-4 7s var(--ease) infinite;
+}
+@keyframes c-1 {
+  0%,
+  3% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.85);
+  }
+  8% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+  11%,
+  90% {
+    opacity: 1;
+    transform: none;
+  }
+  95%,
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+@keyframes c-2 {
+  0%,
+  17% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.85);
+  }
+  22% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+  25%,
+  90% {
+    opacity: 1;
+    transform: none;
+  }
+  95%,
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+@keyframes c-3 {
+  0%,
+  32% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.85);
+  }
+  37% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+  40%,
+  90% {
+    opacity: 1;
+    transform: none;
+  }
+  95%,
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+@keyframes c-4 {
+  0%,
+  48% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.85);
+  }
+  53% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+  56%,
+  90% {
+    opacity: 1;
+    transform: none;
+  }
+  95%,
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+.mov .cena-c .c-moeda {
+  animation: c-moeda 7s var(--ease) infinite;
+}
+@keyframes c-moeda {
+  0%,
+  52% {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  57% {
+    opacity: 1;
+    transform: translateY(-24px);
+  }
+  63%,
+  90% {
+    opacity: 1;
+    transform: translateY(-14px);
+  }
+  95%,
+  100% {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+}
+.mov .cena-c .c-boca {
+  animation: pensa-c 7s infinite;
+}
+.mov .cena-c .c-boca-ri {
+  animation: ri-c 7s infinite;
+}
+@keyframes pensa-c {
+  0%,
+  48% {
+    opacity: 1;
+  }
+  50%,
+  93% {
+    opacity: 0;
+  }
+  96%,
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes ri-c {
+  0%,
+  48% {
+    opacity: 0;
+  }
+  50%,
+  93% {
+    opacity: 1;
+  }
+  96%,
+  100% {
+    opacity: 0;
+  }
+}
+.mov .cena-c .c-sobr {
+  animation: c-sobr 7s ease-in-out infinite;
+}
+@keyframes c-sobr {
+  0%,
+  33%,
+  46%,
+  100% {
+    transform: none;
+  }
+  37%,
+  42% {
+    transform: translateY(-7px);
+  }
+}
+.mov .cena-c .c-cabeca {
+  animation: c-cab 3.5s ease-in-out infinite;
+}
+@keyframes c-cab {
+  0%,
+  100% {
+    transform: rotate(-3deg);
+  }
+  50% {
+    transform: rotate(3deg);
+  }
+}
+.mov .cena-c .c-mao {
+  animation: digita 0.3s ease-in-out infinite alternate;
+}
+.mov .cena-c .c-vapor {
+  animation: vapor 2.4s ease-out infinite;
+}
+.mov .cena-c .c-vapor.v2 {
+  animation-delay: -0.8s;
+}
+.mov .cena-c .c-vapor.v3 {
+  animation-delay: -1.6s;
+}
+@keyframes vapor {
+  0% {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  40% {
+    opacity: 0.9;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+}
+.mov .cena-c .pv-festa {
+  animation: festa 7s ease-in-out 0.6s infinite;
+}
+.mov .cena-c .pv-asa-d2 {
+  animation: asa-festa-d 7s 0.6s infinite;
+}
+.mov .cena-c .pv-asa-e2 {
+  animation: asa-festa-e 7s 0.6s infinite;
+}
+
+/* Cena 4: a Bia vai de skate no pique da sequência, com o Papo do lado */
+.d-roda,
+.d-chama {
+  transform-origin: 50% 50%;
+}
+.d-chama {
+  transform-origin: 50% 90%;
+}
+.d-braco-e {
+  transform-origin: 95% 15%;
+}
+.d-braco-d {
+  transform-origin: 5% 90%;
+}
+.d-cabeca {
+  transform-origin: 50% 100%;
+}
+.mov .cena-d .d-rider {
+  animation: d-bob 0.5s ease-in-out infinite alternate;
+}
+@keyframes d-bob {
+  to {
+    transform: translateY(-5px);
+  }
+}
+.mov .cena-d .d-roda {
+  animation: gira 0.5s linear infinite;
+}
+@keyframes gira {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.mov .cena-d .d-tracos {
+  animation: tracos 0.5s linear infinite;
+}
+@keyframes tracos {
+  to {
+    transform: translateX(-80px);
+  }
+}
+.mov .cena-d .d-vento path {
+  animation: vento 1s linear infinite;
+}
+.mov .cena-d .d-vento path:nth-child(2) {
+  animation-delay: -0.35s;
+}
+.mov .cena-d .d-vento path:nth-child(3) {
+  animation-delay: -0.7s;
+}
+@keyframes vento {
+  0% {
+    transform: translateX(30px);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(-40px);
+    opacity: 0;
+  }
+}
+.mov .cena-d .d-braco-e {
+  animation: d-be 1.6s ease-in-out infinite;
+}
+@keyframes d-be {
+  0%,
+  100% {
+    transform: rotate(-6deg);
+  }
+  50% {
+    transform: rotate(8deg);
+  }
+}
+.mov .cena-d .d-braco-d {
+  animation: d-bd 1.6s ease-in-out infinite;
+}
+@keyframes d-bd {
+  0%,
+  100% {
+    transform: rotate(6deg);
+  }
+  50% {
+    transform: rotate(-10deg);
+  }
+}
+.mov .cena-d .d-cabeca {
+  animation: d-cab 1.6s ease-in-out infinite;
+}
+@keyframes d-cab {
+  0%,
+  100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+.mov .cena-d .d-chama {
+  animation: chama 1.2s ease-in-out infinite;
+}

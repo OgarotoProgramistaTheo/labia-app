@@ -1,0 +1,893 @@
+{
+  "slug": "vendas",
+  "nome": "Vendas",
+  "resumo": "Do primeiro papo até o sim do cliente, sem parecer chato.",
+  "categoria": "vender",
+  "ordem": 1,
+  "secoes": [
+    {
+      "nome": "Fundamentos",
+      "ordem": 1,
+      "unidades": [
+        {
+          "nome": "O que é vender",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Vender é resolver problemas",
+              "cards": [
+                "Vender não é convencer alguém a comprar qualquer coisa. É entender um problema e oferecer uma solução que faça sentido.",
+                "Imagine uma barbearia que perde clientes porque demora para responder no WhatsApp. Um site com agendamento pode ajudar a resolver esse problema.",
+                "O Papo avisa: antes de pensar no dinheiro, pense no problema que você consegue resolver."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é o principal objetivo de uma boa venda?",
+                "Antes de oferecer uma solução, você precisa entender o ___ do cliente.",
+                "Uma pizzaria perde pedidos porque demora para responder. Qual solução está mais ligada ao problema?",
+                "Organize o início de uma venda.",
+                "Uma academia está satisfeita com seu sistema atual. O que você deve fazer?",
+                "Uma venda saudável gera ___ para o cliente e para quem vende."
+              ]
+            },
+            {
+              "nome": "Produto, benefício e valor",
+              "cards": [
+                "Produto é aquilo que você entrega. Benefício é o que essa entrega permite ao cliente fazer.",
+                "Um site com agendamento é um produto. Permitir que clientes marquem horários sem esperar uma resposta é um benefício.",
+                "Valor percebido é a importância que o cliente dá ao benefício. Pessoas diferentes podem enxergar valores diferentes na mesma solução."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual alternativa apresenta um benefício, e não uma característica?",
+                "Aquilo que você entrega ao cliente é o ___.",
+                "Como explicar um chatbot para uma loja de roupas?",
+                "Organize a construção de uma oferta baseada em valor.",
+                "Dois salões recebem a mesma proposta de site. Por que podem enxergar valores diferentes?",
+                "O benefício explica como o produto pode ___ a rotina do cliente."
+              ]
+            },
+            {
+              "nome": "Preço não é a mesma coisa que valor",
+              "cards": [
+                "Preço é quanto o cliente precisa pagar. Valor é a importância que ele enxerga na solução.",
+                "Um sistema de agendamento pode ter bastante valor para uma clínica com atendimento desorganizado e pouco valor para outra que já resolveu esse problema.",
+                "O Papo avisa: explique os benefícios antes de defender o preço. E nunca prometa resultados que você não consegue garantir."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "O que representa o preço?",
+                "Um desconto reduz o preço, mas não aumenta automaticamente o ___ percebido.",
+                "Um cliente considera seu site caro. Qual é uma boa primeira atitude?",
+                "Qual afirmação sobre um site é mais responsável?",
+                "Organize uma apresentação comercial simples.",
+                "Uma proposta deve comunicar benefícios sem fazer ___ falsas."
+              ]
+            },
+            {
+              "nome": "Chefão: O vendedor de soluções",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma oficina recebe várias perguntas sobre horários e serviços. Qual solução você investigaria primeiro?",
+                "Uma funcionalidade descreve o que o produto faz. Um ___ descreve a vantagem para o cliente.",
+                "Uma pizzaria já possui um bom sistema de pedidos. O que você deve evitar?",
+                "Organize uma venda baseada em solução.",
+                "Qual argumento apresenta valor para uma barbearia?",
+                "O valor percebido varia conforme as ___ do cliente.",
+                "Você descobriu que sua solução não resolve o problema do cliente. Qual atitude é mais profissional?",
+                "Uma loja quer facilitar o acesso ao catálogo. Qual benefício pode ser apresentado?",
+                "Organize o raciocínio comercial.",
+                "Qual frase resume melhor uma venda profissional?"
+              ]
+            }
+          ],
+          "slug": "o-que-e-vender"
+        },
+        {
+          "nome": "Mentalidade de vendas",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Vender é uma habilidade",
+              "cards": [
+                "Você não precisa nascer comunicativo para aprender a vender. Vendas envolvem habilidades que podem ser desenvolvidas com estudo e prática.",
+                "Escutar, fazer perguntas, explicar ideias e entender necessidades são habilidades importantes para qualquer vendedor.",
+                "O Papo avisa: não tente parecer um especialista em tudo. Seja preparado, curioso e transparente."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "O que ajuda alguém a desenvolver habilidades de vendas?",
+                "Uma conversa comercial exige saber falar e também saber ___.",
+                "Um cliente faz uma pergunta técnica que você não sabe responder. O que fazer?",
+                "Organize um processo de desenvolvimento de habilidade.",
+                "Uma pessoa tímida pode aprender a vender?",
+                "Receber ___ ajuda a descobrir pontos que precisam melhorar."
+              ]
+            },
+            {
+              "nome": "Aprendendo com o não",
+              "cards": [
+                "Nem toda conversa comercial termina em venda. O cliente pode não ter orçamento, necessidade ou interesse naquele momento.",
+                "Uma resposta negativa não define sua capacidade. Analise o que pode melhorar sem transformar toda recusa em falha pessoal.",
+                "Respeite um não claro. Persistência profissional significa continuar aprendendo e buscando oportunidades adequadas, não pressionar alguém."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Um cliente afirma que não tem interesse. Qual é a melhor atitude?",
+                "Uma venda não realizada pode ser uma oportunidade de ___.",
+                "Você conversou com vários negócios e não fechou nenhuma venda. O que vale investigar?",
+                "Organize sua atitude após uma conversa sem venda.",
+                "Qual situação pode resultar em uma recusa mesmo com uma boa apresentação?",
+                "Ser persistente não significa desrespeitar os ___ do cliente."
+              ]
+            },
+            {
+              "nome": "Confiança sem exagero",
+              "cards": [
+                "Confiança profissional não significa saber tudo. Significa conhecer sua entrega e comunicar claramente o que você consegue fazer.",
+                "Se você ainda está começando, pode apresentar projetos demonstrativos. Deixe claro que são exemplos, e não trabalhos contratados.",
+                "Nunca invente clientes, depoimentos ou resultados. A transparência vale mais do que parecer experiente."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Você ainda não possui clientes. Como pode demonstrar sua habilidade?",
+                "A confiança profissional é fortalecida pela preparação e pela ___.",
+                "Qual apresentação transmite confiança de maneira responsável?",
+                "Organize sua preparação para apresentar um projeto.",
+                "O cliente pede uma funcionalidade que você nunca desenvolveu. Como responder?",
+                "Antes de prometer uma entrega, avalie se consegue ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Mentalidade profissional",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma empresa recusa sua proposta porque não possui orçamento. O que isso significa?",
+                "A habilidade de vender melhora com prática, análise e ___.",
+                "Qual comportamento ajuda a construir confiança?",
+                "Organize uma resposta a uma dúvida técnica desconhecida.",
+                "Qual atitude representa persistência profissional?",
+                "Um projeto fictício deve ser apresentado como uma ___.",
+                "Você percebe que fala demais durante reuniões. Qual habilidade deve praticar?",
+                "Um cliente solicita um prazo que você não consegue cumprir. O que fazer?",
+                "Organize um ciclo de melhoria comercial.",
+                "Qual mentalidade representa um vendedor profissional?"
+              ]
+            }
+          ],
+          "slug": "mentalidade-de-vendas"
+        },
+        {
+          "nome": "Como o cliente decide",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Necessidade e prioridade",
+              "cards": [
+                "Uma pessoa pode reconhecer que precisa de uma solução e ainda assim decidir não comprar. Necessidade e prioridade são coisas diferentes.",
+                "Uma academia pode precisar de um novo site, mas considerar a manutenção dos equipamentos mais urgente naquele momento.",
+                "Entender as prioridades do cliente ajuda você a identificar se existe uma oportunidade adequada."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma loja precisa de um site, mas está investindo em uma reforma. O que isso indica?",
+                "A ___ representa aquilo que recebe atenção primeiro.",
+                "Qual pergunta ajuda a entender a prioridade de uma barbearia?",
+                "Organize uma análise das necessidades.",
+                "Uma pizzaria deseja melhorar o atendimento, mas não sabe como. Qual é o próximo passo?",
+                "Conhecer o momento do negócio ajuda a evitar ofertas ___."
+              ]
+            },
+            {
+              "nome": "Confiança, risco e decisão",
+              "cards": [
+                "Antes de comprar, o cliente pode avaliar preço, utilidade, confiança, prazo e riscos. Nem sempre a opção mais barata será a escolhida.",
+                "Uma demonstração, uma proposta clara e exemplos verificáveis ajudam o cliente a entender o que está contratando.",
+                "O Papo avisa: reduza dúvidas com informação. Nunca invente urgência ou esconda condições para acelerar uma decisão."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma clínica tem medo de contratar um sistema que não funcione. O que pode ajudar?",
+                "Uma proposta clara ajuda a reduzir as ___ do cliente.",
+                "Qual fator pode influenciar uma decisão além do preço?",
+                "Organize uma demonstração para um cliente inseguro.",
+                "Qual atitude pode prejudicar uma decisão consciente?",
+                "Apresentar exemplos verificáveis pode fortalecer a ___ do cliente."
+              ]
+            },
+            {
+              "nome": "Treino: Entendendo a decisão do cliente",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: Dentro da cabeça do cliente",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma barbearia gosta da sua proposta, mas está preocupada com a manutenção. O que você deve fazer?",
+                "A necessidade indica um problema. A ___ indica sua importância naquele momento.",
+                "Uma oficina escolhe uma proposta mais cara porque confia no suporte. O que influenciou a decisão?",
+                "Organize uma conversa para compreender a decisão.",
+                "Uma clínica afirma que sua ferramenta atual funciona, mas é difícil de usar. Qual necessidade vale investigar?",
+                "Uma decisão consciente depende de informações ___.",
+                "Uma loja demonstra interesse, mas prefere conversar no próximo mês. Qual é a atitude adequada?",
+                "Qual pergunta ajuda a descobrir uma preocupação que impede a contratação?",
+                "Organize uma apresentação que favoreça uma decisão consciente.",
+                "Qual é a melhor conclusão sobre o comportamento de compra?"
+              ]
+            }
+          ],
+          "slug": "como-o-cliente-decide"
+        }
+      ]
+    },
+    {
+      "nome": "Conversa",
+      "ordem": 2,
+      "unidades": [
+        {
+          "nome": "Como abrir uma conversa",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "A primeira impressão",
+              "cards": [
+                "Os primeiros momentos de uma conversa ajudam o cliente a decidir se vale a pena continuar ouvindo você.",
+                "Apresente-se, explique o motivo do contato e demonstre interesse pelo negócio. Não comece despejando uma oferta.",
+                "O Papo avisa: você está conversando com uma pessoa, não com uma carteira ambulante."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é a melhor maneira de iniciar uma conversa comercial?",
+                "Uma boa primeira impressão começa com clareza e ___.",
+                "Você vai conversar com o dono de uma academia. O que deve fazer antes?",
+                "Organize uma abertura comercial.",
+                "O cliente informa que está ocupado. Qual é a melhor resposta?",
+                "Antes de apresentar uma oferta, estabeleça o ___ da conversa."
+              ]
+            },
+            {
+              "nome": "Criando conexão com o cliente",
+              "cards": [
+                "Criar conexão é demonstrar interesse verdadeiro pelo cliente e pela realidade do negócio dele.",
+                "Adapte sua linguagem. Um dono de pizzaria pode entender melhor uma explicação sobre pedidos do que sobre APIs e integrações.",
+                "Não invente afinidades ou elogios. Uma observação verdadeira sobre o negócio vale mais que uma simpatia forçada."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual atitude ajuda a criar conexão?",
+                "Adapte sua ___ ao nível de conhecimento do cliente.",
+                "Como explicar uma automação para um dono de salão?",
+                "Organize uma conversa que busca criar conexão.",
+                "Você encontrou uma loja com um catálogo bem organizado. Como iniciar uma conversa relevante?",
+                "Criar conexão não significa fingir uma ___."
+              ]
+            },
+            {
+              "nome": "Treino: Começando do jeito certo",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: A primeira conversa",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Qual abertura demonstra maior preparação?",
+                "Uma abordagem personalizada considera o ___ do negócio.",
+                "O cliente responde que está atendendo naquele momento. O que fazer?",
+                "Organize a abertura de uma conversa profissional.",
+                "Um comerciante não conhece termos de programação. Como você deve explicar seu serviço?",
+                "Uma conversa comercial deve começar com interesse ___ pelo cliente.",
+                "Você percebe que uma oficina não possui site. Qual afirmação é mais adequada?",
+                "Qual comportamento prejudica a conexão?",
+                "Organize sua preparação antes do contato.",
+                "Qual é o principal objetivo da primeira conversa?"
+              ]
+            }
+          ],
+          "slug": "como-abrir-uma-conversa"
+        },
+        {
+          "nome": "Fazendo as perguntas certas",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Perguntas abertas e fechadas",
+              "cards": [
+                "Perguntas abertas incentivam respostas detalhadas. Por exemplo: como vocês organizam os agendamentos atualmente?",
+                "Perguntas fechadas costumam buscar uma informação específica. Por exemplo: vocês utilizam algum sistema de agendamento?",
+                "Use perguntas abertas para descobrir informações e fechadas para confirmar detalhes."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual destas perguntas é aberta?",
+                "Perguntas ___ ajudam a descobrir informações que ainda não conhecemos.",
+                "Qual pergunta fechada ajuda a confirmar uma informação?",
+                "Organize uma investigação simples.",
+                "Você quer entender como uma pizzaria recebe pedidos. Qual pergunta é mais adequada?",
+                "Perguntas fechadas são úteis para ___ informações específicas."
+              ]
+            },
+            {
+              "nome": "Escuta ativa",
+              "cards": [
+                "Escutar ativamente significa prestar atenção para compreender, e não apenas esperar sua vez de falar.",
+                "Se o cliente diz que perde muito tempo respondendo mensagens, explore essa informação antes de apresentar sua solução.",
+                "O Papo avisa: a melhor resposta muitas vezes nasce daquilo que o próprio cliente acabou de contar."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual comportamento representa escuta ativa?",
+                "Escutar ativamente significa tentar ___ o cliente.",
+                "O cliente afirma que recebe mensagens demais. Qual resposta demonstra escuta?",
+                "Organize uma sequência de escuta ativa.",
+                "Qual frase ajuda a confirmar seu entendimento?",
+                "Antes de responder, evite ___ o cliente."
+              ]
+            },
+            {
+              "nome": "Treino: Pergunte antes de oferecer",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: O mestre das perguntas",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Qual pergunta permite investigar o atendimento de uma clínica?",
+                "Perguntas abertas exploram. Perguntas fechadas ___.",
+                "O cliente afirma que esquece alguns agendamentos. Qual pergunta aprofunda o assunto?",
+                "Organize uma investigação comercial.",
+                "Qual destas perguntas induz o cliente a concordar?",
+                "Resumir a resposta do cliente ajuda a verificar seu ___.",
+                "O cliente responde de maneira vaga. O que fazer?",
+                "Qual comportamento demonstra uma escuta ruim?",
+                "Organize a exploração de uma dificuldade relatada.",
+                "Qual é o principal objetivo de fazer boas perguntas?"
+              ]
+            }
+          ],
+          "slug": "fazendo-as-perguntas-certas"
+        },
+        {
+          "nome": "Descobrindo a dor do cliente",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "O problema por trás do problema",
+              "cards": [
+                "Dor do cliente é uma dificuldade real que afeta sua rotina, seus objetivos ou os resultados do negócio.",
+                "Uma barbearia pode dizer que precisa de um site. Mas a necessidade verdadeira talvez seja organizar os agendamentos.",
+                "Não confunda o pedido inicial com o problema principal. Investigue o motivo por trás da solicitação."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Uma academia afirma que precisa de um chatbot. O que você deve descobrir primeiro?",
+                "A dor representa uma ___ real enfrentada pelo cliente.",
+                "Uma loja deseja um catálogo digital porque recebe muitas perguntas sobre produtos. Qual é a necessidade principal?",
+                "Organize a descoberta de uma necessidade.",
+                "Uma oficina reclama que recebe poucas mensagens. Qual atitude é mais adequada?",
+                "Uma solução deve ser escolhida depois de compreender a ___ do problema."
+              ]
+            },
+            {
+              "nome": "Entendendo o impacto da dor",
+              "cards": [
+                "Depois de descobrir um problema, investigue seu impacto. Ele consome tempo, gera retrabalho ou dificulta o atendimento?",
+                "Pergunte com que frequência acontece e como o negócio lida com a situação atualmente.",
+                "Não invente prejuízos para aumentar o interesse do cliente. Utilize informações reais e deixe claras as estimativas."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual pergunta investiga o impacto de uma dificuldade?",
+                "A frequência indica quantas vezes um problema costuma ___.",
+                "Uma pizzaria precisa conferir pedidos manualmente várias vezes. Qual impacto vale investigar?",
+                "Organize a avaliação de uma dificuldade.",
+                "O cliente não sabe quanto tempo perde com tarefas manuais. O que fazer?",
+                "Estimativas comerciais devem ser identificadas como ___, e não como resultados garantidos."
+              ]
+            },
+            {
+              "nome": "Treino: O diagnóstico comercial",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: Detetive de problemas",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 6,
+              "perguntas": [
+                "Uma barbearia pede um aplicativo, mas sua dificuldade é organizar horários. O que fazer?",
+                "O ___ comercial ajuda a compreender necessidades antes de oferecer soluções.",
+                "Uma clínica informa que seus pacientes esquecem consultas. Qual informação vale investigar?",
+                "Organize um diagnóstico comercial completo.",
+                "O cliente quer saber quanto dinheiro está perdendo, mas você não possui dados. Qual resposta é adequada?",
+                "Conhecer a frequência e as consequências ajuda a entender o ___ do problema.",
+                "Uma loja sofre com perguntas repetidas sobre produtos. Qual possibilidade está mais alinhada ao problema?",
+                "O cliente relata várias dificuldades, mas considera apenas uma urgente. Qual deve ser sua prioridade?",
+                "Organize uma recomendação baseada em diagnóstico.",
+                "Qual frase resume uma boa conversa comercial?"
+              ]
+            }
+          ],
+          "slug": "descobrindo-a-dor-do-cliente"
+        }
+      ]
+    },
+    {
+      "nome": "Fechamento",
+      "ordem": 3,
+      "unidades": [
+        {
+          "nome": "Construindo uma proposta comercial",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "A proposta que facilita a decisão",
+              "cards": [
+                "Uma proposta comercial apresenta a solução, os benefícios, as entregas, o prazo, o preço e as condições de pagamento.",
+                "Uma boa proposta é personalizada. O cliente precisa entender como sua solução resolve o problema que ele apresentou durante a conversa.",
+                "O Papo avisa: uma proposta bonita chama atenção. Uma proposta clara ajuda o cliente a decidir."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual informação deve aparecer em uma proposta comercial?",
+                "Uma proposta personalizada considera as ___ do cliente.",
+                "Uma barbearia precisa organizar seus agendamentos. Qual abertura de proposta é mais adequada?",
+                "Organize uma apresentação de proposta comercial.",
+                "Uma pizzaria recebe sua proposta, mas não entende os termos técnicos. O que fazer?",
+                "A proposta comercial deve reduzir as ___ sobre a contratação."
+              ]
+            },
+            {
+              "nome": "Escopo, prazo e responsabilidades",
+              "cards": [
+                "Escopo é o conjunto de funcionalidades, serviços e entregas incluídos no projeto. Ele define o que você se compromete a fazer.",
+                "Combine também o que não está incluído, quantas revisões serão oferecidas e quais informações o cliente precisa fornecer.",
+                "O prazo deve considerar o desenvolvimento, os testes, as revisões e possíveis dependências do cliente."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "O que significa escopo de um projeto?",
+                "As ___ permitem ajustar o projeto conforme as condições combinadas.",
+                "Uma loja contratou um catálogo digital e depois solicitou um sistema completo de estoque. Como agir?",
+                "Organize a definição de um prazo de entrega.",
+                "Um site depende de fotos e informações que o cliente ainda não enviou. O que incluir na proposta?",
+                "Uma alteração que ultrapassa o escopo precisa ser ___ antes da execução."
+              ]
+            },
+            {
+              "nome": "Apresentando sua proposta",
+              "cards": [
+                "Não dependa apenas de enviar um arquivo. Quando possível, apresente a proposta e explique as partes mais importantes.",
+                "Utilize demonstrações, exemplos ou protótipos para ajudar o cliente a visualizar a solução. Informe quando algo ainda não estiver funcionando.",
+                "Depois da apresentação, pergunte se a proposta atende às expectativas e esclareça as dúvidas."
+              ],
+              "ordem": 3,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é uma vantagem de apresentar uma proposta em uma conversa?",
+                "Um ___ ajuda o cliente a visualizar uma solução antes de sua implementação completa.",
+                "Você criou uma demonstração visual de um sistema de agendamento, mas o banco de dados ainda não funciona. Como apresentar?",
+                "Organize a apresentação de uma solução digital.",
+                "Qual pergunta ajuda a avaliar se a proposta faz sentido?",
+                "Ao finalizar a apresentação, confirme se as condições foram ___."
+              ]
+            },
+            {
+              "nome": "Chefão: A proposta profissional",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Uma clínica solicita um site para facilitar agendamentos. Qual proposta está mais completa?",
+                "O ___ evita dúvidas sobre quais funcionalidades foram contratadas.",
+                "Uma automação depende de uma ferramenta externa que pode gerar despesas. O que fazer?",
+                "Organize a preparação de uma proposta.",
+                "O cliente quer saber se poderá solicitar alterações depois da entrega. Qual resposta é adequada?",
+                "O prazo precisa considerar desenvolvimento, testes e ___.",
+                "Uma loja solicita uma integração que você ainda não avaliou. Como incluir isso na proposta?",
+                "O que diferencia uma proposta personalizada de uma proposta genérica?",
+                "Organize o tratamento de uma alteração de escopo.",
+                "Qual é a principal função de uma proposta comercial?"
+              ]
+            }
+          ],
+          "slug": "construindo-uma-proposta-comercial"
+        },
+        {
+          "nome": "Precificação e negociação",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Quanto cobrar pelo seu trabalho",
+              "cards": [
+                "Para definir um preço, considere seu tempo, ferramentas, infraestrutura, complexidade, despesas e margem de lucro.",
+                "Mesmo utilizando ferramentas gratuitas de IA, seu trabalho possui valor. Você precisa planejar, testar, corrigir e entregar uma solução funcional.",
+                "Pesquise referências de mercado, mas não copie preços sem considerar as diferenças entre os projetos."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Quais fatores ajudam a determinar o preço de um projeto?",
+                "Mesmo utilizando ferramentas gratuitas, você precisa considerar o ___ dedicado ao projeto.",
+                "Dois clientes solicitam sites. Um precisa apenas de informações e o outro precisa de login e agendamento. Como avaliar os preços?",
+                "Organize uma precificação básica.",
+                "Você descobriu que um concorrente cobra menos por um projeto semelhante. O que fazer?",
+                "Cobrar um valor inferior aos custos totais pode gerar ___."
+              ]
+            },
+            {
+              "nome": "Descontos, planos e condições",
+              "cards": [
+                "Você pode oferecer diferentes planos para atender necessidades e orçamentos distintos. Cada plano deve possuir entregas bem definidas.",
+                "Um desconto pode fazer sentido quando existe uma justificativa comercial e o preço continua viável.",
+                "O Papo avisa: nunca esconda taxas, invente descontos ou crie planos propositalmente confusos."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual é a principal vantagem de oferecer diferentes planos?",
+                "Antes de conceder um desconto, verifique se o projeto continua financeiramente ___.",
+                "Uma pizzaria quer um site simples, sem sistema de pedidos. Qual plano faz mais sentido?",
+                "Organize a criação de diferentes planos.",
+                "O cliente pede um desconto em troca do pagamento antecipado. O que avaliar?",
+                "Os planos devem apresentar preços, entregas e ___ claramente definidos."
+              ]
+            },
+            {
+              "nome": "Treino: Negociando sem sair no prejuízo",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: O preço certo",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Você utiliza IA para desenvolver um site rapidamente. O que deve considerar ao cobrar?",
+                "A diferença entre receita e custos totais representa o ___ financeiro da operação.",
+                "Uma automação exige pagamento mensal de ferramentas externas. Como precificar?",
+                "Organize uma negociação de desconto.",
+                "Qual prática comercial é inadequada?",
+                "Um sistema mais complexo pode exigir mais testes e ___.",
+                "Um cliente prefere contratar funcionalidades essenciais agora e outras depois. Qual alternativa faz sentido?",
+                "Você percebe que esqueceu de considerar o custo de uma ferramenta antes de enviar a proposta. O que fazer?",
+                "Organize a criação de uma alternativa mais acessível.",
+                "Qual é o objetivo de uma boa precificação?"
+              ]
+            }
+          ],
+          "slug": "precificacao-e-negociacao"
+        },
+        {
+          "nome": "Pedindo o sim e formalizando a venda",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "Identificando o momento de fechar",
+              "cards": [
+                "Perguntas sobre prazo, início do projeto, pagamento e implementação podem indicar interesse na contratação.",
+                "Esses sinais não representam uma aprovação automática. Confirme se o cliente realmente deseja avançar.",
+                "Pedir o fechamento é apresentar um próximo passo claro. Você pode perguntar se o cliente deseja iniciar o projeto nas condições apresentadas."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual situação pode indicar interesse em avançar?",
+                "Demonstrar interesse não significa ter ___ a contratação.",
+                "Qual pergunta representa um fechamento profissional?",
+                "Organize o momento de fechamento.",
+                "O cliente afirma que adorou o projeto. Qual é o próximo passo?",
+                "Um bom fechamento apresenta um próximo passo ___."
+              ]
+            },
+            {
+              "nome": "Pagamento e formalização",
+              "cards": [
+                "Depois da aprovação, registre as entregas, os prazos, as responsabilidades e as condições de pagamento em um documento adequado.",
+                "O pagamento pode ser integral, dividido em etapas ou parcelado, conforme o acordo. Defina valores, vencimentos e possíveis custos recorrentes.",
+                "Confirme os pagamentos pelos canais oficiais. Não solicite senhas bancárias, códigos de verificação ou dados desnecessários do cliente."
+              ],
+              "ordem": 2,
+              "minutos": 5,
+              "perguntas": [
+                "O que precisa ser definido antes do início de um projeto contratado?",
+                "Dividir o pagamento conforme etapas do projeto significa relacionar cobranças a ___ combinados.",
+                "Um cliente envia uma imagem de um comprovante de pagamento. O que fazer?",
+                "Organize a formalização de uma contratação com pagamento inicial.",
+                "Um site possui hospedagem com renovação periódica. O que deve ser informado?",
+                "As condições comerciais devem ser registradas de maneira clara e ___."
+              ]
+            },
+            {
+              "nome": "Treino: Fechando seu primeiro projeto",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: Do interessado ao cliente",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Um cliente pergunta sobre parcelamento. Isso significa que a venda está fechada?",
+                "Antes de iniciar uma entrega comercial, confirme o ___ entre as partes.",
+                "Uma academia aprova a proposta, mas solicita uma funcionalidade adicional. O que fazer?",
+                "Organize o processo completo de fechamento.",
+                "O cliente deseja pagar uma parte no início e outra após a entrega. Como organizar?",
+                "Um comprovante deve ser verificado pelo canal ___ de pagamento.",
+                "Uma loja aceita o preço, mas ainda não compreendeu os custos mensais. Qual é a melhor atitude?",
+                "Você terminou a apresentação e o cliente ficou em silêncio. Como agir?",
+                "Organize os primeiros passos de um projeto aprovado.",
+                "Qual frase representa um fechamento profissional?"
+              ]
+            }
+          ],
+          "slug": "pedindo-o-sim-e-formalizando-a-venda"
+        }
+      ]
+    },
+    {
+      "nome": "Vendas avançadas",
+      "ordem": 4,
+      "unidades": [
+        {
+          "nome": "Vendendo pelo WhatsApp",
+          "ordem": 1,
+          "licoes": [
+            {
+              "nome": "Transformando mensagens em conversas",
+              "cards": [
+                "Vender pelo WhatsApp exige clareza, organização e atenção. Diferentemente de uma reunião, o cliente pode responder quando estiver disponível.",
+                "Evite mensagens enormes. Apresente uma ideia por vez, faça perguntas relevantes e adapte a conversa conforme as respostas.",
+                "O Papo avisa: não transforme uma conversa em uma apresentação de vinte slides. Seja direto, mas não seja apressado."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual abordagem facilita uma conversa comercial pelo WhatsApp?",
+                "Uma boa conversa comercial respeita a ___ do cliente.",
+                "Um dono de oficina pergunta como funciona seu serviço. Qual resposta é mais adequada?",
+                "Organize uma conversa comercial pelo WhatsApp.",
+                "O cliente faz uma pergunta específica sobre suporte. Como responder?",
+                "Uma mensagem comercial deve ser objetiva, clara e ___."
+              ]
+            },
+            {
+              "nome": "Demonstrações, portfólio e reuniões",
+              "cards": [
+                "Mostrar uma solução funcionando pode ajudar mais do que apenas descrevê-la. Utilize demonstrações, vídeos curtos ou projetos do seu portfólio.",
+                "Escolha exemplos relacionados ao negócio do cliente. Para uma pizzaria, demonstrar um cardápio digital pode ser mais relevante do que mostrar um sistema financeiro.",
+                "Quando a negociação exigir mais detalhes, ofereça uma reunião. Explique seu objetivo e combine um horário adequado."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual demonstração seria mais relevante para uma barbearia interessada em agendamento?",
+                "Um conjunto de projetos que demonstra suas habilidades é chamado de ___.",
+                "Você possui um projeto demonstrativo que nunca foi vendido. Como apresentá-lo?",
+                "Organize o convite para uma reunião.",
+                "O cliente prefere conhecer a proposta por mensagem. O que fazer?",
+                "Antes de compartilhar uma demonstração, verifique se ela está ___."
+              ]
+            },
+            {
+              "nome": "Treino: Uma venda pelo WhatsApp",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão: Especialista em vendas por mensagem",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Uma cliente responde apenas com mensagens curtas. Como adaptar sua comunicação?",
+                "O portfólio deve apresentar exemplos ___ do seu trabalho.",
+                "Um cliente pede uma demonstração de um recurso ainda não desenvolvido. Qual é a resposta adequada?",
+                "Organize uma venda consultiva pelo WhatsApp.",
+                "Uma loja pede informações sobre preço antes de explicar o projeto. O que fazer?",
+                "Uma reunião comercial precisa ter um ___ definido.",
+                "Você enviou uma proposta e o cliente ainda não respondeu. Qual atitude é adequada?",
+                "Qual prática protege melhor a confiança durante uma negociação por mensagem?",
+                "Organize o envio de uma demonstração.",
+                "O que caracteriza uma venda profissional pelo WhatsApp?"
+              ]
+            }
+          ],
+          "slug": "vendendo-pelo-whatsapp"
+        },
+        {
+          "nome": "Mensalidades e receita recorrente",
+          "ordem": 2,
+          "licoes": [
+            {
+              "nome": "Entendendo a receita recorrente",
+              "cards": [
+                "Receita recorrente é o dinheiro recebido periodicamente por um serviço que continua sendo oferecido.",
+                "Você pode cobrar pela criação de um site e oferecer separadamente um serviço mensal de manutenção, suporte ou atualização.",
+                "A mensalidade precisa ter uma justificativa. O cliente deve entender o que continuará recebendo depois da entrega inicial."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual situação representa receita recorrente?",
+                "Uma mensalidade deve corresponder a uma entrega ___.",
+                "Qual serviço pode justificar uma mensalidade para uma pizzaria?",
+                "Organize a criação de um serviço recorrente.",
+                "Por que a receita recorrente pode ajudar no planejamento de um negócio?",
+                "O recebimento recorrente depende da continuidade do ___ oferecido."
+              ]
+            },
+            {
+              "nome": "Criando planos de manutenção",
+              "cards": [
+                "Um plano de manutenção pode incluir atualizações, monitoramento, backups, suporte e pequenas alterações.",
+                "Defina quais tarefas estão incluídas, os horários de atendimento e os limites do plano. Manutenção não significa desenvolver funcionalidades ilimitadas.",
+                "O Papo avisa: mensalidade sem responsabilidade definida pode virar uma dor de cabeça para você e para o cliente."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Qual plano de manutenção está mais bem definido?",
+                "O plano mensal precisa definir suas entregas e seus ___.",
+                "Uma barbearia solicita um novo sistema financeiro, mas contratou somente manutenção do site. Como agir?",
+                "Organize a elaboração de um plano mensal.",
+                "Uma automação utiliza uma API de IA com consumo variável. O que considerar no plano?",
+                "O atendimento de suporte deve respeitar as condições previamente ___."
+              ]
+            },
+            {
+              "nome": "Calculando a saúde da receita mensal",
+              "cards": [
+                "MRR significa receita recorrente mensal. É uma forma de acompanhar quanto os serviços recorrentes representam por mês.",
+                "Imagine cinco clientes fictícios pagando R$ 100 mensais. O MRR seria R$ 500. Esse número representa receita, não lucro.",
+                "Para conhecer o resultado da operação, desconte despesas com ferramentas, infraestrutura, atendimento e demais custos aplicáveis. Acompanhe também os cancelamentos."
+              ],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": [
+                "Em uma simulação, seis clientes pagam R$ 100 mensais. Qual é o MRR?",
+                "MRR significa receita recorrente ___.",
+                "Um negócio fictício recebe R$ 800 mensais e possui R$ 300 de custos totais. Qual é seu resultado no período?",
+                "Organize uma análise financeira mensal simples.",
+                "Um negócio fictício possui oito assinantes de R$ 100. Dois cancelam e nenhum novo entra. Qual será o novo MRR?",
+                "Receita não é sinônimo de lucro porque existem ___."
+              ]
+            },
+            {
+              "nome": "Chefão: Construindo uma operação recorrente",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 7,
+              "perguntas": [
+                "Uma academia contratou a criação de um site. Qual oferta recorrente pode fazer sentido?",
+                "O preço mensal precisa considerar o custo de manter a operação ___.",
+                "Em uma simulação, dez clientes pagam R$ 80 por mês. Qual é o MRR?",
+                "Organize a contratação de um serviço recorrente.",
+                "Uma automação começa a consumir mais recursos do que o previsto. O que fazer?",
+                "A saída de assinantes reduz a receita recorrente quando não é compensada por novas ___.",
+                "Um serviço possui R$ 1.000 de receita mensal e R$ 1.200 de custos totais. Qual é o resultado?",
+                "Um cliente deseja cancelar seu plano de manutenção. Qual é a atitude profissional?",
+                "Organize a revisão financeira de um serviço recorrente.",
+                "Qual é a base de uma operação recorrente saudável?"
+              ]
+            }
+          ],
+          "slug": "mensalidades-e-receita-recorrente"
+        },
+        {
+          "nome": "Pós-venda, fidelização e indicações",
+          "ordem": 3,
+          "licoes": [
+            {
+              "nome": "A venda não termina no pagamento",
+              "cards": [
+                "Pós-venda é o acompanhamento realizado depois da contratação. Ele ajuda a garantir que o cliente consiga utilizar aquilo que recebeu.",
+                "Ao entregar um site, explique como utilizar suas funcionalidades, acessar o painel e solicitar suporte.",
+                "O Papo avisa: conquistar um cliente é importante. Cumprir o combinado é o que sustenta a confiança."
+              ],
+              "ordem": 1,
+              "minutos": 4,
+              "perguntas": [
+                "Qual atividade faz parte do pós-venda?",
+                "Depois da entrega, o cliente precisa compreender como ___ a solução.",
+                "Você entregou um catálogo digital para uma loja. Qual orientação é importante?",
+                "Organize a entrega profissional de um projeto.",
+                "O cliente relata um erro em uma funcionalidade contratada. Qual é a primeira atitude?",
+                "Uma entrega profissional deve respeitar os compromissos ___."
+              ]
+            },
+            {
+              "nome": "Fidelização e novas oportunidades",
+              "cards": [
+                "Fidelização acontece quando o cliente continua escolhendo seu serviço porque encontra qualidade, confiança e benefícios reais.",
+                "Upsell é oferecer uma versão mais completa de uma solução. Cross-sell é oferecer um serviço complementar.",
+                "Uma nova oferta deve nascer de uma necessidade identificada. Não transforme cada atendimento de suporte em uma tentativa de venda."
+              ],
+              "ordem": 2,
+              "minutos": 4,
+              "perguntas": [
+                "Uma barbearia possui um site institucional e deseja adicionar agendamento. Qual situação isso representa?",
+                "Oferecer um serviço complementar é chamado de ___.",
+                "Uma pizzaria utiliza seu cardápio digital e precisa melhorar suas redes sociais. Qual oferta complementar pode fazer sentido?",
+                "Organize uma oferta para um cliente existente.",
+                "Um cliente está insatisfeito com um erro no sistema atual. O que priorizar?",
+                "A fidelização depende da entrega contínua de ___."
+              ]
+            },
+            {
+              "nome": "Treino: Conquistando uma indicação",
+              "cards": [],
+              "ordem": 3,
+              "minutos": 5,
+              "perguntas": []
+            },
+            {
+              "nome": "Chefão final: Do primeiro contato à fidelização",
+              "cards": [],
+              "ordem": 4,
+              "minutos": 8,
+              "perguntas": [
+                "Uma loja está satisfeita com o site, mas ainda não sabe atualizar os produtos. O que fazer antes de oferecer outro serviço?",
+                "O relacionamento que continua após a contratação é chamado de ___.",
+                "Um cliente satisfeito conhece outro comerciante interessado em tecnologia. Qual é a melhor maneira de solicitar uma indicação?",
+                "Organize o ciclo completo de uma venda consultiva.",
+                "Uma clínica considera seu sistema caro. Depois, explica que está preocupada com os custos mensais. Qual é a melhor resposta?",
+                "Oferecer uma versão mais completa de uma solução existente é uma estratégia chamada de ___.",
+                "Você quer utilizar o projeto de um cliente e seu depoimento em seu portfólio. Qual é a atitude adequada?",
+                "Em uma simulação, você possui cinco clientes pagando R$ 200 por mês. Os custos totais são R$ 400. Qual é o resultado mensal?",
+                "Organize um processo de melhoria após a entrega.",
+                "Você concluiu o curso de vendas. Qual princípio deve acompanhar todas as suas negociações?"
+              ]
+            }
+          ],
+          "slug": "pos-venda-fidelizacao-e-indicacoes"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1702 @@
+{
+  "trilha": "vibe-coding",
+  "secao": {
+    "numero": 5,
+    "nome": "Publicar e entregar"
+  },
+  "unidades": [
+    {
+      "nome": "Publique no endereço certo",
+      "licoes": [
+        {
+          "nome": "Conecte domínio e hospedagem",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "O domínio é o nome usado pra chegar ao site. A hospedagem disponibiliza o site. Você pode trocar o lugar onde o site roda e continuar usando o mesmo domínio.",
+            "O apontamento liga o nome ao destino. Antes de mudar alguma configuração, descubra o que ela controla. Um negócio pode usar o mesmo domínio pro site e pro e-mail."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma padaria vai trocar de hospedagem, mas já imprimiu o endereço do site nas embalagens. O que vale manter?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O domínio usado nas embalagens"
+                },
+                {
+                  "id": "b",
+                  "texto": "A página antiga na hospedagem anterior"
+                },
+                {
+                  "id": "c",
+                  "texto": "O endereço temporário do site novo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O domínio mantém o endereço que os clientes já conhecem. Manter a página antiga aberta não faz esse endereço levar automaticamente ao site novo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma oficina já publicou a página nova. Falta fazer o nome que ela divulga levar até essa página. O ajuste fica no ___ do domínio.",
+              "opcoes": [
+                "conteúdo",
+                "cadastro",
+                "apontamento"
+              ],
+              "resposta": "apontamento",
+              "explicacao": "O apontamento define pra onde o nome leva. Editar o conteúdo da página não muda qual hospedagem atende aquele endereço."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O site novo de uma loja de tapetes abre no endereço temporário. O domínio da loja abre a página antiga. Por onde começa a investigação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pelo título da página nova"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pelo destino do domínio da loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pela pasta de fotos do site antigo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O site novo já responde em outro endereço, então vale conferir pra onde o domínio leva. Corrigir o título não resolve uma diferença entre destinos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma livraria quer mudar apenas o site. O e-mail continuará no serviço atual. Organize a alteração e a checagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Abrir o site pelo domínio e verificar se o e-mail segue funcionando"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar quais configurações atendem ao site e quais atendem ao e-mail"
+                },
+                {
+                  "id": "c",
+                  "texto": "Alterar apenas o apontamento necessário pro site"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Identificar os registros primeiro ajuda a preservar o que atende ao e-mail. Ver só o site carregando depois não confirma que a outra função ficou intacta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A marca de uma barbearia mudou, mas os clientes ainda usam o endereço antigo. A dona quer testar o endereço novo antes de divulgá-lo. Qual plano atende ao pedido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Desativar o endereço antigo durante o teste"
+                },
+                {
+                  "id": "b",
+                  "texto": "Divulgar o endereço novo antes de configurar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Preservar o antigo e testar o novo separadamente"
+                },
+                {
+                  "id": "d",
+                  "texto": "Trocar só o título exibido no site"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O endereço antigo continua atendendo enquanto o novo é validado. Trocar o título muda o que aparece na página, mas não permite testar outro endereço."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de dança pediu o link final pra colocar na bio. Você tem um link de prévia que exige login e o endereço público aprovado. Qual entrega faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O link da prévia usado pela equipe"
+                },
+                {
+                  "id": "b",
+                  "texto": "O endereço público, aberto fora da conta"
+                },
+                {
+                  "id": "c",
+                  "texto": "O endereço da pasta no editor"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O teste fora da conta verifica o acesso de quem vai clicar na bio. A prévia pode abrir pra equipe e pedir login aos visitantes."
+            }
+          ]
+        },
+        {
+          "nome": "Teste antes de trocar a versão pública",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Homologação é um espaço pra revisar uma versão antes de liberar pro público. Use dados de teste e verifique as tarefas que a atualização deve atender.",
+            "Registre qual versão recebeu o aceite. Depois de publicar, abra o endereço público e teste o caminho principal de novo."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria vai conferir o cardápio da semana que vem. O cardápio atual ainda recebe pedidos. Onde você apresenta a mudança pra aprovação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "No endereço público durante o almoço"
+                },
+                {
+                  "id": "b",
+                  "texto": "Numa prévia separada do cardápio atual"
+                },
+                {
+                  "id": "c",
+                  "texto": "No cardápio atual com um aviso temporário"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A prévia permite revisar os itens sem trocar o menu que atende hoje. Um aviso no cardápio atual ainda pode confundir quem tenta pedir."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma gráfica quer testar o formulário sem mandar orçamentos falsos pra fila real. A equipe separou um ambiente de ___.",
+              "opcoes": [
+                "cobrança",
+                "divulgação",
+                "homologação"
+              ],
+              "resposta": "homologação",
+              "explicacao": "A homologação serve pra verificar o fluxo antes de liberá-lo. Um espaço de divulgação colocaria o teste no caminho de quem procura o serviço real."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A loja de roupas aprovou a revisão 3 do catálogo. A revisão 4 chegou depois e ainda não foi conferida. Qual vai ao ar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A revisão 3, que recebeu o aceite"
+                },
+                {
+                  "id": "b",
+                  "texto": "A revisão 4, que é a mais recente"
+                },
+                {
+                  "id": "c",
+                  "texto": "A revisão 4 junto com trechos da 3"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O aceite se refere à revisão 3. A versão mais nova pode conter mudanças que ainda não passaram na conferência."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma vidraçaria aprovou, na prévia, um botão que abre a solicitação de orçamento. Organize a publicação e a verificação final.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar o botão no endereço que será divulgado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a versão aprovada na prévia"
+                },
+                {
+                  "id": "c",
+                  "texto": "Publicar essa versão"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Identificar a versão evita publicar outra revisão por engano. O teste da prévia não confirma sozinho que o público recebeu a mesma configuração."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma marmitaria vai ensaiar um pedido em homologação. O formulário de teste está configurado pra enviar mensagens à cozinha real. O que você ajusta primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O texto do botão de encomenda"
+                },
+                {
+                  "id": "b",
+                  "texto": "A quantidade no primeiro pedido"
+                },
+                {
+                  "id": "c",
+                  "texto": "O destino das mensagens de teste"
+                },
+                {
+                  "id": "d",
+                  "texto": "O tamanho do cartão no celular"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um destino controlado impede que a cozinha confunda a simulação com uma venda. Reduzir a quantidade do pedido fictício ainda deixaria um aviso indevido na fila."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O novo horário de uma pet shop aparecia na prévia aprovada. Depois da publicação, o endereço público ainda mostra o antigo. O que convém conferir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A foto que acompanha o horário"
+                },
+                {
+                  "id": "b",
+                  "texto": "A versão que o endereço público serve"
+                },
+                {
+                  "id": "c",
+                  "texto": "O nome usado no arquivo da prévia"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A diferença indica que vale identificar a versão publicada. Renomear a prévia não muda o que o visitante recebe."
+            }
+          ]
+        },
+        {
+          "nome": "Planeje como voltar se algo falhar",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Rollback é a volta a uma versão anterior quando a publicação causa um problema. Antes de mudar o site, identifique uma versão funcional que você consiga restaurar.",
+            "Voltar o código e voltar os dados são decisões diferentes. Se entraram pedidos depois da mudança, restaurar uma cópia antiga dos dados pode apagar registros recentes."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O menu novo de uma sorveteria quebrou o caminho até o pedido de retirada. A versão de ontem passou nesse teste. A equipe precisa retomar o atendimento agora. Qual ação faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Restaurar a versão validada e testar a retirada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar um menu novo direto no site público"
+                },
+                {
+                  "id": "c",
+                  "texto": "Voltar pra versão mais antiga do histórico"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A versão validada dá um ponto de retorno e o novo teste confirma a recuperação. A mais antiga pode não ter o caminho de retirada que o negócio usa hoje."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de tintas voltou à publicação que já funcionava depois que a atualização bloqueou as cotações. Essa volta planejada é um ___.",
+              "opcoes": [
+                "checkout",
+                "cadastro",
+                "rollback"
+              ],
+              "resposta": "rollback",
+              "explicacao": "O rollback recupera a versão anterior. Checkout é a etapa em que a pessoa revisa o pedido e inicia o pagamento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de bicicletas quer recuperar a versão anterior da vitrine. Durante a atualização, entraram pedidos novos no banco. A versão anterior é compatível com os dados atuais. Qual restauração cabe aqui?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Voltar código e banco ao início do dia"
+                },
+                {
+                  "id": "b",
+                  "texto": "Voltar a vitrine e preservar os pedidos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apagar os pedidos antes de voltar o site"
+                },
+                {
+                  "id": "d",
+                  "texto": "Substituir os pedidos pela lista de homologação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Como a versão antiga entende os dados atuais, dá pra recuperar a vitrine sem perder vendas. Restaurar o banco do início do dia pode remover pedidos feitos depois."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma costureira pediu pra definir um plano de retorno antes da troca do formulário. Organize um ensaio sem mexer no site que recebe pedidos.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar que a cópia restaurada recebe um pedido fictício"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar uma versão em que o formulário funciona"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ensaiar a restauração num ambiente separado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A versão conhecida é a base do ensaio e o pedido confirma a recuperação. Testar a volta direto no site público alteraria o atendimento sem necessidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de música restaurou o site após uma falha na inscrição. A página inicial voltou a abrir. Qual evidência falta pra dizer que o problema principal foi resolvido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O logotipo aparece no tamanho antigo"
+                },
+                {
+                  "id": "b",
+                  "texto": "A publicação tem o mesmo nome de antes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma inscrição de teste chega à equipe"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A inscrição recebida confirma a tarefa que tinha quebrado. A capa abrir não prova que o formulário voltou a funcionar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A versão nova de uma escola de teatro tem um erro de cor numa seção, mas inscrições e horários funcionam. A equipe precisa decidir se volta imediatamente. Que critério ajuda mais?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Se a falha impede uma tarefa importante"
+                },
+                {
+                  "id": "b",
+                  "texto": "Se a versão nova mudou muitos arquivos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Se o nome da versão anterior é mais curto"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O impacto na tarefa orienta se vale interromper a publicação pra voltar. A quantidade de arquivos alterados pode dar contexto, mas não mede a dificuldade de usar o site."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: libere a versão certa sem parar o balcão",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de instrumentos quer trocar a hospedagem do site e manter o e-mail do domínio. O fornecedor novo enviou configurações separadas pra site e e-mail. O que entra na mudança?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Todos os registros enviados pelo fornecedor"
+                },
+                {
+                  "id": "b",
+                  "texto": "Só o necessário pra apontar o site"
+                },
+                {
+                  "id": "c",
+                  "texto": "Só os registros que atendem ao e-mail"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A troca é do site, então o e-mail conserva seu destino. Copiar tudo pode redirecionar mensagens pra um serviço que a loja nem planejou ativar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Um estúdio de tatuagem já tem um site ativo. Vai liberar uma galeria por outro endereço. Monte uma sequência até enviar o link aos clientes.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Enviar o endereço conferido aos clientes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar a versão aprovada e configurar o endereço novo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Abrir o endereço fora da conta e testar a galeria e o contato"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O teste precisa usar o endereço que realmente será divulgado. Divulgar primeiro pode espalhar um link ainda inacessível."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de iluminação aprovou a nova vitrine, mas a prévia ainda contém números de telefone fictícios. O que falta antes de pôr a versão no ar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trocar os contatos e testar o destino real"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar e deixar a correção pro próximo dia"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reapresentar a vitrine sem conferir os links"
+                },
+                {
+                  "id": "d",
+                  "texto": "Comprar um domínio separado pro telefone"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A aprovação do visual não torna os contatos de teste válidos. Publicar antes da troca faria o visitante acionar um número que não pertence ao negócio."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma casa de festas fez a revisão da tabela no ambiente de teste. Depois de publicar, o teste final precisa usar o endereço ___.",
+              "opcoes": [
+                "interno",
+                "local",
+                "público"
+              ],
+              "resposta": "público",
+              "explicacao": "O endereço público é o que os clientes vão abrir. Uma cópia local pode mostrar outra versão ou usar uma configuração diferente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A página nova de um sebo abre na hospedagem, mas o domínio usado nos cartões abre a loja antiga. O que você compara antes de tentar publicar de novo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Os tamanhos das imagens de capa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os nomes das categorias do acervo"
+                },
+                {
+                  "id": "c",
+                  "texto": "O destino do domínio e o endereço da hospedagem"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A comparação ajuda a entender qual hospedagem responde pelo nome divulgado. Republicar onde a página nova já abre pode deixar intacto o endereço que leva à antiga."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de esportes publicou um painel novo. O código pode voltar pra versão anterior, mas o painel também passou a guardar registros num formato diferente. O que precisa ser verificado antes da volta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Se a versão antiga lê os registros atuais"
+                },
+                {
+                  "id": "b",
+                  "texto": "Se o logotipo antigo ainda tem a mesma cor"
+                },
+                {
+                  "id": "c",
+                  "texto": "Se o domínio antigo tem menos caracteres"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A compatibilidade determina se a volta do código consegue preservar os registros. Restaurar sem essa checagem pode deixar a equipe sem acesso aos dados novos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma lanchonete derrubou o link de pedidos numa atualização. Há uma versão validada que funciona com os dados atuais. A prioridade é retomar os pedidos. Em que ordem agir?",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Investigar a atualização problemática numa cópia"
+                },
+                {
+                  "id": "b",
+                  "texto": "Restaurar a versão funcional"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir um pedido de teste no site público"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A restauração e o teste devolvem o canal de pedidos primeiro. Investigar a versão nova antes disso prolongaria a interrupção."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O horário de feriado de uma clínica está em revisão. A pessoa responsável pediu um link pra avaliar, mas a página pública ainda deve mostrar o horário atual. Que link você manda?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O endereço público com a troca já feita"
+                },
+                {
+                  "id": "b",
+                  "texto": "O link de homologação com acesso combinado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um caminho local do seu computador"
+                },
+                {
+                  "id": "d",
+                  "texto": "O endereço público sem mostrar a versão nova"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A homologação mostra a mudança à pessoa certa sem alterar a orientação ao público. Enviar só o endereço público atual não permite avaliar o horário em revisão."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Depois de trocar o site de uma padaria, a equipe quer manter o mesmo nome nos cartões. Ela preserva o ___ e atualiza apenas o destino necessário.",
+              "opcoes": [
+                "servidor",
+                "domínio",
+                "servidor de teste"
+              ],
+              "resposta": "domínio",
+              "explicacao": "O domínio é o nome reconhecido por quem tem o cartão. O servidor pode mudar sem obrigar a padaria a divulgar outro nome."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma floricultura fará uma publicação no dia em que recebe mais encomendas. O caminho novo foi revisado e há uma versão anterior guardada. Qual aceite final dá mais informação à equipe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O editor salvou e a capa ficou pronta"
+                },
+                {
+                  "id": "b",
+                  "texto": "A versão apareceu com o nome correto"
+                },
+                {
+                  "id": "c",
+                  "texto": "O endereço público abriu e o pedido de teste chegou"
+                },
+                {
+                  "id": "d",
+                  "texto": "O domínio continuou com o mesmo nome"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O teste verifica a tarefa que sustenta o atendimento no endereço público. O domínio continuar igual não diz se alguém ainda consegue encomendar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Proteja o projeto e prepare a recuperação",
+      "licoes": [
+        {
+          "nome": "Guarde chaves e limite acessos",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma credencial pode dar acesso a outro serviço, como um calendário. Guarde credenciais privadas fora do código que vai pro navegador e fora de conversas ou documentos de entrega.",
+            "Dê a cada pessoa e integração só o acesso que a tarefa pede. Quando uma chave privada tiver sido exposta, revogue ou substitua a chave e verifique o impacto."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A página de uma escola de dança precisa mostrar horários consultados com uma chave privada de calendário. O que pode chegar ao navegador de quem visita?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A chave junto com o código da página"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os horários que podem ser exibidos"
+                },
+                {
+                  "id": "c",
+                  "texto": "A credencial dentro de um arquivo público"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O visitante precisa dos horários e não da credencial usada na consulta. Colocar a chave num arquivo público permite que ela circule junto com a página."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma integração privada de uma oficina usa um código que autoriza consultas na agenda. Esse código funciona como uma ___.",
+              "opcoes": [
+                "prévia",
+                "credencial",
+                "legenda"
+              ],
+              "resposta": "credencial",
+              "explicacao": "A credencial permite que a integração use o serviço. A prévia mostra uma versão do site e não autoriza a consulta ao calendário."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A equipe de uma padaria achou uma chave privada numa versão que já esteve pública. Tirar a linha do arquivo novo não invalida a chave antiga. Qual ação atende a esse problema?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Revogar a chave antiga e atualizar a integração"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar apenas o nome do arquivo publicado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ocultar a chave com outra cor de texto"
+                },
+                {
+                  "id": "d",
+                  "texto": "Manter a chave antiga ativa por conveniência"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Revogar invalida a credencial exposta e atualizar a integração permite retomar o uso com outra chave. Tirar o texto visível não impede o uso de uma cópia anterior."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de adesivos vai integrar o site a uma tabela que só precisa receber pedidos de teste. Organize a preparação do acesso.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Enviar um pedido fictício e conferir a gravação na tabela de teste"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a operação necessária: gravar na tabela de teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "Configurar uma credencial limitada em local protegido"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A operação orienta a permissão antes de a integração ser conectada. Começar com acesso total amplia o que a chave pode fazer sem necessidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de fantasias contratou alguém pra atualizar fotos do catálogo. Que papel atende à função?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Administração do domínio e da cobrança"
+                },
+                {
+                  "id": "b",
+                  "texto": "Edição de imagens do catálogo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Edição de catálogo e contas da equipe"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A edição das imagens é suficiente pra atualizar o catálogo. A administração das contas daria poder sobre quem usa o projeto sem necessidade pra tarefa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de material elétrico vai mostrar a arquitetura do site no manual de entrega. O que pôr no lugar de uma chave real?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A chave que está em uso pela loja"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma captura em que parte dela aparece"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um nome de exemplo e o local de configuração"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O exemplo ensina onde configurar sem repassar a credencial. Uma captura parcial ainda expõe informação desnecessária e pode ser copiada pra outros lugares."
+            }
+          ]
+        },
+        {
+          "nome": "Teste se o backup recupera o que importa",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma cópia de segurança precisa cobrir o que o negócio quer recuperar. Guardar o código pode trazer a tela de volta, mas os registros do app podem estar em outro lugar.",
+            "Faça um teste de restauração em ambiente separado. Verifique se os dados abrem e se a tarefa que depende deles pode ser repetida."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de culinária tem cópias do código, mas perdeu as últimas inscrições. Qual parte precisa entrar no plano de backup?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Os dados das inscrições"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mais cópias das imagens da capa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma gravação da tela de cadastro"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Os dados guardam as inscrições que a escola precisa recuperar. A gravação da tela mostra como cadastrar, mas não traz de volta os registros."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um sebo tem um arquivo de backup e quer verificar se consegue abrir o catálogo a partir dele. O ensaio é de ___.",
+              "opcoes": [
+                "edição",
+                "divulgação",
+                "restauração"
+              ],
+              "resposta": "restauração",
+              "explicacao": "Restaurar é recuperar o trabalho usando a cópia. Editar o site atual não comprova que o backup possa ser usado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de inglês quer testar a cópia da lista de turmas sem apagar matrículas atuais. Onde restaurar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Na base em uso pela secretaria"
+                },
+                {
+                  "id": "b",
+                  "texto": "Em uma base separada de teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "No painel ativo durante o intervalo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Na tabela atual, por poucos minutos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma base separada permite validar a cópia sem trocar o que está em uso. Restaurar na tabela atual, mesmo por pouco tempo, pode apagar ou misturar registros."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma oficina de costura precisa provar que ordens antigas podem ser consultadas caso a base falhe. Organize o ensaio.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Consultar uma ordem conhecida no ambiente restaurado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher uma cópia que contenha as ordens esperadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Restaurar a cópia num ambiente isolado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A cópia precisa conter as ordens e ser restaurada antes da consulta. Ver o arquivo na pasta de backup não confirma que ele recupera o atendimento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de roupas tem um backup de segunda e precisa de um pedido criado na quarta. O que a cópia de segunda comprova sobre esse pedido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Que ele pode ser recuperado desse arquivo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Que basta repetir a restauração duas vezes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Que é preciso procurar uma fonte mais recente"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A cópia foi feita antes de o pedido existir. Repetir a restauração não acrescenta os registros que chegaram na quarta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O backup de uma floricultura restaurou os produtos, mas a página ficou sem fotos. Qual conclusão ajuda a corrigir o plano?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Verificar a cópia das imagens e seus vínculos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aprovar o plano porque os nomes apareceram"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar a foto de capa sem revisar as demais"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O teste mostrou que recuperar os registros não bastou pra recuperar os arquivos exibidos. Aprovar só pelos nomes deixaria uma parte importante do catálogo sem recuperação comprovada."
+            }
+          ]
+        },
+        {
+          "nome": "Perceba falhas sem expor clientes",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Monitorar é acompanhar sinais do que acontece no site. Escolha um sinal ligado a uma tarefa importante, como envio de orçamento ou abertura da agenda.",
+            "Um alerta precisa ajudar alguém a agir. Inclua o necessário pra localizar a falha e envie pra quem pode verificar, sem repassar os dados completos de clientes."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Na página de uma oficina, as visitas continuam normais, mas orçamentos param de entrar quando o formulário falha. Qual sinal vale acompanhar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O total de visitas à capa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os erros de envio do formulário"
+                },
+                {
+                  "id": "c",
+                  "texto": "A quantidade de fotos no site"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Os erros de envio estão ligados à tarefa que parou. As visitas podem se manter mesmo com o formulário quebrado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma escola de vôlei quer avisar a pessoa de suporte quando a inscrição de teste parar de funcionar. Esse aviso é um ___.",
+              "opcoes": [
+                "alerta",
+                "backup",
+                "domínio"
+              ],
+              "resposta": "alerta",
+              "explicacao": "O alerta chama alguém pra investigar a falha. O backup guarda uma cópia e não substitui o aviso."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica quer que o alerta ajude a localizar uma falha no formulário, sem mandar fichas pelo grupo da equipe. O que entra na mensagem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Nome e telefone de quem tentou enviar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma captura de todos os campos da ficha"
+                },
+                {
+                  "id": "c",
+                  "texto": "Horário, etapa e código da falha"
+                },
+                {
+                  "id": "d",
+                  "texto": "As respostas completas do último formulário"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Horário, etapa e código ajudam a achar a ocorrência sem repassar a ficha. Enviar respostas completas expõe dados que o alerta não precisa carregar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma confeitaria quer checar se a pessoa de suporte recebe o aviso quando uma encomenda falha. Organize o ensaio sem usar pedido real.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir se a pessoa recebeu um aviso que permite localizar a falha"
+                },
+                {
+                  "id": "b",
+                  "texto": "Combinar qual falha aciona o alerta e quem recebe"
+                },
+                {
+                  "id": "c",
+                  "texto": "Simular a falha num pedido fictício no ambiente de teste"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O combinado define como saber se o alerta funciona. Uma falha simulada sem destinatário confirmado pode mostrar o erro no site e ainda deixar o aviso sem dono."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um restaurante recebe muitos avisos toda vez que alguém corrige um campo vazio. A equipe passou a ignorar a caixa onde chegam falhas de envio. Qual ajuste ajuda?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar mais avisos de campos vazios"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar erros técnicos de correções normais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Colocar todos os avisos como urgentes"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Separar as situações destaca o que exige ação da equipe. Marcar tudo como urgente mantém o barulho e dificulta perceber uma interrupção real."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de bicicletas recebeu um alerta de orçamento, mas ninguém sabe de qual ambiente veio. Qual detalhe vale acrescentar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A lista de clientes do dia"
+                },
+                {
+                  "id": "b",
+                  "texto": "A foto do produto consultado"
+                },
+                {
+                  "id": "c",
+                  "texto": "A indicação de teste ou produção"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O ambiente ajuda a distinguir um ensaio de uma falha no atendimento real. Anexar clientes não esclarece de onde saiu o erro e ainda aumenta a exposição de dados."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: proteja sem deixar a equipe no escuro",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um painel de uma loja de discos consulta estoque com uma credencial privada. O estagiário só precisa alterar fotos. Qual arranjo dá acesso suficiente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conta de fotos e credencial protegida no serviço"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conta de fotos e credencial no manual"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conta administrativa junto com a chave de estoque"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A conta permite editar imagens sem entregar acesso ao estoque. Colocar a credencial no manual amplia o acesso sem relação com a tarefa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O app de uma loja de ferramentas precisa recuperar tanto os arquivos do site quanto as ordens guardadas no sistema. Além do código, a cópia deve incluir os ___.",
+              "opcoes": [
+                "atalhos",
+                "dados",
+                "rótulos"
+              ],
+              "resposta": "dados",
+              "explicacao": "As ordens estão nos dados do sistema. Guardar atalhos pra abrir o painel não recupera os registros se a base for perdida."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma confecção quer testar a recuperação depois de perder um arquivo de foto. Há uma cópia antiga do catálogo e das imagens. Organize o ensaio sem alterar a vitrine ativa.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Abrir o produto recuperado e conferir se a foto carrega"
+                },
+                {
+                  "id": "b",
+                  "texto": "Selecionar a cópia correspondente ao catálogo e às fotos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Restaurar os dois conjuntos num espaço de teste"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Recuperar os arquivos e o catálogo mantém a relação entre eles. Ver a foto só na pasta de backup não comprova que a vitrine restaurada encontra o arquivo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica de fisioterapia recebeu um alerta num canal compartilhado. O aviso trouxe detalhes de atendimento que a pessoa de suporte não precisava ver. O que revisar primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O tamanho do texto do alerta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os dados enviados e quem recebe o aviso"
+                },
+                {
+                  "id": "c",
+                  "texto": "O domínio usado pelo formulário"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O alerta deve levar só dados úteis às pessoas responsáveis. Encurtar a mensagem sem rever o conteúdo pode manter as informações sensíveis no canal."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de canecas encontrou uma credencial antiga no material distribuído a fornecedores. Ela ainda está ativa. A loja pode emitir outra. Qual medida trata a exposição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Editar só a cópia mais recente do material"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir que os leitores ignorem a linha"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revogar a chave e revisar onde ela foi usada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Trocar o título do documento distribuído"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Revogar impede o uso futuro da credencial antiga e a revisão ajuda a entender seu alcance. Editar o arquivo recente não tira a chave das cópias que já circularam."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um estacionamento quer perceber se a reserva online quebrou. O site continua abrindo, mas o botão de reserva pode falhar depois do clique. O que vale monitorar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O resultado de uma reserva de teste controlada"
+                },
+                {
+                  "id": "b",
+                  "texto": "O tamanho do logotipo no navegador"
+                },
+                {
+                  "id": "c",
+                  "texto": "A abertura isolada da página inicial"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O teste acompanha a tarefa cujo resultado importa. Monitorar só a capa pode indicar que o site está disponível enquanto as reservas falham."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma assistência de celulares quer revisar o alerta da fila de reparos. A verificação precisa mostrar se o aviso chega ao plantão e se não inclui ficha de cliente.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir o conteúdo do aviso recebido pelo plantão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Configurar o destinatário e os campos necessários"
+                },
+                {
+                  "id": "c",
+                  "texto": "Simular uma falha numa ordem fictícia"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A configuração define o que o ensaio precisa verificar. Confirmar apenas que uma mensagem saiu não mostra quem recebeu nem quais dados foram incluídos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de canto tem um backup recente, mas ninguém nunca tentou abrir os dados que ele contém. A direção quer saber se dá pra recuperar as turmas. Qual resposta vem do teste certo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O arquivo tem um nome e uma data recentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "As turmas abriram a partir da cópia restaurada em teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "A página atual continua consultando as turmas"
+                },
+                {
+                  "id": "d",
+                  "texto": "O responsável recebeu um aviso de cópia concluída"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A consulta após a restauração comprova o resultado que interessa. A notificação de cópia concluída avisa que um arquivo foi gerado e não garante que as turmas possam ser lidas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "No site de uma oficina de skate, a chave da tabela só deve permitir inserir pedidos na fila. Esse cuidado limita a ___ da integração.",
+              "opcoes": [
+                "imagem",
+                "hospedagem",
+                "permissão"
+              ],
+              "resposta": "permissão",
+              "explicacao": "A permissão define quais ações a integração consegue executar. Trocar a hospedagem não deixa a chave mais limitada por si só."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de costura quer saber se está pronta pra acompanhar o catálogo após a publicação. Qual combinação dá evidência de que a equipe consegue detectar e recuperar uma falha?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma captura da capa e uma cópia de imagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um histórico de visitas e uma conta compartilhada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um alerta testado e um backup restaurado em teste"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O alerta testa a detecção, e a restauração testa a recuperação. O histórico de visitas pode continuar normal com o catálogo falhando e não traz os dados de volta."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Entregue o site pra quem vai cuidar dele",
+      "licoes": [
+        {
+          "nome": "Passe os acessos com responsabilidade",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Na entrega, confirme quem controla o domínio, a hospedagem e as cobranças. O negócio precisa saber quais contas usar se outra pessoa assumir o projeto.",
+            "Dê acessos individuais e compatíveis com a função. Quem atualiza textos pode não precisar controlar pagamentos ou remover outras contas."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cafeteria quer trocar a pessoa que cuida do cardápio sem depender de quem criou o site. Que arranjo ajuda?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conta do negócio com acessos individuais"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma senha do criador no grupo da loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma conta pessoal usada por toda a equipe"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O negócio mantém o controle e pode trocar quem tem acesso. Compartilhar a senha do criador mistura contas e faz a equipe depender dela."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A dona de uma loja de tecidos quer saber em nome de quem ficou o domínio. Ela está conferindo a ___ do endereço.",
+              "opcoes": [
+                "legibilidade",
+                "disponibilidade",
+                "titularidade"
+              ],
+              "resposta": "titularidade",
+              "explicacao": "A titularidade diz a quem o domínio está registrado. Disponibilidade diz se o serviço responde, mas não mostra quem o controla."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa papelaria, a pessoa do estoque atualiza os produtos. Quem cuida das cobranças é a dona. Qual permissão entrega pra pessoa do estoque?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Editar produtos e mudar a cobrança"
+                },
+                {
+                  "id": "b",
+                  "texto": "Editar produtos do catálogo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gerenciar contas e meios de pagamento"
+                },
+                {
+                  "id": "d",
+                  "texto": "Administrar o domínio e as renovações"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Editar o catálogo cobre a rotina do estoque. Trocar cobranças acrescenta uma permissão que foi combinada com outra pessoa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Um restaurante vai assumir o site. A equipe quer testar se a gerente atualiza horários antes de retirar o acesso temporário usado na entrega. Organize a passagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Retirar o acesso temporário que não será mais usado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conceder à gerente acesso individual à edição de horários"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir à gerente que faça e confira uma edição de teste"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Dar o acesso e testar a tarefa comprova que a gerente já opera o site. Retirar o acesso temporário antes dessa confirmação pode deixar a equipe sem caminho de edição."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma sorveteria tem conta no painel do site, mas a cobrança da hospedagem ainda fica numa conta pessoal de quem criou o projeto. O que falta alinhar na entrega?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A ordem das fotos no catálogo"
+                },
+                {
+                  "id": "b",
+                  "texto": "O nome da página inicial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quem controla e paga a hospedagem"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Editar o site e controlar a hospedagem são responsabilidades diferentes. Trocar o título da capa não dá à sorveteria acesso às renovações nem à cobrança."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O gerente de uma lanchonete foi convidado pro painel. Ele consegue entrar, mas não consegue editar o cardápio, que será sua tarefa. Que ajuste resolve o problema?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conceder a permissão de editar o cardápio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar o mesmo convite mais uma vez"
+                },
+                {
+                  "id": "c",
+                  "texto": "Dar a senha de quem fez a publicação"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O login já funcionou. Falta a permissão que libera a tarefa. Enviar o mesmo convite pode manter o papel anterior sem capacidade de edição."
+            }
+          ]
+        },
+        {
+          "nome": "Ensine a tarefa e combine o suporte",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um manual curto deve ajudar alguém a fazer a tarefa que aparece na rotina. Inclua como conferir o resultado e o que fazer se algo der errado.",
+            "Suporte tem canal, responsável e cobertura combinada. Corrigir uma falha na entrega e construir uma função nova podem exigir acordos diferentes."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria muda os sabores toda sexta. Qual trecho do manual ajuda mais a pessoa que acabou de assumir o cardápio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A lista de fontes usadas no design"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como editar sabores e conferir a página"
+                },
+                {
+                  "id": "c",
+                  "texto": "A história de cada versão publicada"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O trecho ensina a mudança recorrente e sua checagem. A lista de fontes pode ajudar numa revisão visual, mas não explica como atualizar sabores."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma academia combinou que problemas com inscrições serão enviados ao e-mail da equipe responsável pelo site. Esse endereço é o canal de ___.",
+              "opcoes": [
+                "suporte",
+                "publicação",
+                "pagamento"
+              ],
+              "resposta": "suporte",
+              "explicacao": "O canal de suporte direciona o relato a quem pode agir. Um endereço de publicação é usado pra acessar o site, não pra encaminhar o problema."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia quer saber se o ajudante aprendeu a atualizar os feriados. Qual checagem dá a melhor evidência?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ele faz uma alteração de teste pelo manual"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ele recebe o PDF na caixa de e-mail"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ele assiste à demonstração do começo ao fim"
+                },
+                {
+                  "id": "d",
+                  "texto": "Ele lista os arquivos do projeto no editor"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Executar a tarefa mostra se o acesso e as instruções bastam. Assistir à demonstração ajuda, mas não comprova que a pessoa consegue repetir os passos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de plantas quer ensaiar a atualização de um preço antes de entregar a tarefa a outra atendente. Organize um exercício com produto fictício em homologação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar o preço exibido com o valor de teste combinado"
+                },
+                {
+                  "id": "b",
+                  "texto": "A atendente localiza o produto com a ajuda do manual"
+                },
+                {
+                  "id": "c",
+                  "texto": "A atendente salva o preço de teste"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Localizar, editar e conferir cobre a tarefa inteira. Parar na mensagem de salvamento pode deixar passar um preço que não aparece como esperado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma marcenaria recebeu um site de vitrines. Agora quer um painel de estoque. O suporte combinado cobre falhas no site entregue. Como enquadrar o pedido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um erro da vitrine a resolver no suporte"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma atualização de foto do catálogo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma função nova pra avaliar e combinar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O painel cria uma tarefa que não existe na entrega atual. Registrar como defeito da vitrine confunde mudança de escopo com reparo do que foi contratado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A escola de ioga diz só “quebrou aqui” no canal de suporte. Que pedido ajuda a equipe a investigar sem pedir dados de alunos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qual página, qual ação e o que apareceu?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pode enviar a senha da conta usada?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pode enviar o cadastro completo de um aluno?"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Página, ação e resultado dão pistas pra reproduzir o problema. Pedir uma conta ou um cadastro real expõe dados sem ser necessário pra começar."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: entregue o site e ensaie um problema",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Faça a entrega do site de uma casa de almoço. Descubra quem vai operar a página e combine o que fazer quando o link de encomenda falhar.",
+              "personagem": "Interprete Davi, gerente fictício de uma casa de almoço. Você usa o celular e tem pouca experiência com painéis. Responda só ao que for perguntado. Se perguntarem pela rotina, diga que o cardápio muda toda manhã. Se perguntarem quem edita, diga que você e Ana, do balcão, alternam a tarefa. Se perguntarem pelos acessos, diga que você já entra no painel, mas Ana ainda não tem conta. Se perguntarem quem controla domínio e hospedagem, diga que a dona quer manter as contas em nome do negócio e acompanhar as cobranças. Se perguntarem sobre o link de encomenda, diga que quer testar um envio fictício e que a equipe pode continuar usando o telefone já divulgado se o site parar. Se perguntarem sobre suporte, diga que ainda não combinaram canal, responsável nem cobertura. Se sugerirem compartilhar a senha de Davi, pergunte como a loja vai retirar só o acesso de Ana se ela mudar de função. No fim, saia do papel e dê feedback com um ponto que ficou claro, um risco ainda aberto e um ensaio que falta fazer.",
+              "abertura": "Amanhã é a Ana que troca o cardápio. Eu preciso passar minha senha pra ela? E quem olha se o link de encomenda parar?",
+              "objetivo": "Combinar acessos individuais, ensinar a atualização do cardápio e definir um caminho de suporte e atendimento provisório.",
+              "criterios": [
+                "Confirma quem edita, quem controla as contas do negócio e como conceder acesso individual à Ana.",
+                "Explica como atualizar o cardápio, verificar a página pública e testar o contato sem gerar uma encomenda real.",
+                "Combina canal, responsável e cobertura do suporte, além de orientar o uso do telefone já divulgado durante uma falha."
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: o negócio consegue seguir depois da entrega",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ótica vai trocar de prestador no próximo mês. A equipe edita produtos, mas o domínio está ligado à conta particular do prestador atual. O que precisa entrar na passagem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Só a senha de edição do catálogo"
+                },
+                {
+                  "id": "b",
+                  "texto": "O controle do domínio pela ótica"
+                },
+                {
+                  "id": "c",
+                  "texto": "Outro logotipo pra conta nova"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O controle do domínio permite ao negócio manter o endereço mesmo após a troca de prestador. A senha de edição do catálogo não dá acesso ao registro do domínio."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de tênis precisa que a equipe se lembre de como cadastrar um modelo e conferir o tamanho na vitrine. A tarefa deve estar descrita no ___.",
+              "opcoes": [
+                "domínio",
+                "backup",
+                "manual"
+              ],
+              "resposta": "manual",
+              "explicacao": "O manual ensina a rotina e a checagem. O backup ajuda a recuperar arquivos ou dados, mas não explica a tarefa por si só."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma distribuidora vai dar a uma funcionária temporária a tarefa de atualizar horários de retirada. A conta atual permite editar cobranças. Qual entrega faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conta individual com edição dos horários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conta administrativa durante todo o contrato"
+                },
+                {
+                  "id": "c",
+                  "texto": "Senha compartilhada com quem cuida da cobrança"
+                },
+                {
+                  "id": "d",
+                  "texto": "Acesso de edição a todos os dados do cliente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A permissão atende à tarefa e o acesso pode ser retirado individualmente. Uma conta administrativa inclui ações que a pessoa não foi contratada pra fazer."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma oficina de motos quer que a recepção saiba atualizar o texto de retirada sem ajuda externa. Organize um teste de entrega.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "A recepção realiza uma edição de teste com a própria conta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Entregar as instruções e checar a permissão de edição"
+                },
+                {
+                  "id": "c",
+                  "texto": "A recepção confere o texto na página e anota dúvidas do manual"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c"
+              ],
+              "explicacao": "A pessoa precisa de acesso e instruções antes de executar. Só ler o manual em voz alta não revela se ela consegue salvar e verificar a mudança."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma peixaria entregou o site e combinou suporte pra falhas de contato. O botão que funcionava deixou de abrir a conversa. Qual relato ajuda a acionar o atendimento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir uma página com todas as imagens novas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar a senha do gerente e aguardar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Informar a página, o botão e o que aparece ao tocar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O relato dá ao suporte um caminho pra verificar a falha coberta. Enviar a senha expõe acesso e não descreve o que deu errado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia recebeu a página de modalidades com contato. Agora pede pagamentos online. Que resposta preserva o acordo de suporte?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "É falha de contato e já entra no suporte"
+                },
+                {
+                  "id": "b",
+                  "texto": "É uma função nova e precisa de escopo próprio"
+                },
+                {
+                  "id": "c",
+                  "texto": "É só uma troca de texto no botão"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Receber pagamentos cria um fluxo além da página entregue. Trocar o texto de um botão não implementa cobrança, confirmação ou teste."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma locadora de brinquedos vai ficar com o painel após a entrega. A equipe quer conferir operação e suporte antes de encerrar o acesso temporário do prestador. Organize a passagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Retirar o acesso temporário que não faz mais parte do acordo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar contas do negócio e responsáveis pelo painel e pelo suporte"
+                },
+                {
+                  "id": "c",
+                  "texto": "Testar a atualização de um brinquedo e localizar o canal de suporte"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Responsáveis e testes mostram que a equipe já consegue operar e pedir ajuda. Retirar o acesso antes de validar a passagem pode deixar uma tarefa sem dono."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O salão quer publicar horários de feriado sem chamar o prestador. No teste, a gerente salva o horário e vê a alteração na prévia, mas não sabe se o público já recebeu a mudança. O que acrescentar ao manual?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Como abrir a versão pública e conferir o horário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como identificar o nome do arquivo no editor"
+                },
+                {
+                  "id": "c",
+                  "texto": "Como compartilhar a senha com a equipe"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Conferir no endereço público mostra se a alteração chegou a quem consulta. O nome do arquivo não revela qual versão o site está servindo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma escola de artes quer saber se a hospedagem continuará ativa após a entrega. Além de testar a página, precisa definir quem cuida da ___.",
+              "opcoes": [
+                "legenda",
+                "renovação",
+                "galeria"
+              ],
+              "resposta": "renovação",
+              "explicacao": "A renovação precisa de alguém responsável pra manter o serviço ativo. A galeria pode estar funcionando hoje e não resolve uma cobrança futura sem dono."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Na entrega de uma confeitaria, a equipe já tem acesso individual, mas ainda não enviou um pedido de teste nem sabe a quem relatar uma falha. Qual fechamento completa a passagem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mandar a marca e registrar que os convites chegaram"
+                },
+                {
+                  "id": "b",
+                  "texto": "Testar a encomenda e registrar o contato de suporte"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criar outra conta compartilhada para emergências"
+                },
+                {
+                  "id": "d",
+                  "texto": "Publicar uma galeria extra e entregar o código"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O teste confirma a tarefa principal e o contato dá um caminho se ela parar. Os convites mostram que os acessos foram enviados, mas não cobrem o atendimento após a entrega."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

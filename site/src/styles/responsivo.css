@@ -1,0 +1,207 @@
+/* Ajustes por tamanho de tela da página inicial e do layout.
+   Fica por último para manter a mesma ordem de cascata do site original. */
+/* ===== Telas grandes: a abertura ocupa a primeira tela inteira ===== */
+@media (min-width: 861px) {
+  .abertura {
+    min-height: calc(100svh - 72px);
+    display: grid;
+    align-items: center;
+  }
+}
+
+/* ===== Celular e telas estreitas ===== */
+@media (max-width: 860px) {
+  :root {
+    --no: 40px;
+    --trilho: 56px;
+  }
+  .topo .container {
+    min-height: 64px;
+  }
+  .topo .logo-texto {
+    font-size: 1.5rem;
+  }
+  .abertura {
+    padding: 32px 0 48px;
+  }
+  .abertura .container {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .abertura .sub {
+    font-size: 1.125rem;
+    margin: 16px 0 28px;
+  }
+  .cena {
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .papo-botao {
+    width: min(46%, 188px);
+    flex: none;
+  }
+  .fala-papo {
+    position: relative;
+    top: auto;
+    left: auto;
+    margin-top: 16%;
+    max-width: 18ch;
+    font-size: 0.9375rem;
+  }
+  .fala-papo::after {
+    right: auto;
+    left: -8px;
+    bottom: 20px;
+    border-right: 0;
+    border-left: 1px solid var(--linha);
+  }
+  .acoes .btn {
+    flex: 1 1 220px;
+  }
+  .como {
+    padding: 64px 0;
+  }
+  .como-intro {
+    margin-bottom: 40px;
+  }
+  .fase {
+    padding-bottom: 80px;
+  }
+  .fase-corpo {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .fase-texto {
+    padding-top: 4px;
+  }
+  .fase-visual {
+    justify-self: stretch;
+    width: 100%;
+  }
+  .marco {
+    font-size: 1.125rem;
+    box-shadow: 0 4px 0 #d6ccc0;
+  }
+  .marco svg {
+    width: 20px;
+    height: 20px;
+  }
+  .chefao-card {
+    grid-template-columns: 1fr;
+    padding: 32px 24px;
+  }
+  .chefao-card svg {
+    order: -1;
+    width: 112px;
+  }
+  .chefao-card .btn {
+    width: 100%;
+  }
+  .rodape .container {
+    justify-content: center;
+    text-align: center;
+  }
+  .porque {
+    padding: 40px 0 8px;
+  }
+  .porque-linha {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 28px 0;
+  }
+  .porque-linha .cena-viva,
+  .porque-linha:nth-child(even) .cena-viva {
+    order: -1;
+    width: min(100%, 380px);
+  }
+  .porque-texto p {
+    font-size: 1.0625rem;
+  }
+  .onde-palco {
+    display: block;
+    place-items: normal;
+    min-height: 0;
+    padding: 64px 0 40px;
+    width: min(100% - 40px, 600px);
+  }
+  .onde-texto {
+    margin-inline: auto;
+  }
+  .onde-texto p {
+    font-size: 1.0625rem;
+  }
+  .fones {
+    position: relative;
+    inset: auto;
+    height: 240px;
+    margin-top: 32px;
+  }
+  .fone {
+    width: 96px;
+    height: 176px;
+    border-radius: 20px;
+    padding: 6px;
+  }
+  .tela {
+    border-radius: 15px;
+  }
+  .quem {
+    width: 92px;
+  }
+  .f1 {
+    --x: 2%;
+    --y: 44px;
+    --r: -10deg;
+  }
+  .f2,
+  .s3,
+  .s4 {
+    display: none;
+  }
+  .f3 {
+    --x: calc(50% - 48px);
+    --y: 12px;
+    --r: 4deg;
+  }
+  .f4 {
+    --x: calc(98% - 96px);
+    --y: 52px;
+    --r: 10deg;
+  }
+  .solto {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+  }
+  .solto svg {
+    width: 22px;
+    height: 22px;
+  }
+  .s1 {
+    --x: 24%;
+    --y: 0px;
+  }
+  .s2 {
+    --x: 70%;
+    --y: 196px;
+  }
+  .final {
+    padding-top: 64px;
+  }
+  .final-texto p {
+    font-size: 1.125rem;
+  }
+  .final-texto .btn {
+    width: 100%;
+    max-width: 360px;
+  }
+}
+@media (max-width: 400px) {
+  .app {
+    padding: 20px 16px;
+  }
+}

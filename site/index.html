@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Lábia | Aprende a vender e a criar com IA</title>
+    <meta
+      name="description"
+      content="Aprende a vender e a criar com IA jogando. Lições de 3 minutinhos, de graça, no celular ou no computador."
+    />
+    <meta name="theme-color" content="#FFF7EE" />
+    <!-- App da tela de início do iPhone: a barra do relógio fica por cima da página, sem faixa branca. -->
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Lábia | Aprende a vender e a criar com IA" />
+    <meta
+      property="og:description"
+      content="Lições de 3 minutinhos, tipo fase de jogo. De graça, no celular ou no PC."
+    />
+    <meta property="og:site_name" content="Lábia" />
+    <meta property="og:image" content="https://labia.labia-app.workers.dev/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Papo, o mascote da Lábia, e o texto: aprende a vender e a criar com IA jogando"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://labia.labia-app.workers.dev/#org",
+            "name": "Lábia",
+            "url": "https://labia.labia-app.workers.dev/",
+            "logo": "https://labia.labia-app.workers.dev/icons/icon-512.png"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://labia.labia-app.workers.dev/#site",
+            "name": "Lábia",
+            "url": "https://labia.labia-app.workers.dev/",
+            "inLanguage": "pt-BR",
+            "publisher": { "@id": "https://labia.labia-app.workers.dev/#org" }
+          },
+          {
+            "@type": "WebApplication",
+            "name": "Lábia",
+            "url": "https://labia.labia-app.workers.dev/",
+            "description": "App de graça que ensina a vender e a criar com IA em lições de 3 minutos, no jeito de jogo.",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Web, Android, iOS",
+            "inLanguage": "pt-BR",
+            "image": "https://labia.labia-app.workers.dev/og.png",
+            "publisher": { "@id": "https://labia.labia-app.workers.dev/#org" },
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "BRL" }
+          }
+        ]
+      }
+    </script>
+    <link rel="icon" href="/icons/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/icons/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+  </head>
+  <body>
+    <!--
+      Tela de carregamento: fica no HTML (e não no React) para aparecer no primeiro instante,
+      enquanto o JavaScript ainda está baixando. O app tira ela quando está pronto (src/app/splash.ts).
+    -->
+    <div class="splash" id="splash" role="status" aria-label="Abrindo a Lábia">
+      <div class="splash-conteudo">
+        <svg viewBox="40 0 220 230" aria-hidden="true">
+          <path d="M144 34 C136 8 154 -6 174 2 C160 8 156 20 162 34 Z" fill="#FF6B1A" />
+          <path
+            d="M150 26 C226 26 262 80 262 150 L262 200 C262 262 214 294 150 294 C86 294 38 262 38 200 L38 150 C38 80 74 26 150 26 Z"
+            fill="#FF6B1A"
+          />
+          <ellipse cx="150" cy="246" rx="74" ry="44" fill="#FF9A55" />
+          <circle cx="104" cy="130" r="58" fill="#FF9A55" />
+          <circle cx="196" cy="130" r="58" fill="#FF9A55" />
+          <ellipse cx="106" cy="132" rx="40" ry="44" fill="#fff" />
+          <ellipse cx="119" cy="140" rx="18" ry="25" fill="#12161C" />
+          <circle cx="112" cy="127" r="8" fill="#fff" />
+          <g class="olho-dir">
+            <ellipse cx="194" cy="132" rx="40" ry="44" fill="#fff" />
+            <ellipse cx="207" cy="140" rx="18" ry="25" fill="#12161C" />
+            <circle cx="200" cy="127" r="8" fill="#fff" />
+          </g>
+          <path d="M126 182 C130 232 170 232 174 182 Z" fill="#E0A21A" />
+          <path d="M134 186 C137 220 163 220 166 186 Z" fill="#7A2A10" />
+          <ellipse cx="150" cy="210" rx="11" ry="6" fill="#FF4D5E" />
+          <path
+            d="M120 170 C122 150 178 150 180 170 C182 190 168 206 152 214 C156 202 154 194 146 190 L126 182 C121 179 120 175 120 170 Z"
+            fill="#FFC23D"
+          />
+        </svg>
+        <span class="logo-texto" aria-hidden="true">láb<b>IA</b></span>
+        <span class="splash-pontos" aria-hidden="true"><i></i><i></i><i></i></span>
+      </div>
+    </div>
+    <noscript>
+      <p class="sem-js">A Lábia precisa de JavaScript ligado para funcionar.</p>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

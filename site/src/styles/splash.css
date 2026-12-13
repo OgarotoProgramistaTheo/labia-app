@@ -1,0 +1,103 @@
+/* ===== Tela de carregamento (toda vez que entra no site; está no index.html e sai por src/app/splash.ts) ===== */
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background: var(--papel);
+  display: grid;
+  place-items: center;
+  transition: opacity 0.4s var(--ease);
+}
+.splash.sai {
+  opacity: 0;
+  pointer-events: none;
+}
+.splash-conteudo {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+}
+.splash svg {
+  width: 128px;
+  height: 128px;
+  animation: surgir 0.5s var(--ease) both;
+}
+.splash .olho-dir {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: piscadinha 0.5s ease-in-out 0.85s both;
+}
+.splash .logo-texto {
+  font-size: 2.5rem;
+  animation: subir 0.4s var(--ease) 0.3s both;
+}
+@keyframes surgir {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes subir {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes piscadinha {
+  0%,
+  100% {
+    transform: scaleY(1);
+  }
+  40%,
+  60% {
+    transform: scaleY(0.08);
+  }
+}
+.splash-pontos {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+  animation: subir 0.4s var(--ease) 0.45s both;
+}
+.splash-pontos i {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--laranja);
+  animation: ponto 0.9s ease-in-out infinite;
+}
+.splash-pontos i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.splash-pontos i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+@keyframes ponto {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translateY(-6px);
+    opacity: 1;
+  }
+}
+
+/* Sem JavaScript o app não roda e a tela de carregamento não sai: o aviso fica por cima dela. */
+.sem-js {
+  position: fixed;
+  inset: auto 16px 32px;
+  z-index: 101;
+  text-align: center;
+  font-weight: 700;
+  color: var(--texto);
+}

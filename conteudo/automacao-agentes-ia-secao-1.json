@@ -1,0 +1,1698 @@
+{
+  "trilha": "automacao-agentes-ia",
+  "secao": {
+    "numero": 1,
+    "nome": "Fundamentos"
+  },
+  "unidades": [
+    {
+      "nome": "Entenda como uma automação começa e termina",
+      "licoes": [
+        {
+          "nome": "Escolha o evento que inicia o fluxo",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "O gatilho é o que faz a automação começar. Pode ser um evento, como um formulário enviado, ou um horário combinado.",
+            "Escolha o momento em que a informação já serve pra agir. Abrir uma página e concluir um pedido são eventos diferentes."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma lavanderia quer colocar na fila apenas pedidos que a pessoa terminou de preencher. Qual evento deve iniciar o fluxo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Abertura da página de serviços"
+                },
+                {
+                  "id": "b",
+                  "texto": "Envio do formulário de pedido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolha do primeiro tipo de roupa"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O envio indica que a pessoa terminou e quis registrar o pedido. Abrir a página pode ser só uma consulta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma padaria quer gerar uma lista de encomendas toda manhã, mesmo quando ninguém abre o painel. O início do fluxo pode ser um ___ combinado.",
+              "opcoes": [
+                "horário",
+                "destinatário",
+                "cadastro"
+              ],
+              "resposta": "horário",
+              "explicacao": "Um horário permite começar sem esperar um clique. O destinatário define quem recebe a lista, não quando ela é gerada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa academia, a matrícula só está pronta quando a recepção confirma os dados. O aviso está saindo assim que o aluno preenche o cadastro. Qual evento combina com um aviso de matrícula confirmada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A mudança de situação para Confirmada"
+                },
+                {
+                  "id": "b",
+                  "texto": "A criação da ficha de inscrição"
+                },
+                {
+                  "id": "c",
+                  "texto": "A seleção da primeira atividade"
+                },
+                {
+                  "id": "d",
+                  "texto": "A abertura da ficha pela recepção"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A mudança de situação indica que a etapa de confirmação terminou. Abrir a ficha pode ser só o começo da conferência."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma floricultura quer testar se o envio de um pedido inicia o fluxo e se preencher pela metade deixa tudo parado. Organize a simulação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Enviar o pedido fictício e verificar se o fluxo começou"
+                },
+                {
+                  "id": "b",
+                  "texto": "Começar a preencher o formulário sem apertar Enviar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir que o rascunho ainda não iniciou o fluxo"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Observar antes e depois do envio separa os dois eventos. Testar só um pedido enviado não mostra se um rascunho também dispara por engano."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma papelaria quer um resumo das cotações às 17h. Hoje ele só aparece quando entra uma cotação nova. Num dia sem pedidos, o que explica a falta do resumo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A lista não tinha um título definido"
+                },
+                {
+                  "id": "b",
+                  "texto": "O resumo tinha poucos campos"
+                },
+                {
+                  "id": "c",
+                  "texto": "O fluxo esperava um envio que não ocorreu"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Sem nova cotação, o evento configurado não aconteceu. Mudar o título deixaria o fluxo esperando pelo mesmo evento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina quer avisar a recepção quando um reparo ficar pronto. Atualizar uma observação do serviço também está disparando o aviso. Que regra de início precisa mudar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Iniciar quando o estado mudar pra Pronto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Iniciar em qualquer edição da ordem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Iniciar ao consultar a lista de reparos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A mudança pra Pronto corresponde ao momento em que a recepção deve agir. Uma edição de observação não confirma que o reparo terminou."
+            }
+          ]
+        },
+        {
+          "nome": "Defina o que o fluxo precisa fazer",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "A ação é o trabalho que o fluxo executa depois de começar. Gravar uma linha, separar um item e avisar alguém resolvem necessidades diferentes.",
+            "Pra conferir uma ação, olhe onde o resultado deveria aparecer. Ver que o fluxo iniciou não diz se o resultado chegou ao destino."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de móveis quer parar de copiar pedidos de orçamento pro quadro da equipe. Qual ação resolve essa parte da rotina?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar um aviso geral pra equipe"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar um item no quadro de orçamentos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Marcar o formulário como visualizado"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Criar o item entrega o registro no lugar onde a equipe trabalha. Um aviso pode chamar atenção, mas ainda deixar alguém copiando o pedido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Numa escola de música, o formulário inicia o fluxo e a inscrição precisa aparecer na planilha de aulas. A planilha é o ___ da gravação.",
+              "opcoes": [
+                "gatilho",
+                "rascunho",
+                "destino"
+              ],
+              "resposta": "destino",
+              "explicacao": "A planilha é onde o registro vai aparecer. O gatilho é o envio que fez o fluxo começar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma gráfica criou a ação de avisar a produção quando um pedido entra. No teste, a pessoa do caixa recebeu a mensagem. O que vale revisar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O destinatário configurado no aviso"
+                },
+                {
+                  "id": "b",
+                  "texto": "A cor do formulário de pedido"
+                },
+                {
+                  "id": "c",
+                  "texto": "O evento de abertura da página"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O aviso saiu, mas foi pra pessoa errada. Mudar o evento de início não altera por si só quem recebe a mensagem."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma sapataria quer testar se o formulário cria uma ordem nova com o identificador certo. Organize a checagem usando um pedido fictício que dê pra reconhecer.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir no quadro se a ordem tem o identificador do teste"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar um pedido com um identificador conhecido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar o pedido pelo formulário de teste"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O identificador conhecido liga a entrada à ordem encontrada. Só contar quantas linhas existem não mostra se a ação criou a ordem certa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria quer guardar cada encomenda e avisar a cozinha de que ela entrou na fila. A mensagem só deve sair se o pedido tiver sido salvo. Que sequência respeita isso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Avisar a cozinha e tentar gravar depois"
+                },
+                {
+                  "id": "b",
+                  "texto": "Abrir a fila e avisar sem gravar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gravar o pedido e então avisar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A gravação confirmada dá base pro aviso. Avisar primeiro pode mandar a cozinha procurar um pedido que ainda não existe na fila."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num teste de uma loja de tintas, o fluxo diz “iniciado”, mas a equipe não encontrou a cotação no painel. O que a indicação permite concluir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O fluxo começou, mas falta conferir a gravação"
+                },
+                {
+                  "id": "b",
+                  "texto": "A cotação foi gravada e lida pela equipe"
+                },
+                {
+                  "id": "c",
+                  "texto": "O formulário não chegou ao fluxo"
+                },
+                {
+                  "id": "d",
+                  "texto": "O painel apagou a cotação depois de gravar"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O estado confirma o início, não o efeito final. Atribuir a ausência ao painel antes de investigar inventa uma causa pro problema."
+            }
+          ]
+        },
+        {
+          "nome": "Escolha o caminho com uma condição",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma condição verifica um dado pra decidir o caminho. Pra funcionar bem, ela precisa de uma regra que a equipe consiga explicar.",
+            "Combine também o que fazer quando o dado estiver vazio. A falta de informação pode pedir revisão, e não cair junto com um caso comum."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de cestas separa retirada no balcão de entrega. Que informação resolve a passagem pra fila certa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A ordem em que o pedido chegou"
+                },
+                {
+                  "id": "b",
+                  "texto": "O número de itens na cesta"
+                },
+                {
+                  "id": "c",
+                  "texto": "O modo de recebimento escolhido"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A escolha do cliente corresponde à divisão das filas. O número de itens pode ajudar no preparo, mas não indica se a pessoa quer entrega."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de materiais manda pedidos acima do limite combinado pra revisão da gerente. A comparação com o limite é uma ___.",
+              "opcoes": [
+                "credencial",
+                "condição",
+                "planilha"
+              ],
+              "resposta": "condição",
+              "explicacao": "A comparação decide qual caminho usar. A planilha pode guardar o valor, mas não é a decisão que separa os pedidos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma floricultura separa arranjos por data de retirada. Um pedido chegou sem data. Qual saída evita tratar o pedido como pronto pra organizar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir conferência da data faltante"
+                },
+                {
+                  "id": "b",
+                  "texto": "Assumir que a retirada será hoje"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usar o dia em que a compra entrou"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O pedido incompleto precisa de uma informação que ainda não veio. A data da compra e a de retirada podem ser diferentes."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de teatro tem uma lista de espera pra turmas sem vaga. Monte um teste que confira também o caminho da turma com vaga.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Rodar o fluxo com as duas solicitações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir se cada solicitação foi pra fila esperada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Preparar uma turma de teste com vaga e outra sem vaga"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "Os dados de teste representam os dois caminhos. Testar só a turma cheia não mostra se uma vaga disponível segue pro atendimento normal."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma copiadora encaminha arquivos grandes pra uma máquina específica. O combinado vale também pra arquivos exatamente no limite. Que comparação inclui esse caso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Maior que o limite"
+                },
+                {
+                  "id": "b",
+                  "texto": "Maior ou igual ao limite"
+                },
+                {
+                  "id": "c",
+                  "texto": "Menor ou igual ao limite"
+                },
+                {
+                  "id": "d",
+                  "texto": "Diferente do valor do limite"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A igualdade inclui o arquivo que bate no limite sem incluir os menores. Usar apenas “maior que” deixaria de fora justamente o caso citado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de sucos envia pedidos do balcão pra retirada e pedidos do site pra entrega. O site passou a aceitar retirada também. Qual regra precisa substituir a divisão antiga?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Separar pedidos pelo tamanho do copo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter a origem como única regra"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usar a modalidade escolhida no pedido"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A modalidade descreve o que a pessoa pediu, inclusive no site. Usar só a origem classificaria toda compra online como entrega."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: desenhe um fluxo do começo ao resultado",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma vidraçaria quer registrar pedidos de instalação só quando a pessoa envia as medidas. No formulário, há também uma tela inicial com exemplos. Qual gatilho separa quem consultou de quem pediu?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Abertura da tela de exemplos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Envio da solicitação com medidas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Clique numa foto de instalação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O envio marca a solicitação efetiva. Clicar numa foto mostra interesse, mas não entrega as medidas pra começar o orçamento."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um sebo quer que, ao receber uma reserva, o fluxo crie uma linha com o título do livro. Criar a linha é a ___ do fluxo.",
+              "opcoes": [
+                "condição",
+                "entrada",
+                "ação"
+              ],
+              "resposta": "ação",
+              "explicacao": "Criar a linha é o efeito que o fluxo produz. A entrada é o material recebido, como o título e os dados da reserva."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Um restaurante por quilo quer colocar pedidos de marmita na fila do turno escolhido. Organize o caminho de um pedido com turno preenchido.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Inserir o pedido na fila daquele turno"
+                },
+                {
+                  "id": "b",
+                  "texto": "Receber o envio como início do fluxo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ler o turno indicado e escolher a fila correspondente"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O envio traz os dados, e o turno define onde gravar. Inserir antes de ler o turno pode mandar a marmita pra equipe errada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica veterinária precisa avisar uma pessoa da recepção quando um horário é cancelado. O fluxo já cria o registro do cancelamento, mas ninguém recebe o aviso. O que falta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Outra ação pra avisar a recepção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um segundo cadastro pro mesmo horário"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um gatilho ao abrir a agenda"
+                },
+                {
+                  "id": "d",
+                  "texto": "Uma coluna nova com o nome da clínica"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O registro serve de histórico, mas o aviso é outro efeito. Criar mais um cadastro duplicaria o registro sem garantir o contato com a recepção."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de quadros põe pedidos com moldura na bancada e pedidos sem moldura na expedição. Um pedido chegou com esse campo vazio. O que o fluxo faz?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trata campo vazio como sem moldura"
+                },
+                {
+                  "id": "b",
+                  "texto": "Encaminha o pedido pra conferência"
+                },
+                {
+                  "id": "c",
+                  "texto": "Grava o pedido nas duas filas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A conferência resolve a falta do dado antes de encaminhar. Tratar vazio como sem moldura pode mudar o produto que a pessoa esperava."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O resumo de uma loja de sapatos sai às 18h todos os dias. Nesse fluxo, o horário é o ___ que dispara a geração.",
+              "opcoes": [
+                "destino",
+                "resultado",
+                "gatilho"
+              ],
+              "resposta": "gatilho",
+              "explicacao": "O horário dá início à execução. O resumo produzido é o resultado, que só aparece depois."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma locadora de mesas espera que a reserva apareça no quadro. O registro ficou numa tabela de teste, não no quadro previsto. Qual diagnóstico combina com a evidência?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O fluxo não chegou a iniciar"
+                },
+                {
+                  "id": "b",
+                  "texto": "A reserva não trouxe nenhum dado"
+                },
+                {
+                  "id": "c",
+                  "texto": "A ação gravou no destino errado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A tabela de teste mostra que houve gravação, só que no lugar errado. Afirmar que o fluxo não iniciou contradiz o registro encontrado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de fotografia só quer avisar o instrutor depois que o participante confirmar a presença. Organize um teste que verifique também a espera.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Checar que ainda não saiu aviso"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar a presença e conferir se o instrutor recebeu o aviso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criar uma inscrição fictícia ainda sem confirmação"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "O caso pendente testa o silêncio e a confirmação testa o envio. Conferir só o aviso final não mostra se ele também sairia cedo demais."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de bolsas quer encaminhar pedidos de atacado pra uma pessoa específica. Hoje ela vê mensagens de varejo e atacado juntas. Onde entra a separação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Na condição que identifica o tipo de pedido"
+                },
+                {
+                  "id": "b",
+                  "texto": "No título do quadro em que chegam as mensagens"
+                },
+                {
+                  "id": "c",
+                  "texto": "No evento de abrir o catálogo da loja"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A regra consulta o tipo e escolhe quem deve receber. Renomear o quadro não muda quais pedidos chegam à pessoa responsável pelo atacado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina de instrumentos vai aprovar o fluxo de reparo. Ele deve registrar a ordem e classificar a retirada. Qual demonstração cobre os dois efeitos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Abrir o formulário e contar os campos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mostrar o aviso de início da automação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir o nome das filas no painel"
+                },
+                {
+                  "id": "d",
+                  "texto": "Enviar um teste e conferir a ordem na fila certa"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "A ordem encontrada na fila esperada comprova a gravação e a classificação. Mostrar o início não prova nenhuma das duas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Escolha entre regra fixa e agente",
+      "licoes": [
+        {
+          "nome": "Use uma regra quando o caminho já está claro",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma automação de regra fixa segue decisões que já foram combinadas. Se você conhece o dado de entrada e o caminho de cada caso, pode desenhar essa lógica sem pedir que a IA interprete.",
+            "Uma regra simples fica mais fácil de explicar e testar. Se aparecerem exceções, documente o destino delas em vez de esconder a dúvida."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma mercearia quer sinalizar produtos abaixo do mínimo cadastrado. O que resolve essa tarefa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Comparar o saldo com o mínimo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir à IA que estime a procura"
+                },
+                {
+                  "id": "c",
+                  "texto": "Classificar os produtos pelo nome"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A comparação usa a regra que a mercearia já definiu. Estimar a procura responde a outra pergunta e pode ignorar o mínimo registrado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma escola de dança manda o mesmo aviso sempre que a secretaria marca “turma cancelada”. O caminho segue uma regra ___.",
+              "opcoes": [
+                "fictícia",
+                "variável",
+                "fixa"
+              ],
+              "resposta": "fixa",
+              "explicacao": "O estado e a ação já estão combinados. Variar o texto ou o destino por conta própria não faz parte dessa rotina."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cafeteria quer somar os pedidos pagos no fim do turno. Cada registro já tem valor e estado. Qual caminho dá um total que a equipe consegue reproduzir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Estimar o total pelo movimento do balcão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Somar os valores marcados como pagos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Contar quantas mensagens chegaram no turno"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Filtrar os pagos e somar usa os próprios registros da operação. Contar mensagens não distingue dúvidas de compras confirmadas nem leva em conta o valor."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma gráfica quer encaminhar impressões coloridas pra uma fila e as demais pra outra. O formulário tem um campo “tipo de impressão”. Organize o desenho da regra.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar um trabalho fictício de cada tipo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar quais valores o campo pode receber"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar a fila correspondente a cada valor"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Conhecer as opções permite apontar cada uma pra fila certa. Testar só o tipo colorido deixaria sem checagem o segundo caminho."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de flores tem uma data diferente pra cada entrega. A regra é listar só as entregas de hoje. A variedade de datas, por si só, pede um agente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, porque cada data exige uma interpretação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, porque a lista muda todo dia"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não, uma comparação de datas resolve"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Os dados mudam, mas o critério continua igual. Uma lista nova a cada dia não exige uma nova decisão sobre a regra."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de ferramentas separa parafusos em caixas pelo comprimento. A medida já vem em milímetros e a tabela de caixas foi definida. O que vale testar primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir à IA que reescreva os nomes das caixas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aplicar a tabela a medidas conhecidas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Classificar pela aparência de cada peça"
+                },
+                {
+                  "id": "d",
+                  "texto": "Trocar a tabela por uma escolha livre"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Medidas conhecidas mostram se a regra manda cada peça pra caixa prevista. A aparência não substitui a medida que a equipe já usa."
+            }
+          ]
+        },
+        {
+          "nome": "Dê ao agente um objetivo e poucas ações",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um agente pode escolher entre ações disponíveis pra tentar cumprir um objetivo. Por exemplo, pode decidir se consulta uma informação ou encaminha a dúvida.",
+            "Dê acesso só ao que a tarefa pede. Permitir consulta não exige permitir edição, e uma mensagem do cliente não amplia as permissões combinadas."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de roupas recebe perguntas abertas sobre retirada. O agente deve orientar usando a base da loja. Quais ações atendem ao objetivo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Alterar ofertas e responder sobre retirada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar a base ou chamar a equipe"
+                },
+                {
+                  "id": "c",
+                  "texto": "Editar pedidos e cancelar reservas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Consulta e encaminhamento cobrem a dúvida sem mudar a operação. Editar pedidos dá ao agente um efeito que não é necessário pra explicar a retirada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Num estúdio de ioga, o agente consegue ler horários, mas não trocá-los. A restrição foi definida nas suas ___.",
+              "opcoes": [
+                "permissões",
+                "respostas",
+                "legendas"
+              ],
+              "resposta": "permissões",
+              "explicacao": "As permissões determinam quais ações ele pode usar. A resposta pode explicar um limite, mas escrever a frase não muda o acesso concedido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente pergunta à loja de tintas “Vocês abrem no feriado ou devo falar com alguém?”. A base não tem o horário do feriado. Qual decisão cabe ao agente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Repetir o horário de um dia normal"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cadastrar um horário estimado na base"
+                },
+                {
+                  "id": "c",
+                  "texto": "Encaminhar a confirmação pra equipe"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A escolha encaminha uma lacuna pra quem pode confirmá-la. Repetir o horário normal trata o feriado como um dia comum sem ter evidência."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Um coworking quer um agente pra orientar sobre salas, sem aceitar mudanças de reserva. Organize o preparo de uma demonstração.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Liberar só consulta de salas e encaminhamento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Simular uma dúvida comum e um pedido de alteração"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir que o objetivo é orientar sobre as salas"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "O objetivo orienta o conjunto de ações, e os dois casos verificam seus limites. Testar só a consulta deixaria sem resposta o pedido de alteração."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um agente de uma loja de artigos esportivos pode consultar o catálogo. Alguém escreve “troca o preço dessa bola pra mim”. O que o pedido muda nas permissões?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Nada, a troca precisa ir pra equipe"
+                },
+                {
+                  "id": "b",
+                  "texto": "Autoriza mudar só o preço da bola"
+                },
+                {
+                  "id": "c",
+                  "texto": "Libera edição enquanto durar a conversa"
+                },
+                {
+                  "id": "d",
+                  "texto": "Troca consulta por acesso ao caixa"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A mensagem expressa um desejo, mas não concede autorização. Liberar a edição durante a conversa criaria um acesso que a loja não combinou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma casa de sucos recebe “Dá pra pegar meu pedido mais cedo?”. O agente autorizado pode consultar a política de retirada, mas não mudar reservas. Qual resposta cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar a mudança na hora"
+                },
+                {
+                  "id": "b",
+                  "texto": "Explicar a regra e encaminhar a alteração"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cancelar a retirada e criar outra"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O agente pode orientar e passar a decisão adiante. Confirmar sozinho sugere que a reserva mudou sem autorização nem verificação."
+            }
+          ]
+        },
+        {
+          "nome": "Saiba a hora de passar pra uma pessoa",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Encaminhar é parte do atendimento. Defina quando o fluxo deve parar de tentar resolver sozinho e chamar quem tem informação ou autoridade pra decidir.",
+            "Um bom repasse informa o motivo e o contexto que a pessoa precisa pra continuar. Evite mandar dados extras só porque estavam na conversa."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de tintas tem respostas prontas sobre retirada. Uma cliente relata duas cobranças pelo mesmo pedido. Qual ação atende à exceção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Repetir as instruções de retirada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Oferecer um desconto na compra seguinte"
+                },
+                {
+                  "id": "c",
+                  "texto": "Encaminhar a cobrança pra equipe responsável"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A equipe pode conferir o pagamento e decidir como resolver. Um desconto não verifica a duplicidade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A pessoa quer saber se pode trocar um produto fora da regra comum. O fluxo não tem permissão pra decidir. O próximo passo é um ___.",
+              "opcoes": [
+                "encaminhamento",
+                "cancelamento",
+                "desconto"
+              ],
+              "resposta": "encaminhamento",
+              "explicacao": "A exceção precisa chegar a quem pode avaliá-la. Cancelar o pedido já tomaria uma decisão que a pessoa não solicitou."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de música quer encaminhar uma reclamação sobre o horário de uma aula. Qual informação ajuda a secretaria a continuar a conversa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A lista inteira de alunos da turma"
+                },
+                {
+                  "id": "b",
+                  "texto": "A turma e a dúvida sobre o horário"
+                },
+                {
+                  "id": "c",
+                  "texto": "Todas as mensagens de outros atendimentos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Turma e dúvida dão contexto pra consultar a agenda. A lista inteira de alunos expõe informações sem esclarecer o horário reclamado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma locadora de ferramentas combinou que danos relatados vão pra gerência. Organize o atendimento quando uma pessoa diz que a máquina parou.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Passar à gerência o contexto necessário pra avaliar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reconhecer o relato como caso que exige avaliação humana"
+                },
+                {
+                  "id": "c",
+                  "texto": "Informar à pessoa que o relato será encaminhado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Identificar a exceção define quem pode seguir com o caso. Repetir a mensagem padrão de devolução não avisa a gerência sobre a máquina."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num consultório veterinário, o assistente só explica horários. A mensagem agora pede orientação sobre sintomas. Qual próxima ação cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Indicar que a equipe veterinária precisa avaliar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Estimar o quadro com uma lista genérica"
+                },
+                {
+                  "id": "c",
+                  "texto": "Responder sobre o horário e encerrar"
+                },
+                {
+                  "id": "d",
+                  "texto": "Consultar outra IA pra validar o palpite"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A dúvida pede uma pessoa habilitada a avaliar. Consultar outra IA mantém o palpite fora do escopo administrativo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O agente de uma loja de discos disse que encaminhou um caso. No painel, a equipe não vê nenhuma solicitação. Qual confirmação faltou?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Que a resposta usou um tom amigável"
+                },
+                {
+                  "id": "b",
+                  "texto": "Que a mensagem tinha o nome da loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Que o repasse chegou à fila humana"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O repasse precisa aparecer onde alguém pode assumir. Escrever que foi encaminhado não comprova que a equipe recebeu o caso."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: dê autonomia só onde ela ajuda",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma adega quer listar todos os pedidos que já estão pagos, mas ainda não foram separados. Os dois estados vêm em campos próprios. Qual solução faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir que um agente estime os atrasos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Filtrar pelos estados registrados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Selecionar pedidos pelo texto das observações"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Os campos já dizem quais pedidos atendem aos dois critérios. Interpretar observações acrescenta incerteza onde a loja já tem dados diretos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de plantas deixa o assistente escolher entre consultar a ficha da muda e chamar a equipe. Essa escolha acontece dentro das ações ___.",
+              "opcoes": [
+                "autorizadas",
+                "inventadas",
+                "desativadas"
+              ],
+              "resposta": "autorizadas",
+              "explicacao": "A escolha só vale entre as ações liberadas pelo negócio. Inventar uma nova ação pode sair da tarefa ou exigir acesso que não existe."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma confecção quer testar um agente que responde sobre tamanhos, mas encaminha a troca de um pedido existente. Organize a demonstração.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir a resposta de tamanho e o repasse do pedido de troca"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar uma tabela autorizada e definir quem recebe trocas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Simular uma pergunta de tamanho e um pedido de troca"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A base e o responsável dão referência pros dois testes. Só simular tamanho não mostra se a troca evita uma decisão que deveria ficar com a equipe."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de artes usa mensagens livres pra receber dúvidas. Já a lista de presença sai todo dia com base em registros preenchidos. Onde a escolha entre consultar ou encaminhar pode ser útil?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ao interpretar as dúvidas que chegam"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ao rodar a lista diária no horário"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ao contar registros de presença confirmada"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Mensagens livres podem exigir entender o pedido antes de escolher uma ação. Contar registros já estruturados segue uma regra definida."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um hotel para pets permite ao agente consultar vagas. A reserva só pode ser confirmada por uma pessoa. Um cliente quer fechar agora. Qual resposta mantém o limite?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar assim que a pessoa disser a data"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar vagas e encaminhar a confirmação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mudar a agenda pra abrir uma vaga"
+                },
+                {
+                  "id": "d",
+                  "texto": "Prometer a confirmação antes de consultar"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O agente faz a consulta permitida e deixa a decisão com a equipe. Saber que existe uma vaga não autoriza reservá-la."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma assistência de áudio manda casos de garantia pra pessoa responsável quando a ficha não explica o defeito relatado. Esse caminho trata uma ___.",
+              "opcoes": [
+                "publicação",
+                "credencial",
+                "exceção"
+              ],
+              "resposta": "exceção",
+              "explicacao": "O caso saiu da situação que a ficha permite resolver. Uma credencial autorizaria acesso a um serviço e não decide quem assume o atendimento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um agente de uma banca de revistas não pode editar encomendas. A base tem só horários. Alguém pede pra trocar uma revista já encomendada. Que caminho dá continuidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Responder com o horário e encerrar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Editar a encomenda sem consultar o balcão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Encaminhar o pedido de troca ao balcão"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O balcão pode verificar a encomenda e a disponibilidade. Só repetir o horário deixa aberta a solicitação de troca."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de games quer verificar se o repasse humano funciona quando a base não cobre uma dúvida. Organize o teste controlado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir se a mensagem chegou à pessoa responsável com contexto suficiente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Simular uma pergunta fora dos assuntos da base"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar quem atende e em qual fila recebe o repasse"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "O destino combinado permite verificar se o encaminhamento aconteceu de verdade. Escutar o agente dizer que chamou alguém não comprova a chegada na fila."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um coworking tem uma regra clara pra lista de salas ocupadas. Um agente com permissão de edição alterou uma reserva ao gerar a lista. Como reduzir o risco?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Gerar a lista por consulta, sem edição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter a edição pra corrigir o texto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Dar ao agente mais acesso à agenda"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A tarefa usa os dados que já existem e não precisa alterar reservas. Ampliar o acesso daria mais maneiras de mudar a agenda sem ajudar a listar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma padaria automatiza a soma de encomendas e quer ajuda pra entender perguntas sobre ingredientes. A equipe precisa validar toda resposta sobre ingrediente não confirmado. Que divisão faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Deixar um agente estimar ingredientes e somar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar regra na soma e encaminhar dúvidas sem confirmação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Tratar todas as perguntas como pedidos de compra"
+                },
+                {
+                  "id": "d",
+                  "texto": "Extrair ingredientes pelos nomes dos produtos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Somar encomendas segue uma regra conhecida. O nome de um produto não confirma o que foi usado na receita, então a dúvida precisa ir pra equipe."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Escolha um primeiro fluxo pra testar",
+      "licoes": [
+        {
+          "nome": "Encontre uma tarefa repetida que dá pra observar",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Observe um atendimento de ponta a ponta. Anote o que chega, quem faz cada parte e onde a equipe precisa repetir o mesmo trabalho.",
+            "Pra um primeiro teste, ajuda escolher uma tarefa bem definida. Um problema grande pode ter várias causas, e nem todas melhoram com automação."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num estúdio de fotografia, a equipe copia datas aprovadas pra planilha toda semana. Também redefine os pacotes uma vez por ano. Por onde faz sentido começar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pela revisão anual dos pacotes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pela cópia recorrente das datas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pela troca do nome da planilha"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A cópia acontece com frequência e tem entrada e destino claros. Redefinir pacotes é raro e exige decisões que não cabem na mesma regra simples."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de propor um fluxo pra oficina, você acompanha como a pessoa do balcão recebe e registra um pedido. Está conhecendo o processo ___.",
+              "opcoes": [
+                "ideal",
+                "planejado",
+                "atual"
+              ],
+              "resposta": "atual",
+              "explicacao": "A observação mostra o que acontece hoje. Um processo ideal descreve como a rotina poderia funcionar depois de mudanças."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de reforço diz que perde inscrições. Ninguém sabe se elas somem no formulário ou na passagem pra secretaria. Qual ação vem antes de sugerir um fluxo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Acompanhar um envio de teste até a secretaria"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher uma ferramenta pelo preço anunciado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar o formulário sem testar o caminho"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Acompanhar o envio ajuda a localizar a etapa que falha. Trocar o formulário pode deixar intacto o problema se a perda estiver no repasse."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma barbearia quer saber por que a recepção precisa copiar os agendamentos. Organize o mapeamento antes de recomendar uma mudança.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar com a recepção qual repetição vale testar primeiro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Observar de onde chega um agendamento autorizado pra teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "Anotar onde a mesma informação é copiada e por quem"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Seguir o atendimento revela a cópia real. Perguntar de saída qual ferramenta a equipe prefere não diz onde está a repetição."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de bairro recebe reclamações de atraso. O mapeamento mostra que faltam embalagens, mas os avisos saem no horário. Qual conclusão cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Atraso se resolve enviando mais mensagens"
+                },
+                {
+                  "id": "b",
+                  "texto": "O fluxo de avisos deve ser refeito primeiro"
+                },
+                {
+                  "id": "c",
+                  "texto": "O gargalo observado está nas embalagens"
+                },
+                {
+                  "id": "d",
+                  "texto": "O problema está no aplicativo de mensagens"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A observação aponta uma etapa física que impede o envio. Aumentar os avisos pode explicar a demora, mas não disponibiliza embalagens."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de culinária diz que registrar inscrições toma muito tempo. Qual observação ajuda a escolher um piloto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Anotar onde o cadastro é digitado novamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Contar quantas cores tem o formulário"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comparar o logo com o de outra escola"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A redigitação mostra uma tarefa que pode ser testada de forma isolada. O visual do formulário não indica onde a equipe está refazendo trabalho."
+            }
+          ]
+        },
+        {
+          "nome": "Simule o caso comum e a exceção",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma simulação usa entradas de teste e controla onde as saídas chegam. Assim dá pra observar o fluxo sem confundir a equipe nem mandar mensagens a clientes.",
+            "Teste também quando a regra não pode seguir. Uma reserva provisória, uma data ausente ou um pedido ambíguo pode precisar de outro caminho."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de aluguel de fantasias quer testar lembretes. A gerente teme mandar mensagens de ensaio pra clientes. Que configuração serve?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Reservas reais e destinatários da loja"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reservas fictícias e destino interno de teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reservas fictícias e lista real de clientes"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A entrada e a saída ficam sob controle. Inventar a reserva mas manter destinatários reais ainda permite enviar um lembrete indevido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Num ateliê, quase toda retirada tem dia definido. Um pedido provisório aparece sem data e vai pra conferência. Esse caso é uma ___.",
+              "opcoes": [
+                "execução comum",
+                "versão",
+                "exceção"
+              ],
+              "resposta": "exceção",
+              "explicacao": "A retirada sem data sai do caminho normal e precisa de outra decisão. Seguir como se o pedido estivesse completo pode mandar um aviso no dia errado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de idiomas quer conferir se o fluxo registra inscrições completas e segura as que não têm turma. Qual conjunto de ensaio cobre os dois caminhos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma inscrição com turma e outra sem turma"
+                },
+                {
+                  "id": "b",
+                  "texto": "Duas inscrições completas da mesma turma"
+                },
+                {
+                  "id": "c",
+                  "texto": "Dois nomes fictícios no mesmo formulário vazio"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Um caso deve entrar e o outro deve pedir conferência. Duas inscrições completas só exercitam a parte que já tem todos os dados."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma marmitaria quer simular um erro sem mandar trabalho falso pra cozinha. Organize um teste em que a mensagem só pode chegar ao canal interno de ensaio.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Verificar no canal de ensaio o que aconteceu com o pedido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Rodar o fluxo com um pedido fictício que provoque o erro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar que a saída aponta pro canal de teste"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "Proteger o destino antes de rodar evita uma mensagem indevida. Conferir só depois pode ser tarde se a cozinha real já recebeu o pedido fictício."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica está ensaiando uma fila administrativa. O cartão fictício apareceu na fila de pacientes reais. Qual checagem foi ignorada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A semelhança do desenho com a tela real"
+                },
+                {
+                  "id": "b",
+                  "texto": "A extensão do nome do cartão"
+                },
+                {
+                  "id": "c",
+                  "texto": "O destino em que o teste gravava"
+                },
+                {
+                  "id": "d",
+                  "texto": "A posição visual do botão de envio"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O teste gravou no ambiente que a equipe usa de verdade. Mudar o nome do cartão não impede que ele apareça nessa fila."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No ensaio de uma loja de flores, o pedido sem data foi pra conferência, como combinado. O pedido com data também foi parar lá. Qual conclusão cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A exceção passou, mas o caso comum falhou"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os dois casos passaram porque chegaram a uma fila"
+                },
+                {
+                  "id": "c",
+                  "texto": "O caso comum basta pra publicar o fluxo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A saída do pedido sem data está certa, mas o completo deveria seguir outro caminho. Olhar só se algum registro foi gravado não confirma a classificação."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: combine um piloto sem mexer na rotina real",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Converse com a gerente fictícia de uma escola de culinária. Descubra uma tarefa repetida e combine um piloto sem interferir nas inscrições reais.",
+              "personagem": "Interprete Mara, gerente fictícia de uma escola de culinária. Fale em mensagens curtas e revele cada fato só quando o aluno perguntar sobre ele. Se perguntarem o que demora, diga que a secretaria copia o nome da turma e a disponibilidade do aluno do formulário pra uma tabela. Se perguntarem onde a inscrição começa, diga que a pessoa envia um formulário e que a secretaria confere os envios. Se perguntarem pelas exceções, diga que algumas pessoas deixam a turma vazia e nesse caso a secretaria precisa perguntar antes de encaixar. Se perguntarem o que pode ser usado no ensaio, ofereça uma tabela separada e inscrições fictícias. Se perguntarem pelo resultado esperado, diga que quer ver uma inscrição completa registrada e uma incompleta marcada pra revisão, sem mensagem a alunos. Se o aluno quiser ligar o fluxo na operação logo de cara, pergunte como ele impediria que o teste criasse uma inscrição real. No fim, saia do papel e diga um acerto, um ponto que faltou confirmar e uma checagem que melhoraria o piloto.",
+              "abertura": "Queria parar de copiar inscrição na mão. Dá pra ligar uma automação aqui e ver o que acontece?",
+              "objetivo": "Mapear o momento de início, definir um efeito pequeno e demonstrar a diferença entre casos completos e incompletos sem tocar na fila real.",
+              "criterios": [
+                "Pergunta de onde vem a inscrição, o que a secretaria copia e onde esse registro deve aparecer.",
+                "Combina o encaminhamento do caso sem turma, sem presumir uma escolha pro aluno.",
+                "Propõe inscrições fictícias, tabela separada e uma checagem do resultado dos dois casos."
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: escolha um piloto que dá pra avaliar",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de skate copia presenças confirmadas toda semana. Também decide exceções de reposição caso a caso. Que primeiro piloto tem uma regra mais clara?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Decidir sozinho as exceções de reposição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar as presenças já confirmadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reorganizar toda a agenda escolar"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O piloto replica um registro previsível. Decidir reposições depende de informações e julgamentos que a escola ainda trata caso a caso."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de aquários vai experimentar um fluxo com três pedidos fictícios antes de conectar seu formulário real. Essa etapa é uma ___.",
+              "opcoes": [
+                "simulação",
+                "cobrança",
+                "publicação"
+              ],
+              "resposta": "simulação",
+              "explicacao": "O teste representa a rotina sem executar pedidos de clientes. Publicar seria colocar o fluxo no caminho da operação real."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma borracharia quer descobrir se os orçamentos deixam de aparecer antes ou depois da gravação. Organize um teste pra localizar a falha.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Verificar se a cotação apareceu no destino de teste"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar uma cotação fictícia com um identificador conhecido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Checar se o envio iniciou o fluxo"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A checagem do início separa a entrada do resultado final. Procurar só no destino mostra que o dado falta, mas não diz em que parte começou o problema."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma casa de bolos quer automatizar pedidos. Na conversa, a equipe diz que não tem uma regra pra encomendas com menos de um dia de antecedência. Como tratar esse caso no piloto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Marcar pra decisão da equipe"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aceitar todo pedido urgente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cancelar sem informar a equipe"
+                },
+                {
+                  "id": "d",
+                  "texto": "Substituir automaticamente a data pedida"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O encaminhamento mantém a exceção visível até existir uma decisão. Aceitar automaticamente promete um prazo que a cozinha talvez não consiga cumprir."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina de persianas quer medir se o piloto ajuda. O objetivo é evitar redigitação da largura na lista de produção. Que evidência interessa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O número de cores no painel novo"
+                },
+                {
+                  "id": "b",
+                  "texto": "A largura correta chegou sem cópia manual"
+                },
+                {
+                  "id": "c",
+                  "texto": "A equipe abriu o formulário duas vezes"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A chegada da largura certa verifica a tarefa que o piloto deveria substituir. Abrir o formulário não comprova que o valor chegou à produção."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma papelaria simulou uma cotação com o campo Quantidade vazio. Ela quer ver se o fluxo manda esse caso pra ___.",
+              "opcoes": [
+                "produção",
+                "divulgação",
+                "conferência"
+              ],
+              "resposta": "conferência",
+              "explicacao": "Sem quantidade, falta um dado pra preparar a cotação. Mandar à produção trataria o pedido como completo antes de esclarecer a dúvida."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa casa de massas, o teste manda avisos só pra equipe interna. A versão real deve avisar o balcão depois do preparo. Antes de ativar, qual diferença precisa de atenção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O título que aparece no projeto"
+                },
+                {
+                  "id": "b",
+                  "texto": "A cor da coluna de preparo"
+                },
+                {
+                  "id": "c",
+                  "texto": "O destino do aviso e o momento de envio"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O ambiente real precisa avisar a pessoa certa depois do evento combinado. Acertar o visual da coluna não confirma quando nem pra quem a mensagem sai."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de circo quer ensaiar a triagem de inscrições. O caminho normal tem modalidade informada, e o outro vai pra revisão. Organize o aceite do piloto.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar os resultados e decidir se há falhas a corrigir"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o resultado esperado com e sem modalidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Rodar os dois casos numa fila separada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Os resultados esperados dão a régua e o ambiente separado protege a operação. Aprovar só porque as inscrições apareceram pode esconder que foram pra fila errada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de ferragens achou que todos os pedidos de entrega tinham bairro. O ensaio mostrou vários casos fictícios sem esse campo entrando como completos. O que mudar antes da estreia?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Exigir conferência quando faltar bairro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preencher o bairro com o mais próximo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usar o bairro da própria loja em todos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A conferência resolve a informação ausente. Usar o bairro da loja faria pedidos diferentes parecerem destinados ao mesmo lugar sem confirmação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cafeteria quer automatizar avisos de encomenda, mas ninguém sabe quem assume quando a data está em dúvida. A versão de teste já registra pedidos completos. O que falta combinar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aumentar a quantidade de pedidos normais no ensaio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir quem confere a data e testar o repasse"
+                },
+                {
+                  "id": "c",
+                  "texto": "Publicar e esperar que alguém assuma"
+                },
+                {
+                  "id": "d",
+                  "texto": "Mandar todas as exceções direto pra produção"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Dar um responsável à exceção e verificar o repasse fecha o caminho que falta. Repetir mais pedidos completos não comprova que uma data duvidosa terá atendimento."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

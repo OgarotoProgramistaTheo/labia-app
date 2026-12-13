@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+<title>Lábia - app-icon.svg</title>
+<defs><clipPath id="c"><rect width="1024" height="1024" rx="230"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1024" height="1024" fill="#FF6B1A"/>
+<g transform="translate(-51 -10) scale(4.4)">
+<path d="M122 46 C114 20 132 6 152 14 C138 20 134 32 140 46 Z" fill="#FF6B1A"/>
+<circle cx="128" cy="146" r="106" fill="#FF6B1A"/>
+<circle cx="86" cy="118" r="52" fill="#FF9A55"/>
+<circle cx="170" cy="118" r="52" fill="#FF9A55"/>
+<ellipse cx="88" cy="120" rx="36" ry="40" fill="#FFFFFF"/>
+<ellipse cx="168" cy="120" rx="36" ry="40" fill="#FFFFFF"/>
+<ellipse cx="100" cy="127" rx="16" ry="22" fill="#12161C"/>
+<ellipse cx="180" cy="127" rx="16" ry="22" fill="#12161C"/>
+<circle cx="94" cy="116" r="7" fill="#FFFFFF"/>
+<circle cx="174" cy="116" r="7" fill="#FFFFFF"/>
+<g transform="translate(128 176) scale(1.3) translate(-128 -176)">
+<path d="M108 176 C111 210 145 210 148 176 Z" fill="#E0A21A"/>
+<path d="M115 179 C117 202 139 202 141 179 Z" fill="#7A2A10"/>
+<ellipse cx="128" cy="196" rx="8" ry="4.5" fill="#FF4D5E"/>
+<path d="M100 166 C102 148 154 148 156 166 C158 184 145 198 130 205 C134 194 132 187 124 183 L106 177 C101 174 100 170 100 166 Z" fill="#FFC23D"/>
+</g>
+</g></g>
+</svg>

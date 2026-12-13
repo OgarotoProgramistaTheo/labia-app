@@ -1,0 +1,362 @@
+/* ===== Abertura ===== */
+.abertura {
+  background: var(--papel);
+  padding: 48px 0 64px;
+  overflow: clip;
+}
+.abertura .container {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  align-items: center;
+  gap: 64px;
+}
+.abertura h1 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(2.5rem, 1.4rem + 4vw, 4.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  max-width: 12ch;
+  text-wrap: balance;
+}
+.abertura h1 .v {
+  color: var(--laranja-texto);
+}
+.abertura h1 .c {
+  color: var(--azul-texto);
+  white-space: nowrap;
+}
+.abertura .sub {
+  font-size: 1.25rem;
+  line-height: 1.5;
+  color: var(--texto-2);
+  max-width: 32ch;
+  margin: 24px 0 32px;
+}
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.cena {
+  position: relative;
+  justify-self: center;
+  width: min(100%, 400px);
+}
+.fala-papo {
+  position: absolute;
+  top: 0;
+  left: -8%;
+  max-width: 16ch;
+  background: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: var(--r-card);
+  box-shadow: 0 8px 24px rgba(18, 22, 28, 0.06);
+  padding: 12px 16px;
+  font-weight: 600;
+  font-size: 1rem;
+  line-height: 1.35;
+}
+.fala-papo::after {
+  content: '';
+  position: absolute;
+  right: 24px;
+  bottom: -8px;
+  width: 16px;
+  height: 16px;
+  background: var(--branco);
+  border-right: 1px solid var(--linha);
+  border-bottom: 1px solid var(--linha);
+  transform: rotate(45deg);
+}
+
+/* ===== Entrada da abertura: começa quando a tela de carregamento sai ===== */
+.pal {
+  display: inline-block;
+}
+.mov .abertura .pal,
+.mov .abertura .sub,
+.mov .abertura .acoes {
+  opacity: 0;
+  transform: translateY(20px);
+}
+.mov.pronto .abertura .pal,
+.mov.pronto .abertura .sub,
+.mov.pronto .abertura .acoes {
+  animation: entra 0.7s var(--ease) both;
+}
+.mov.pronto .abertura .pal {
+  animation-delay: calc(var(--i) * 70ms);
+}
+.mov.pronto .abertura .sub {
+  animation-delay: 0.55s;
+}
+.mov.pronto .abertura .acoes {
+  animation-delay: 0.7s;
+}
+@keyframes entra {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Balão do Papo: aparece quando ele dá oi e muda quando você cutuca ele */
+.mov .fala-papo {
+  opacity: 0;
+  transform: translateY(8px) scale(0.96);
+  transform-origin: 80% 100%;
+  transition:
+    opacity 0.3s var(--ease),
+    transform 0.3s var(--ease);
+}
+.mov .fala-papo.mostra {
+  opacity: 1;
+  transform: none;
+}
+
+/* ===== Papo vivo ===== */
+.papo-botao {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  border-radius: 24px;
+  -webkit-tap-highlight-color: transparent;
+}
+.papo-botao svg {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.papo-pulo,
+.papo-respira,
+.papo-asa,
+.papo-asa-e,
+.olho,
+.papo-sombra {
+  transform-box: fill-box;
+}
+.papo-pulo,
+.papo-respira {
+  transform-origin: 50% 100%;
+}
+.papo-asa {
+  transform-origin: 20% 8%;
+}
+.papo-asa-e {
+  transform-origin: 80% 8%;
+}
+.olho {
+  transform-origin: 50% 50%;
+}
+.papo-sombra {
+  transform-origin: 50% 50%;
+}
+.pupila {
+  transform: translate(calc(var(--px, 0) * 1px), calc(var(--py, 0) * 1px));
+  transition: transform 0.15s linear;
+}
+
+/* chega pulando em cima da fase */
+.mov .papo-pulo {
+  opacity: 0;
+}
+.mov.pronto .papo-pulo {
+  animation: cai 0.9s 0.1s both;
+}
+@keyframes cai {
+  0% {
+    opacity: 0;
+    transform: translateY(-160px);
+    animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45);
+  }
+  10% {
+    opacity: 1;
+  }
+  50% {
+    transform: translateY(0) scale(1.1, 0.88);
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  72% {
+    transform: translateY(-18px) scale(0.96, 1.05);
+    animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45);
+  }
+  88% {
+    transform: translateY(0) scale(1.03, 0.97);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+.mov.pronto .papo-sombra {
+  animation: sombra-cai 0.9s 0.1s both;
+}
+@keyframes sombra-cai {
+  0% {
+    transform: scaleX(0.3);
+    opacity: 0;
+  }
+  50% {
+    transform: scaleX(1.1);
+    opacity: 0.18;
+  }
+  72% {
+    transform: scaleX(0.85);
+  }
+  100% {
+    transform: none;
+    opacity: 0.14;
+  }
+}
+
+/* respira e balança de leve o tempo todo */
+.papo.vivo .papo-respira {
+  animation: respira 3.4s ease-in-out infinite;
+}
+.papo.vivo .papo-sombra {
+  animation: sombra 3.4s ease-in-out infinite;
+}
+@keyframes respira {
+  0%,
+  100% {
+    transform: none;
+  }
+  50% {
+    transform: translateY(-8px) rotate(-1.5deg);
+  }
+}
+@keyframes sombra {
+  0%,
+  100% {
+    transform: none;
+    opacity: 0.14;
+  }
+  50% {
+    transform: scaleX(0.88);
+    opacity: 0.09;
+  }
+}
+
+/* ações que o Papo faz de vez em quando */
+.papo.acao-oi .papo-asa {
+  animation: oi 1.5s ease-in-out;
+}
+@keyframes oi {
+  0%,
+  100% {
+    transform: none;
+  }
+  14% {
+    transform: rotate(-44deg);
+  }
+  28% {
+    transform: rotate(-24deg);
+  }
+  42% {
+    transform: rotate(-46deg);
+  }
+  56% {
+    transform: rotate(-24deg);
+  }
+  70% {
+    transform: rotate(-40deg);
+  }
+}
+.papo.acao-pisca .olho-d {
+  animation: pisca 0.45s ease-in-out;
+}
+.papo.acao-blink .olho {
+  animation: pisca 0.28s ease-in-out;
+}
+@keyframes pisca {
+  0%,
+  100% {
+    transform: none;
+  }
+  50% {
+    transform: scaleY(0.08);
+  }
+}
+.papo.acao-olha .pupila {
+  animation: olha 2s ease-in-out;
+}
+@keyframes olha {
+  0%,
+  100% {
+    transform: none;
+  }
+  20%,
+  40% {
+    transform: translate(-8px, 1px);
+  }
+  60%,
+  80% {
+    transform: translate(8px, -2px);
+  }
+}
+.papo.acao-pulo .papo-pulo {
+  animation: pulo 0.7s;
+}
+.papo.acao-pulo .papo-asa {
+  animation: bate 0.7s ease-in-out;
+}
+.papo.acao-pulo .papo-asa-e {
+  animation: bate-e 0.7s ease-in-out;
+}
+@keyframes pulo {
+  0% {
+    transform: none;
+    animation-timing-function: ease-out;
+  }
+  15% {
+    transform: scale(1.06, 0.92);
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  45% {
+    transform: translateY(-44px) scale(0.96, 1.05);
+    animation-timing-function: cubic-bezier(0.55, 0, 1, 0.45);
+  }
+  75% {
+    transform: translateY(0) scale(1.08, 0.9);
+    animation-timing-function: ease-out;
+  }
+  100% {
+    transform: none;
+  }
+}
+@keyframes bate {
+  0%,
+  100% {
+    transform: none;
+  }
+  30% {
+    transform: rotate(-34deg);
+  }
+  55% {
+    transform: rotate(-8deg);
+  }
+}
+@keyframes bate-e {
+  0%,
+  100% {
+    transform: none;
+  }
+  30% {
+    transform: rotate(34deg);
+  }
+  55% {
+    transform: rotate(8deg);
+  }
+}
+.papo.pausado * {
+  animation-play-state: paused;
+}

@@ -1,0 +1,1473 @@
+{
+  "trilha": "prospeccao",
+  "secao": {
+    "numero": 3,
+    "nome": "Primeira mensagem"
+  },
+  "unidades": [
+    {
+      "nome": "Abordagem e gancho",
+      "licoes": [
+        {
+          "nome": "A anatomia da primeira mensagem",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "A primeira mensagem não precisa vender seu serviço inteiro. Seu objetivo é iniciar uma conversa com um potencial cliente.",
+            "Uma boa abordagem pode ter quatro elementos: apresentação, contexto, motivo do contato e uma pergunta que facilite a resposta.",
+            "O Papo avisa: o cliente ainda não conhece você. Dê um motivo para ele querer continuar a conversa, sem pressionar."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é o principal objetivo da primeira mensagem de prospecção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar todos os detalhes do serviço"
+                },
+                {
+                  "id": "b",
+                  "texto": "Iniciar uma conversa comercial relevante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Negociar imediatamente o preço"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A primeira mensagem abre a conversa. Detalhes e negociação podem acontecer conforme o interesse do cliente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Apresentar-se ajuda o cliente a entender a ___ de quem está entrando em contato.",
+              "opcoes": [
+                "identidade",
+                "precificação",
+                "disponibilidade"
+              ],
+              "resposta": "identidade",
+              "explicacao": "Identificar-se torna a comunicação mais transparente e evita que o cliente precise adivinhar quem está falando."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual abertura apresenta melhor o motivo do contato?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Olá! Tenho uma proposta comercial interessante."
+                },
+                {
+                  "id": "b",
+                  "texto": "Olá! Gostaria de apresentar meus planos de desenvolvimento."
+                },
+                {
+                  "id": "c",
+                  "texto": "Olá! Trabalho com soluções digitais e gostaria de conversar sobre os agendamentos do seu salão."
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa mensagem identifica a atividade do vendedor e apresenta um assunto relacionado ao negócio."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize os elementos de uma primeira mensagem comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Explicar o motivo do contato"
+                },
+                {
+                  "id": "b",
+                  "texto": "Fazer uma pergunta relevante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cumprimentar e se apresentar"
+                },
+                {
+                  "id": "d",
+                  "texto": "Contextualizar o negócio"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "Apresentação e contexto ajudam o cliente a entender o motivo da mensagem antes de responder."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação normalmente pode esperar até uma etapa posterior da conversa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A descrição detalhada de todos os planos e funcionalidades"
+                },
+                {
+                  "id": "b",
+                  "texto": "A identificação de quem está entrando em contato"
+                },
+                {
+                  "id": "c",
+                  "texto": "O motivo comercial da abordagem"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma apresentação completa pode tornar a primeira mensagem cansativa. Identidade e motivo do contato são importantes desde o início."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma boa abordagem inicial facilita a ___ do cliente.",
+              "opcoes": [
+                "contratação",
+                "resposta",
+                "cobrança"
+              ],
+              "resposta": "resposta",
+              "explicacao": "Uma primeira mensagem clara facilita a participação do cliente sem exigir uma decisão de compra."
+            }
+          ]
+        },
+        {
+          "nome": "Criando um gancho relevante",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Gancho é o elemento que desperta a atenção do cliente. Ele precisa ter relação com o negócio e com o assunto da conversa.",
+            "Uma observação verdadeira, uma pergunta útil ou uma necessidade identificada podem funcionar como gancho.",
+            "Não invente problemas para chamar atenção. Dizer que uma empresa está perdendo dinheiro sem possuir dados pode prejudicar sua credibilidade."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual gancho é mais relevante para oferecer um cardápio digital a uma pizzaria?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Como vocês disponibilizam e atualizam o cardápio atualmente?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Você conhece as tecnologias mais modernas do mercado?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sua pizzaria já pensou em investir mais em tecnologia?"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa pergunta está diretamente relacionada à solução oferecida e permite conhecer o processo atual."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um gancho deve despertar atenção sem utilizar informações ___.",
+              "opcoes": [
+                "comerciais",
+                "verificadas",
+                "inventadas"
+              ],
+              "resposta": "inventadas",
+              "explicacao": "Informações falsas podem chamar atenção inicialmente, mas comprometem a confiança."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você não encontrou o site de uma academia. Qual gancho evita uma conclusão precipitada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sua academia está perdendo alunos por não ter site."
+                },
+                {
+                  "id": "b",
+                  "texto": "Não localizei um site de vocês. Como os interessados consultam os planos atualmente?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma academia do tamanho da sua precisa ter um site."
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Essa mensagem apresenta uma observação limitada e busca confirmar como funciona o negócio."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de um gancho personalizado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Escrever uma pergunta relacionada ao contexto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pesquisar o negócio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar uma informação relevante"
+                },
+                {
+                  "id": "d",
+                  "texto": "Relacionar a informação ao serviço"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "d",
+                "a"
+              ],
+              "explicacao": "Um gancho contextualizado nasce da pesquisa e da relação entre o negócio e sua oferta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja divulga que está reorganizando seu catálogo. Qual abordagem utiliza essa informação corretamente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Afirmar que o catálogo anterior não funcionava"
+                },
+                {
+                  "id": "b",
+                  "texto": "Presumir que a loja deseja trocar de fornecedor"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mencionar a atualização e perguntar como pretendem organizar os produtos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa alternativa utiliza uma informação pública sem inventar insatisfação ou intenção de compra."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um gancho personalizado deve ter relação com o ___ do negócio.",
+              "opcoes": [
+                "contexto",
+                "faturamento",
+                "desconto"
+              ],
+              "resposta": "contexto",
+              "explicacao": "Conhecer o contexto permite criar mensagens relevantes sem depender de suposições financeiras."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Criando sua primeira abordagem",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Simule uma primeira mensagem para o proprietário de uma barbearia que disponibilizou um canal para receber propostas comerciais.",
+              "personagem": "Interprete Matheus, proprietário de uma barbearia fictícia. Você possui um perfil comercial ativo e informa publicamente que os agendamentos acontecem pelo WhatsApp. Você aceita conhecer propostas relacionadas à organização dos horários, mas prefere mensagens objetivas. Ainda não demonstrou interesse específico no serviço do aluno. Responda naturalmente à abordagem. Não forneça dados reais. Se a mensagem apresentar afirmações falsas ou pressão comercial, questione essas afirmações. Após até seis mensagens do aluno, encerre e apresente um feedback curto, explicando como melhorar cada erro relevante.",
+              "abertura": "Olá! Este é o canal comercial da barbearia. Como podemos ajudar?",
+              "objetivo": "Criar uma abordagem transparente, apresentar o motivo do contato e utilizar um gancho relacionado ao processo de agendamento.",
+              "criterios": [
+                "Apresentar-se de maneira clara",
+                "Explicar o motivo comercial do contato",
+                "Utilizar uma informação verdadeira sobre a barbearia",
+                "Criar um gancho relacionado aos agendamentos",
+                "Fazer uma pergunta fácil de responder",
+                "Manter a mensagem objetiva",
+                "Respeitar uma eventual recusa",
+                "Perde pontos ao inventar prejuízos",
+                "Perde pontos ao fingir ser um consumidor",
+                "Perde pontos ao pressionar por uma contratação"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: A mensagem que abre portas",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual primeira mensagem combina apresentação, contexto e motivo do contato?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Olá! Tenho uma oferta especial para pequenos negócios."
+                },
+                {
+                  "id": "b",
+                  "texto": "Olá! Sou desenvolvedor de soluções digitais. Vi que vocês trabalham com horários marcados e gostaria de entender como organizam os agendamentos."
+                },
+                {
+                  "id": "c",
+                  "texto": "Olá! Posso apresentar meus três planos de criação de sites?"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Essa mensagem identifica o vendedor, utiliza um contexto relevante e apresenta uma pergunta relacionada ao serviço."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A função do gancho é despertar a ___ do cliente para um assunto relevante.",
+              "opcoes": [
+                "atenção",
+                "obrigação",
+                "urgência"
+              ],
+              "resposta": "atenção",
+              "explicacao": "O gancho inicia o interesse pela conversa. Ele não deve criar obrigação de resposta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você oferece automações. Qual gancho faz mais sentido para uma loja que recebe perguntas frequentes?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Você já conhece as principais ferramentas de inteligência artificial?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Você gostaria de modernizar completamente sua empresa?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Como vocês organizam as dúvidas repetidas sobre produtos e disponibilidade?"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa alternativa investiga uma atividade diretamente relacionada ao serviço de automação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a preparação de uma abordagem comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Escrever a mensagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pesquisar o negócio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar uma possível necessidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Relacionar a necessidade à oferta"
+                },
+                {
+                  "id": "e",
+                  "texto": "Revisar a clareza e a adequação do contato"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "d",
+                "a",
+                "e"
+              ],
+              "explicacao": "A preparação permite construir uma mensagem fundamentada e revisar possíveis erros antes de utilizá-la."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa disponibiliza seu WhatsApp exclusivamente para pedidos. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Procurar um canal destinado a contatos comerciais ou fornecedores"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar o canal de pedidos para apresentar uma proposta curta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Iniciar a conversa como consumidor e apresentar o serviço depois"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Respeitar a finalidade do canal evita contatos inadequados e abordagens enganosas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma observação sobre o cliente não deve ser apresentada como uma certeza quando ainda é uma ___.",
+              "opcoes": [
+                "proposta",
+                "demonstração",
+                "hipótese"
+              ],
+              "resposta": "hipótese",
+              "explicacao": "Hipóteses precisam ser verificadas antes de serem tratadas como fatos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual abordagem apresenta um problema de transparência?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Informar que você trabalha com criação de sites"
+                },
+                {
+                  "id": "b",
+                  "texto": "Fingir interesse em comprar um produto para iniciar uma negociação comercial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Perguntar se a empresa aceita conhecer uma solução"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Fingir ser um consumidor esconde a verdadeira intenção do contato e pode comprometer a confiança."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa informa que não recebe propostas pelo canal utilizado. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar uma apresentação rápida antes de encerrar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir uma exceção para apresentar sua solução"
+                },
+                {
+                  "id": "c",
+                  "texto": "Respeitar a informação e encerrar o contato"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A empresa informou uma preferência clara. Continuar apresentando ofertas desrespeitaria essa condição."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a revisão de uma primeira mensagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Verificar se as informações utilizadas são verdadeiras"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir se existe uma pergunta clara"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar a apresentação e o contexto"
+                },
+                {
+                  "id": "d",
+                  "texto": "Remover informações desnecessárias"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "d",
+                "b"
+              ],
+              "explicacao": "Revise primeiro o contexto e a precisão. Depois simplifique a mensagem e confira se ela facilita a resposta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume uma boa abordagem inicial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Chamar atenção com relevância, transparência e respeito"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentar o maior número possível de argumentos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conseguir uma resposta independentemente da intenção do cliente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma abordagem profissional busca iniciar conversas relevantes sem utilizar pressão ou informações enganosas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Personalização e prova de competência",
+      "licoes": [
+        {
+          "nome": "Personalização de verdade",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Personalizar uma mensagem não significa apenas trocar o nome da empresa. Significa adaptar o conteúdo à realidade daquele negócio.",
+            "Uma pizzaria pode precisar organizar seu cardápio. Uma academia pode precisar apresentar seus planos. Cada abordagem deve considerar necessidades diferentes.",
+            "O Papo avisa: use sua pesquisa para melhorar a conversa, não para fingir intimidade com alguém que você não conhece."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que caracteriza uma mensagem realmente personalizada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Alterar apenas o nome da empresa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Adicionar um elogio genérico ao perfil comercial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Adaptar o motivo do contato à realidade do negócio"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Personalizar significa tornar a mensagem relevante para aquele negócio. Trocar o nome é apenas uma adaptação superficial."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma mensagem personalizada deve considerar as possíveis ___ do cliente.",
+              "opcoes": [
+                "necessidades",
+                "senhas",
+                "amizades"
+              ],
+              "resposta": "necessidades",
+              "explicacao": "Conhecer possíveis necessidades permite apresentar um assunto comercial relevante."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você oferece sites institucionais para oficinas. Qual contexto é mais útil para personalizar a mensagem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Os interesses pessoais do proprietário"
+                },
+                {
+                  "id": "b",
+                  "texto": "A maneira como a oficina divulga serviços e recebe pedidos de orçamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "A quantidade de contas pessoais seguidas pelo proprietário"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Informações sobre serviços e orçamentos estão relacionadas à oferta. Dados pessoais não são necessários para essa pesquisa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a personalização de uma abordagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Adaptar a mensagem ao contexto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar uma atividade relevante do negócio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pesquisar informações comerciais"
+                },
+                {
+                  "id": "d",
+                  "texto": "Relacionar a atividade à solução"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a"
+              ],
+              "explicacao": "A personalização depende de pesquisa, compreensão do negócio e conexão com a solução oferecida."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Duas barbearias possuem processos diferentes de agendamento. Como abordar cada uma?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Considerar o processo de cada estabelecimento antes de sugerir melhorias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentar a mesma necessidade para ambas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Alterar somente o nome e manter todos os argumentos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Negócios do mesmo nicho podem possuir necessidades diferentes. A mensagem precisa considerar essas diferenças."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Personalizar uma abordagem exige compreender o contexto ___ do negócio.",
+              "opcoes": [
+                "familiar",
+                "privado",
+                "comercial"
+              ],
+              "resposta": "comercial",
+              "explicacao": "A pesquisa deve priorizar informações relacionadas ao negócio, sem invadir a privacidade das pessoas."
+            }
+          ]
+        },
+        {
+          "nome": "Prova social, portfólio e demonstração",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Prova social é uma evidência da experiência de outras pessoas com um serviço. Avaliações e depoimentos autênticos são exemplos.",
+            "Um portfólio ou uma demonstração funcional também pode mostrar sua capacidade técnica, mesmo que você ainda não tenha clientes.",
+            "Apresente trabalhos demonstrativos como demonstrações. Utilize depoimentos e projetos de clientes somente com as autorizações necessárias."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual alternativa representa um exemplo de prova social?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma lista de tecnologias utilizadas no desenvolvimento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um depoimento autêntico e autorizado de um cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma descrição criada pelo próprio vendedor sobre sua competência"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A prova social apresenta experiências ou avaliações de outras pessoas. Uma descrição própria não possui a mesma natureza."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um projeto criado exclusivamente para mostrar suas habilidades deve ser identificado como uma ___.",
+              "opcoes": [
+                "demonstração",
+                "contratação",
+                "avaliação"
+              ],
+              "resposta": "demonstração",
+              "explicacao": "Informar a natureza do projeto evita que o cliente confunda um exemplo com uma experiência comercial real."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você ainda não realizou nenhuma venda. Como demonstrar sua capacidade de criar sites?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar avaliações ilustrativas como se fossem de clientes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar projetos de terceiros como referência do seu trabalho"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criar projetos demonstrativos próprios e explicar sua finalidade"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Projetos demonstrativos permitem comprovar habilidades sem inventar clientes ou experiências."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a preparação de uma demonstração comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar o funcionamento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentar a demonstração com contexto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolher um problema relevante"
+                },
+                {
+                  "id": "d",
+                  "texto": "Desenvolver um exemplo de solução"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "Uma demonstração precisa atender a um objetivo, funcionar conforme apresentado e possuir uma descrição transparente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você possui um depoimento de um cliente, mas não recebeu autorização para divulgá-lo. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Solicitar autorização antes de utilizar o depoimento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar porque o serviço já foi entregue"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reescrever o depoimento e publicá-lo como uma avaliação anônima"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Solicitar autorização ajuda a respeitar a privacidade e as condições estabelecidas com o cliente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma boa evidência comercial deve ser autêntica e ___.",
+              "opcoes": [
+                "exagerada",
+                "exclusiva",
+                "verificável"
+              ],
+              "resposta": "verificável",
+              "explicacao": "Evidências verificáveis ajudam o possível cliente a avaliar a capacidade do profissional com confiança."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Mostrando valor sem inventar experiência",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Converse com a proprietária de uma loja de roupas que solicitou exemplos do seu trabalho. Você possui um catálogo demonstrativo funcional, mas ainda não realizou vendas.",
+              "personagem": "Interprete Patrícia, proprietária de uma loja de roupas fictícia. Você deseja facilitar a consulta aos produtos e está avaliando possíveis soluções. Pediu exemplos de trabalhos anteriores para entender a capacidade do profissional. Você valoriza transparência e gostaria de saber se o catálogo demonstrativo realmente funciona. Questione quais recursos estão disponíveis e quais ainda precisariam ser desenvolvidos. Não solicite dados pessoais reais. Não aceite automaticamente uma contratação. Após até sete mensagens do aluno, encerre e apresente um feedback explicando os acertos e como corrigir os erros.",
+              "abertura": "Você tem algum exemplo de catálogo que já fez? Queria entender melhor como funciona.",
+              "objetivo": "Demonstrar competência utilizando um projeto próprio, comunicar sua finalidade e explicar os benefícios sem inventar experiência comercial.",
+              "criterios": [
+                "Identificar claramente o projeto como demonstração",
+                "Explicar as funcionalidades existentes",
+                "Relacionar o catálogo às necessidades da loja",
+                "Diferenciar recursos prontos de recursos planejados",
+                "Demonstrar transparência sobre a experiência profissional",
+                "Oferecer uma apresentação somente se houver interesse",
+                "Perde pontos ao inventar clientes anteriores",
+                "Perde pontos ao criar depoimentos falsos",
+                "Perde pontos ao garantir resultados financeiros",
+                "Perde pontos ao apresentar funcionalidades inexistentes como concluídas"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Construindo credibilidade",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria quer conhecer sua capacidade de criar cardápios digitais. Qual evidência é mais relevante?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um exemplo funcional de cardápio digital"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma apresentação sobre todas as ferramentas de IA que você conhece"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma lista de serviços digitais sem demonstrações"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Um exemplo relacionado ao serviço permite que o cliente avalie diretamente sua capacidade de entrega."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Depoimentos de clientes são exemplos de prova ___.",
+              "opcoes": [
+                "técnica",
+                "social",
+                "financeira"
+              ],
+              "resposta": "social",
+              "explicacao": "A prova social utiliza experiências de outras pessoas para ajudar na avaliação de um serviço."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você possui um site visualmente pronto, mas o sistema de agendamento ainda não funciona. Como apresentá-lo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Como um sistema completo que receberá ajustes futuros"
+                },
+                {
+                  "id": "b",
+                  "texto": "Como uma solução comercial pronta para utilização"
+                },
+                {
+                  "id": "c",
+                  "texto": "Como um protótipo visual cujo agendamento ainda precisa ser implementado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um protótipo não comprova o funcionamento de recursos que ainda não foram desenvolvidos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a utilização de um projeto no portfólio.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Preparar uma descrição verdadeira do projeto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Selecionar um trabalho relevante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar as permissões necessárias"
+                },
+                {
+                  "id": "d",
+                  "texto": "Publicar ou apresentar o material autorizado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "A relevância, as permissões e a descrição correta precisam ser verificadas antes da divulgação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual mensagem utiliza prova social de maneira responsável?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Todos os meus clientes aumentaram o faturamento."
+                },
+                {
+                  "id": "b",
+                  "texto": "Posso apresentar avaliações autorizadas de clientes que utilizaram meu serviço."
+                },
+                {
+                  "id": "c",
+                  "texto": "Tenho certeza de que você terá os mesmos resultados dos meus clientes."
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Essa opção oferece evidências sem generalizar resultados ou prometer um desempenho futuro."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A credibilidade depende da correspondência entre aquilo que você afirma e aquilo que consegue ___.",
+              "opcoes": [
+                "anunciar",
+                "precificar",
+                "demonstrar"
+              ],
+              "resposta": "demonstrar",
+              "explicacao": "Uma afirmação comercial fica mais confiável quando existem evidências que sustentam seu conteúdo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação é inadequada para personalizar uma primeira mensagem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma informação pessoal sem relação com a atividade comercial"
+                },
+                {
+                  "id": "b",
+                  "texto": "O serviço divulgado publicamente pela empresa"
+                },
+                {
+                  "id": "c",
+                  "texto": "O processo comercial informado pelo negócio"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Informações pessoais desnecessárias não devem ser utilizadas para criar proximidade comercial."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um possível cliente pede resultados financeiros de projetos anteriores. Você não possui esses dados. Qual resposta é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar uma estimativa como resultado comprovado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar resultados de outras empresas como se fossem seus"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar que não possui esses dados e apresentar evidências disponíveis"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Reconhecer a ausência de dados é mais responsável do que inventar resultados para fortalecer uma proposta."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a apresentação de uma evidência comercial relevante.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Explicar o que a evidência demonstra"
+                },
+                {
+                  "id": "b",
+                  "texto": "Selecionar um exemplo compatível"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar a necessidade do cliente"
+                },
+                {
+                  "id": "d",
+                  "texto": "Permitir que o cliente avalie o exemplo"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a",
+                "d"
+              ],
+              "explicacao": "Conhecer a necessidade permite selecionar uma evidência útil e explicar sua relação com a solução."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio representa uma boa construção de credibilidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Parecer experiente mesmo sem possuir evidências"
+                },
+                {
+                  "id": "b",
+                  "texto": "Demonstrar capacidades reais e comunicar limitações com transparência"
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilizar qualquer prova social que aumente a chance de venda"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Credibilidade depende de evidências autênticas, capacidade de entrega e comunicação transparente."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Chamada para ação e abordagem completa",
+      "licoes": [
+        {
+          "nome": "Entendendo a chamada para ação",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "CTA é a sigla de Call to Action, ou chamada para ação. É uma frase que indica o próximo passo possível da conversa.",
+            "Perguntar se o cliente gostaria de conhecer uma demonstração é um exemplo de CTA. Convidar para uma reunião também pode ser, quando existe interesse.",
+            "O Papo avisa: faça um convite, não uma exigência. O próximo passo precisa ser fácil de entender e livre de pressão."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a função de um CTA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Explicar todas as características do produto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentar um próximo passo claro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar automaticamente a contratação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O CTA indica uma possível ação. Ele não representa aprovação ou compromisso automático."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "CTA significa chamada para ___.",
+              "opcoes": [
+                "ação",
+                "negociação",
+                "contratação"
+              ],
+              "resposta": "ação",
+              "explicacao": "A chamada para ação orienta a pessoa sobre o que pode fazer a seguir."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual CTA é adequado para apresentar uma demonstração a um possível cliente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Podemos confirmar a contratação ainda hoje?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Qual horário você tem disponível para uma reunião de apresentação?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gostaria de conhecer um exemplo de como a solução funciona?"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa opção oferece uma ação simples sem exigir reunião ou contratação antes de existir interesse."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a apresentação de um CTA contextualizado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Convidar o cliente para o próximo passo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar o contexto da conversa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar o benefício relevante"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O convite faz mais sentido quando o cliente conhece o assunto e entende por que a ação pode ser útil."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente ainda não conhece sua solução. Qual próximo passo exige menos compromisso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conhecer uma demonstração breve, caso tenha interesse"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preencher um formulário completo de contratação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Participar de uma reunião longa para discutir todos os planos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma demonstração breve permite conhecer a solução antes de assumir compromissos maiores."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma chamada para ação deve ser clara e permitir uma resposta ___.",
+              "opcoes": [
+                "obrigatória",
+                "automática",
+                "voluntária"
+              ],
+              "resposta": "voluntária",
+              "explicacao": "O cliente precisa ter liberdade para aceitar, recusar ou pedir mais informações."
+            }
+          ]
+        },
+        {
+          "nome": "Construindo uma mensagem completa",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Uma mensagem completa pode combinar apresentação, contexto, gancho, possível benefício e CTA. Nem todos esses elementos precisam ocupar frases separadas.",
+            "Exemplo: Olá! Trabalho com sites para pequenos negócios. Vi que vocês divulgam o cardápio pelo Instagram. Gostariam de conhecer uma alternativa de catálogo digital?",
+            "Antes de utilizar uma mensagem, confira se o canal é adequado, se as informações são verdadeiras e se o convite respeita a escolha do cliente."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual mensagem apresenta uma oferta relacionada ao contexto e termina com um CTA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Olá! Trabalho com catálogos digitais. Vi que vocês divulgam produtos nas redes sociais. Gostariam de conhecer uma demonstração?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Olá! Desenvolvo sites, aplicativos, sistemas e automações com diferentes tecnologias."
+                },
+                {
+                  "id": "c",
+                  "texto": "Olá! Tenho uma proposta de criação de site com condições especiais."
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa mensagem apresenta o profissional, utiliza um contexto relevante e oferece um próximo passo claro."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma abordagem completa deve conectar o contexto do cliente ao possível ___ da solução.",
+              "opcoes": [
+                "contrato",
+                "benefício",
+                "desconto"
+              ],
+              "resposta": "benefício",
+              "explicacao": "O benefício ajuda o cliente a entender por que vale a pena conhecer a solução."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma mensagem possui cinco perguntas diferentes e apresenta todos os planos disponíveis. Como melhorá-la?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Adicionar uma demonstração para complementar as informações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter todo o conteúdo e destacar o preço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Selecionar as informações essenciais e utilizar uma pergunta principal"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Reduzir informações desnecessárias facilita a leitura e permite que a conversa avance naturalmente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize os elementos de uma abordagem completa.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar um possível benefício"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar-se"
+                },
+                {
+                  "id": "c",
+                  "texto": "Convidar para um próximo passo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Explicar o contexto e o motivo do contato"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "A apresentação estabelece confiança, o contexto explica a relevância e o convite indica como continuar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual afirmação deve ser retirada de uma mensagem comercial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um catálogo pode facilitar a consulta aos produtos."
+                },
+                {
+                  "id": "b",
+                  "texto": "Garanto que seu negócio vai dobrar as vendas com meu site."
+                },
+                {
+                  "id": "c",
+                  "texto": "Posso apresentar um exemplo funcional da solução."
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O aumento de vendas depende de vários fatores. Não é adequado garantir um resultado financeiro sem fundamentos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de utilizar uma mensagem comercial, faça uma ___ do conteúdo.",
+              "opcoes": [
+                "cobrança",
+                "contratação",
+                "revisão"
+              ],
+              "resposta": "revisão",
+              "explicacao": "Revisar ajuda a identificar erros, informações incorretas e argumentos inadequados."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Da pesquisa à primeira resposta",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Crie uma primeira abordagem para uma pizzaria que disponibilizou um canal para receber propostas de fornecedores. Você oferece cardápios digitais e possui uma demonstração funcional.",
+              "personagem": "Interprete Eduardo, proprietário de uma pizzaria fictícia. Você divulga o cardápio por meio de imagens nas redes sociais e recebe pedidos pelo WhatsApp. Disponibilizou um canal para propostas de fornecedores. Ainda não decidiu contratar uma solução digital. Prefere abordagens curtas, transparentes e relacionadas ao negócio. Questione mensagens genéricas e não aceite afirmações sem evidências. Caso o aluno apresente uma solução relevante, pergunte como funcionaria a atualização dos produtos. Não forneça dados pessoais reais. Após até oito mensagens do aluno, encerre e apresente um feedback explicando os acertos e os pontos de melhoria.",
+              "abertura": "Olá! Este é o contato comercial da pizzaria. Qual seria o assunto?",
+              "objetivo": "Construir uma mensagem completa, utilizar um gancho relevante, apresentar uma evidência de competência e oferecer um próximo passo voluntário.",
+              "criterios": [
+                "Identificar-se de maneira clara",
+                "Explicar o motivo comercial do contato",
+                "Utilizar informações verdadeiras sobre a pizzaria",
+                "Relacionar o gancho à organização do cardápio",
+                "Comunicar um benefício possível",
+                "Apresentar a demonstração sem inventar experiência",
+                "Utilizar uma chamada para ação simples",
+                "Adaptar a conversa às respostas do cliente",
+                "Respeitar uma eventual recusa",
+                "Perde pontos ao inventar prejuízos ou resultados",
+                "Perde pontos ao esconder a intenção comercial",
+                "Perde pontos ao utilizar falsa urgência",
+                "Perde pontos ao pressionar por uma reunião ou contratação"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: A primeira mensagem profissional",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual abordagem seria mais adequada para uma oficina que deseja melhorar a apresentação de seus serviços?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Olá! Tenho um plano promocional de desenvolvimento de sites."
+                },
+                {
+                  "id": "b",
+                  "texto": "Olá! Trabalho com sites institucionais. Vi que vocês querem melhorar a divulgação dos serviços. Gostariam de conhecer uma demonstração?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Olá! Minha solução utiliza ferramentas modernas e oferece diversas possibilidades."
+                },
+                {
+                  "id": "d",
+                  "texto": "Olá! Sua oficina precisa investir em uma presença digital profissional."
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Essa abordagem apresenta contexto, identifica a atividade do profissional e oferece um próximo passo sem pressão."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma pergunta que convida o cliente a conhecer uma demonstração funciona como um ___.",
+              "opcoes": [
+                "CTA",
+                "ICP",
+                "CRM"
+              ],
+              "resposta": "CTA",
+              "explicacao": "CTA é uma chamada para ação. ICP representa o perfil de cliente ideal, e CRM está relacionado ao gerenciamento de clientes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você pesquisou uma loja, mas não conseguiu confirmar se ela possui dificuldades no atendimento. Como abordar o assunto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Afirmar que a loja precisa automatizar seu atendimento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentar uma estimativa de tempo perdido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Perguntar como funciona o atendimento atual"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma pergunta permite confirmar o cenário sem transformar uma hipótese em afirmação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o processo completo de criação de uma primeira abordagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir um próximo passo simples"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pesquisar informações comerciais relevantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar a mensagem"
+                },
+                {
+                  "id": "d",
+                  "texto": "Relacionar uma possível necessidade à oferta"
+                },
+                {
+                  "id": "e",
+                  "texto": "Escrever a apresentação e o gancho"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "e",
+                "a",
+                "c"
+              ],
+              "explicacao": "A pesquisa fundamenta o conteúdo. Depois, organize a abordagem, defina o convite e revise a mensagem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente responde que deseja conhecer seu trabalho. Qual é o próximo passo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar um exemplo relevante e explicar sua finalidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar imediatamente uma cobrança inicial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Considerar a resposta como aprovação da proposta"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O interesse permite avançar para a apresentação. Ele ainda não representa uma contratação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma mensagem comercial deve apresentar benefícios possíveis, e não ___ de resultados.",
+              "opcoes": [
+                "exemplos",
+                "garantias",
+                "explicações"
+              ],
+              "resposta": "garantias",
+              "explicacao": "Resultados comerciais dependem de fatores que o vendedor nem sempre consegue controlar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você quer melhorar uma mensagem utilizando inteligência artificial. Qual instrução é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Invente informações que deixem a empresa interessada."
+                },
+                {
+                  "id": "b",
+                  "texto": "Crie argumentos que dificultem uma resposta negativa."
+                },
+                {
+                  "id": "c",
+                  "texto": "Melhore a clareza utilizando apenas as informações fornecidas, sem inventar fatos."
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A IA pode ajudar na escrita, mas as informações precisam continuar verdadeiras e ser revisadas pelo profissional."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pessoa solicita que você não envie outras propostas. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Respeitar a solicitação e registrar a preferência de contato"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar somente uma demonstração adicional"
+                },
+                {
+                  "id": "c",
+                  "texto": "Procurar outro canal para apresentar a mesma oferta"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A preferência informada precisa ser respeitada. Mudar de canal não elimina a recusa."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a continuidade após uma resposta positiva à primeira mensagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar uma solução compatível"
+                },
+                {
+                  "id": "b",
+                  "texto": "Combinar um próximo passo com o cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Agradecer a resposta"
+                },
+                {
+                  "id": "d",
+                  "texto": "Investigar a necessidade"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "A resposta positiva abre espaço para compreender a necessidade e avançar de maneira adequada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume tudo que você aprendeu nesta seção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma boa mensagem precisa convencer o cliente a comprar imediatamente."
+                },
+                {
+                  "id": "b",
+                  "texto": "Pesquise, personalize, demonstre competência e convide para uma conversa sem pressão."
+                },
+                {
+                  "id": "c",
+                  "texto": "O sucesso de uma abordagem depende principalmente da quantidade de mensagens."
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Parabéns! O Papo avisa: você aprendeu a transformar pesquisa em uma abordagem profissional. O objetivo é construir oportunidades relevantes, não pressionar pessoas. Na próxima seção, você vai aprender a acompanhar conversas comerciais."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

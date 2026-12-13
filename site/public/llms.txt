@@ -1,0 +1,28 @@
+# Lábia
+
+> App brasileiro, de graça, que ensina a vender e a criar com inteligência artificial em lições de 3 minutos, no jeito de jogo (fases, XP, sequência de dias e ranking). Funciona no celular e no computador, direto no navegador.
+
+## O que se aprende
+
+- Vendas: do primeiro contato até o sim do cliente.
+- Prospecção: onde achar cliente e o que mandar na primeira mensagem.
+- Vibe coding: criar site e app pedindo pra IA, sem saber programar.
+- Inteligência artificial: prompt que funciona e IA no dia a dia.
+- Automação e agentes: atendente de IA no WhatsApp e tarefas que rodam sozinhas.
+- Vídeo e conteúdo com IA: roteiro, edição e vídeo que prende.
+- Cybersegurança: proteger você, o que você cria e o seu cliente.
+
+## Como funciona
+
+- 7 trilhas, cada uma com 5 seções, do básico ao profissional. Cada seção termina com um chefão.
+- Lições curtas com pergunta, exemplo e resposta na hora. Errou, o mascote Papo explica.
+- Treino de conversa com um cliente simulado por IA.
+- Plano grátis com todas as lições. Planos pagos dão mais vidas e mais treinos com IA por dia.
+
+## Páginas
+
+- [Início](https://labia.labia-app.workers.dev/): o que é a Lábia e como funciona.
+- [O que dá pra aprender](https://labia.labia-app.workers.dev/aprender): as 7 trilhas, com o conteúdo de cada unidade.
+- [Termos de Uso](https://labia.labia-app.workers.dev/termos)
+- [Política de Privacidade](https://labia.labia-app.workers.dev/privacidade)
+- [Política de Cookies](https://labia.labia-app.workers.dev/cookies)

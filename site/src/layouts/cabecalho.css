@@ -1,0 +1,21 @@
+/* ===== Cabeçalho ===== */
+.topo {
+  position: sticky;
+  top: env(safe-area-inset-top);
+  z-index: 10;
+  background: var(--papel);
+  border-bottom: 1px solid transparent;
+  transition:
+    border-color 0.2s var(--ease),
+    background-color 0.2s var(--ease);
+}
+.topo.rolou {
+  background: var(--branco);
+  border-color: var(--linha);
+}
+.topo .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px;
+}

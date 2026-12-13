@@ -1,0 +1,5 @@
+/* Fora da tela, tudo para (tem que vir depois das animações) */
+body.mov .cena-viva:not(.ligada) *,
+body.mov .onde:not(.ligada) * {
+  animation-play-state: paused;
+}

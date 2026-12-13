@@ -1,0 +1,383 @@
+/* ===== Telas do app: lista de trilhas e mapa (tema escuro, mobile-first) ===== */
+.app-tela {
+  min-height: 100dvh;
+  background: var(--noite);
+  color: var(--app-texto);
+  font-family: var(--corpo);
+}
+.app-topo-barra {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px 16px 8px;
+  background: var(--noite);
+}
+.app-corpo {
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 8px 16px 48px;
+}
+.app-titulo {
+  font: 700 1.75rem/1.2 var(--display);
+  margin: 0 0 6px;
+}
+.app-sub {
+  color: var(--texto-escuro-2);
+  margin: 0 0 24px;
+  line-height: 1.45;
+}
+
+/* Lista de trilhas */
+.trilhas-lista {
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+}
+.trilha-item {
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: 4px 14px;
+  align-items: start;
+  padding: 16px;
+  border-radius: var(--r-card);
+  background: var(--card-escuro);
+  border: 2px solid var(--borda-escura);
+  box-shadow: 0 4px 0 var(--borda-escura);
+  color: inherit;
+  text-decoration: none;
+  transition: transform 0.15s var(--ease);
+}
+.trilha-item:active {
+  transform: translateY(3px);
+  box-shadow: 0 1px 0 var(--borda-escura);
+}
+.trilha-item:focus-visible {
+  outline: 3px solid var(--amarelo);
+  outline-offset: 2px;
+}
+.trilha-tile {
+  grid-row: span 2;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+}
+.trilha-tile svg {
+  width: 24px;
+  height: 24px;
+}
+.trilha-tile.vender {
+  background: var(--laranja-acao);
+}
+.trilha-tile.criar {
+  background: var(--azul-sombra);
+}
+.trilha-tile.proteger {
+  background: #22a96a;
+}
+.trilha-texto {
+  display: grid;
+  gap: 4px;
+}
+.trilha-texto strong {
+  font: 600 1.125rem/1.2 var(--display);
+}
+.trilha-texto span {
+  color: var(--texto-escuro-2);
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+.trilha-tag {
+  justify-self: start;
+  margin-top: 6px;
+  padding: 2px 8px;
+  border-radius: var(--r-tag);
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: var(--borda-escura);
+  color: var(--texto-escuro-2);
+}
+
+/* Mapa */
+.mapa-secao {
+  --cor: var(--laranja-acao);
+  --cor-sombra: var(--laranja-sombra);
+  margin-bottom: 40px;
+}
+.mapa-secao.cor-1 {
+  --cor: var(--azul-sombra);
+  --cor-sombra: #12408f;
+}
+.mapa-secao.cor-2 {
+  --cor: #1f8f5a;
+  --cor-sombra: #14633d;
+}
+.mapa-secao.cor-3 {
+  --cor: #8a5cf6;
+  --cor-sombra: #5b3aa8;
+}
+.mapa-faixa {
+  padding: 14px 18px;
+  border-radius: var(--r-card);
+  background: var(--cor);
+  box-shadow: 0 4px 0 var(--cor-sombra);
+  color: #fff;
+}
+.mapa-faixa small {
+  font-weight: 600;
+  opacity: 0.85;
+}
+.mapa-faixa h2 {
+  font: 700 1.25rem/1.2 var(--display);
+  margin: 2px 0 0;
+}
+.mapa-unidade h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 28px 0 8px;
+  font: 600 1rem/1.3 var(--corpo);
+  color: var(--app-texto);
+}
+.mapa-unidade h3 span {
+  flex: none;
+  font-size: 0.75rem;
+  color: var(--texto-escuro-2);
+  padding: 2px 8px;
+  border: 1px solid var(--borda-escura);
+  border-radius: 999px;
+}
+.mapa-nos {
+  list-style: none;
+  display: grid;
+  justify-items: center;
+  gap: 18px;
+  padding: 12px 0;
+  margin: 0;
+}
+.mapa-nos li {
+  transform: translateX(calc(var(--x) * 36px));
+}
+.mapa-no {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  width: 132px;
+  color: inherit;
+  text-decoration: none;
+}
+.mapa-bolinha {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: var(--cor);
+  box-shadow: 0 6px 0 var(--cor-sombra);
+  color: #fff;
+  transition:
+    transform 0.15s var(--ease),
+    box-shadow 0.15s var(--ease);
+}
+.mapa-bolinha svg {
+  width: 28px;
+  height: 28px;
+}
+.mapa-no.treino_ia .mapa-bolinha {
+  background: var(--card-escuro);
+  box-shadow: 0 6px 0 var(--borda-escura);
+  color: var(--texto-escuro-2);
+}
+.mapa-no.chefao .mapa-bolinha {
+  width: 76px;
+  height: 76px;
+  background: var(--amarelo);
+  box-shadow: 0 6px 0 var(--amarelo-sombra);
+  color: #5a3d00;
+}
+.mapa-no:active .mapa-bolinha {
+  transform: translateY(5px);
+  box-shadow: 0 1px 0 var(--cor-sombra);
+}
+.mapa-no:focus-visible {
+  outline: none;
+}
+.mapa-no:focus-visible .mapa-bolinha {
+  outline: 3px solid var(--amarelo);
+  outline-offset: 4px;
+}
+.mapa-rotulo {
+  font-size: 0.875rem;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--texto-escuro-2);
+}
+@media (min-width: 768px) {
+  .mapa-nos li {
+    transform: translateX(calc(var(--x) * 56px));
+  }
+  .mapa-no {
+    width: 160px;
+  }
+  .mapa-rotulo {
+    font-size: 0.9375rem;
+  }
+}
+.app-topo-barra {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.app-sair {
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--borda-escura);
+  border-radius: var(--r-controle);
+  background: transparent;
+  color: var(--texto-escuro-2);
+  font: 600 0.9375rem var(--corpo);
+  cursor: pointer;
+}
+.app-sair:focus-visible {
+  outline: 3px solid var(--amarelo);
+  outline-offset: 2px;
+}
+
+/* Placar: dias de corre, XP e vidas */
+.app-placar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 auto 0 12px;
+  padding: 0;
+  list-style: none;
+  font-family: var(--display);
+}
+.app-placar li {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--texto-escuro-2);
+}
+.app-placar svg {
+  width: 22px;
+  height: 22px;
+  display: block;
+}
+.app-placar .placar-fogo.aceso,
+.app-placar .placar-xp {
+  color: var(--amarelo);
+}
+.app-placar .placar-vidas {
+  color: var(--vermelho);
+}
+
+/* Lição feita fica dourada; a próxima ganha um anel */
+.mapa-no.feita .mapa-bolinha {
+  background: var(--amarelo);
+  box-shadow: 0 6px 0 var(--amarelo-sombra);
+  color: #5a3d00;
+}
+.mapa-no.proxima .mapa-bolinha {
+  outline: 4px solid var(--cor);
+  outline-offset: 5px;
+}
+
+/* Lição trancada: cinza, sem clique */
+.mapa-no.trancada {
+  cursor: default;
+}
+.mapa-no.trancada .mapa-bolinha,
+.mapa-no.trancada.chefao .mapa-bolinha {
+  background: var(--borda-escura);
+  box-shadow: 0 6px 0 #1a1f27;
+  color: #5d6878;
+}
+.mapa-no.trancada .mapa-rotulo {
+  color: #7f8a99;
+}
+
+/* Trocar de trilha: nome da trilha com setinha, abre a lista */
+.trocar-trilha {
+  position: relative;
+}
+.trocar-trilha summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 6px 14px;
+  border: 2px solid var(--borda-escura);
+  border-radius: 999px;
+  font: 600 1.0625rem var(--display);
+  color: var(--app-texto);
+  cursor: pointer;
+  list-style: none;
+}
+.trocar-trilha summary::-webkit-details-marker {
+  display: none;
+}
+.trocar-trilha summary svg {
+  width: 20px;
+  height: 20px;
+  transition: rotate 0.15s;
+}
+.trocar-trilha[open] summary svg {
+  rotate: 180deg;
+}
+.trocar-trilha summary:focus-visible {
+  outline: 3px solid var(--azul);
+  outline-offset: 2px;
+}
+.trocar-trilha-lista {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  z-index: 5;
+  width: min(320px, calc(100vw - 32px));
+  padding: 8px;
+  border: 2px solid var(--borda-escura);
+  border-radius: 18px;
+  background: var(--card-escuro);
+  box-shadow: 0 12px 30px rgb(0 0 0 / 0.35);
+}
+.trocar-trilha-lista ul {
+  display: grid;
+  gap: 4px;
+  list-style: none;
+}
+.trocar-trilha-lista a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+  border-radius: 12px;
+  color: var(--app-texto);
+  font-weight: 600;
+  text-decoration: none;
+}
+.trocar-trilha-lista a:hover,
+.trocar-trilha-lista a[aria-current='page'] {
+  background: var(--borda-escura);
+}
+.trocar-trilha-lista .trilha-tile {
+  width: 36px;
+  height: 36px;
+  flex: none;
+}
+
+/* Erro ao carregar uma tela: o recado e o botão de tentar de novo */
+.estado-erro {
+  display: grid;
+  justify-items: start;
+  gap: 12px;
+  margin: 8px 0 24px;
+}

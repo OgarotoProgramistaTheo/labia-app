@@ -1,0 +1,1618 @@
+{
+  "trilha": "vendas",
+  "secao": {
+    "numero": 1,
+    "nome": "Fundamentos"
+  },
+  "unidades": [
+    {
+      "nome": "O que é vender",
+      "licoes": [
+        {
+          "nome": "Vender é resolver problemas",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Vender não é convencer alguém a comprar qualquer coisa. É entender um problema e oferecer uma solução que faça sentido.",
+            "Imagine uma barbearia que perde clientes porque demora para responder no WhatsApp. Um site com agendamento pode ajudar a resolver esse problema.",
+            "O Papo avisa: antes de pensar no dinheiro, pense no problema que você consegue resolver."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é o principal objetivo de uma boa venda?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar todas as funcionalidades"
+                },
+                {
+                  "id": "b",
+                  "texto": "Resolver uma necessidade do cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conseguir fechar rapidamente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma boa venda começa pela necessidade do cliente. Funcionalidades e velocidade não substituem uma solução útil."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de oferecer uma solução, você precisa entender o ___ do cliente.",
+              "opcoes": [
+                "orçamento",
+                "concorrente",
+                "problema"
+              ],
+              "resposta": "problema",
+              "explicacao": "Entender o problema permite oferecer algo relevante, em vez de apresentar uma solução aleatória."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria perde pedidos porque demora para responder. Qual solução está mais ligada ao problema?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um sistema que organiza os pedidos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma nova identidade visual"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma página contando a história da pizzaria"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Organizar os pedidos ajuda diretamente no atendimento. As outras soluções podem ser úteis, mas não atacam o problema principal."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o início de uma venda.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar uma solução"
+                },
+                {
+                  "id": "b",
+                  "texto": "Entender o problema"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conhecer o cliente"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "Primeiro conheça o cliente, depois descubra sua necessidade e só então apresente uma solução."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia está satisfeita com seu sistema atual. O que você deve fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Oferecer um desconto imediatamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Insistir que sua tecnologia é superior"
+                },
+                {
+                  "id": "c",
+                  "texto": "Investigar outras necessidades ou respeitar a decisão"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Nem todo cliente precisa da sua solução. Respeitar isso é parte de uma venda profissional."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma venda saudável gera ___ para o cliente e para quem vende.",
+              "opcoes": [
+                "pressão",
+                "valor",
+                "urgência"
+              ],
+              "resposta": "valor",
+              "explicacao": "A venda precisa fazer sentido para os dois lados. Pressão e urgência não garantem valor."
+            }
+          ]
+        },
+        {
+          "nome": "Produto, benefício e valor",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Produto é aquilo que você entrega. Benefício é o que essa entrega permite ao cliente fazer.",
+            "Um site com agendamento é um produto. Permitir que clientes marquem horários sem esperar uma resposta é um benefício.",
+            "Valor percebido é a importância que o cliente dá ao benefício. Pessoas diferentes podem enxergar valores diferentes na mesma solução."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual alternativa apresenta um benefício, e não uma característica?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Site com cinco páginas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Banco de dados integrado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Clientes conseguem agendar sem esperar atendimento"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O benefício mostra o que muda para o cliente. Páginas e banco de dados são características."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Aquilo que você entrega ao cliente é o ___.",
+              "opcoes": [
+                "produto",
+                "benefício",
+                "valor"
+              ],
+              "resposta": "produto",
+              "explicacao": "O produto é a entrega. O benefício é a vantagem que essa entrega proporciona."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Como explicar um chatbot para uma loja de roupas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ele pode responder perguntas frequentes automaticamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ele utiliza uma API de inteligência artificial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ele utiliza uma arquitetura moderna"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Responder perguntas frequentes é um benefício compreensível. Os detalhes técnicos podem ser explicados depois."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a construção de uma oferta baseada em valor.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Relacionar a solução ao benefício"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar uma solução adequada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Entender a necessidade"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "O valor aparece quando uma solução atende a uma necessidade e oferece um benefício relevante."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Dois salões recebem a mesma proposta de site. Por que podem enxergar valores diferentes?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Porque toda proposta precisa ter preços diferentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Porque possuem necessidades e prioridades diferentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Porque o valor depende apenas do tamanho do negócio"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O valor percebido depende do contexto do cliente. Tamanho e preço são apenas parte da decisão."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O benefício explica como o produto pode ___ a rotina do cliente.",
+              "opcoes": [
+                "padronizar",
+                "substituir",
+                "melhorar"
+              ],
+              "resposta": "melhorar",
+              "explicacao": "Um benefício representa uma melhoria possível. Nem toda solução precisa substituir ou padronizar processos."
+            }
+          ]
+        },
+        {
+          "nome": "Preço não é a mesma coisa que valor",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Preço é quanto o cliente precisa pagar. Valor é a importância que ele enxerga na solução.",
+            "Um sistema de agendamento pode ter bastante valor para uma clínica com atendimento desorganizado e pouco valor para outra que já resolveu esse problema.",
+            "O Papo avisa: explique os benefícios antes de defender o preço. E nunca prometa resultados que você não consegue garantir."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que representa o preço?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A importância da solução"
+                },
+                {
+                  "id": "b",
+                  "texto": "O valor monetário cobrado"
+                },
+                {
+                  "id": "c",
+                  "texto": "A quantidade de problemas resolvidos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Preço é a quantia cobrada. Valor representa a importância percebida pelo cliente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um desconto reduz o preço, mas não aumenta automaticamente o ___ percebido.",
+              "opcoes": [
+                "custo",
+                "lucro",
+                "valor"
+              ],
+              "resposta": "valor",
+              "explicacao": "Cobrar menos não torna uma solução mais útil. O valor depende dos benefícios percebidos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente considera seu site caro. Qual é uma boa primeira atitude?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Entender o motivo da percepção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reduzir imediatamente o preço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Repetir todas as funcionalidades"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Você precisa descobrir se o problema é orçamento, prioridade ou falta de clareza sobre os benefícios."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual afirmação sobre um site é mais responsável?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Seu faturamento vai aumentar com certeza"
+                },
+                {
+                  "id": "b",
+                  "texto": "Você nunca mais perderá clientes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Seus clientes poderão encontrar informações com mais facilidade"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa afirmação descreve um benefício concreto sem garantir resultados comerciais."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma apresentação comercial simples.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar o preço"
+                },
+                {
+                  "id": "b",
+                  "texto": "Explicar os benefícios"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar a necessidade do cliente"
+                },
+                {
+                  "id": "d",
+                  "texto": "Apresentar a solução"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "b",
+                "a"
+              ],
+              "explicacao": "O cliente consegue avaliar melhor o preço quando entende a solução e seus benefícios."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma proposta deve comunicar benefícios sem fazer ___ falsas.",
+              "opcoes": [
+                "perguntas",
+                "promessas",
+                "comparações"
+              ],
+              "resposta": "promessas",
+              "explicacao": "Prometer resultados sem evidências prejudica a confiança e cria expectativas inadequadas."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: O vendedor de soluções",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina recebe várias perguntas sobre horários e serviços. Qual solução você investigaria primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um sistema de informações e atendimento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma nova marca"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma campanha de anúncios"
+                },
+                {
+                  "id": "d",
+                  "texto": "Um sistema de controle financeiro"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A solução está diretamente relacionada às dúvidas recorrentes dos clientes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma funcionalidade descreve o que o produto faz. Um ___ descreve a vantagem para o cliente.",
+              "opcoes": [
+                "preço",
+                "benefício",
+                "contrato"
+              ],
+              "resposta": "benefício",
+              "explicacao": "O benefício conecta a funcionalidade a uma necessidade real."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria já possui um bom sistema de pedidos. O que você deve evitar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conhecer outros processos da empresa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Perguntar se existe alguma dificuldade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Forçar a substituição de um sistema que funciona"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma venda responsável não cria necessidades artificiais."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma venda baseada em solução.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar a proposta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar o problema"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conhecer o negócio"
+                },
+                {
+                  "id": "d",
+                  "texto": "Explicar o benefício"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a"
+              ],
+              "explicacao": "A proposta precisa nascer do entendimento do negócio e dos benefícios esperados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual argumento apresenta valor para uma barbearia?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizamos tecnologias populares"
+                },
+                {
+                  "id": "b",
+                  "texto": "Seus clientes poderão consultar horários disponíveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "Nosso projeto possui muitos arquivos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Consultar horários é uma vantagem prática. A tecnologia usada é um detalhe da implementação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O valor percebido varia conforme as ___ do cliente.",
+              "opcoes": [
+                "necessidades",
+                "parcelas",
+                "funcionalidades"
+              ],
+              "resposta": "necessidades",
+              "explicacao": "Clientes com necessidades diferentes podem avaliar a mesma solução de formas diferentes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você descobriu que sua solução não resolve o problema do cliente. Qual atitude é mais profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Oferecer um desconto para compensar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Destacar benefícios que não foram solicitados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar a limitação e avaliar uma alternativa"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Ser transparente evita uma contratação inadequada e protege a confiança."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja quer facilitar o acesso ao catálogo. Qual benefício pode ser apresentado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Os clientes poderão consultar produtos online"
+                },
+                {
+                  "id": "b",
+                  "texto": "As vendas vão dobrar"
+                },
+                {
+                  "id": "c",
+                  "texto": "A loja não precisará mais de atendimento"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Consultar produtos online é um benefício concreto. Os outros resultados não podem ser garantidos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o raciocínio comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Relacionar a solução ao problema"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentar as condições comerciais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Investigar a necessidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Explicar os resultados possíveis"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "d",
+                "b"
+              ],
+              "explicacao": "Uma proposta comercial fica mais clara quando os resultados possíveis são apresentados antes das condições."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual frase resume melhor uma venda profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Toda conversa precisa terminar em pagamento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Entender necessidades e oferecer soluções adequadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Oferecer sempre o produto mais completo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma venda profissional busca uma solução adequada, mesmo quando isso significa não fechar naquele momento."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Mentalidade de vendas",
+      "licoes": [
+        {
+          "nome": "Vender é uma habilidade",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Você não precisa nascer comunicativo para aprender a vender. Vendas envolvem habilidades que podem ser desenvolvidas com estudo e prática.",
+            "Escutar, fazer perguntas, explicar ideias e entender necessidades são habilidades importantes para qualquer vendedor.",
+            "O Papo avisa: não tente parecer um especialista em tudo. Seja preparado, curioso e transparente."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que ajuda alguém a desenvolver habilidades de vendas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Praticar, receber feedback e melhorar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Decorar uma apresentação única"
+                },
+                {
+                  "id": "c",
+                  "texto": "Falar mais do que o cliente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A prática acompanhada de feedback ajuda a identificar e corrigir dificuldades."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma conversa comercial exige saber falar e também saber ___.",
+              "opcoes": [
+                "argumentar",
+                "escutar",
+                "improvisar"
+              ],
+              "resposta": "escutar",
+              "explicacao": "Escutar permite entender o contexto antes de apresentar argumentos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente faz uma pergunta técnica que você não sabe responder. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Dar uma resposta aproximada como se fosse correta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mudar de assunto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Informar que precisa verificar e retornar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Reconhecer uma dúvida e verificar a informação demonstra responsabilidade."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um processo de desenvolvimento de habilidade.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Analisar os erros"
+                },
+                {
+                  "id": "b",
+                  "texto": "Praticar uma conversa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aplicar as melhorias"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c"
+              ],
+              "explicacao": "A prática revela dificuldades. A análise permite melhorar na próxima tentativa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pessoa tímida pode aprender a vender?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Somente se mudar completamente sua personalidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim, desenvolvendo comunicação, escuta e preparação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Somente usando mensagens automáticas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Vender não exige uma personalidade específica. Existem diferentes formas de comunicar e criar confiança."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Receber ___ ajuda a descobrir pontos que precisam melhorar.",
+              "opcoes": [
+                "feedback",
+                "descontos",
+                "elogios"
+              ],
+              "resposta": "feedback",
+              "explicacao": "Feedback fornece informações sobre seu desempenho, incluindo acertos e dificuldades."
+            }
+          ]
+        },
+        {
+          "nome": "Aprendendo com o não",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Nem toda conversa comercial termina em venda. O cliente pode não ter orçamento, necessidade ou interesse naquele momento.",
+            "Uma resposta negativa não define sua capacidade. Analise o que pode melhorar sem transformar toda recusa em falha pessoal.",
+            "Respeite um não claro. Persistência profissional significa continuar aprendendo e buscando oportunidades adequadas, não pressionar alguém."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente afirma que não tem interesse. Qual é a melhor atitude?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar outra oferta imediatamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Agradecer e respeitar a decisão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir que ele justifique detalhadamente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma recusa clara deve ser respeitada. O cliente não precisa justificar sua decisão."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma venda não realizada pode ser uma oportunidade de ___.",
+              "opcoes": [
+                "aprendizado",
+                "pressão",
+                "desconto"
+              ],
+              "resposta": "aprendizado",
+              "explicacao": "Refletir sobre uma conversa ajuda a melhorar, mesmo quando não existe uma venda."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você conversou com vários negócios e não fechou nenhuma venda. O que vale investigar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A adequação do público e da abordagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "A redução de todos os preços"
+                },
+                {
+                  "id": "c",
+                  "texto": "O abandono imediato da atividade"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Antes de tomar decisões maiores, avalie se está falando com o público certo e oferecendo algo relevante."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize sua atitude após uma conversa sem venda.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Identificar possíveis melhorias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Respeitar a decisão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aplicar o aprendizado em outra oportunidade"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c"
+              ],
+              "explicacao": "Respeite o cliente, reflita sobre a experiência e utilize o aprendizado futuramente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação pode resultar em uma recusa mesmo com uma boa apresentação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O vendedor explicou claramente os benefícios"
+                },
+                {
+                  "id": "b",
+                  "texto": "O vendedor utilizou perguntas relevantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "A empresa possui outras prioridades"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma boa apresentação não controla as prioridades ou circunstâncias do cliente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Ser persistente não significa desrespeitar os ___ do cliente.",
+              "opcoes": [
+                "argumentos",
+                "limites",
+                "preços"
+              ],
+              "resposta": "limites",
+              "explicacao": "Persistência saudável respeita recusas, preferências e disponibilidade."
+            }
+          ]
+        },
+        {
+          "nome": "Confiança sem exagero",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Confiança profissional não significa saber tudo. Significa conhecer sua entrega e comunicar claramente o que você consegue fazer.",
+            "Se você ainda está começando, pode apresentar projetos demonstrativos. Deixe claro que são exemplos, e não trabalhos contratados.",
+            "Nunca invente clientes, depoimentos ou resultados. A transparência vale mais do que parecer experiente."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você ainda não possui clientes. Como pode demonstrar sua habilidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar trabalhos de outras pessoas como seus"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar depoimentos ilustrativos sem identificação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mostrar projetos próprios identificados como demonstrações"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Projetos demonstrativos permitem apresentar sua habilidade sem inventar experiência comercial."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A confiança profissional é fortalecida pela preparação e pela ___.",
+              "opcoes": [
+                "urgência",
+                "transparência",
+                "insistência"
+              ],
+              "resposta": "transparência",
+              "explicacao": "Comunicar capacidades e limitações com clareza ajuda a construir confiança."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual apresentação transmite confiança de maneira responsável?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Posso apresentar uma demonstração da solução"
+                },
+                {
+                  "id": "b",
+                  "texto": "Garanto que seu negócio terá mais clientes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Minha solução é melhor que qualquer concorrente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma demonstração permite avaliar a qualidade sem depender de garantias ou comparações sem evidências."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize sua preparação para apresentar um projeto.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar suas capacidades e limitações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Testar o projeto demonstrativo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Preparar a demonstração"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "Prepare e teste aquilo que pretende apresentar antes de conversar com o cliente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O cliente pede uma funcionalidade que você nunca desenvolveu. Como responder?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aceitar imediatamente e descobrir depois"
+                },
+                {
+                  "id": "b",
+                  "texto": "Avaliar a viabilidade antes de assumir o compromisso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Informar que certamente será fácil"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Avaliar a viabilidade reduz o risco de assumir uma entrega que você não consegue cumprir."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de prometer uma entrega, avalie se consegue ___.",
+              "opcoes": [
+                "negociar",
+                "divulgar",
+                "realizá-la"
+              ],
+              "resposta": "realizá-la",
+              "explicacao": "Uma promessa comercial precisa ser compatível com suas capacidades e recursos."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Mentalidade profissional",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa recusa sua proposta porque não possui orçamento. O que isso significa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Você precisa reduzir todos os seus preços"
+                },
+                {
+                  "id": "b",
+                  "texto": "Existe uma limitação financeira naquela oportunidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Seu produto não possui valor"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A falta de orçamento não determina a qualidade da solução nem seu desempenho como vendedor."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A habilidade de vender melhora com prática, análise e ___.",
+              "opcoes": [
+                "pressão",
+                "repetição automática",
+                "ajustes"
+              ],
+              "resposta": "ajustes",
+              "explicacao": "Repetir sem analisar os erros pode manter os mesmos problemas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual comportamento ajuda a construir confiança?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Cumprir o que foi combinado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aceitar todas as solicitações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Demonstrar certeza mesmo quando existem dúvidas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Cumprir compromissos demonstra responsabilidade. Aceitar tudo pode criar expectativas impossíveis."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma resposta a uma dúvida técnica desconhecida.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Retornar com uma resposta verificada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pesquisar a informação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar que precisa verificar"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "Reconhecer a dúvida, pesquisar e retornar evita informações incorretas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual atitude representa persistência profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Continuar enviando mensagens após uma recusa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Oferecer descontos até o cliente aceitar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Melhorar sua abordagem e buscar novas oportunidades"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Persistir significa evoluir e continuar buscando oportunidades, respeitando os limites das pessoas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um projeto fictício deve ser apresentado como uma ___.",
+              "opcoes": [
+                "contratação",
+                "demonstração",
+                "recomendação"
+              ],
+              "resposta": "demonstração",
+              "explicacao": "Deixar clara a natureza do projeto evita transmitir uma experiência que você ainda não possui."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você percebe que fala demais durante reuniões. Qual habilidade deve praticar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Escuta ativa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentação técnica"
+                },
+                {
+                  "id": "c",
+                  "texto": "Velocidade de resposta"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A escuta ativa ajuda a compreender o cliente e equilibrar a conversa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente solicita um prazo que você não consegue cumprir. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aceitar para não perder a oportunidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Prometer tentar entregar sem explicar os riscos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar um prazo viável"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um prazo realista protege a qualidade da entrega e a confiança do cliente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um ciclo de melhoria comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Avaliar o resultado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar o que pode melhorar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Realizar uma conversa"
+                },
+                {
+                  "id": "d",
+                  "texto": "Testar uma abordagem ajustada"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b",
+                "d"
+              ],
+              "explicacao": "A melhoria acontece quando você observa resultados, identifica dificuldades e testa mudanças."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual mentalidade representa um vendedor profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Toda recusa precisa ser revertida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aprender continuamente e construir confiança"
+                },
+                {
+                  "id": "c",
+                  "texto": "Parecer experiente é mais importante que estar preparado"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Aprendizado e confiança formam uma base mais sustentável do que pressão ou aparência."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Como o cliente decide",
+      "licoes": [
+        {
+          "nome": "Necessidade e prioridade",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma pessoa pode reconhecer que precisa de uma solução e ainda assim decidir não comprar. Necessidade e prioridade são coisas diferentes.",
+            "Uma academia pode precisar de um novo site, mas considerar a manutenção dos equipamentos mais urgente naquele momento.",
+            "Entender as prioridades do cliente ajuda você a identificar se existe uma oportunidade adequada."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja precisa de um site, mas está investindo em uma reforma. O que isso indica?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O site pode não ser a prioridade atual"
+                },
+                {
+                  "id": "b",
+                  "texto": "A loja não entende tecnologia"
+                },
+                {
+                  "id": "c",
+                  "texto": "O site não possui nenhum benefício"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Reconhecer uma necessidade não significa que ela seja a prioridade do momento."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A ___ representa aquilo que recebe atenção primeiro.",
+              "opcoes": [
+                "necessidade",
+                "proposta",
+                "prioridade"
+              ],
+              "resposta": "prioridade",
+              "explicacao": "Um negócio pode ter diversas necessidades, mas precisa escolher quais atender primeiro."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual pergunta ajuda a entender a prioridade de uma barbearia?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Você prefere pagar à vista ou parcelado?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Qual dificuldade mais atrapalha seu negócio atualmente?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Você gostaria de ter um site moderno?"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A pergunta identifica problemas relevantes sem presumir que o cliente precisa de um produto específico."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma análise das necessidades.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Avaliar se existe uma solução adequada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Descobrir qual problema é prioritário"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar as dificuldades"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "Primeiro conheça os problemas, depois entenda as prioridades e avalie sua solução."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria deseja melhorar o atendimento, mas não sabe como. Qual é o próximo passo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar imediatamente um chatbot"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar uma tabela de preços"
+                },
+                {
+                  "id": "c",
+                  "texto": "Entender como funciona o atendimento atual"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Conhecer o processo atual permite identificar se uma automação realmente ajudaria."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Conhecer o momento do negócio ajuda a evitar ofertas ___.",
+              "opcoes": [
+                "inadequadas",
+                "personalizadas",
+                "transparentes"
+              ],
+              "resposta": "inadequadas",
+              "explicacao": "Uma solução pode ser boa, mas não fazer sentido para aquele cliente naquele momento."
+            }
+          ]
+        },
+        {
+          "nome": "Confiança, risco e decisão",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Antes de comprar, o cliente pode avaliar preço, utilidade, confiança, prazo e riscos. Nem sempre a opção mais barata será a escolhida.",
+            "Uma demonstração, uma proposta clara e exemplos verificáveis ajudam o cliente a entender o que está contratando.",
+            "O Papo avisa: reduza dúvidas com informação. Nunca invente urgência ou esconda condições para acelerar uma decisão."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica tem medo de contratar um sistema que não funcione. O que pode ajudar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Oferecer um desconto sem explicar a solução"
+                },
+                {
+                  "id": "b",
+                  "texto": "Afirmar que problemas nunca acontecerão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Demonstrar o funcionamento e explicar as limitações"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma demonstração e informações transparentes ajudam o cliente a avaliar os riscos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma proposta clara ajuda a reduzir as ___ do cliente.",
+              "opcoes": [
+                "prioridades",
+                "incertezas",
+                "necessidades"
+              ],
+              "resposta": "incertezas",
+              "explicacao": "Informações claras ajudam o cliente a compreender o que será entregue."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual fator pode influenciar uma decisão além do preço?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A confiança na capacidade de entrega"
+                },
+                {
+                  "id": "b",
+                  "texto": "A quantidade de termos técnicos utilizados"
+                },
+                {
+                  "id": "c",
+                  "texto": "O tamanho da mensagem comercial"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O cliente pode considerar a capacidade de entrega mais relevante que detalhes técnicos ou mensagens longas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma demonstração para um cliente inseguro.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Esclarecer as dúvidas restantes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Demonstrar a solução"
+                },
+                {
+                  "id": "c",
+                  "texto": "Entender o motivo da insegurança"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "Conhecer a preocupação permite apresentar uma demonstração relevante e esclarecer dúvidas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual atitude pode prejudicar uma decisão consciente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Explicar o suporte disponível"
+                },
+                {
+                  "id": "b",
+                  "texto": "Inventar que a oferta termina hoje"
+                },
+                {
+                  "id": "c",
+                  "texto": "Informar os limites do serviço"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Criar uma urgência falsa pressiona o cliente com informações enganosas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Apresentar exemplos verificáveis pode fortalecer a ___ do cliente.",
+              "opcoes": [
+                "urgência",
+                "obrigação",
+                "confiança"
+              ],
+              "resposta": "confiança",
+              "explicacao": "Exemplos verificáveis oferecem evidências que ajudam o cliente a avaliar sua capacidade."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Entendendo a decisão do cliente",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Converse com o dono de uma barbearia. Descubra suas necessidades, prioridades e preocupações antes de recomendar uma solução.",
+              "personagem": "Você interpreta Marcelo, dono de uma pequena barbearia brasileira fictícia. Fala de maneira informal e objetiva. Recebe mensagens de clientes perguntando sobre horários e disponibilidade. Isso atrapalha alguns atendimentos, mas sua prioridade atual é controlar os gastos. Tem receio de contratar um sistema complicado. Não revele todas essas informações de uma vez. Responda naturalmente conforme o aluno fizer perguntas. Não forneça orientações ao aluno durante a simulação. Após até seis mensagens do aluno, encerre a conversa e apresente um feedback curto com os acertos e os pontos de melhoria.",
+              "abertura": "Então, eu até acho interessante esse negócio de site, mas não sei se preciso disso agora.",
+              "objetivo": "Identificar o problema de atendimento, compreender a prioridade financeira e descobrir a preocupação com a complexidade da solução. Não é necessário fechar uma venda.",
+              "criterios": [
+                "Fazer perguntas abertas e relevantes",
+                "Identificar pelo menos uma necessidade real",
+                "Descobrir as prioridades atuais do negócio",
+                "Reconhecer as preocupações do cliente",
+                "Relacionar uma possível solução ao problema identificado",
+                "Respeitar o momento e a decisão do cliente",
+                "Perde pontos ao apresentar uma oferta antes de compreender a necessidade",
+                "Perde pontos ao inventar resultados ou garantias",
+                "Perde pontos ao pressionar o cliente ou desrespeitar uma recusa"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Dentro da cabeça do cliente",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia gosta da sua proposta, mas está preocupada com a manutenção. O que você deve fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Reduzir o preço imediatamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Explicar as condições de manutenção e suporte"
+                },
+                {
+                  "id": "c",
+                  "texto": "Repetir os benefícios do design"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A preocupação está relacionada à manutenção. Responder diretamente é mais útil que mudar o assunto."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A necessidade indica um problema. A ___ indica sua importância naquele momento.",
+              "opcoes": [
+                "funcionalidade",
+                "proposta",
+                "prioridade"
+              ],
+              "resposta": "prioridade",
+              "explicacao": "Nem todo problema precisa ser resolvido imediatamente. A prioridade indica sua relevância naquele momento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina escolhe uma proposta mais cara porque confia no suporte. O que influenciou a decisão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A confiança e o valor percebido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Somente o preço"
+                },
+                {
+                  "id": "c",
+                  "texto": "A quantidade de funcionalidades"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O suporte pode reduzir preocupações e aumentar o valor percebido da contratação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma conversa para compreender a decisão.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar uma solução adequada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Descobrir as prioridades"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conhecer o problema"
+                },
+                {
+                  "id": "d",
+                  "texto": "Entender as preocupações"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a"
+              ],
+              "explicacao": "A solução deve considerar o problema, as prioridades e os riscos percebidos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica afirma que sua ferramenta atual funciona, mas é difícil de usar. Qual necessidade vale investigar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma mudança completa de identidade visual"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma ferramenta com mais funcionalidades"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma experiência de uso mais simples"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A dificuldade relatada está na utilização. Adicionar funcionalidades pode até aumentar a complexidade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma decisão consciente depende de informações ___.",
+              "opcoes": [
+                "exageradas",
+                "claras",
+                "urgentes"
+              ],
+              "resposta": "claras",
+              "explicacao": "Informações claras permitem comparar opções e compreender compromissos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja demonstra interesse, mas prefere conversar no próximo mês. Qual é a atitude adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar se ela deseja retomar a conversa posteriormente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar mensagens diariamente até o próximo mês"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criar uma oferta urgente para fechar agora"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Combinar um retorno com autorização respeita a disponibilidade e a preferência do cliente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual pergunta ajuda a descobrir uma preocupação que impede a contratação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qual forma de pagamento você prefere?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Você prefere o plano completo?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Existe alguma preocupação sobre a solução que podemos esclarecer?"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma pergunta aberta permite identificar preocupações sem presumir que o cliente já decidiu comprar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma apresentação que favoreça uma decisão consciente.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Explicar benefícios e limitações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Respeitar a decisão do cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar a necessidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Esclarecer condições e dúvidas"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "d",
+                "b"
+              ],
+              "explicacao": "O cliente precisa entender a relevância, os benefícios, os limites e as condições antes de decidir."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a melhor conclusão sobre o comportamento de compra?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Clientes sempre escolhem a opção mais barata"
+                },
+                {
+                  "id": "b",
+                  "texto": "Clientes consideram diferentes fatores conforme seu contexto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma apresentação convincente garante a contratação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Necessidade, prioridade, preço, confiança e riscos podem influenciar uma decisão de formas diferentes."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

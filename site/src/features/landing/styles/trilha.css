@@ -1,0 +1,142 @@
+/* ===== Como funciona: a trilha ===== */
+.como {
+  padding: 96px 0;
+}
+.como-intro {
+  margin-bottom: 64px;
+}
+.como-intro h2 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(2rem, 1.4rem + 2.2vw, 3rem);
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  max-width: 18ch;
+  margin-top: 8px;
+  text-wrap: balance;
+}
+
+.trilha {
+  position: relative;
+  padding-left: var(--trilho);
+}
+.trilha::before {
+  content: '';
+  position: absolute;
+  left: calc(var(--no) / 2 - 2px);
+  top: 8px;
+  bottom: var(--no);
+  width: 4px;
+  border-radius: 2px;
+  background: repeating-linear-gradient(to bottom, var(--linha) 0 12px, transparent 12px 24px);
+}
+.trilha::after {
+  content: '';
+  position: absolute;
+  left: calc(var(--no) / 2 - 2px);
+  top: 8px;
+  bottom: var(--no);
+  width: 4px;
+  border-radius: 2px;
+  background: repeating-linear-gradient(to bottom, var(--laranja) 0 12px, transparent 12px 24px);
+  clip-path: inset(0 0 calc((1 - var(--prog, 0)) * 100%) 0);
+}
+.fase {
+  position: relative;
+  padding-bottom: 112px;
+}
+.fase:last-child {
+  padding-bottom: 0;
+}
+/* Assinatura: os marcadores da trilha, do jeito do app, acendem quando você chega neles */
+.marco {
+  position: absolute;
+  z-index: 1;
+  left: calc(-1 * var(--trilho));
+  top: 0;
+  width: var(--no);
+  height: var(--no);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font: 600 1.5rem/1 var(--display);
+  background: #ece5dc;
+  color: var(--texto-3);
+  box-shadow: 0 4px 0 #d6ccc0;
+  transition:
+    background-color 0.4s var(--ease),
+    color 0.4s var(--ease),
+    box-shadow 0.4s var(--ease);
+}
+.marco svg {
+  width: 28px;
+  height: 28px;
+}
+.fase.feita .marco {
+  background: var(--laranja-acao);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--laranja-sombra);
+}
+.mov .fase.feita .marco {
+  animation: acende 0.6s var(--ease);
+}
+@keyframes acende {
+  0% {
+    transform: scale(0.8);
+  }
+  45% {
+    transform: scale(1.22);
+  }
+  100% {
+    transform: none;
+  }
+}
+.fase.feita.chefao .marco {
+  background: var(--amarelo);
+  color: #5a3d00;
+  box-shadow: 0 4px 0 var(--amarelo-sombra);
+}
+
+.fase-corpo {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 64px;
+  align-items: start;
+}
+.fase-texto {
+  padding-top: 12px;
+}
+.fase-texto .rotulo {
+  margin-bottom: 4px;
+}
+.fase-texto h3 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(1.75rem, 1.3rem + 1.4vw, 2.25rem);
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  margin-bottom: 12px;
+  text-wrap: balance;
+}
+.fase-texto p:not(.rotulo) {
+  color: var(--texto-2);
+  max-width: 44ch;
+}
+.fase-visual {
+  min-width: 0;
+  justify-self: center;
+  width: min(100%, 440px);
+}
+.larga .fase-corpo {
+  grid-template-columns: 1fr;
+  gap: 32px;
+}
+.larga .fase-visual {
+  width: 100%;
+}
+.legenda {
+  font-size: 0.875rem;
+  color: var(--texto-3);
+  text-align: center;
+  margin-top: 12px;
+}

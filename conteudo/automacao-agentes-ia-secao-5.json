@@ -1,0 +1,1587 @@
+{
+  "trilha": "automacao-agentes-ia",
+  "secao": {
+    "numero": 5,
+    "nome": "Vender automação"
+  },
+  "unidades": [
+    {
+      "nome": "Descubra o gargalo antes de propor o serviço",
+      "licoes": [
+        {
+          "nome": "Siga o trabalho do começo ao fim",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "No diagnóstico, siga um caso do começo ao fim com quem faz o trabalho. Anote de onde o pedido vem, por onde passa e quem assume quando algo sai do esperado.",
+            "Separe o sintoma da causa. Se uma inscrição ficou sem resposta, descubra se ela não chegou à equipe, se faltava um dado ou se ninguém ficou responsável."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de idiomas diz que perde inscrições. A coordenação ainda não sabe se o envio falha ou se a secretaria demora a ler. Por onde você começa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Troco o formulário por outro modelo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acompanho uma inscrição de teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "Automatizo a primeira resposta do dia"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Seguir o envio mostra onde ele para ou fica sem responsável. Trocar o formulário de saída pode deixar intacta uma falha na passagem pra secretaria."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma oficina observou que toda ordem fica esperando no mesmo ponto porque só uma pessoa pode liberar as peças. Esse ponto é um ___.",
+              "opcoes": [
+                "gargalo",
+                "gatilho",
+                "entregável"
+              ],
+              "resposta": "gargalo",
+              "explicacao": "A espera naquela etapa segura o restante do trabalho. O gatilho é o evento que dá início ao fluxo, mesmo que a espera aconteça bem depois."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma papelaria pediu um bot de cotações. Ao observar o balcão, você vê que os pedidos chegam rápido, mas a equipe precisa perguntar a quantidade em quase todos. Qual hipótese vale testar primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir a quantidade no formulário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aumentar a frequência de notificações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar o canal em que chegam as cotações"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Incluir a quantidade testa uma causa observada da demora. Mais notificações fariam os pedidos incompletos aparecerem mais vezes sem trazer o dado que falta."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma marcenaria acha que deveria automatizar o orçamento inteiro. Você tem tempo pra observar um pedido fictício com a pessoa do balcão. Monte o diagnóstico antes de sugerir um piloto.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar com a equipe onde surge o maior retrabalho"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher uma etapa pequena pra testar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Seguir o pedido e anotar as passagens entre pessoas e ferramentas"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "O mapa mostra a rotina, e a equipe ajuda a distinguir demora comum de retrabalho. Escolher o piloto antes de acompanhar o pedido pode atacar a parte errada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A dona de uma floricultura pediu um aviso automático pra arranjos atrasados. Na conversa, você descobre que a equipe costuma esquecer de marcar os arranjos como prontos. Qual risco afeta o aviso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A frase do lembrete pode ficar longa"
+                },
+                {
+                  "id": "b",
+                  "texto": "A equipe pode preferir outra cor no painel"
+                },
+                {
+                  "id": "c",
+                  "texto": "O aviso pode usar um estado desatualizado"
+                },
+                {
+                  "id": "d",
+                  "texto": "O horário do aviso pode mudar na semana"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O fluxo depende de um estado que a equipe nem sempre atualiza. Mudar o horário de envio não evita avisar sobre um arranjo já pronto."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa clínica, os pedidos de remarcação chegam por mensagem e presencialmente. O teste só acompanhou o caminho das mensagens. Como apresentar o que foi descoberto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Todos os pedidos seguem o mesmo caminho"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mapeamos as mensagens, mas falta observar o balcão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedidos presenciais podem sair da análise"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O diagnóstico deixa claro qual caminho tem evidência. Assumir que os dois são iguais pode ocultar uma etapa que só existe no balcão."
+            }
+          ]
+        },
+        {
+          "nome": "Meça como a rotina funciona hoje",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "A linha de base é uma medida da situação antes do piloto. Escolha algo ligado ao problema, como quantos pedidos chegam completos ou quanto tempo a equipe gasta copiando dados.",
+            "Compare casos parecidos e registre o que ficou fora. Um dia parado e um dia de movimento alto podem pedir leituras diferentes."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de celulares quer reduzir o tempo de copiar ordens pro quadro. Qual medida faz sentido registrar antes do piloto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O tempo gasto na cópia por ordem"
+                },
+                {
+                  "id": "b",
+                  "texto": "O total de visitas à página da loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "O tamanho da tela usada no balcão"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A medida acompanha a tarefa que o piloto tenta reduzir. Visitas podem subir ou cair sem mudar o tempo que a equipe gasta copiando."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma academia contou quantas inscrições chegavam sem turma antes de mudar o formulário. Essa contagem serve como linha de ___.",
+              "opcoes": [
+                "produção",
+                "base",
+                "cobrança"
+              ],
+              "resposta": "base",
+              "explicacao": "A contagem mostra a situação antes da intervenção. Uma linha de cobrança trataria valores a pagar, sem medir a qualidade dos cadastros."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma marmitaria mediu a triagem antiga durante o almoço de sexta e a nova numa tarde tranquila. O piloto parece mais rápido. Qual conclusão cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A automação causou toda a diferença"
+                },
+                {
+                  "id": "b",
+                  "texto": "A sexta deve ficar fora de qualquer teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "Falta comparar turnos com movimento parecido"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A diferença de movimento pode explicar parte do resultado. Atribuir tudo à automação vai além do que esses dois períodos mostram."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de dança quer descobrir se o novo fluxo reduziu inscrições incompletas. Organize a comparação sem trocar a definição de erro no meio.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Aplicar a mesma contagem no piloto e comparar os contextos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Combinar quais campos tornam uma inscrição completa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Contar os casos incompletos antes da mudança"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A mesma definição deixa as contagens comparáveis. Mudar o que conta como erro depois da estreia pode fabricar uma melhora no relatório."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de móveis quer reduzir os pedidos que chegam sem medida. O painel novo deixou a tela mais clara. Qual evidência responde à pergunta original?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A satisfação da equipe com as cores"
+                },
+                {
+                  "id": "b",
+                  "texto": "A proporção de pedidos com medidas completas"
+                },
+                {
+                  "id": "c",
+                  "texto": "A quantidade de cartões que o painel exibe"
+                },
+                {
+                  "id": "d",
+                  "texto": "O tempo gasto pra trocar o nome da fila"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A proporção verifica se a equipe recebe mais pedidos utilizáveis no volume observado. A aparência pode melhorar sem que as medidas passem a chegar completas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia testou agendamentos de três serviços simples. Os encaixes da sexta ficaram de fora. Como apresentar o resultado ao dono?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Os testes cobrem os serviços simples"
+                },
+                {
+                  "id": "b",
+                  "texto": "A rotina já cobre qualquer encaixe"
+                },
+                {
+                  "id": "c",
+                  "texto": "O piloto substitui a agenda inteira"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O resultado vale pros cenários que rodaram. Extrapolar pros encaixes esconderia uma parte da agenda que ainda não foi testada."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: transforme a conversa em um piloto",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Converse com a dona fictícia de uma loja de uniformes. Descubra por que as cotações voltam incompletas e proponha um piloto que a equipe consiga avaliar.",
+              "personagem": "Interprete Elisa, dona fictícia de uma loja de uniformes. Fale em mensagens curtas e revele cada detalhe só quando o aluno perguntar sobre ele. Se perguntarem por um caso recente, diga que uma escola pediu cotação sem informar o número de peças. Se perguntarem como a cotação chega, explique que as mensagens vão pro balcão e uma pessoa copia os dados pra tabela. Se perguntarem o que acontece quando falta quantidade, diga que o balcão precisa voltar à conversa e pedir o dado. Se perguntarem pelo material de teste, ofereça fichas fictícias e uma tabela separada. Se perguntarem como avaliar o piloto, diga que você pode contar pedidos completos antes e durante o teste e conferir se os incompletos chegam à revisão. Se o aluno oferecer uma automação completa sem perguntar pela rotina, peça que diga qual problema viu e como provaria a melhora. Ao final, saia do papel e dê feedback curto com uma boa pergunta, uma informação que faltou descobrir e uma sugestão pra tornar o teste verificável.",
+              "abertura": "Quero automatizar as cotações. O balcão reclama que precisa mexer em tudo duas vezes.",
+              "objetivo": "Encontrar a origem do retrabalho, propor um piloto pequeno e combinar uma medida que permita comparar antes e depois.",
+              "criterios": [
+                "Pede um exemplo recente e confirma como a cotação passa da mensagem pra tabela.",
+                "Propõe um teste com casos fictícios completos e sem quantidade, sem mexer na fila real.",
+                "Combina como medir as cotações completas e verificar o encaminhamento, sem prometer ganhos que não foram medidos."
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: venda a primeira etapa com base no que observou",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ótica diz que atrasa retiradas. Você acompanha a rotina e descobre que os óculos já estão prontos, mas a confirmação não chega ao balcão. Qual piloto testa esse gargalo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Refazer o catálogo de armações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reorganizar todas as reservas da ótica"
+                },
+                {
+                  "id": "c",
+                  "texto": "Avisar o balcão quando a montagem terminar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O piloto testa a passagem do estado Pronto pra quem faz a retirada. Refazer o catálogo não leva essa confirmação ao balcão."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um centro cultural mediu quantas inscrições recebeu sem contato antes de lançar o fluxo novo. Esse dado dá uma ___ pra comparação.",
+              "opcoes": [
+                "garantia",
+                "referência",
+                "cobrança"
+              ],
+              "resposta": "referência",
+              "explicacao": "A medida anterior permite comparar com o piloto. Ela não garante melhora, porque a automação ainda precisa ser testada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma locadora de bicicletas quer diminuir a redigitação nos pedidos de retirada. A gerente permite um piloto numa cópia do quadro. Organize o trabalho até a primeira avaliação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Rodar pedidos fictícios e comparar o trabalho manual com a rotina observada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acompanhar uma retirada e identificar o que é digitado de novo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar quais campos o piloto vai transferir e o que será medido"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Observar a rotina dá base pro teste e delimita o que medir. Ligar o fluxo sem entender os campos pode automatizar uma cópia que ninguém precisava fazer."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma confeitaria pensa em automatizar lembretes, mas o atraso nas encomendas vem da falta de embalagens. Qual retorno dá uma base honesta pra proposta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O atraso observado vem da falta de embalagens"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mais lembretes garantem encomendas no prazo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar de ferramenta vai liberar os pedidos"
+                },
+                {
+                  "id": "d",
+                  "texto": "Mensagens mais longas vão substituir o estoque"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O diagnóstico aponta pra etapa que impede a saída. Lembretes podem ajudar a comunicar a demora, mas não repõem as embalagens."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de artes quer testar a triagem por modalidade. O piloto funcionou nas modalidades identificadas, mas travou quando a ficha veio vazia. O que falta combinar com a direção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qual cor vai identificar cada modalidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Quem recebe fichas sem modalidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quando divulgar o piloto nas redes"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A ficha vazia precisa de um responsável e de uma saída prevista. Cores ajudam a ler o painel, mas não dão destino à exceção."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma banca de flores vai experimentar o registro automático em uma fila separada, com poucos casos e critérios definidos. Essa primeira rodada é um ___.",
+              "opcoes": [
+                "piloto",
+                "contrato final",
+                "depoimento"
+              ],
+              "resposta": "piloto",
+              "explicacao": "O piloto põe uma ideia pequena à prova antes de ampliar. Um depoimento registra uma experiência e não substitui o ensaio."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa gráfica, o processo antigo foi avaliado com pedidos grandes. O novo foi medido só com impressões simples. Que ajuste deixa o teste mais justo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Comparar só o melhor tempo do piloto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Remover os pedidos grandes do histórico"
+                },
+                {
+                  "id": "c",
+                  "texto": "Incluir tipos de pedido comparáveis nas duas rodadas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A dificuldade do pedido influencia o tempo, então a comparação precisa levar isso em conta. Olhar só o melhor desempenho esconde diferenças entre os grupos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma distribuidora diz que as cotações se perdem depois do horário comercial. A equipe quer investigar sem expor conversas reais na demonstração.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar onde os casos de teste pararam"
+                },
+                {
+                  "id": "b",
+                  "texto": "Simular uma cotação no horário e outra fora dele"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar o caminho previsto em cada horário"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "O caminho esperado permite identificar o desvio nos dois turnos. Reaproveitar conversas reais não é necessário pra verificar como o horário afeta o repasse."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um estúdio de fotografia quer saber se o piloto reduziu esquecimentos na passagem de ensaios confirmados. O que você mede?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Os ensaios confirmados que não entraram na agenda"
+                },
+                {
+                  "id": "b",
+                  "texto": "As fotos publicadas durante a semana"
+                },
+                {
+                  "id": "c",
+                  "texto": "Os minutos que o editor ficou aberto"
+                },
+                {
+                  "id": "d",
+                  "texto": "Os contatos que ainda não escolheram data"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa medida liga o estado Confirmado ao efeito esperado na agenda. Contatos sem data ainda não deveriam passar pela mesma etapa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de tênis quer contratar o piloto porque o primeiro teste de aviso de retirada passou. Só foi ensaiado um pedido completo. O que propor antes de ampliar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Estender o resultado pra toda a loja"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ensaiar também os casos que exigem revisão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Prometer menos atrasos a partir da estreia"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O caso completo mostra só um caminho. Ensaiar exceções dá evidência sobre quando o fluxo deve parar ou encaminhar."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Separe implantação, mensalidade e mudanças",
+      "licoes": [
+        {
+          "nome": "Calcule o trabalho de implantação",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Implantação é o trabalho de colocar a solução combinada em operação. Pode incluir mapear o processo, configurar, testar, corrigir e ensinar a equipe a usar.",
+            "Antes de dar um valor, liste o esforço e as coisas que dependem do cliente ou de outro serviço. Se um acesso ainda não foi confirmado, registre isso na proposta."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma distribuidora de doces pediu um fluxo pra registrar pedidos. Você terá de testar o destino e ensinar o balcão a tratar falhas. O que entra na implantação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Só ativar o fluxo no primeiro dia"
+                },
+                {
+                  "id": "b",
+                  "texto": "Configuração, testes e orientação da equipe"
+                },
+                {
+                  "id": "c",
+                  "texto": "Todas as mudanças pedidas no próximo ano"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A solução precisa funcionar e ser utilizável pelo balcão. Cobrar só pela ativação deixa de fora trabalho que a entrega exige."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma oficina vai pagar pelo trabalho de preparar, testar e colocar no ar a primeira versão do fluxo. Essa etapa é a ___.",
+              "opcoes": [
+                "implantação",
+                "renovação",
+                "mensalidade"
+              ],
+              "resposta": "implantação",
+              "explicacao": "A implantação cobre a entrada em operação da solução inicial. A mensalidade, quando combinada, cobre um serviço que se repete depois."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de quadros quer uma data de estreia, mas ainda não liberou acesso à tabela de teste. Como montar a proposta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Fechar a data ignorando o acesso"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar a tabela sem falar com a loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Condicionar a etapa ao acesso aprovado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O acesso libera a integração e o ensaio. Uma data fixa sem essa condição esconde uma dependência que você ainda não controla."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de culinária pediu uma estimativa pra automatizar inscrições. Organize a preparação antes de apresentar o valor.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar a estimativa com entregas e dependências"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar o que o fluxo e a equipe precisam fazer"
+                },
+                {
+                  "id": "c",
+                  "texto": "Estimar configuração, testes e passagem pra secretaria"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A tarefa combinada dá base ao esforço, e as dependências tornam a estimativa compreensível. Informar um valor antes de entender a operação pode deixar uma etapa importante de fora."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma floricultura já tem os formulários e quer ligar a fila de encomendas. Você percebe que parte das fichas antigas usa campos diferentes. Que trabalho precisa ser discutido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Como tratar os registros antigos na mudança"
+                },
+                {
+                  "id": "b",
+                  "texto": "Que cor usar no fundo da apresentação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quantas mensagens enviar na primeira semana"
+                },
+                {
+                  "id": "d",
+                  "texto": "Qual nome a equipe quer dar ao projeto"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Os campos antigos podem mudar o que é necessário pra ligar e testar a fila. Ajustar a apresentação não define como esses registros vão aparecer depois."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um salão pergunta quando considera a implantação concluída. Qual resposta dá um critério que os dois lados podem conferir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Quando o painel tiver o visual final"
+                },
+                {
+                  "id": "b",
+                  "texto": "Quando o fluxo passar nos casos combinados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quando o último arquivo ficar salvo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Os casos combinados verificam se o fluxo atende à tarefa. Salvar o arquivo indica que o trabalho foi registrado, sem comprovar o uso."
+            }
+          ]
+        },
+        {
+          "nome": "Explique o que a mensalidade cobre",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "A mensalidade pode cobrir trabalho recorrente, como acompanhar alertas e atender falhas. Escreva quais tarefas entram, por qual canal e com quais limites.",
+            "Ferramentas e serviços externos podem ter cobranças próprias. Registre quem contrata, quem paga e como custos variáveis serão tratados."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma transportadora quer acompanhamento do fluxo depois da estreia. Qual descrição ajuda a entender uma cobrança recorrente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Acesso ao projeto com mudanças sem limite"
+                },
+                {
+                  "id": "b",
+                  "texto": "Implantação da primeira versão do fluxo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Acompanhamento e correções definidos na proposta"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A descrição liga a cobrança ao trabalho que continua após a entrega. Implantar a primeira versão é uma etapa inicial, mesmo se o pagamento for parcelado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma escola contratou uma checagem do fluxo todo mês, depois de ele entrar em operação. Esse acompanhamento é ___.",
+              "opcoes": [
+                "pontual",
+                "recorrente",
+                "fictício"
+              ],
+              "resposta": "recorrente",
+              "explicacao": "A checagem volta a acontecer em períodos combinados. Um trabalho pontual é feito uma vez pra resolver uma necessidade específica."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma gráfica usa um serviço de mensagens pago à parte. A dona quer entender o que recebe de você e o que paga ao fornecedor. O que a proposta precisa mostrar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Seu serviço e a cobrança do fornecedor separados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Só um total sem indicar o que está incluído"
+                },
+                {
+                  "id": "c",
+                  "texto": "O preço inicial sem falar dos custos contínuos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Separar os custos mostra quem cobra cada parte. Um total sem composição pode esconder que há despesa externa que varia ou não está incluída."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de raquetes quer suporte após a entrega. A gerente precisa saber que tipos de falha pode enviar e quem responde. Organize o acordo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Combinar cobertura, canal e responsável por atender"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar essas condições junto ao valor recorrente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar as tarefas que continuam depois da estreia"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "As tarefas recorrentes orientam a cobertura, e a proposta registra o combinado. Apresentar só um valor não mostra pra onde vai um chamado quando algo falhar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de notebooks paga mensalidade pra manutenção do fluxo atual. Pediu agora um segundo fluxo pra gerenciar estoque. Como tratar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Incluir na rotina sem combinar o trabalho"
+                },
+                {
+                  "id": "b",
+                  "texto": "Estimar o fluxo novo separadamente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar manutenção por estoque sem revisão"
+                },
+                {
+                  "id": "d",
+                  "texto": "Registrar como falha do fluxo que já existe"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O estoque acrescenta uma entrega diferente da cobertura contratada. Classificar como falha confunde corrigir algo que existia com construir uma função nova."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de plantas quer saber se pode abrir chamado à noite. A proposta só diz “inclui suporte”. Que ponto precisa de definição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O horário e as condições do atendimento"
+                },
+                {
+                  "id": "b",
+                  "texto": "O número de campos na tabela"
+                },
+                {
+                  "id": "c",
+                  "texto": "A cor do alerta que aparece no painel"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A janela de atendimento indica quando a equipe pode esperar resposta. A cor do alerta não cria cobertura fora do horário."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: negocie a entrega e a manutenção",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Converse com o dono fictício de uma oficina de persianas. Separe a implantação, o acompanhamento e um pedido futuro que ainda não foi definido.",
+              "personagem": "Interprete Paulo, dono fictício de uma oficina de persianas. Fale de modo direto e revele cada fato só se o aluno perguntar pelo assunto. Se perguntarem pela primeira entrega, diga que você quer receber na tabela as cotações do formulário com largura, altura e contato. Se perguntarem como aprovar, diga que quer ver um pedido completo gravado e um incompleto enviado pra conferência. Se perguntarem sobre manutenção, diga que precisa de alguém pra acompanhar falhas de gravação e explicar o status pelo canal combinado. Se perguntarem sobre sistema futuro, diga que você talvez troque a ferramenta de pedidos, mas ainda não escolheu qual. Se perguntarem por cobranças externas, diga que quer identificar quem paga o serviço de mensagens e como avisar se o uso mudar. Se alguém disser que tudo futuro está incluído, pergunte de que forma a pessoa estimou uma integração que ainda não conhece. No fim, saia do papel e dê feedback curto sobre a clareza da proposta, uma dependência esquecida e uma frase que ajudaria no acordo.",
+              "abertura": "Se eu pagar pra colocar de pé, isso já cobre o suporte e uma troca de sistema mais pra frente?",
+              "objetivo": "Explicar o que compõe a entrega inicial, propor uma cobertura recorrente clara e tratar mudanças futuras conforme o trabalho necessário.",
+              "criterios": [
+                "Confirma o fluxo inicial e combina um teste de aceite com caso completo e incompleto.",
+                "Distingue implantação, manutenção e cobranças de serviços externos sem inventar preços.",
+                "Define como uma troca futura de sistema seria avaliada antes de combinar valor e prazo."
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: deixe a proposta clara antes de começar",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um sebo contratou um fluxo pra colocar reservas numa planilha. Antes da estreia, precisa validar livros sem código e ensinar o balcão a resolver a exceção. Em qual parte entram esses ensaios?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Na implantação do fluxo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Na cobrança do provedor de mensagens"
+                },
+                {
+                  "id": "c",
+                  "texto": "Na proposta de outro sistema"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O ensaio e a orientação deixam a primeira solução pronta pro balcão. A cobrança de um serviço externo não substitui esse trabalho de implantação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma confeitaria paga por checagens recorrentes depois de colocar o fluxo no ar. O valor periódico é uma ___.",
+              "opcoes": [
+                "dependência",
+                "mensalidade",
+                "configuração"
+              ],
+              "resposta": "mensalidade",
+              "explicacao": "O valor mensal cobre o serviço recorrente descrito no acordo. Configurar o fluxo é uma tarefa que pode ter feito parte da implantação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de material elétrico quer acrescentar um sistema de estoque ao fluxo de cotações. A integração não estava na proposta inicial. Organize a resposta.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar a mudança de escopo pra aceite antes de começar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar o sistema, os acessos e o efeito esperado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Estimar a configuração e os testes da integração nova"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Os requisitos dão base pra estimar o trabalho adicional. Começar antes do aceite pode criar uma entrega que o negócio ainda não decidiu contratar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de bolsas quer que a proposta inclua a cobrança do provedor. O custo depende do uso. Como apresentar sem chutar um valor fixo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Garantir que todo uso terá o mesmo custo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a cobrança variável e quem paga"
+                },
+                {
+                  "id": "c",
+                  "texto": "Deixar o custo fora até entrar a primeira conta"
+                },
+                {
+                  "id": "d",
+                  "texto": "Usar só o custo pago por outra loja"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O cliente entende que a despesa depende do uso e sabe quem responde por ela. O custo de outra loja não confirma o valor da operação atual."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa de limpeza comprou um fluxo que deveria encaminhar pedidos incompletos ao escritório. O teste mostra que eles caem na fila de execução. Qual é o pedido agora?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Criar um novo produto pra outra equipe"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acrescentar um canal de recebimento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir a entrega conforme o aceite"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O comportamento esperado já estava combinado. Tratar como função adicional faria a empresa contratar de novo parte do fluxo original."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Numa escola de tênis, o teste final depende de a coordenação dar acesso à agenda de homologação. Essa condição é uma ___ da estreia.",
+              "opcoes": [
+                "preferência",
+                "mensalidade",
+                "dependência"
+              ],
+              "resposta": "dependência",
+              "explicacao": "Sem o acesso, o teste final não pode acontecer. Uma preferência de apresentação pode mudar sem travar a integração."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma gráfica quer pagar a implantação em partes. O acompanhamento mensal ainda está em discussão. Como apresentar as cobranças?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Separar as parcelas do serviço recorrente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Chamar todas as parcelas de manutenção"
+                },
+                {
+                  "id": "c",
+                  "texto": "Incluir suporte contínuo sem definição"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Parcelar é uma forma de pagar a entrega inicial. Chamar as parcelas de manutenção pode dar a impressão de que um acompanhamento já foi contratado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma mercearia pediu valor pra acompanhar alertas depois da entrega. Ainda não decidiu se quer incluir ajustes ou só receber um relatório. Organize o acordo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar o valor junto da cobertura definida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Entender o que a equipe espera quando houver falha"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir quais tarefas e limites entram todo mês"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A expectativa da equipe orienta o serviço e o limite dá base pro valor. Cobrar antes de esclarecer se há correção pode criar duas interpretações do mesmo pacote."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de cerâmica quer colocar na proposta que a automação vai economizar um número fixo de horas por mês. Vocês ainda não mediram a rotina. Que compromisso cabe agora?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Garantir a economia pedida pela loja"
+                },
+                {
+                  "id": "b",
+                  "texto": "Entregar o fluxo e medir o tempo no piloto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar a estimativa por uma garantia verbal"
+                },
+                {
+                  "id": "d",
+                  "texto": "Usar o resultado de um negócio diferente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A proposta pode prometer uma entrega e uma forma de medir. Um número fixo agora não tem base nos pedidos ou no tempo de trabalho daquela loja."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de discos aprovou um fluxo de reservas e a manutenção dos avisos. Depois pediu venda online com cobrança. Qual resposta deixa a decisão comercial nas mãos do cliente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ativar a cobrança dentro da manutenção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Remover as reservas pra encaixar a venda"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar o escopo novo e oferecer uma estimativa"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A estimativa permite decidir se vale contratar a nova integração. Ativar a cobrança como manutenção amplia a operação sem combinar os efeitos, testes e responsabilidades."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Cuide do que acontece depois da entrega",
+      "licoes": [
+        {
+          "nome": "Dê um dono pra cada alerta",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um alerta precisa chegar a alguém que consegue agir. Combine quem verifica, como identificar o caso e quem assume quando a primeira pessoa não pode resolver.",
+            "Teste o caminho do aviso junto com a equipe. Uma mensagem pode aparecer como enviada e ainda ficar num canal que ninguém acompanha."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de dança tem alertas de inscrição numa caixa que ninguém abre. Qual ajuste resolve a falha do suporte?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aumentar a frequência dos mesmos alertas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir quem recebe e verifica o aviso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Renomear o fluxo de inscrição no editor"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Um responsável com canal combinado pode agir quando a inscrição falhar. Enviar mais mensagens à caixa esquecida não muda quem acompanha."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma locadora combinou que Beto confere falhas na fila e chama a gerência quando não consegue resolver. Beto é o ___ inicial pelo aviso.",
+              "opcoes": [
+                "visitante",
+                "fornecedor",
+                "responsável"
+              ],
+              "resposta": "responsável",
+              "explicacao": "Ele assumiu a primeira checagem. Um fornecedor pode participar do serviço, mas o papel aqui vem da ação combinada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de brinquedos quer avisar o suporte sobre falha ao registrar uma reserva, sem mandar a ficha da criança. O que basta pro primeiro diagnóstico?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Código da reserva, horário e etapa da falha"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cadastro completo e conversa da família"
+                },
+                {
+                  "id": "c",
+                  "texto": "Relatório com todas as reservas do dia"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Os dados mínimos permitem localizar o erro. Enviar o cadastro ou a fila inteira expõe informações que o suporte não precisa pra começar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma distribuidora quer testar seu plantão sem gerar uma venda real. Organize o ensaio do alerta até a primeira reação da equipe.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Simular uma falha com um pedido fictício"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir se o plantão recebeu o aviso e soube o que verificar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar o canal, quem recebe e o que o alerta informa"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "O acordo define o destino e a ação esperada. Ver só um alerta gerado no sistema não mostra se a pessoa de plantão conseguiu agir."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um salão recebe alertas de todo campo vazio, até quando a pessoa corrige no mesmo minuto. A equipe está ignorando mensagens. O que vale destacar no canal de suporte?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qualquer abertura da página de cadastro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cada volta que a pessoa dá no formulário"
+                },
+                {
+                  "id": "c",
+                  "texto": "Falhas que impedem o envio ou a gravação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Todas as trocas de horário no painel"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Falhas que travam a tarefa pedem atenção do suporte. Avisar sobre qualquer correção da pessoa pode esconder uma interrupção no meio de mensagens de rotina."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O fluxo de uma oficina de costura parou de gravar ordens. O suporte está investigando. O que a equipe registra enquanto usa a fila manual?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Quais ordens já foram registradas à mão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Só a cor dos cartões do painel antigo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma confirmação de que todos os pedidos falharam"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O registro manual ajuda a conferir o que precisa ser recuperado sem criar ordens duplicadas. Dizer que todas falharam antes de verificar pode mandar refazer pedidos que já entraram."
+            }
+          ]
+        },
+        {
+          "nome": "Troque uma integração sem perder pedidos",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Mudanças em integrações podem alterar campos, credenciais e destinos. Teste o novo caminho com entradas fictícias antes de substituir o que já está em uso.",
+            "Combine a virada: quando o fluxo muda, o que acontece com os registros em trânsito e como voltar se algo falhar. Depois, confira a tarefa no destino usado pela equipe."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa de limpeza vai trocar a tabela de solicitações. O destino antigo está funcionando. O que fazer antes de apontar o fluxo real pra tabela nova?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Testar a gravação com fichas fictícias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apagar os registros que já chegaram"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ligar as duas filas reais sem controle"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O ensaio verifica se as solicitações entram no destino novo. Usar as duas filas sem controle pode criar trabalho duplicado e confundir a equipe."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja troca de planilha e revisa qual campo de origem alimenta cada coluna nova. Ela está conferindo o ___.",
+              "opcoes": [
+                "gatilho",
+                "mapeamento",
+                "prazo"
+              ],
+              "resposta": "mapeamento",
+              "explicacao": "O mapeamento garante que os dados cheguem às colunas certas. Mudar o gatilho não corrige campos gravados no lugar errado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Na virada de uma gráfica, há pedidos esperando gravação na fila antiga. O que combinar antes de desligar a integração?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O novo nome da fila de impressão"
+                },
+                {
+                  "id": "b",
+                  "texto": "A data do próximo relatório de vendas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Como localizar e tratar os pedidos pendentes"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Os pedidos em trânsito precisam de destino e conferência. Trocar o nome da fila não mostra se eles já foram gravados ou se precisam ser recuperados."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma papelaria vai trocar a integração da fila de orçamentos. Há uma opção de retorno combinada. Organize a mudança até a verificação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Trocar a integração na janela combinada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Testar campos e destinos com casos fictícios"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir os novos registros no destino de trabalho"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c"
+              ],
+              "explicacao": "O teste separado reduz erros antes da troca, e a checagem posterior confirma a operação real. Aprovar só a configuração nova não mostra o que a equipe recebeu."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Após trocar a fila de uma locadora, o aviso chega, mas a data de devolução fica vazia no registro. Qual parte merece revisão?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O horário em que o aviso foi lido"
+                },
+                {
+                  "id": "b",
+                  "texto": "O campo de devolução no destino novo"
+                },
+                {
+                  "id": "c",
+                  "texto": "O título da mensagem de recebimento"
+                },
+                {
+                  "id": "d",
+                  "texto": "A cor do botão de criar uma reserva"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O dado perdido é o campo de devolução, então vale conferir como ele passa pra nova fila. A confirmação enviada não demonstra que o registro ficou completo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A nova integração de uma loja de malas não registra pedidos. A antiga continua disponível e aceita os dados atuais. A equipe quer retomar o atendimento. Que ação usa o plano combinado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter a troca até chegar outro aviso"
+                },
+                {
+                  "id": "b",
+                  "texto": "Abrir outra planilha sem conferir a fila"
+                },
+                {
+                  "id": "c",
+                  "texto": "Voltar à integração validada e testar a fila"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Voltar pra uma integração compatível recupera o caminho conhecido, e o teste verifica o resultado. Criar outra planilha adiciona um destino sem resolver o processamento já interrompido."
+            }
+          ]
+        },
+        {
+          "nome": "Encerre o fluxo sem deixar ações pendentes",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Desativar uma automação é mais que esconder o projeto no painel. Verifique gatilhos, tarefas agendadas e acessos que não serão mais usados.",
+            "Combine com o negócio o destino dos registros necessários. Confirme que o fluxo parou e que quem fica com a operação ainda consegue consultar o que precisa."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cafeteria encerrou um piloto de lembretes, mas tem avisos agendados pra amanhã. O que conferir além de desligar o fluxo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Se as mensagens pendentes foram canceladas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Se o nome antigo sumiu da lista"
+                },
+                {
+                  "id": "c",
+                  "texto": "Se os cartões perderam a cor do piloto"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Um aviso pode continuar marcado depois que o gatilho é desativado. Tirar o projeto da lista não confirma que a fila deixou de enviar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O fluxo de uma academia foi retirado de uso, e a equipe verificou que ele já não inicia, não envia e não usa seu acesso antigo. Essa passagem é a ___.",
+              "opcoes": [
+                "implantação",
+                "desativação",
+                "publicação"
+              ],
+              "resposta": "desativação",
+              "explicacao": "A desativação encerra a operação e seus efeitos previstos. Implantação faria o caminho inverso, colocando uma solução em uso."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de discos encerrou um fluxo. Ele tinha uma credencial própria que nenhuma outra tarefa usa. O que fazer com esse acesso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Deixar ativo pra qualquer projeto futuro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Copiar o acesso pro manual de entrega"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revogar a credencial exclusiva do fluxo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Revogar elimina um acesso que perdeu a finalidade sem afetar outras tarefas. Guardar a chave ativa pra um uso incerto mantém uma permissão desnecessária."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de fantasias vai fechar a automação antiga. Há reservas pendentes na fila, e a equipe quer continuar atendendo manualmente. Organize a saída.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Desativar o fluxo, cancelar avisos e conferir que parou"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar as reservas e os envios ainda pendentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar o repasse das reservas pra equipe do balcão"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A lista e o repasse evitam perder pedidos antes de desligar. Apagar a fila primeiro pode retirar o contexto de reservas que a equipe ainda precisa atender."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de teatro quer parar um piloto, mas manter as inscrições já registradas. Qual saída atende aos dois pedidos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apagar projeto e registros juntos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Parar o fluxo e preservar o histórico combinado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Manter os avisos ativos pra manter o histórico"
+                },
+                {
+                  "id": "d",
+                  "texto": "Enviar os dados pra uma pasta pública"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O histórico pode continuar disponível no local autorizado sem novas execuções. Deixar os avisos ativos mistura conservação de registros com envio de mensagens."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um estúdio de ioga desativou a rotina antiga, mas o formulário ainda manda cada envio pro destino que foi encerrado. O que falta ajustar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O caminho que dispara o fluxo antigo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os nomes dos alunos na última planilha"
+                },
+                {
+                  "id": "c",
+                  "texto": "O título do manual da primeira entrega"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A origem ainda aponta pra uma entrada que ninguém usa. Editar o manual pode explicar a mudança, mas não altera pra onde o formulário realmente manda os dados."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: mantenha o controle da operação até o fim",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ótica recebe alertas de falha no grupo geral. Ninguém sabe se quem resolve é o balcão ou o fornecedor. O que deve mudar no acordo de suporte?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A frequência de todas as mensagens"
+                },
+                {
+                  "id": "b",
+                  "texto": "Quem assume cada tipo de falha"
+                },
+                {
+                  "id": "c",
+                  "texto": "O nome da conta da loja no painel"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Distribuir os tipos de falha dá um primeiro responsável pra cada caso. Mais avisos no grupo geral mantêm a dúvida sobre quem age."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma sorveteria definiu como recuperar a integração antiga caso a tabela nova não funcione. Essa saída faz parte do plano de ___.",
+              "opcoes": [
+                "cobrança",
+                "divulgação",
+                "retorno"
+              ],
+              "resposta": "retorno",
+              "explicacao": "O plano de retorno prevê como recuperar a operação anterior. Divulgar a mudança informa a equipe, mas não diz como voltar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma fábrica de cadernos quer trocar a fila de produção sem perder pedidos que chegaram pouco antes da virada. Organize a resposta da equipe.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir se cada pedido pendente ficou num único destino"
+                },
+                {
+                  "id": "b",
+                  "texto": "Levantar as ordens em trânsito antes da troca"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aplicar o procedimento combinado de passagem dessas ordens"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Identificar o que está em trânsito dá base pra passagem e pra conferência. Olhar só a fila nova pode deixar ordens antigas sem destino ou duplicadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de áudio encerrou a automação de avisos. A credencial usada também permite que outro fluxo consulte ordens. O que verificar antes de revogá-la?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Quais integrações ainda dependem da credencial"
+                },
+                {
+                  "id": "b",
+                  "texto": "O tamanho da caixa de mensagens"
+                },
+                {
+                  "id": "c",
+                  "texto": "Qual projeto tem o nome mais antigo"
+                },
+                {
+                  "id": "d",
+                  "texto": "A cor usada no alerta de consulta"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A checagem evita derrubar o fluxo que continua operando e permite planejar a separação dos acessos. A idade do nome não mostra onde a credencial é usada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de instrumentos aprovou o fluxo novo em teste. Após a troca, a equipe vê pedidos duplicados na fila antiga e na nova. Que ponto da virada precisa ser corrigido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A descrição de cada produto no catálogo"
+                },
+                {
+                  "id": "b",
+                  "texto": "A formatação do código nos cartões"
+                },
+                {
+                  "id": "c",
+                  "texto": "O registro de cada pedido num único destino"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O defeito está no efeito duplicado entre os destinos. Mudar a apresentação do código não impede que duas equipes ajam sobre a mesma solicitação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma livraria recebeu um alerta durante o ensaio e quase acionou o plantão real. A mensagem deveria indicar se veio do ambiente de ___ ou de produção.",
+              "opcoes": [
+                "estoque",
+                "teste",
+                "leitura"
+              ],
+              "resposta": "teste",
+              "explicacao": "Identificar o teste evita tratar uma simulação como falha real. Dizer que o alerta envolve estoque não esclarece de qual ambiente ele veio."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de skate parou de usar lembretes automáticos. Na semana seguinte, um cliente ainda recebeu mensagem criada antes do encerramento. Qual etapa ficou faltando?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Cancelar os envios que ficaram agendados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mudar o nome da conta de envio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Trocar o texto da confirmação de cadastro"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A mensagem estava na fila antes de o fluxo parar. Trocar o nome da conta não cancela um trabalho que já tinha horário marcado."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma casa de bolos quer transferir o acompanhamento do fluxo pra equipe interna. Organize a passagem antes de retirar o acesso do prestador.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Retirar o acesso temporário que ficou sem função"
+                },
+                {
+                  "id": "b",
+                  "texto": "Combinar quem recebe alertas e quais acessos essa pessoa precisa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Simular uma falha e verificar se a equipe consegue assumir"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Responsabilidade e ensaio mostram que a equipe consegue agir depois da passagem. Retirar o acesso antes do teste pode deixar uma falha sem quem a investigue."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa loja de aquários, a troca de planilha passou no ensaio, mas a primeira gravação em produção falhou. Qual registro ajuda a decidir se é hora de voltar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A quantidade de passos da versão antiga"
+                },
+                {
+                  "id": "b",
+                  "texto": "A falha observada e o efeito no atendimento"
+                },
+                {
+                  "id": "c",
+                  "texto": "A opinião sobre a aparência da nova fila"
+                },
+                {
+                  "id": "d",
+                  "texto": "O nome escolhido pro arquivo de teste"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A decisão depende do que quebrou e de quem ficou sem atendimento. Um ensaio bem-sucedido não elimina o problema observado no destino real."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma serralheria encerrou a automação de orçamento, guardou o histórico no local combinado e distribuiu os casos abertos ao balcão. O que ainda prova que a saída terminou?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O projeto mudou de nome no editor"
+                },
+                {
+                  "id": "b",
+                  "texto": "O painel mostra os orçamentos antigos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não há novos disparos nem avisos pendentes"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Conferir disparos e fila mostra que a automação deixou de produzir efeitos. O histórico continuar visível confirma a guarda dos dados, mas não que o fluxo parou."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

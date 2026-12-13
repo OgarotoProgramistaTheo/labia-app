@@ -1,0 +1,40 @@
+/*
+ * Os mesmos tokens da marca, expostos para o Tailwind.
+ * Assim telas novas usam `bg-laranja`, `text-noite`, `font-display`, `rounded-card`...
+ * sem inventar cor nova. Mudou uma cor? Mude em tokens.css e aqui.
+ */
+@theme {
+  --color-laranja: #ff6b1a;
+  --color-laranja-acao: #cc4a0a;
+  --color-laranja-acao-hover: #b8430a;
+  --color-laranja-sombra: #8f3305;
+  --color-laranja-claro: #ff9a55;
+  --color-laranja-texto: #c2410c;
+  --color-azul: #2f7bff;
+  --color-azul-sombra: #1c5cd6;
+  --color-azul-texto: #1c5cd6;
+  --color-amarelo: #ffc23d;
+  --color-amarelo-sombra: #e0a21a;
+  --color-verde: #3dd68c;
+  --color-vermelho: #ff4d5e;
+  --color-papel: #fff7ee;
+  --color-elevado: #f6efe6;
+  --color-texto: #12161c;
+  --color-texto-2: #4b5563;
+  --color-texto-3: #5e554a;
+  --color-linha: #eadfd2;
+  --color-noite: #12161c;
+  --color-card-escuro: #1c222b;
+  --color-borda-escura: #2a323d;
+
+  --font-display: 'Fredoka', ui-rounded, system-ui, sans-serif;
+  --font-corpo: 'Nunito Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --radius-tag: 6px;
+  --radius-controle: 12px;
+  --radius-card: 16px;
+  --radius-painel: 20px;
+  --radius-palco: 24px;
+
+  --ease-marca: cubic-bezier(0.22, 1, 0.36, 1);
+}

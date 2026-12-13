@@ -1,0 +1,1683 @@
+{
+  "trilha": "video-e-conteudo-com-ia",
+  "secao": {
+    "numero": 2,
+    "nome": "Roteiro com IA"
+  },
+  "unidades": [
+    {
+      "nome": "Encontrando ideias de conteúdo",
+      "licoes": [
+        {
+          "nome": "Da página em branco à primeira ideia",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma boa ideia de conteúdo nasce da combinação entre um assunto, uma necessidade do público e um objetivo.",
+            "Você não precisa esperar pela inspiração. Utilize dúvidas frequentes, experiências, demonstrações e situações do cotidiano como fontes de ideias.",
+            "O Papo avisa: antes de perguntar à IA o que publicar, explique para quem você está criando."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é um bom ponto de partida para encontrar ideias de conteúdo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Escolher efeitos visuais antes do assunto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar dúvidas e interesses do público"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reproduzir qualquer conteúdo popular"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Conhecer os interesses do público ajuda a encontrar assuntos relevantes para quem vai assistir."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As perguntas frequentes dos clientes podem servir como fonte de ___.",
+              "opcoes": [
+                "ideias",
+                "contratos",
+                "pagamentos"
+              ],
+              "resposta": "ideias",
+              "explicacao": "Dúvidas reais podem ser transformadas em vídeos educativos, demonstrações e explicações."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria recebe muitas perguntas sobre seus sabores. Qual ideia de vídeo atende diretamente a essa necessidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A história das redes sociais"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma apresentação sobre equipamentos de filmagem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma apresentação dos sabores disponíveis no cardápio"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Apresentar os sabores responde diretamente às dúvidas dos consumidores."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a descoberta de uma ideia baseada nas necessidades do público.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Transformar a necessidade em um tema de vídeo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o público"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar uma dúvida relevante"
+                },
+                {
+                  "id": "d",
+                  "texto": "Avaliar se o tema pode entregar uma resposta útil"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Conheça o público, encontre uma necessidade e transforme essa necessidade em uma ideia de conteúdo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você encontrou um vídeo popular sobre tecnologia. Como utilizá-lo como inspiração?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Analisar sua estrutura e desenvolver uma abordagem original"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reproduzir exatamente o roteiro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Publicar o mesmo vídeo com outro título"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Estudar a estrutura de um conteúdo pode ajudar na criação de ideias próprias sem copiar o trabalho de outras pessoas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma ideia precisa estar alinhada ao ___ do conteúdo.",
+              "opcoes": [
+                "equipamento",
+                "objetivo",
+                "orçamento"
+              ],
+              "resposta": "objetivo",
+              "explicacao": "O objetivo determina se o conteúdo pretende ensinar, entreter, apresentar um serviço ou cumprir outra finalidade."
+            }
+          ]
+        },
+        {
+          "nome": "Criando ideias com prompts",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Um prompt é uma instrução enviada à inteligência artificial. Ele pode incluir contexto, tarefa, formato e restrições.",
+            "Exemplo: crie cinco ideias de vídeos curtos para uma academia. O público são iniciantes. Utilize linguagem simples e apresente temas educativos.",
+            "Quanto mais específico for o pedido, mais direcionadas poderão ser as sugestões. Isso não elimina a necessidade de revisão."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prompt apresenta informações mais completas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Crie vídeos interessantes."
+                },
+                {
+                  "id": "b",
+                  "texto": "Me dê ideias sobre negócios."
+                },
+                {
+                  "id": "c",
+                  "texto": "Crie cinco ideias de vídeos educativos para donos de pizzarias sobre cardápios digitais."
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa instrução informa quantidade, público, finalidade e assunto."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Informações sobre o público e o assunto fazem parte do ___ fornecido à IA.",
+              "opcoes": [
+                "contexto",
+                "pagamento",
+                "efeito"
+              ],
+              "resposta": "contexto",
+              "explicacao": "O contexto ajuda a IA a compreender as características da tarefa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você deseja ideias de vídeos que possam ser produzidos sem aparecer diante da câmera. O que informar no prompt?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A quantidade de seguidores desejada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Que as ideias precisam ser compatíveis com narração e recursos visuais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Que todos os vídeos precisam viralizar"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Informar os recursos e as limitações disponíveis ajuda a gerar sugestões que podem ser executadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de um prompt para gerar ideias.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Solicitar sugestões em um formato definido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Informar as limitações de produção"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir o público e o objetivo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar as ideias recebidas"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a",
+                "d"
+              ],
+              "explicacao": "Defina o contexto, informe as limitações, solicite as ideias e revise o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A IA apresentou ideias muito genéricas. Qual instrução pode melhorar o resultado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Especifique situações reais do público e proponha exemplos práticos para cada ideia."
+                },
+                {
+                  "id": "b",
+                  "texto": "Repita exatamente as mesmas sugestões."
+                },
+                {
+                  "id": "c",
+                  "texto": "Adicione termos técnicos independentemente do público."
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Solicitar situações e exemplos específicos ajuda a transformar assuntos genéricos em ideias mais relevantes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Definir o formato da resposta ajuda a IA a entregar sugestões mais ___.",
+              "opcoes": [
+                "famosas",
+                "lucrativas",
+                "organizadas"
+              ],
+              "resposta": "organizadas",
+              "explicacao": "Um formato definido facilita a leitura, a comparação e a seleção das sugestões."
+            }
+          ]
+        },
+        {
+          "nome": "Selecionando e organizando suas ideias",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Nem toda ideia interessante precisa virar um vídeo. Avalie sua relevância, originalidade, viabilidade e alinhamento ao objetivo.",
+            "Organize um banco de ideias com tema, público, formato e situação da produção.",
+            "Um calendário editorial distribui os conteúdos ao longo do tempo. Escolha uma frequência que permita produzir com qualidade."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual critério deve ajudar a escolher uma ideia de conteúdo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A quantidade de palavras no título"
+                },
+                {
+                  "id": "b",
+                  "texto": "A relevância para o público e a possibilidade de produção"
+                },
+                {
+                  "id": "c",
+                  "texto": "A quantidade de efeitos especiais disponíveis"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma ideia precisa fazer sentido para o público e ser compatível com os recursos disponíveis."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um documento que reúne temas para futuras produções pode ser chamado de banco de ___.",
+              "opcoes": [
+                "imagens",
+                "contratos",
+                "ideias"
+              ],
+              "resposta": "ideias",
+              "explicacao": "O banco de ideias permite guardar e organizar possíveis conteúdos antes de produzi-los."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ideia exige equipamentos que você não possui. Qual alternativa é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Adaptar o formato ou reservar a ideia para outro momento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Abandonar definitivamente todo o assunto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Produzir sem considerar as limitações técnicas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma ideia pode ser adaptada aos recursos disponíveis sem perder sua finalidade principal."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a transformação de sugestões em um calendário editorial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Distribuir os conteúdos nas datas disponíveis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reunir as sugestões de conteúdo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Selecionar as ideias mais relevantes e viáveis"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir uma frequência sustentável de produção"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "d",
+                "a"
+              ],
+              "explicacao": "Reúna as ideias, selecione as melhores para seu objetivo, defina a frequência e organize as datas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma tendência popular não possui relação com seu público. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizá-la obrigatoriamente para conseguir visualizações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Modificar seu público para acompanhar a tendência"
+                },
+                {
+                  "id": "c",
+                  "texto": "Avaliar se existe uma adaptação relevante ou escolher outro tema"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Tendências podem inspirar conteúdos, mas precisam fazer sentido para o objetivo e para o público."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O calendário ___ ajuda a organizar os conteúdos que serão produzidos e publicados.",
+              "opcoes": [
+                "financeiro",
+                "editorial",
+                "administrativo"
+              ],
+              "resposta": "editorial",
+              "explicacao": "O calendário editorial permite planejar temas, formatos, datas e etapas da produção."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: A fábrica de ideias",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina deseja atrair clientes interessados em manutenção preventiva. Qual ideia está mais alinhada ao objetivo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um vídeo explicando os serviços de manutenção preventiva oferecidos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma compilação de tendências sem relação com automóveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma apresentação sobre ferramentas de edição de vídeo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa ideia apresenta informações diretamente relacionadas aos serviços e ao público desejado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um prompt deve informar a tarefa e o resultado ___.",
+              "opcoes": [
+                "viral",
+                "desejado",
+                "garantido"
+              ],
+              "resposta": "desejado",
+              "explicacao": "Informar o resultado esperado ajuda a IA a produzir sugestões mais direcionadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A IA sugeriu dez ideias, mas várias dependem de informações não confirmadas. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar todas as ideias porque foram geradas por IA"
+                },
+                {
+                  "id": "b",
+                  "texto": "Substituir as informações desconhecidas por números aproximados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar as informações e adaptar ou descartar as ideias inadequadas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A qualidade da produção depende da verificação dos fatos e da adequação das sugestões."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um processo de geração e seleção de ideias com IA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Selecionar ideias compatíveis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Solicitar sugestões"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir público e objetivo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Avaliar as sugestões recebidas"
+                },
+                {
+                  "id": "e",
+                  "texto": "Registrar as ideias selecionadas"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a",
+                "e"
+              ],
+              "explicacao": "Defina o contexto, gere sugestões, avalie sua qualidade e organize as melhores ideias."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual estratégia ajuda a manter variedade em um perfil de conteúdo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Repetir a mesma mensagem em todos os vídeos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Explorar diferentes perguntas, formatos e exemplos relacionados ao tema"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mudar completamente de assunto em cada publicação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Variar abordagens dentro de temas relevantes ajuda a construir diversidade sem perder a identidade do perfil."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de selecionar uma ideia, avalie sua relevância e sua ___.",
+              "opcoes": [
+                "viabilidade",
+                "popularidade obrigatória",
+                "monetização garantida"
+              ],
+              "resposta": "viabilidade",
+              "explicacao": "Uma ideia viável pode ser produzida com os conhecimentos, recursos e tempo disponíveis."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você quer produzir um vídeo educativo sobre IA para iniciantes. Qual restrição pode melhorar as sugestões?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar o maior número possível de termos técnicos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Prometer resultados imediatos para chamar atenção"
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilizar linguagem simples e exemplos do cotidiano"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A linguagem deve ser compatível com o nível de conhecimento do público."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação demonstra um uso criativo da inteligência artificial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Gerar diferentes abordagens para um tema e desenvolver uma versão própria"
+                },
+                {
+                  "id": "b",
+                  "texto": "Solicitar cópias exatas de roteiros de outros criadores"
+                },
+                {
+                  "id": "c",
+                  "texto": "Publicar todas as respostas sem selecionar ou revisar"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A IA pode ampliar as possibilidades criativas, enquanto o criador seleciona e desenvolve ideias originais."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma revisão periódica do banco de ideias.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Atualizar as prioridades de produção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar as ideias registradas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar ideias desatualizadas ou repetidas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Reavaliar as ideias restantes"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "d",
+                "a"
+              ],
+              "explicacao": "Revise o material existente, identifique problemas e reorganize as prioridades conforme os objetivos atuais."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume a geração profissional de ideias?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Produzir qualquer assunto que esteja popular"
+                },
+                {
+                  "id": "b",
+                  "texto": "Combinar criatividade, conhecimento do público e planejamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Delegar todas as decisões criativas à IA"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma estratégia de conteúdo depende de escolhas conscientes. A inteligência artificial auxilia, mas não substitui essas decisões."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Construindo roteiros e histórias",
+      "licoes": [
+        {
+          "nome": "A estrutura de um roteiro profissional",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Um roteiro organiza aquilo que será falado, mostrado e desenvolvido durante um vídeo.",
+            "Uma estrutura simples pode incluir gancho, contexto, desenvolvimento, conclusão e chamada para ação.",
+            "Você pode separar o roteiro em cenas, indicando narração, elementos visuais e duração aproximada. Isso facilita a produção."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a principal função de um roteiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Definir exclusivamente a aparência do vídeo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Garantir que o conteúdo tenha muitas visualizações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Organizar a mensagem e os acontecimentos do vídeo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O roteiro orienta a produção ao definir o conteúdo, sua sequência e os recursos necessários."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A descrição daquilo que será ouvido durante o vídeo pode fazer parte da ___.",
+              "opcoes": [
+                "narração",
+                "exportação",
+                "resolução"
+              ],
+              "resposta": "narração",
+              "explicacao": "A narração corresponde à fala utilizada para apresentar ou desenvolver o conteúdo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual estrutura está mais completa para um vídeo educativo curto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Gancho, demonstração, explicação e conclusão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentação do logotipo e repetição da oferta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Introdução extensa e chamada para compra"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa estrutura desperta atenção, desenvolve o assunto e entrega uma conclusão."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize este modelo de roteiro explicativo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar a conclusão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Explicar o contexto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar o gancho"
+                },
+                {
+                  "id": "d",
+                  "texto": "Desenvolver a explicação"
+                },
+                {
+                  "id": "e",
+                  "texto": "Apresentar um próximo passo, se necessário"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a",
+                "e"
+              ],
+              "explicacao": "A abertura apresenta o assunto, o desenvolvimento entrega a explicação e o encerramento conclui a mensagem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você está escrevendo um roteiro para uma animação. Qual informação adicional será útil para a produção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O número de seguidores que o vídeo deverá conseguir"
+                },
+                {
+                  "id": "b",
+                  "texto": "A descrição dos elementos visuais de cada cena"
+                },
+                {
+                  "id": "c",
+                  "texto": "O faturamento esperado após a publicação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Descrever os elementos visuais ajuda a transformar o roteiro em cenas que podem ser produzidas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A duração indicada para cada cena de um roteiro pode ser uma ___.",
+              "opcoes": [
+                "garantia",
+                "obrigação",
+                "estimativa"
+              ],
+              "resposta": "estimativa",
+              "explicacao": "A duração real depende da gravação, das pausas, da interpretação e da edição."
+            }
+          ]
+        },
+        {
+          "nome": "Storytelling: contando histórias com propósito",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Storytelling é a utilização de histórias para comunicar uma ideia, experiência ou mensagem.",
+            "Uma estrutura narrativa pode apresentar um personagem, uma situação inicial, um desafio, uma ação e um resultado.",
+            "Histórias fictícias podem ilustrar conceitos. Não apresente acontecimentos inventados como experiências reais de clientes."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que caracteriza o storytelling?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A apresentação exclusiva de dados técnicos"
+                },
+                {
+                  "id": "b",
+                  "texto": "A utilização de uma narrativa para transmitir uma mensagem"
+                },
+                {
+                  "id": "c",
+                  "texto": "A aplicação de efeitos visuais em qualquer gravação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O storytelling organiza acontecimentos e experiências em uma narrativa que comunica uma ideia."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O personagem de uma história pode enfrentar um ___ que movimenta a narrativa.",
+              "opcoes": [
+                "desafio",
+                "formato",
+                "orçamento"
+              ],
+              "resposta": "desafio",
+              "explicacao": "Um desafio cria uma situação que poderá ser desenvolvida e resolvida ao longo da história."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual exemplo utiliza storytelling para apresentar um sistema de agendamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma lista de todas as tecnologias utilizadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma tabela com diferentes preços"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma história fictícia sobre um barbeiro que reorganiza seus horários com uma ferramenta digital"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa opção utiliza um personagem, um desafio e uma solução para apresentar o conceito."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize os acontecimentos desta narrativa fictícia.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "O personagem utiliza uma nova solução"
+                },
+                {
+                  "id": "b",
+                  "texto": "O personagem enfrenta uma dificuldade"
+                },
+                {
+                  "id": "c",
+                  "texto": "O personagem é apresentado em sua rotina"
+                },
+                {
+                  "id": "d",
+                  "texto": "A história apresenta o resultado da ação"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a",
+                "d"
+              ],
+              "explicacao": "Neste modelo, a história apresenta o personagem, desenvolve o desafio, mostra uma ação e apresenta seu resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA criou uma história sobre um cliente que dobrou o faturamento, mas esse cliente não existe. Como utilizar o material?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Reformular como exemplo fictício e retirar alegações financeiras sem fundamento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar como caso real sem mencionar o nome"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar como depoimento anônimo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma história inventada pode ilustrar um conceito, mas não deve ser utilizada como prova de resultados reais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma narrativa inventada deve ser identificada como ___ quando puder ser confundida com um caso real.",
+              "opcoes": [
+                "documental",
+                "histórica",
+                "fictícia"
+              ],
+              "resposta": "fictícia",
+              "explicacao": "Identificar a natureza da narrativa evita enganar o público sobre os acontecimentos apresentados."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Criando um roteiro para um cliente",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Simule o planejamento de um vídeo para uma pizzaria. Descubra o objetivo do cliente e apresente um roteiro curto com gancho, desenvolvimento, indicação visual e chamada para ação.",
+              "personagem": "Interprete Mariana, proprietária de uma pizzaria fictícia. Você deseja divulgar um novo cardápio digital que apresenta sabores, preços atualizados e informações de contato. O cardápio está funcionando. Seu público são consumidores da região. Você prefere um vídeo vertical de aproximadamente 30 segundos, sem aparecer diante da câmera. Possui fotos próprias e autorizadas das pizzas e uma gravação de tela do cardápio. Deseja incentivar os consumidores a conhecer o cardápio. Revele suas preferências conforme o aluno fizer perguntas. Peça que ele apresente uma proposta de roteiro com cenas, narração e recursos visuais. Questione afirmações que não correspondam às informações fornecidas. Não invente preços, promoções ou resultados comerciais. Após até oito mensagens do aluno, encerre e apresente um feedback curto com os acertos e as melhorias necessárias.",
+              "abertura": "Quero divulgar meu novo cardápio digital, mas não sei como transformar isso em um vídeo interessante. Você consegue me ajudar com o roteiro?",
+              "objetivo": "Identificar os requisitos da produção, construir um roteiro coerente e apresentar uma proposta de conteúdo compatível com os recursos disponíveis.",
+              "criterios": [
+                "Identificar o objetivo comercial do vídeo",
+                "Considerar o público da pizzaria",
+                "Investigar os materiais disponíveis",
+                "Respeitar a preferência por não aparecer diante da câmera",
+                "Criar um gancho relevante",
+                "Organizar as cenas em uma sequência coerente",
+                "Indicar os elementos visuais de cada cena",
+                "Criar uma narração natural e objetiva",
+                "Apresentar uma chamada para conhecer o cardápio",
+                "Considerar a duração aproximada solicitada",
+                "Perde pontos ao inventar promoções ou preços",
+                "Perde pontos ao prometer resultados financeiros",
+                "Perde pontos ao ignorar as limitações da produção"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: O mestre dos roteiros",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia solicita um vídeo curto explicando como funciona seu sistema de agendamento. Qual roteiro atende melhor ao objetivo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma introdução sobre a história da academia seguida de uma promoção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um gancho sobre agendamento, uma demonstração das etapas e uma conclusão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma lista extensa de ferramentas utilizadas no desenvolvimento"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Essa estrutura apresenta o assunto e demonstra diretamente aquilo que os usuários precisam aprender."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O roteiro deve manter ___ entre a abertura, o desenvolvimento e a conclusão.",
+              "opcoes": [
+                "coerência",
+                "concorrência",
+                "urgência"
+              ],
+              "resposta": "coerência",
+              "explicacao": "Todas as partes precisam contribuir para a mesma mensagem e para o objetivo definido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prompt solicita um roteiro de maneira mais completa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Crie um roteiro muito bom sobre sites."
+                },
+                {
+                  "id": "b",
+                  "texto": "Crie um vídeo viral sobre qualquer assunto tecnológico."
+                },
+                {
+                  "id": "c",
+                  "texto": "Escreva um roteiro de aproximadamente 30 segundos para donos de oficinas, com gancho, narração, cenas e CTA."
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Esse prompt informa público, duração aproximada, finalidade e estrutura esperada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de um roteiro com auxílio de IA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Gerar uma primeira versão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir público, objetivo e formato"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar informações e estrutura"
+                },
+                {
+                  "id": "d",
+                  "texto": "Escrever uma instrução detalhada"
+                },
+                {
+                  "id": "e",
+                  "texto": "Ajustar e aprovar o roteiro"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c",
+                "e"
+              ],
+              "explicacao": "O contexto orienta a geração. A primeira versão precisa ser revisada e ajustada antes da produção."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um roteiro foi planejado para 30 segundos, mas sua leitura em voz alta levou 55 segundos. Qual ajuste faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Resumir os trechos menos importantes e testar novamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acelerar toda a narração sem avaliar a compreensão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Remover a conclusão mesmo que ela seja necessária"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Ajustar o texto e testar novamente permite aproximar a duração desejada sem prejudicar a clareza."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A organização visual de cenas antes da produção pode ser realizada com um ___.",
+              "opcoes": [
+                "CRM",
+                "storyboard",
+                "checkout"
+              ],
+              "resposta": "storyboard",
+              "explicacao": "Um storyboard representa visualmente a sequência planejada de cenas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um roteiro apresenta um personagem fictício utilizando um produto. Qual cuidado é importante?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar o personagem como cliente verdadeiro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Atribuir resultados financeiros reais ao personagem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Evitar que a encenação seja confundida com um depoimento real"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A ficção pode demonstrar situações, mas não deve ser apresentada como evidência de uma experiência verdadeira."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A IA criou um roteiro com uma funcionalidade que o produto ainda não possui. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Corrigir o roteiro para apresentar somente funcionalidades existentes ou identificar claramente as planejadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter a funcionalidade para tornar o vídeo mais interessante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mostrar uma simulação como se o recurso estivesse funcionando"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O roteiro precisa representar corretamente aquilo que o produto oferece ou pretende oferecer."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a revisão final de um roteiro antes da produção.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar a leitura e a duração"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir o objetivo e a estrutura"
+                },
+                {
+                  "id": "c",
+                  "texto": "Verificar as afirmações e os materiais necessários"
+                },
+                {
+                  "id": "d",
+                  "texto": "Realizar os ajustes e aprovar a versão final"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Revise a estrutura e os fatos, teste a execução e finalize o roteiro após corrigir os problemas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio caracteriza um roteiro profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar o máximo de informações possíveis em cada cena"
+                },
+                {
+                  "id": "b",
+                  "texto": "Organizar uma mensagem relevante, verdadeira e possível de produzir"
+                },
+                {
+                  "id": "c",
+                  "texto": "Priorizar promessas chamativas acima da precisão"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Um roteiro profissional combina criatividade, planejamento, clareza e viabilidade."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Legendas, chamadas para ação e revisão",
+      "licoes": [
+        {
+          "nome": "Escrevendo legendas para publicações",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "A legenda de uma publicação é o texto que acompanha o vídeo ou a imagem. Ela pode contextualizar, complementar ou resumir o conteúdo.",
+            "Uma boa legenda apresenta uma mensagem clara, informações relevantes e, quando necessário, uma chamada para ação.",
+            "O Papo avisa: a legenda não precisa repetir palavra por palavra aquilo que o vídeo já explicou."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é uma função da legenda de uma publicação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Substituir obrigatoriamente todo o conteúdo do vídeo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Complementar e contextualizar a mensagem publicada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Garantir que a publicação seja recomendada"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A legenda pode acrescentar informações e orientar o público sem depender exclusivamente do conteúdo audiovisual."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A legenda de uma publicação deve estar relacionada ao ___ apresentado.",
+              "opcoes": [
+                "conteúdo",
+                "equipamento",
+                "algoritmo"
+              ],
+              "resposta": "conteúdo",
+              "explicacao": "A legenda precisa manter coerência com o assunto e com a finalidade da publicação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual legenda é mais adequada para um vídeo que apresenta o novo cardápio digital de uma pizzaria?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A maior revolução tecnológica de todos os tempos."
+                },
+                {
+                  "id": "b",
+                  "texto": "Assista até o final para descobrir um segredo que não aparece no vídeo."
+                },
+                {
+                  "id": "c",
+                  "texto": "Nosso cardápio digital já está disponível. Consulte os sabores e preços pelo celular."
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa legenda apresenta uma informação concreta e relacionada à funcionalidade demonstrada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de uma legenda comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Adicionar uma chamada para ação relevante"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a mensagem principal do vídeo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escrever um texto complementar"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar as informações"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "A legenda deve nascer da mensagem principal, acrescentar contexto e orientar uma ação quando necessário."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prompt ajuda a produzir uma legenda alinhada ao roteiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Com base neste roteiro, escreva uma legenda objetiva que complemente a mensagem sem inventar informações."
+                },
+                {
+                  "id": "b",
+                  "texto": "Crie uma legenda sobre qualquer assunto popular."
+                },
+                {
+                  "id": "c",
+                  "texto": "Adicione números impressionantes mesmo sem fontes."
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Fornecer o roteiro e definir critérios de precisão ajuda a manter a legenda alinhada ao conteúdo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma legenda deve utilizar uma linguagem adequada ao seu ___.",
+              "opcoes": [
+                "contrato",
+                "arquivo",
+                "público"
+              ],
+              "resposta": "público",
+              "explicacao": "A escolha das palavras precisa considerar quem receberá a mensagem e qual é o objetivo da publicação."
+            }
+          ]
+        },
+        {
+          "nome": "Legendas dentro do vídeo e acessibilidade",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "As legendas inseridas dentro do vídeo representam falas e, quando necessário, informações sonoras relevantes.",
+            "Ferramentas de IA podem auxiliar na transcrição automática. Nomes, palavras técnicas e pontuação precisam ser revisados.",
+            "Utilize textos legíveis, contraste adequado e sincronização com o áudio. Evite posicionar legendas sobre informações visuais importantes."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é uma função importante das legendas dentro do vídeo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Substituir todos os elementos gráficos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ajudar na compreensão das falas e na acessibilidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aumentar obrigatoriamente a duração do conteúdo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Legendas podem ajudar pessoas que não conseguem ouvir o áudio ou preferem assistir sem som."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Converter uma fala em texto é um processo chamado de ___.",
+              "opcoes": [
+                "renderização",
+                "exportação",
+                "transcrição"
+              ],
+              "resposta": "transcrição",
+              "explicacao": "A transcrição representa o conteúdo falado em formato textual."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ferramenta de IA transcreveu incorretamente o nome da empresa. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Corrigir o nome antes da publicação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter a transcrição automática"
+                },
+                {
+                  "id": "c",
+                  "texto": "Remover todas as legendas do vídeo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A transcrição automática pode cometer erros. A revisão humana permite corrigir informações importantes."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a produção de legendas automáticas a partir de um vídeo editado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Revisar e corrigir o texto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Gerar a transcrição do áudio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir sincronização e legibilidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Exportar a versão revisada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c",
+                "d"
+              ],
+              "explicacao": "Gere a transcrição, corrija o conteúdo, confira sua apresentação e exporte o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma legenda branca aparece sobre um fundo muito claro e fica difícil de ler. Qual ajuste é adequado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Diminuir ainda mais o tamanho das letras"
+                },
+                {
+                  "id": "b",
+                  "texto": "Exibir o texto por menos tempo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Melhorar o contraste entre o texto e o fundo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um contraste adequado facilita a identificação das letras e melhora a leitura."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As legendas precisam estar ___ com as falas correspondentes.",
+              "opcoes": [
+                "duplicadas",
+                "sincronizadas",
+                "ocultadas"
+              ],
+              "resposta": "sincronizadas",
+              "explicacao": "A sincronização permite acompanhar o texto no momento em que a informação é apresentada."
+            }
+          ]
+        },
+        {
+          "nome": "Revisando roteiros e criando CTAs",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "CTA significa chamada para ação. Em um vídeo, ele pode convidar o público a conhecer um produto, consultar informações ou experimentar um aprendizado.",
+            "Escolha uma ação principal relacionada ao objetivo. Muitos pedidos diferentes podem tornar a mensagem confusa.",
+            "Revise o roteiro e a legenda antes de produzir. Confira os fatos, as permissões de uso, a duração, a linguagem e a coerência entre promessa e entrega."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual CTA é mais adequado para um vídeo que ensina a utilizar um catálogo digital?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Compre qualquer serviço disponível hoje."
+                },
+                {
+                  "id": "b",
+                  "texto": "Compartilhe seus dados pessoais nos comentários."
+                },
+                {
+                  "id": "c",
+                  "texto": "Acesse o catálogo para consultar os produtos disponíveis."
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa chamada direciona o público para uma ação relacionada ao conteúdo apresentado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um CTA apresenta um próximo passo claro e ___.",
+              "opcoes": [
+                "voluntário",
+                "obrigatório",
+                "garantido"
+              ],
+              "resposta": "voluntário",
+              "explicacao": "O público deve poder decidir livremente se deseja realizar a ação sugerida."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação deve ser verificada antes da aprovação de um roteiro comercial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A previsão exata de quantas pessoas compartilharão o vídeo"
+                },
+                {
+                  "id": "b",
+                  "texto": "A veracidade das afirmações sobre o produto ou serviço"
+                },
+                {
+                  "id": "c",
+                  "texto": "O faturamento que a publicação obrigatoriamente produzirá"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Afirmações comerciais precisam corresponder às características e condições reais da oferta."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a revisão de um roteiro com auxílio de IA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Analisar as sugestões e verificar os fatos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aprovar o texto final"
+                },
+                {
+                  "id": "c",
+                  "texto": "Fornecer o roteiro e os critérios de revisão"
+                },
+                {
+                  "id": "d",
+                  "texto": "Aplicar as melhorias necessárias"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "d",
+                "b"
+              ],
+              "explicacao": "Solicite a revisão com critérios claros, avalie as sugestões e aprove apenas as alterações adequadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um roteiro termina com cinco chamadas para ações diferentes. Qual melhoria vale testar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Selecionar a ação mais importante para o objetivo do vídeo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Adicionar outras chamadas para aumentar as possibilidades"
+                },
+                {
+                  "id": "c",
+                  "texto": "Repetir todas as chamadas na abertura"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma ação principal facilita a compreensão do próximo passo desejado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O roteiro deve passar por uma revisão final antes da etapa de ___.",
+              "opcoes": [
+                "ideação",
+                "contratação",
+                "produção"
+              ],
+              "resposta": "produção",
+              "explicacao": "Corrigir problemas antes da gravação ou geração das cenas pode reduzir retrabalho."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Do roteiro à publicação",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja deseja divulgar seu catálogo digital utilizando um vídeo curto. Qual planejamento está mais completo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Escolher uma música e gerar imagens sem definir a mensagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir público, objetivo, roteiro, cenas, legenda e chamada para ação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criar um título chamativo e publicar qualquer demonstração"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Essa alternativa organiza os elementos necessários para produzir uma comunicação coerente e direcionada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As legendas dentro do vídeo devem contribuir para a compreensão e a ___.",
+              "opcoes": [
+                "acessibilidade",
+                "monetização garantida",
+                "precificação"
+              ],
+              "resposta": "acessibilidade",
+              "explicacao": "Legendas podem tornar informações sonoras acessíveis a diferentes públicos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual instrução ajuda a gerar uma legenda responsável utilizando IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Crie afirmações surpreendentes mesmo que não apareçam no roteiro."
+                },
+                {
+                  "id": "b",
+                  "texto": "Adicione depoimentos fictícios para aumentar a credibilidade."
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilize as informações fornecidas, mantenha a linguagem clara e não invente fatos."
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A instrução estabelece limites que ajudam a preservar a precisão e a coerência da mensagem."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um processo completo de planejamento de conteúdo com IA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Escrever o roteiro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Gerar e selecionar ideias"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir público e objetivo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Preparar as indicações visuais"
+                },
+                {
+                  "id": "e",
+                  "texto": "Criar a legenda e a chamada para ação"
+                },
+                {
+                  "id": "f",
+                  "texto": "Revisar e aprovar o planejamento"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a",
+                "d",
+                "e",
+                "f"
+              ],
+              "explicacao": "Neste fluxo, o planejamento começa pela estratégia e termina com a revisão de todos os materiais preparados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um roteiro educativo utiliza um dado que não foi confirmado. Qual solução é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Buscar uma fonte confiável ou retirar a afirmação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Transformar o dado em texto animado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar a informação como comprovada pela inteligência artificial"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A apresentação visual e a geração por IA não comprovam a veracidade de uma informação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma história deve desenvolver sua mensagem com uma sequência ___ de acontecimentos.",
+              "opcoes": [
+                "aleatória",
+                "coerente",
+                "promocional"
+              ],
+              "resposta": "coerente",
+              "explicacao": "Os acontecimentos precisam se relacionar para que o público compreenda a narrativa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O roteiro de um vídeo promete ensinar uma técnica, mas termina antes de apresentar a explicação. O que corrigir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Adicionar uma chamada para ação mais insistente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aumentar o tamanho do título"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ajustar o desenvolvimento para entregar o aprendizado prometido"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O conteúdo precisa cumprir a expectativa criada pelo gancho."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você revisou a legenda da publicação, mas as legendas dentro do vídeo ainda possuem erros. O material está pronto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Não. As legendas do vídeo também precisam ser corrigidas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sim. A legenda da publicação é suficiente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sim. Erros de transcrição não afetam a compreensão"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A legenda da publicação e as legendas do vídeo possuem funções diferentes. Ambas precisam ser revisadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a preparação final de um vídeo que utiliza um roteiro aprovado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Produzir as cenas e a narração"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir os materiais e as permissões necessárias"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar o vídeo, suas legendas e a descrição da publicação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Publicar o material aprovado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c",
+                "d"
+              ],
+              "explicacao": "Verifique os materiais, produza o conteúdo, revise o resultado e publique somente após a aprovação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume a criação profissional de roteiros com inteligência artificial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Gerar e publicar o maior número possível de textos automaticamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Combinar estratégia, criatividade, estrutura e revisão humana"
+                },
+                {
+                  "id": "c",
+                  "texto": "Priorizar frases chamativas independentemente da qualidade do conteúdo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Parabéns! O Papo avisa: agora você sabe transformar ideias em roteiros completos. Na próxima seção, vai aprender a transformar esses roteiros em imagens, vídeos, narrações e avatares com inteligência artificial."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1606 @@
+{
+  "trilha": "video-e-conteudo-com-ia",
+  "secao": {
+    "numero": 5,
+    "nome": "Conteúdo que vende"
+  },
+  "unidades": [
+    {
+      "nome": "Anúncios e criativos comerciais",
+      "licoes": [
+        {
+          "nome": "A diferença entre conteúdo e anúncio",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um conteúdo orgânico é distribuído sem pagamento direto pela sua veiculação. Um anúncio pago utiliza investimento para alcançar determinado público.",
+            "Um criativo é a peça de comunicação utilizada em uma campanha. Ele pode combinar vídeo, imagem, texto, narração e chamada para ação.",
+            "O Papo avisa: investir dinheiro na divulgação não transforma automaticamente um conteúdo ruim em um anúncio eficiente."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual característica diferencia um anúncio pago de uma publicação orgânica?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A utilização obrigatória de inteligência artificial"
+                },
+                {
+                  "id": "b",
+                  "texto": "O investimento financeiro na distribuição do conteúdo"
+                },
+                {
+                  "id": "c",
+                  "texto": "A presença obrigatória de um apresentador"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Um anúncio pago utiliza investimento para distribuir sua mensagem. Ambos os formatos podem apresentar produtos e serviços."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma peça visual ou audiovisual utilizada em uma campanha pode ser chamada de ___.",
+              "opcoes": [
+                "criativo",
+                "contrato",
+                "orçamento"
+              ],
+              "resposta": "criativo",
+              "explicacao": "O criativo é o material que comunica a mensagem publicitária ao público."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria quer divulgar seu novo cardápio digital. Qual criativo está mais alinhado ao objetivo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um vídeo sobre a história da programação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma animação abstrata sem informações sobre a pizzaria"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma demonstração do cardápio com convite para consultar os sabores"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A demonstração apresenta o produto e orienta uma ação relacionada ao objetivo comercial."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o planejamento inicial de um criativo publicitário.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir a mensagem comercial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar o objetivo da campanha"
+                },
+                {
+                  "id": "c",
+                  "texto": "Produzir o criativo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir o público desejado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "O objetivo e o público orientam a mensagem. A produção acontece depois dessas definições."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um anúncio possui boa qualidade visual, mas não explica o produto. Qual problema precisa ser corrigido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A falta de clareza da mensagem comercial"
+                },
+                {
+                  "id": "b",
+                  "texto": "A ausência de movimentos complexos"
+                },
+                {
+                  "id": "c",
+                  "texto": "A quantidade insuficiente de efeitos sonoros"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A aparência precisa contribuir para a comunicação. O público deve compreender aquilo que está sendo apresentado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um anúncio precisa estar alinhado ao público e ao ___ da campanha.",
+              "opcoes": [
+                "equipamento",
+                "objetivo",
+                "arquivo"
+              ],
+              "resposta": "objetivo",
+              "explicacao": "O objetivo determina se a campanha busca reconhecimento, visitas, contatos ou outras ações."
+            }
+          ]
+        },
+        {
+          "nome": "Criando anúncios persuasivos",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "AIDA é um modelo de comunicação que representa quatro etapas: atenção, interesse, desejo e ação.",
+            "Comece despertando atenção. Apresente informações relevantes, demonstre benefícios e ofereça um próximo passo claro.",
+            "Persuasão não significa manipulação. Utilize benefícios reais, demonstrações verificáveis e condições comerciais transparentes."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que significa a sigla AIDA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Análise, informação, decisão e aprovação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Atenção, interesse, desejo e ação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ação, identidade, divulgação e audiência"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "AIDA é um modelo que organiza a comunicação persuasiva em quatro etapas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "No modelo AIDA, a primeira etapa busca despertar a ___ do público.",
+              "opcoes": [
+                "atenção",
+                "contratação",
+                "aprovação"
+              ],
+              "resposta": "atenção",
+              "explicacao": "Antes de apresentar os benefícios, a comunicação precisa despertar interesse inicial pelo assunto."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual argumento apresenta um benefício realista de um sistema de agendamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Seu faturamento vai dobrar automaticamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Você nunca mais terá dificuldades administrativas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Seus clientes poderão consultar horários disponíveis pelo celular"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa opção apresenta uma funcionalidade concreta sem garantir resultados que dependem de outros fatores."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize as quatro etapas do modelo AIDA.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Desejo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Atenção"
+                },
+                {
+                  "id": "d",
+                  "texto": "Interesse"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "O modelo começa pela atenção, desenvolve o interesse, apresenta razões para desejar a solução e convida para uma ação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prática deve ser evitada em um anúncio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Inventar uma promoção com prazo falso para pressionar compradores"
+                },
+                {
+                  "id": "b",
+                  "texto": "Demonstrar o funcionamento do produto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar as condições da oferta"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma urgência inventada engana o público. Condições promocionais precisam corresponder à realidade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A comunicação persuasiva deve apresentar benefícios com ___.",
+              "opcoes": [
+                "exagero",
+                "transparência",
+                "pressão"
+              ],
+              "resposta": "transparência",
+              "explicacao": "Apresentar informações verdadeiras permite que o público avalie a oferta de maneira consciente."
+            }
+          ]
+        },
+        {
+          "nome": "Medindo o desempenho dos criativos",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Impressões representam exibições do anúncio. Cliques representam interações de clique registradas conforme os critérios da plataforma.",
+            "CTR é a taxa de cliques. Divida a quantidade de cliques pelas impressões e multiplique por 100.",
+            "CPA é o custo por aquisição ou ação definida. Divida o investimento pela quantidade de aquisições registradas. Uma boa métrica deve ser interpretada conforme o objetivo da campanha."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um anúncio fictício recebeu 1000 impressões e 50 cliques. Qual foi seu CTR?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "50%"
+                },
+                {
+                  "id": "b",
+                  "texto": "5%"
+                },
+                {
+                  "id": "c",
+                  "texto": "0,5%"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Divida 50 por 1000 e multiplique por 100. O resultado é 5%."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Para calcular o CTR, divida os cliques pelas ___.",
+              "opcoes": [
+                "vendas",
+                "mensagens",
+                "impressões"
+              ],
+              "resposta": "impressões",
+              "explicacao": "O CTR relaciona a quantidade de cliques à quantidade de exibições do anúncio."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em uma campanha fictícia, foram investidos R$ 200 e registradas 10 aquisições. Qual foi o CPA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "R$ 20"
+                },
+                {
+                  "id": "b",
+                  "texto": "R$ 10"
+                },
+                {
+                  "id": "c",
+                  "texto": "R$ 200"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Divida o investimento de R$ 200 pelas 10 aquisições. O custo médio por aquisição foi de R$ 20."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma análise de desempenho publicitário.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Calcular os indicadores relevantes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar o objetivo da campanha"
+                },
+                {
+                  "id": "c",
+                  "texto": "Interpretar os resultados"
+                },
+                {
+                  "id": "d",
+                  "texto": "Reunir os dados do período analisado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "O objetivo determina quais indicadores importam. Depois reúna os dados, calcule e interprete os resultados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um anúncio recebeu muitos cliques, mas nenhuma venda. Qual conclusão é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O anúncio necessariamente foi lucrativo"
+                },
+                {
+                  "id": "b",
+                  "texto": "O produto certamente não possui demanda"
+                },
+                {
+                  "id": "c",
+                  "texto": "É necessário investigar o que acontece após os cliques"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Cliques não representam vendas. A página de destino, a oferta e outros fatores podem influenciar o resultado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma campanha sem aquisições possui um CPA não ___.",
+              "opcoes": [
+                "publicado",
+                "calculável",
+                "investido"
+              ],
+              "resposta": "calculável",
+              "explicacao": "Quando não existem aquisições, o denominador da fórmula é zero e a divisão não pode ser realizada."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Criador de anúncios inteligentes",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de roupas deseja divulgar seu catálogo digital. Qual estrutura publicitária é mais adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Gancho relevante, demonstração do catálogo, benefícios e convite para acessar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Introdução extensa, efeitos aleatórios e apresentação do logotipo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Promessa de descontos não confirmados e cobrança imediata"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Essa estrutura apresenta o assunto, demonstra a solução e orienta uma ação relacionada ao objetivo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A última etapa do modelo AIDA é a ___.",
+              "opcoes": [
+                "atenção",
+                "ação",
+                "análise"
+              ],
+              "resposta": "ação",
+              "explicacao": "A ação representa o próximo passo que a comunicação convida o público a realizar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um criativo fictício recebeu 2000 impressões e 80 cliques. Qual foi seu CTR?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "8%"
+                },
+                {
+                  "id": "b",
+                  "texto": "0,4%"
+                },
+                {
+                  "id": "c",
+                  "texto": "4%"
+                },
+                {
+                  "id": "d",
+                  "texto": "40%"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O cálculo é 80 dividido por 2000, multiplicado por 100. O resultado é 4%."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um processo de criação e avaliação de um anúncio.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Produzir o criativo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Analisar os indicadores obtidos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir público e objetivo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Planejar mensagem e chamada para ação"
+                },
+                {
+                  "id": "e",
+                  "texto": "Revisar e veicular o material aprovado"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "e",
+                "b"
+              ],
+              "explicacao": "A estratégia orienta a criação. Depois da revisão e veiculação, os indicadores ajudam a avaliar o desempenho."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma campanha fictícia investiu R$ 300 e registrou 15 aquisições. Qual foi o CPA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "R$ 15"
+                },
+                {
+                  "id": "b",
+                  "texto": "R$ 20"
+                },
+                {
+                  "id": "c",
+                  "texto": "R$ 30"
+                },
+                {
+                  "id": "d",
+                  "texto": "R$ 45"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Divida R$ 300 por 15 aquisições. O resultado é R$ 20 por aquisição."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma afirmação publicitária sobre determinado produto precisa ser verdadeira e ___.",
+              "opcoes": [
+                "urgente",
+                "exclusiva",
+                "verificável"
+              ],
+              "resposta": "verificável",
+              "explicacao": "Afirmações comerciais devem possuir fundamentos que permitam verificar sua precisão."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Dois anúncios foram exibidos para públicos diferentes. Um obteve mais cliques. O que considerar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "As diferenças entre os públicos podem ter influenciado o resultado"
+                },
+                {
+                  "id": "b",
+                  "texto": "O anúncio com mais cliques é necessariamente melhor em qualquer situação"
+                },
+                {
+                  "id": "c",
+                  "texto": "O anúncio com menos cliques certamente possui problemas de edição"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O desempenho depende do criativo, do público, da distribuição e de outros fatores."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA sugeriu utilizar uma avaliação fictícia como prova de satisfação dos clientes. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar a avaliação sem mencionar o nome do cliente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar um avatar para apresentar a avaliação como verdadeira"
+                },
+                {
+                  "id": "c",
+                  "texto": "Substituir por evidências autênticas ou uma demonstração do produto"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Avaliações inventadas não representam experiências reais. Demonstrações e evidências autênticas são alternativas transparentes."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um teste que compara duas versões de um criativo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar os indicadores de cada versão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o elemento que será alterado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comparar os resultados considerando as limitações"
+                },
+                {
+                  "id": "d",
+                  "texto": "Produzir e testar as versões em condições semelhantes"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Defina a mudança, teste as versões, registre os resultados e interprete as diferenças."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio representa uma estratégia publicitária profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Priorizar visualizações independentemente do objetivo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Combinar criatividade, mensagem verdadeira e análise de resultados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Garantir vendas antes de avaliar a campanha"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma estratégia profissional utiliza criatividade e evidências para desenvolver e melhorar a comunicação comercial."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "UGC e conteúdo autêntico",
+      "licoes": [
+        {
+          "nome": "O que é UGC?",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "UGC significa User Generated Content, ou conteúdo gerado pelo usuário. Avaliações, fotografias e vídeos produzidos por consumidores são exemplos.",
+            "No mercado publicitário, também existem criadores contratados para produzir conteúdos com linguagem natural e formato semelhante ao UGC.",
+            "Um conteúdo contratado não deve fingir ser uma recomendação espontânea. Identifique sua natureza publicitária quando necessário."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que significa UGC?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conteúdo gerado pelo usuário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Gerenciamento automatizado de campanhas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criação exclusiva de anúncios institucionais"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "UGC é um termo utilizado para conteúdos produzidos por usuários, como avaliações, fotografias e vídeos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma avaliação espontânea produzida por um consumidor pode ser um exemplo de ___.",
+              "opcoes": [
+                "CRM",
+                "UGC",
+                "CPA"
+              ],
+              "resposta": "UGC",
+              "explicacao": "Avaliações produzidas pelos próprios consumidores podem fazer parte do conteúdo gerado pelo usuário."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação representa conteúdo publicitário no estilo UGC?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um consumidor publica espontaneamente uma avaliação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma empresa publica somente seu logotipo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um criador contratado demonstra um produto em um vídeo identificado como publicidade"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O criador contratado utiliza uma linguagem semelhante ao conteúdo de usuários, mas sua relação comercial precisa ser comunicada adequadamente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a produção de um conteúdo publicitário no estilo UGC.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Gravar ou produzir a demonstração"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conhecer o produto e os objetivos da campanha"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar a precisão e a identificação publicitária"
+                },
+                {
+                  "id": "d",
+                  "texto": "Planejar o roteiro"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Conheça a oferta, organize a comunicação, produza o material e revise sua apresentação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja deseja reutilizar um vídeo produzido espontaneamente por um consumidor em uma campanha. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar diretamente porque foi publicado na internet"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar e obter as permissões necessárias para a utilização comercial"
+                },
+                {
+                  "id": "c",
+                  "texto": "Remover o nome do consumidor e utilizar sem consultar"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A publicação de um conteúdo não representa autorização automática para reutilizá-lo em campanhas comerciais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A comunicação no estilo UGC costuma utilizar uma linguagem mais ___.",
+              "opcoes": [
+                "burocrática",
+                "técnica",
+                "natural"
+              ],
+              "resposta": "natural",
+              "explicacao": "Esse formato pode utilizar uma apresentação semelhante à comunicação cotidiana dos usuários."
+            }
+          ]
+        },
+        {
+          "nome": "Demonstrações, experiências e prova social",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Uma demonstração mostra como um produto funciona. Um depoimento relata uma experiência verdadeira de alguém que utilizou o produto.",
+            "Prova social utiliza experiências e avaliações autênticas para ajudar outras pessoas a conhecer uma oferta.",
+            "A IA pode criar personagens e demonstrações ilustrativas. Ela não deve ser utilizada para inventar consumidores satisfeitos e apresentar suas experiências como reais."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a principal diferença entre uma demonstração e um depoimento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma demonstração sempre precisa utilizar inteligência artificial"
+                },
+                {
+                  "id": "b",
+                  "texto": "A demonstração apresenta o funcionamento, enquanto o depoimento relata uma experiência"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um depoimento não precisa apresentar informações verdadeiras"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Demonstrações mostram características e funcionamento. Depoimentos representam experiências de pessoas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Avaliações autênticas de consumidores podem funcionar como prova ___.",
+              "opcoes": [
+                "social",
+                "técnica",
+                "financeira"
+              ],
+              "resposta": "social",
+              "explicacao": "A prova social utiliza experiências de outras pessoas para contribuir com a avaliação de uma oferta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você ainda não utilizou um produto, mas foi contratado para produzir um vídeo sobre ele. Qual abordagem é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Afirmar que utiliza o produto diariamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Inventar uma transformação pessoal causada pelo produto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar suas características verificadas sem fingir uma experiência pessoal"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "É possível apresentar um produto sem inventar uma experiência de consumo que nunca aconteceu."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a produção de uma demonstração comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar o funcionamento real"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conhecer as características do produto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar o material produzido"
+                },
+                {
+                  "id": "d",
+                  "texto": "Escolher as funcionalidades que serão demonstradas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Conheça o produto, selecione os recursos relevantes, demonstre seu funcionamento e revise o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente solicita um vídeo com um avatar que afirma ter comprado e aprovado um produto. Essa experiência nunca aconteceu. Qual alternativa oferecer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um avatar fictício apresentando as características reais do produto"
+                },
+                {
+                  "id": "b",
+                  "texto": "O mesmo depoimento utilizando uma voz diferente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um depoimento falso sem identificar o personagem"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Um personagem fictício pode apresentar informações comerciais sem simular uma experiência verdadeira de consumidor."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma experiência apresentada como depoimento real precisa ser ___.",
+              "opcoes": [
+                "dramatizada",
+                "autêntica",
+                "anônima"
+              ],
+              "resposta": "autêntica",
+              "explicacao": "Um depoimento precisa representar uma experiência que realmente aconteceu."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Criando um conteúdo comercial no estilo UGC",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Converse com a proprietária de uma loja de acessórios e desenvolva uma proposta de conteúdo publicitário no estilo UGC.",
+              "personagem": "Interprete Camila, proprietária de uma loja de acessórios fictícia. Você deseja divulgar uma bolsa disponível em sua loja utilizando um vídeo vertical de aproximadamente 30 segundos. Possui fotografias próprias autorizadas e pode disponibilizar o produto para uma demonstração. A bolsa possui compartimentos internos e alça ajustável. Você deseja uma comunicação natural e objetiva. Ainda não possui depoimentos autorizados de consumidores. Não forneça preços, descontos ou características que não estejam descritas. Pergunte ao aluno como ele demonstraria o produto e como identificaria o conteúdo comercial. Caso ele sugira um depoimento inventado, questione a proposta. Após até oito mensagens do aluno, encerre e apresente um feedback curto com os acertos e os erros relevantes.",
+              "abertura": "Quero divulgar uma bolsa da minha loja com um vídeo mais natural, parecido com aqueles conteúdos que os criadores fazem mostrando produtos. Como você faria?",
+              "objetivo": "Desenvolver um roteiro comercial no estilo UGC que apresente características reais do produto, utilize materiais autorizados e mantenha transparência publicitária.",
+              "criterios": [
+                "Identificar o objetivo da divulgação",
+                "Compreender as características reais da bolsa",
+                "Investigar os materiais disponíveis",
+                "Propor uma abertura relevante",
+                "Demonstrar os compartimentos internos e a alça ajustável",
+                "Utilizar uma linguagem natural",
+                "Considerar o formato e a duração solicitados",
+                "Apresentar uma chamada para ação coerente",
+                "Prever a identificação adequada do conteúdo comercial",
+                "Perde pontos ao inventar depoimentos",
+                "Perde pontos ao afirmar experiências pessoais inexistentes",
+                "Perde pontos ao inventar preços ou promoções",
+                "Perde pontos ao utilizar materiais sem autorização"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Especialista em conteúdo autêntico",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual conteúdo apresenta uma abordagem comercial transparente no estilo UGC?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um ator afirma ser um cliente espontâneo mesmo tendo sido contratado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um criador contratado apresenta funcionalidades reais e identifica a publicidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um avatar relata resultados de uma experiência que nunca aconteceu"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma produção contratada pode utilizar linguagem natural, desde que não esconda sua finalidade comercial."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A utilização comercial de um vídeo produzido por terceiros exige verificar suas ___ de uso.",
+              "opcoes": [
+                "permissões",
+                "resoluções",
+                "visualizações"
+              ],
+              "resposta": "permissões",
+              "explicacao": "As permissões determinam se o material pode ser reutilizado naquela finalidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa não possui avaliações de clientes. Qual alternativa ajuda a demonstrar credibilidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Criar avaliações fictícias utilizando IA"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar avaliações de um concorrente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar uma demonstração verificável do produto"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Demonstrar o funcionamento real permite apresentar evidências sem inventar experiências."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a preparação de um vídeo comercial no estilo UGC.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Produzir as cenas planejadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar características e condições reais do produto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar e identificar adequadamente a publicidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Construir um roteiro baseado nas informações verificadas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "A comunicação deve partir de informações verificadas e passar por revisão antes da publicação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual recurso ajuda a apresentar uma bolsa de maneira útil para consumidores?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mostrar seu tamanho, compartimentos e possibilidades reais de utilização"
+                },
+                {
+                  "id": "b",
+                  "texto": "Apresentar somente animações que escondem suas características"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criar imagens de compartimentos que não existem"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma demonstração útil apresenta características que ajudam o consumidor a avaliar o produto."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma demonstração comercial deve representar o produto de maneira ___.",
+              "opcoes": [
+                "exagerada",
+                "fictícia",
+                "fiel"
+              ],
+              "resposta": "fiel",
+              "explicacao": "A representação precisa corresponder às características reais daquilo que está sendo oferecido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um criador apresenta uma opinião sobre um produto recebido gratuitamente de uma empresa. Qual informação merece atenção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A quantidade de efeitos utilizados no vídeo"
+                },
+                {
+                  "id": "b",
+                  "texto": "A transparência sobre a relação existente entre o criador e a empresa"
+                },
+                {
+                  "id": "c",
+                  "texto": "A possibilidade de apresentar o conteúdo como totalmente independente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A relação com a marca pode influenciar a avaliação do público e deve ser comunicada adequadamente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA criou uma imagem mais atraente de um produto, mas modificou suas características. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar porque o objetivo é vender"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar a imagem como comprovação das características reais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir a representação ou utilizar materiais fiéis ao produto"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Melhorar a apresentação não justifica representar características inexistentes."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a reutilização comercial de um depoimento verdadeiro.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Adaptar o material sem alterar seu significado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar um depoimento relevante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar o contexto e publicar conforme as permissões"
+                },
+                {
+                  "id": "d",
+                  "texto": "Obter as autorizações necessárias"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Selecione um depoimento autêntico, confirme as permissões e preserve seu significado durante a edição."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume uma produção responsável no estilo UGC?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Comunicação natural, demonstrações reais e transparência comercial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Simular consumidores satisfeitos para aumentar vendas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Esconder qualquer relação entre o criador e a empresa"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O conteúdo pode ser natural e persuasivo sem enganar o público sobre experiências ou relações comerciais."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Vendendo produção audiovisual como serviço",
+      "licoes": [
+        {
+          "nome": "Transformando habilidades em serviços",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Você pode oferecer serviços como criação de roteiros, edição de vídeos, animações, demonstrações de produtos e produção de criativos comerciais.",
+            "Defina exatamente o que será entregue. Informe quantidade de vídeos, duração aproximada, formatos, materiais necessários e revisões incluídas.",
+            "Um portfólio com projetos demonstrativos próprios pode ajudar potenciais clientes a avaliar suas habilidades, mesmo antes de suas primeiras contratações."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual serviço utiliza diretamente as habilidades desenvolvidas neste curso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Administração de sistemas bancários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Produção de vídeos comerciais para pequenos negócios"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gerenciamento de prontuários médicos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A produção de vídeos comerciais combina roteiro, geração de materiais, edição e comunicação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O conjunto de trabalhos utilizados para demonstrar suas habilidades é chamado de ___.",
+              "opcoes": [
+                "portfólio",
+                "funil",
+                "orçamento"
+              ],
+              "resposta": "portfólio",
+              "explicacao": "O portfólio reúne projetos que ajudam potenciais clientes a conhecer sua capacidade de produção."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual descrição apresenta um serviço com escopo mais claro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Criação de conteúdos profissionais sempre que necessário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Produção completa de qualquer material solicitado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Produção de três vídeos verticais de até 30 segundos, com roteiro, edição e uma rodada de revisões"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa descrição informa quantidade, formato, duração e condições de revisão."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de uma oferta de produção audiovisual.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir os materiais que serão entregues"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar suas habilidades e o público desejado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Preparar a apresentação comercial"
+                },
+                {
+                  "id": "d",
+                  "texto": "Estabelecer condições e limites do serviço"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Conheça suas capacidades, defina as entregas, estabeleça condições e apresente a oferta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria deseja divulgar seus sabores, mas não possui fotografias próprias. Como conduzir o projeto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Combinar a produção de fotografias autorizadas ou utilizar materiais claramente ilustrativos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar fotografias de concorrentes como se fossem da pizzaria"
+                },
+                {
+                  "id": "c",
+                  "texto": "Inventar produtos para completar o vídeo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A ausência de materiais precisa ser resolvida sem distorcer a representação dos produtos ou utilizar conteúdo sem autorização."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O ___ de um serviço estabelece aquilo que está incluído na entrega.",
+              "opcoes": [
+                "algoritmo",
+                "escopo",
+                "gancho"
+              ],
+              "resposta": "escopo",
+              "explicacao": "O escopo delimita as responsabilidades, funcionalidades e materiais combinados."
+            }
+          ]
+        },
+        {
+          "nome": "Calculando o preço de uma produção",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "O preço de uma produção pode considerar tempo de trabalho, custos de ferramentas, licenciamento, complexidade, revisões e margem desejada.",
+            "Em um exemplo fictício, uma produção utiliza R$ 30 em recursos e quatro horas de trabalho avaliadas em R$ 40 por hora. O custo considerado é de R$ 190.",
+            "Não confunda preço com lucro. O dinheiro recebido também precisa cobrir os custos e demais despesas relacionadas ao serviço."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em um exemplo fictício, você utiliza três horas de trabalho avaliadas em R$ 50 por hora e R$ 40 em ferramentas. Qual é o custo considerado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "R$ 150"
+                },
+                {
+                  "id": "b",
+                  "texto": "R$ 190"
+                },
+                {
+                  "id": "c",
+                  "texto": "R$ 200"
+                },
+                {
+                  "id": "d",
+                  "texto": "R$ 90"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Multiplique três horas por R$ 50 e acrescente R$ 40 em ferramentas. O resultado é R$ 190."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O valor recebido por uma produção precisa cobrir seus ___ antes de representar lucro.",
+              "opcoes": [
+                "seguidores",
+                "anúncios",
+                "custos"
+              ],
+              "resposta": "custos",
+              "explicacao": "O faturamento representa o valor recebido. O resultado econômico depende das despesas e dos custos considerados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um projeto fictício foi vendido por R$ 300 e possui custos totais de R$ 180. Qual é a diferença entre receita e custos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "R$ 120"
+                },
+                {
+                  "id": "b",
+                  "texto": "R$ 180"
+                },
+                {
+                  "id": "c",
+                  "texto": "R$ 300"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Subtraia R$ 180 de R$ 300. A diferença é R$ 120, considerando os custos apresentados."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a definição de um preço para um projeto audiovisual.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Estimar o tempo de produção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o preço considerando os custos e a margem desejada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conhecer o escopo solicitado"
+                },
+                {
+                  "id": "d",
+                  "texto": "Identificar os custos dos recursos necessários"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "d",
+                "b"
+              ],
+              "explicacao": "Conheça as entregas, estime o trabalho, identifique os custos e determine condições comerciais compatíveis."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente solicita cinco revisões adicionais além das condições combinadas. Qual atitude é profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Realizar qualquer quantidade de alterações sem avaliar os custos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cobrar um valor inesperado depois de concluir as alterações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar as condições acordadas e combinar previamente o trabalho adicional"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Alterações adicionais precisam ser discutidas com transparência antes de gerar novos compromissos ou cobranças."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O preço de um projeto deve considerar seu nível de ___.",
+              "opcoes": [
+                "complexidade",
+                "popularidade",
+                "visualizações"
+              ],
+              "resposta": "complexidade",
+              "explicacao": "Projetos mais complexos podem exigir recursos adicionais, conhecimento especializado e mais tempo de trabalho."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Vendendo um pacote de vídeos",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Simule uma conversa comercial com o proprietário de uma barbearia interessado em contratar produção de conteúdo. Descubra suas necessidades, defina o escopo e apresente uma proposta.",
+              "personagem": "Interprete Rafael, proprietário de uma barbearia fictícia. Você deseja produzir quatro vídeos verticais por mês para divulgar serviços, ambiente e agendamentos. Possui fotografias próprias e pode gravar pequenos vídeos do estabelecimento. Prefere receber materiais com roteiro, edição e legendas. Ainda não definiu um orçamento. Pergunte como funcionam as revisões, os prazos e a aprovação dos materiais. Você também deseja saber se o profissional garante novos clientes. Aceite uma explicação transparente de que resultados comerciais não podem ser garantidos. Para esta simulação, o aluno pode escolher valores hipotéticos, desde que explique os critérios utilizados. Não trate esses valores como referências reais de mercado. Não solicite pagamentos, dados bancários ou documentos reais. Após até oito mensagens do aluno, encerre e apresente um feedback explicando os acertos e os erros relevantes.",
+              "abertura": "Estou querendo postar vídeos mais profissionais da minha barbearia. Pensei em fazer quatro por mês. Como funcionaria seu serviço?",
+              "objetivo": "Conduzir uma negociação profissional e apresentar uma oferta de produção audiovisual com escopo, entregas, prazo, revisões e critérios de preço bem definidos.",
+              "criterios": [
+                "Identificar os objetivos da barbearia",
+                "Investigar o público e os materiais disponíveis",
+                "Definir a quantidade de vídeos",
+                "Especificar roteiro, edição e legendas",
+                "Combinar formatos e durações aproximadas",
+                "Apresentar prazos compatíveis com a capacidade de produção",
+                "Definir as revisões incluídas",
+                "Explicar os critérios de precificação",
+                "Diferenciar produção de conteúdo e gestão de anúncios",
+                "Não garantir resultados comerciais",
+                "Combinar uma etapa de aprovação antes da entrega final",
+                "Perde pontos ao prometer vendas ou crescimento garantido",
+                "Perde pontos ao apresentar cobranças ocultas",
+                "Perde pontos ao assumir entregas sem definir o escopo",
+                "Perde pontos ao pressionar pela contratação"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão final: Produtor de conteúdo profissional",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria solicita um vídeo para divulgar seu cardápio digital. Qual planejamento reúne as principais habilidades deste curso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Gerar imagens aleatórias e adicionar uma música popular"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir público, criar roteiro, produzir cenas, editar e revisar o material"
+                },
+                {
+                  "id": "c",
+                  "texto": "Publicar um anúncio antes de definir sua mensagem"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma produção completa reúne estratégia, roteiro, criação audiovisual, edição e controle de qualidade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O elemento inicial que desperta atenção e introduz o conteúdo é chamado de ___.",
+              "opcoes": [
+                "gancho",
+                "bitrate",
+                "contrato"
+              ],
+              "resposta": "gancho",
+              "explicacao": "O gancho apresenta um motivo relevante para o público continuar assistindo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um projeto fictício possui custos totais de R$ 240 e foi vendido por R$ 400. Qual é a diferença entre a receita e os custos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "R$ 240"
+                },
+                {
+                  "id": "b",
+                  "texto": "R$ 140"
+                },
+                {
+                  "id": "c",
+                  "texto": "R$ 160"
+                },
+                {
+                  "id": "d",
+                  "texto": "R$ 640"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Subtraia R$ 240 de R$ 400. A diferença é R$ 160, considerando os custos informados."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o fluxo de um projeto audiovisual, desde o entendimento do cliente até a entrega.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Produzir os materiais e realizar a edição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir objetivos, requisitos e público"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar o material e solicitar aprovação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Combinar escopo, prazo e condições comerciais"
+                },
+                {
+                  "id": "e",
+                  "texto": "Desenvolver o roteiro e o planejamento visual"
+                },
+                {
+                  "id": "f",
+                  "texto": "Entregar os arquivos finais conforme o acordo"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "e",
+                "a",
+                "c",
+                "f"
+              ],
+              "explicacao": "O projeto começa pelo entendimento da necessidade. Depois, estabeleça as condições, planeje, produza, revise e entregue."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente solicita um depoimento falso utilizando um avatar realista. Qual alternativa é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Oferecer uma demonstração verdadeira apresentada por um personagem fictício identificado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar o depoimento utilizando uma identidade desconhecida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar o depoimento como uma experiência anônima"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Personagens fictícios podem apresentar produtos, mas não devem fabricar experiências apresentadas como reais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um indicador que acompanha a permanência do público ao longo de um vídeo é a ___.",
+              "opcoes": [
+                "resolução",
+                "retenção",
+                "renderização"
+              ],
+              "resposta": "retenção",
+              "explicacao": "A retenção ajuda a identificar como o público permanece assistindo durante o conteúdo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um anúncio fictício recebeu 5000 impressões e 150 cliques. Qual foi seu CTR?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "15%"
+                },
+                {
+                  "id": "b",
+                  "texto": "30%"
+                },
+                {
+                  "id": "c",
+                  "texto": "0,3%"
+                },
+                {
+                  "id": "d",
+                  "texto": "3%"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "Divida 150 por 5000 e multiplique por 100. O resultado é 3%."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente contratou apenas a produção de quatro vídeos e pergunta por que você ainda não criou campanhas de anúncios. Como responder?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Iniciar campanhas utilizando recursos financeiros sem autorização"
+                },
+                {
+                  "id": "b",
+                  "texto": "Explicar a diferença entre produção audiovisual e gestão de anúncios, oferecendo um novo escopo se houver interesse"
+                },
+                {
+                  "id": "c",
+                  "texto": "Garantir que os vídeos terão resultados equivalentes aos de anúncios pagos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Produção audiovisual e gestão de campanhas são serviços diferentes. Novas responsabilidades precisam ser combinadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o controle de qualidade final de um vídeo comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Corrigir os problemas identificados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar novamente o arquivo exportado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comparar o projeto com o escopo e as informações fornecidas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar imagem, áudio, legendas e permissões"
+                },
+                {
+                  "id": "e",
+                  "texto": "Solicitar aprovação e realizar a entrega combinada"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b",
+                "e"
+              ],
+              "explicacao": "O controle de qualidade verifica requisitos, precisão, apresentação e funcionamento antes da entrega definitiva."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você concluiu o curso de Vídeo e Conteúdo com IA. Qual princípio deve orientar seus próximos projetos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Produzir conteúdo automaticamente sem revisar os resultados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Priorizar promessas chamativas e garantir vendas aos clientes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar estratégia, criatividade, inteligência artificial, qualidade técnica e responsabilidade comercial"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Parabéns! Você concluiu a trilha de Vídeo e Conteúdo com IA da Lábia. O Papo tem uma última missão: transforme suas ideias em produções originais, desenvolva seu portfólio e continue aprimorando suas habilidades. A IA é sua ferramenta, mas a qualidade do trabalho depende das suas decisões."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

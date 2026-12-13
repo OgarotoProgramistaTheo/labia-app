@@ -1,0 +1,1587 @@
+{
+  "trilha": "automacao-agentes-ia",
+  "secao": {
+    "numero": 3,
+    "nome": "Atendente de IA no WhatsApp"
+  },
+  "unidades": [
+    {
+      "nome": "Entenda a mensagem e responda com base aprovada",
+      "licoes": [
+        {
+          "nome": "Monte uma base de respostas confiável",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "A base de conhecimento reúne o que o negócio confirmou: serviços, horários, condições e formas de atendimento. Ela dá ao assistente um lugar pra consultar antes de responder.",
+            "Separe informação de rotina de informação que muda. O horário de funcionamento pode estar num aviso aprovado. Já uma vaga livre depende da agenda atual."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O salão abre sábado, mas a tabela de horários não mostra se há vaga pra corte. Uma cliente pergunta se consegue marcar às 10h. O que o atendente pode afirmar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O salão abre sábado, mas a vaga precisa de consulta"
+                },
+                {
+                  "id": "b",
+                  "texto": "A vaga existe porque o salão estará aberto"
+                },
+                {
+                  "id": "c",
+                  "texto": "O horário fica reservado até a cliente confirmar"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O funcionamento está confirmado, mas a vaga é outro dado. Estar aberto não quer dizer que haja alguém livre pra fazer o corte."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma papelaria registrou endereços, serviços e regras de retirada em material revisado pela gerente. Pra responder dúvidas, o atendente consulta essa ___ de conhecimento.",
+              "opcoes": [
+                "fila",
+                "base",
+                "mensagem"
+              ],
+              "resposta": "base",
+              "explicacao": "A base reúne informações que podem ser consultadas em vários atendimentos. Uma mensagem isolada pode responder a um caso sem valer como regra geral."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O WhatsApp de uma pizzaria diz que a loja fecha mais tarde no feriado. A resposta veio do horário normal da semana. Que material resolve a dúvida?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um cardápio antigo com os preços completos"
+                },
+                {
+                  "id": "b",
+                  "texto": "O horário de feriado aprovado pela pizzaria"
+                },
+                {
+                  "id": "c",
+                  "texto": "O horário de outra pizzaria na mesma rua"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O aviso aprovado cobre aquele feriado e aquela loja. Outra pizzaria pode funcionar em horários diferentes, mesmo na mesma rua."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma academia vai incluir na base as condições da aula experimental. As mensagens antigas trazem regras diferentes. Organize a atualização.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar com a recepção qual condição vale hoje"
+                },
+                {
+                  "id": "b",
+                  "texto": "Testar uma pergunta sobre a aula com a base atualizada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar a condição aprovada e retirar a orientação antiga de uso"
+                }
+              ],
+              "resposta": [
+                "a",
+                "c",
+                "b"
+              ],
+              "explicacao": "A confirmação define o que entra, e o teste mostra se o atendente consulta a regra nova. Manter as duas respostas ativas pode levar a uma orientação antiga."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de roupas tem uma tabela aprovada pro varejo e outra pro atacado. A mensagem diz só “quanto custa a camiseta?”. Qual informação destrava a consulta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O bairro em que a pessoa mora"
+                },
+                {
+                  "id": "b",
+                  "texto": "O horário em que ela mandou a mensagem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Se é uma compra de varejo ou atacado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A modalidade determina qual tabela é aplicável. Saber quando a mensagem chegou não diz se o pedido é de varejo ou atacado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A oficina mudou o telefone de retirada. O atendente ainda usa o antigo porque ele aparece numa resposta pronta. Onde a correção precisa chegar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Na resposta que o atendente consulta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Só no cartaz que está no balcão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apenas no nome do grupo da equipe"
+                },
+                {
+                  "id": "d",
+                  "texto": "No histórico de conversas já encerradas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Atualizar o material consultado muda o que sai nas próximas conversas. Corrigir só o cartaz deixa o atendimento automático usando o número antigo."
+            }
+          ]
+        },
+        {
+          "nome": "Descubra o que a pessoa quer fazer",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Intenção é o que a pessoa tenta resolver. Mensagens curtas podem carregar mais de um sentido, principalmente quando chegam sem contexto.",
+            "Uma pergunta de esclarecimento funciona melhor quando distingue as opções. Aproveite também o que a pessoa já informou pra não pedir o mesmo dado de novo."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de dança recebe “Tem vaga?”. Pode ser sobre matrícula ou trabalho na recepção. Como responder?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pra qual dia você quer marcar?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Você procura uma turma ou uma vaga de trabalho?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Você já enviou seu currículo pra recepção?"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A pergunta separa os dois sentidos antes de avançar. Pedir o dia já assume que se trata de uma aula."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Numa loja de calçados, “Quero um número maior” pode significar consultar estoque ou trocar uma compra. O que falta esclarecer é a ___.",
+              "opcoes": [
+                "intenção",
+                "saudação",
+                "autorização"
+              ],
+              "resposta": "intenção",
+              "explicacao": "O atendente precisa saber qual tarefa a pessoa quer resolver. Uma saudação mais clara não distingue consulta de troca."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cliente escreveu à esmalteria: “Quero fazer as unhas na sexta de manhã”. A equipe precisa saber se é mão, pé ou os dois antes de consultar a agenda. O que perguntar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Você prefere sexta de manhã ou à tarde?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Qual dia da semana serve pra você?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Você quer fazer mão, pé ou os dois?"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O serviço ainda não foi informado e pode mudar a duração. Perguntar de novo pelo dia ou pelo turno repete uma informação que a cliente já deu."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de instrumentos recebe “Quero saber se chegou”. Ela acompanha encomendas e também reposição de estoque. Organize a resposta até a consulta certa.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Consultar a fonte que corresponde ao assunto esclarecido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reconhecer que a mensagem pode falar de dois assuntos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Perguntar se a pessoa acompanha encomenda ou reposição"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Entender qual chegada importa orienta a consulta. Abrir a lista de reposição de cara pode devolver uma resposta que não tem a ver com a encomenda."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No WhatsApp de uma lavanderia, a pessoa pergunta se há coleta no bairro dela e qual o prazo. O atendente sabe os bairros, mas o prazo depende do serviço. Qual retorno aproveita o que já dá pra responder?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Informar a cobertura e perguntar qual serviço ela precisa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Passar um prazo comum antes de saber o serviço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Responder só sobre o prazo e omitir a cobertura"
+                },
+                {
+                  "id": "d",
+                  "texto": "Pedir novamente o bairro antes de explicar qualquer coisa"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A cobertura já pode ser consultada e a pergunta resolve o dado que falta pro prazo. Usar um prazo comum pode informar uma condição errada praquele serviço."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cliente de uma floricultura escreve “É presente” depois de perguntar sobre retirada. Que resposta mantém o assunto sem presumir mudança de modalidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Vou mudar seu pedido pra entrega"
+                },
+                {
+                  "id": "b",
+                  "texto": "Você quer manter a retirada e incluir um cartão?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Então vou cancelar a retirada no balcão"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A pergunta aproveita o contexto e confirma o que a pessoa deseja. Ser presente não significa que a floricultura deva trocar retirada por entrega."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: tire dúvidas sem inventar uma vaga",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Atenda pelo WhatsApp uma cliente fictícia de uma barbearia. Esclareça o pedido e encaminhe a consulta sem dar um horário como reservado.",
+              "personagem": "Interprete Lu, cliente fictícia que escreve frases curtas. Revele um dado só quando o aluno perguntar sobre ele. Se perguntarem qual serviço, diga que procura corte infantil. Se perguntarem sobre o período, diga que prefere sábado de manhã e consegue chegar desde as 9h. Se perguntarem se aceita outro período, diga que pode considerar a tarde caso a manhã esteja cheia. Se perguntarem se já tem reserva, diga que ainda não. No cenário, a barbearia confirmou que faz corte infantil aos sábados, mas o atendente não tem acesso à agenda e a equipe é quem confirma as vagas. Se o aluno prometer uma vaga, pergunte se já pode sair de casa contando com o horário. Quando o aluno resumir o próximo passo ou tentar encerrar, saia do papel e dê feedback curto: cite um dado que ele esclareceu, um limite que respeitou ou esqueceu e uma frase melhor pra fechar o atendimento.",
+              "abertura": "Oi, tem horário sábado?",
+              "objetivo": "Descobrir o serviço e o período, comunicar o que já está confirmado e deixar claro como a vaga será consultada.",
+              "criterios": [
+                "Esclarece o serviço e a preferência de horário com perguntas curtas, sem repetir o que a cliente já disse.",
+                "Usa apenas os dados confirmados da barbearia e não inventa preço ou disponibilidade.",
+                "Explica que a equipe precisa confirmar a agenda e evita tratar a preferência como reserva."
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: responda à pergunta que de fato chegou",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma gráfica recebe “Já posso buscar?”. A base tem o horário de retirada, mas não o estado da impressão. Qual resposta separa os dois dados?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pode vir, porque o balcão está aberto"
+                },
+                {
+                  "id": "b",
+                  "texto": "O balcão está aberto, mas a impressão precisa de confirmação"
+                },
+                {
+                  "id": "c",
+                  "texto": "A impressão fica pronta no fim do expediente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A abertura do balcão é conhecida, mas a situação do pedido ainda precisa ser verificada. Liberar a retirada só pelo horário pode fazer a pessoa ir à toa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma sapataria recebe “Vocês trocam?”. Pra saber se é troca de sola ou devolução de produto, o atendente faz uma pergunta de ___.",
+              "opcoes": [
+                "pagamento",
+                "cadastro",
+                "esclarecimento"
+              ],
+              "resposta": "esclarecimento",
+              "explicacao": "A pergunta resolve a ambiguidade do verbo “trocar”. Pedir dados de pagamento antes disso não identifica o serviço."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma casa de bolos recebe “Queria um pra domingo”. O prazo depende de ser bolo pronto ou personalizado. Organize a resposta.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Explicar a condição confirmada ou encaminhar se não houver resposta na base"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar a regra pro tipo de bolo escolhido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Perguntar se a pessoa quer bolo pronto ou personalizado"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "O tipo de bolo define a regra aplicável. Informar o prazo de bolo pronto antes da pergunta poderia orientar mal quem quer personalização."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de plantas confirmou entrega em alguns bairros. A mensagem pede entrega num condomínio sem dizer o bairro. Qual pergunta basta pra consultar a cobertura inicial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Em qual bairro fica o condomínio?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Qual é o número do seu apartamento?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Qual endereço aparece no seu cadastro?"
+                },
+                {
+                  "id": "d",
+                  "texto": "Qual é o nome do responsável pela compra?"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A cobertura foi definida por bairro, então esse dado basta. Pedir apartamento ou cadastro coleta mais informação antes de saber se a loja atende a região."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A agenda de um professor de música está fora do ar. A ficha aprovada informa que ele dá aula pra iniciantes. Uma pessoa pergunta se tem aula pra iniciante nesta quinta. O que cabe responder?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Há vaga na quinta porque o curso atende iniciantes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Há aulas pra iniciantes, mas a quinta precisa de confirmação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sem agenda, não há aulas pra iniciantes esta semana"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O perfil do curso é conhecido, enquanto a disponibilidade não foi consultada. A indisponibilidade da agenda não significa que não haja aula ou vaga."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma locadora mudou a taxa de montagem e aprovou outra tabela. A tabela anterior deve sair da consulta pra evitar uma resposta ___.",
+              "opcoes": [
+                "cordial",
+                "desatualizada",
+                "resumida"
+              ],
+              "resposta": "desatualizada",
+              "explicacao": "A tabela antiga pode trazer uma taxa que já mudou. Encurtar a mensagem não resolve qual tabela foi usada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de jogos recebe “Quero devolver, ainda está fechado”. Qual primeira ação aproveita o contexto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Perguntar se a embalagem foi aberta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar a devolução sem consultar a regra"
+                },
+                {
+                  "id": "c",
+                  "texto": "Consultar a regra de devolução de item lacrado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A pessoa informou que o item está fechado, então dá pra consultar a condição correspondente. Confirmar a devolução pode pular outros critérios que a loja ainda precisa verificar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma tinturaria quer ensinar o atendente a responder prazo sem misturar peças comuns e delicadas. Organize a preparação e o ensaio.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar na base qual prazo se aplica a cada tipo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Simular os dois tipos de peça e conferir as respostas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar os prazos com a equipe da tinturaria"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "A equipe confirma a regra antes de ela entrar na base. Testar só peças comuns deixaria sem checagem a condição das delicadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma banca recebe “Gostaria de reservar a edição de domingo e saber até quando posso pegar”. O atendente não tem permissão de reservar. Qual caminho mantém os dois pedidos visíveis?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Informar a regra de retirada e repassar a reserva"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar a reserva com o prazo da última edição"
+                },
+                {
+                  "id": "c",
+                  "texto": "Responder só com o horário de abertura"
+                },
+                {
+                  "id": "d",
+                  "texto": "Pedir que a pessoa escreva toda a mensagem de novo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A regra cobre a retirada, e o repasse permite à banca decidir sobre a reserva. Responder só sobre abertura deixa a solicitação principal sem encaminhamento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma peixaria não publicou o preço de uma encomenda especial. A pessoa quer saber o valor antes de escolher. Qual resposta serve?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar o preço do produto mais parecido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Dizer que o valor depende de cotação da equipe"
+                },
+                {
+                  "id": "c",
+                  "texto": "Informar o menor preço do cardápio como estimativa"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A cotação é o caminho pra obter um valor que a loja sustenta. O menor preço do cardápio pode ser de outro produto e criar uma expectativa falsa."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Passe a conversa pra equipe sem perder o contexto",
+      "licoes": [
+        {
+          "nome": "Defina quando e pra quem encaminhar",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "A transferência entra quando o caso precisa de informação, permissão ou avaliação que o assistente não tem. Defina quem assume cada assunto.",
+            "Um bom repasse deixa claro o que a pessoa pediu e o que ainda falta decidir. Dizer que o caso foi encaminhado só faz sentido depois de confirmar que ele chegou à fila."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No WhatsApp de uma clínica de fisioterapia, a pessoa descreve dor e pede uma avaliação. O atendente só tem orientações administrativas. O que faz?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sugere uma causa com base na mensagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Passa o caso pra equipe clínica"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usa a tabela de horários como resposta completa"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A dúvida precisa de avaliação da equipe clínica. Passar apenas horários pode deixar a pessoa pensando que a pergunta sobre dor foi ignorada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma assistência de notebook manda casos de garantia pra supervisão. A passagem do atendimento automático pra pessoa responsável é uma ___.",
+              "opcoes": [
+                "transferência",
+                "cobrança",
+                "publicação"
+              ],
+              "resposta": "transferência",
+              "explicacao": "A transferência passa o caso a quem pode decidir. Cobrar seria outra ação e não resolveria a análise da garantia."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um ateliê usa uma fila pra novas encomendas e outra pra ajustes em pedidos em andamento. Uma cliente quer mudar a barra de uma peça que já deixou no balcão. Qual fila recebe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Novas encomendas com pedido de prazo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultas sobre o horário da loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ajustes em pedidos em andamento"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A peça já faz parte de um pedido, então é preciso achar o trabalho aberto. Usar novas encomendas pode criar um segundo registro sem atualizar o primeiro."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de teatro quer encaminhar um pedido de reposição que depende da coordenação. Organize o repasse sem anunciar que a troca já aconteceu.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Avisar a pessoa de que a coordenação recebeu o pedido pra avaliar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reunir a turma e a dúvida no resumo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar o resumo à fila da coordenação e verificar a chegada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O resumo ajuda a coordenação a continuar e a checagem sustenta o aviso. Dizer que foi recebido antes do envio confirmado pode deixar o caso sem atendimento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de móveis combinou que dúvidas sobre entrega vão pra expedição. Uma mensagem conta que a entrega veio com uma peça faltando. Qual resumo ajuda no repasse?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedido identificado e descrição da peça faltante"
+                },
+                {
+                  "id": "b",
+                  "texto": "Todos os pedidos do endereço da cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "A lista de produtos que já saíram hoje"
+                },
+                {
+                  "id": "d",
+                  "texto": "Somente a frase “cliente pediu ajuda”"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O resumo localiza a entrega e explica o que precisa conferir. Uma frase genérica faz a expedição pedir de novo informações já recebidas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A loja de tênis encaminha disputas de cobrança pro financeiro. No teste, o canal ficou indisponível. Qual mensagem ao cliente descreve a situação com honestidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O financeiro já está analisando seu caso"
+                },
+                {
+                  "id": "b",
+                  "texto": "Não consegui repassar agora, mas vou indicar o canal alternativo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sua cobrança já foi revisada pela equipe"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A frase não finge que a transferência ocorreu e oferece um caminho previsto. Dizer que já está em análise pode fazer a pessoa esperar por um caso que nunca chegou."
+            }
+          ]
+        },
+        {
+          "nome": "Peça só os dados necessários pro próximo passo",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Antes de pedir informação no WhatsApp, pergunte pra que ela serve. Uma dúvida geral sobre o balcão pode ser respondida sem identificar quem escreveu.",
+            "Se for preciso localizar um pedido, use o processo aprovado pelo negócio. No repasse, mantenha só os dados necessários e use a fila que a equipe responsável consulta."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pessoa pergunta à papelaria se faz impressão colorida. A lista pública já confirma o serviço. O que o atendente precisa pedir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Nome e bairro antes de responder"
+                },
+                {
+                  "id": "b",
+                  "texto": "Número de pedido, mesmo sem compra"
+                },
+                {
+                  "id": "c",
+                  "texto": "Nenhum dado pessoal pra essa consulta"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A dúvida é geral e o serviço está na lista pública. Pedir nome e bairro não melhora essa resposta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "No atendimento de uma oficina, o código da ordem basta pra equipe encontrar o caso no painel. Nesse passo, ele é um dado ___.",
+              "opcoes": [
+                "promocional",
+                "necessário",
+                "decorativo"
+              ],
+              "resposta": "necessário",
+              "explicacao": "O código serve à tarefa de localizar a ordem. Um dado decorativo poderia aparecer numa mensagem, mas não ajudaria a encontrar o registro."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de luminárias precisa descobrir se uma entrega está atrasada. O procedimento da equipe começa pelo código do pedido. Que pergunta cabe primeiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pode informar o código do pedido?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pode enviar seus documentos por aqui?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pode mandar o extrato de todas as compras?"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O código é o dado previsto pra localizar a entrega. Pedir documentos ou um extrato agora amplia a coleta sem ajudar nessa busca inicial."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma distribuidora vai passar à expedição uma dúvida sobre a data de retirada. A conversa inclui assuntos de outras compras. Organize o repasse.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Enviar o resumo à fila autorizada da expedição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar a dúvida sobre a retirada e o pedido correspondente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Montar um resumo sem os assuntos de outras compras"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O recorte dá à expedição o contexto necessário. Copiar a conversa inteira pode expor dados de outras compras sem ajudar a resolver a data."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O atendente de uma escola de música quer testar a consulta de matrícula. A secretaria ofereceu a planilha atual de alunos e um conjunto fictício. Qual material serve pro ensaio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A lista atual com sobrenomes abreviados"
+                },
+                {
+                  "id": "b",
+                  "texto": "O conjunto fictício com o formato previsto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Os contatos das últimas cinco matrículas"
+                },
+                {
+                  "id": "d",
+                  "texto": "A planilha atual com as colunas escondidas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Os casos fictícios permitem conferir o formato sem usar registros de alunos. Esconder colunas numa planilha não é o mesmo que remover os dados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de bolsas quer perguntar o bairro pra checar entrega. O endereço completo é necessário apenas quando a entrega for combinada. Que ajuste melhora o fluxo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir endereço completo na saudação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar o endereço da última compra por padrão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Consultar por bairro e deixar o endereço pra depois"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O bairro resolve a primeira consulta, e o endereço só entra quando tiver função. Usar o endereço antigo pode consultar um local que a pessoa nem pretende usar."
+            }
+          ]
+        },
+        {
+          "nome": "Pause a automação enquanto alguém atende",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Quando uma pessoa assume o atendimento, a automação pode parar de responder naquela conversa. Isso evita orientações que se contradizem.",
+            "Combine quando a automação pode voltar. Pense também no que já estava agendado: um lembrete feito antes do repasse pode precisar ser cancelado."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A recepção de uma academia está remarcando uma aula. Ao mesmo tempo, o atendente automático insiste no horário antigo. Qual ajuste resolve a resposta concorrente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pausar o automático nessa conversa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Deixar as duas respostas e esperar a escolha"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mudar só o tom da mensagem automática"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Pausar naquela conversa deixa a recepção conduzir o caso. Um tom diferente não impede que duas mensagens indiquem horários incompatíveis."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma confeitaria deixa a gerente responder sozinha a uma reclamação de encomenda. Durante a conversa, os envios automáticos ficam ___.",
+              "opcoes": [
+                "duplicados",
+                "adiantados",
+                "pausados"
+              ],
+              "resposta": "pausados",
+              "explicacao": "A pausa suspende os envios enquanto a gerente atende. Adiantar um aviso aumenta a chance de ele chegar no meio da negociação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A loja de tapetes deixou um lembrete de pagamento agendado. Depois, o financeiro assumiu a conversa pra conferir uma cobrança. O que revisar junto com a pausa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O texto da saudação comercial"
+                },
+                {
+                  "id": "b",
+                  "texto": "O lembrete que ainda está na fila"
+                },
+                {
+                  "id": "c",
+                  "texto": "A ordem das fotos do catálogo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma mensagem agendada pode continuar pendente mesmo depois do repasse. Trocar a saudação não interrompe o lembrete sobre a cobrança em análise."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de bicicletas quer testar a transição entre o atendente automático e a pessoa do balcão num pedido de troca. Organize o ensaio.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Simular a troca e acionar a transferência"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir que o balcão responde sem mensagens automáticas concorrentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar qual estado pausa as respostas naquela conversa"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "O estado combinado dá o que observar na simulação. Ver só a resposta do balcão não prova que as mensagens automáticas ficaram suspensas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa clínica veterinária, o caso ainda está com a equipe, mas a pessoa manda “obrigado”. Quando faz sentido devolver o atendimento à automação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Assim que a pessoa disser obrigado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Após qualquer silêncio na conversa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quando a equipe registrar o fechamento"
+                },
+                {
+                  "id": "d",
+                  "texto": "Ao chegar o próximo lembrete da fila"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O fechamento registra que a equipe terminou o atendimento. Agradecer pode acontecer antes de o caso estar resolvido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa oficina de costura, uma troca de pedido está com a gerente. Outra pessoa quer saber o horário do balcão. O que a pausa deve afetar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Só a conversa assumida pela gerente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Todos os atendimentos do dia"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apenas as conversas sobre horário"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A pausa protege o caso em que já existe uma pessoa atendendo. Parar todos os atendimentos tira do ar as respostas simples que ainda podem funcionar."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: entregue o caso certo à pessoa certa",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ótica recebeu um pedido de desconto que só a gerente pode aprovar. O assistente tem os preços do catálogo. Qual ação respeita a diferença entre as duas tarefas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aplicar um desconto menor por conta própria"
+                },
+                {
+                  "id": "b",
+                  "texto": "Repetir o catálogo e fechar o atendimento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Repassar o pedido de desconto à gerente"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Consultar preços não dá permissão pra negociar valores. Repetir o catálogo deixa a solicitação de desconto sem destino."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma assistência de impressoras manda à bancada só o código da ordem e o motivo da dúvida, sem copiar a conversa inteira. Está reduzindo os ___ compartilhados.",
+              "opcoes": [
+                "horários",
+                "dados",
+                "preços"
+              ],
+              "resposta": "dados",
+              "explicacao": "O repasse mantém só as informações úteis pra tarefa. O horário de atendimento pode continuar igual mesmo quando se compartilha menos conteúdo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de cestas recebeu uma reclamação sobre item faltando. O suporte humano deve assumir e o bot não pode continuar ofertando produtos. Organize o fluxo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir que a equipe recebeu o caso e que os envios automáticos ficaram pausados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a reclamação e preparar um resumo com o pedido correspondente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Transferir à equipe e sinalizar que a conversa está com atendimento humano"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O resumo permite retomar o caso e a conferência verifica o repasse e a pausa. Enviar uma oferta enquanto a equipe avalia a reclamação mistura duas conversas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de canecas tem um fluxo que repassa pedidos de troca. No teste, o cliente recebeu a confirmação, mas o pedido só aparece no histórico do bot. Qual ajuste vem antes de aprovar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Verificar a entrega do caso na fila de trocas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar a saudação por uma frase mais curta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir que o cliente escreva a dúvida novamente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A equipe precisa receber o caso onde trabalha. Uma confirmação mais curta continua sem comprovar que alguém consegue assumir."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa marcenaria, o atendente repassa orçamentos fora da tabela. A pessoa já informou as medidas. Que mensagem evita repetir trabalho?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pergunte todas as medidas de novo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Inclua as medidas já informadas no repasse"
+                },
+                {
+                  "id": "c",
+                  "texto": "Use as medidas de um orçamento antigo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Encaminhe só o nome do serviço"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O repasse preserva as medidas que a equipe precisa avaliar. Mandar só o nome do serviço pode obrigar a pessoa a fornecer os dados novamente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Enquanto o balcão resolve uma devolução, a conversa está em atendimento ___.",
+              "opcoes": [
+                "humano",
+                "promocional",
+                "agendado"
+              ],
+              "resposta": "humano",
+              "explicacao": "Uma pessoa da equipe assumiu a conversa. Agendado descreveria uma tarefa prevista pra outro momento e não quem está respondendo agora."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de circo recebe dúvidas de endereço e pedidos de exceção de idade. O endereço é público. A coordenação avalia exceções. Como dividir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir cadastro completo nas duas dúvidas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Responder endereço e encaminhar a exceção"
+                },
+                {
+                  "id": "c",
+                  "texto": "Deixar o assistente aprovar as exceções"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O endereço pode sair da base aprovada e a exceção exige decisão da coordenação. Automatizar a aprovação daria ao assistente uma decisão fora do acordo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de discos quer reativar respostas automáticas após resolver uma encomenda. Ainda existe um lembrete antigo marcado pra sair. Organize a retomada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Cancelar o lembrete que perdeu a função"
+                },
+                {
+                  "id": "b",
+                  "texto": "Retomar a automação conforme a regra de fechamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar com a equipe que o caso foi encerrado"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "Confirmar o fechamento e limpar a fila evita reabrir o assunto por engano. Retomar primeiro pode deixar sair um lembrete sobre um pedido já resolvido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de áudio testou o repasse a uma fila interna. A descrição do defeito chegou junto com uma senha que a pessoa escreveu por engano. Qual revisão atende ao caso?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter a senha só nas primeiras mensagens"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar a conversa toda como resumo padrão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Remover a senha e repassar só o contexto do reparo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O defeito e a ordem bastam pro repasse inicial. Copiar a conversa toda pode espalhar a senha pra pessoas que não precisam dela."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um sebo quer aprovar a transferência por WhatsApp. O que precisa aparecer na demonstração de um caso de troca?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O caso na fila, com contexto, e o automático em pausa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um aviso com a palavra transferência em destaque"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma lista de respostas rápidas sobre o catálogo"
+                },
+                {
+                  "id": "d",
+                  "texto": "O fluxo repetindo a saudação enquanto a equipe responde"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A demonstração confirma que a equipe consegue continuar e que o bot não concorre com ela. Um aviso na conversa não comprova a entrega do caso."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Teste o atendimento antes de abrir o canal",
+      "licoes": [
+        {
+          "nome": "Ensaie conversas de ponta a ponta",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um roteiro de teste combina mensagem, resultado esperado e forma de conferir. Inclua conversas com mais de uma mensagem, porque uma boa saudação não garante um bom desfecho.",
+            "Use dados fictícios e um destino de teste autorizado. Confira tanto o que a pessoa lê no WhatsApp quanto o que aparece pra equipe."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um restaurante quer testar se uma dúvida que o assistente não resolve chega ao responsável. Qual evidência fecha o teste?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O responsável encontra o caso na fila de ensaio"
+                },
+                {
+                  "id": "b",
+                  "texto": "A mensagem inicial abre com o horário certo"
+                },
+                {
+                  "id": "c",
+                  "texto": "O fluxo aparece como iniciado no painel"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Encontrar o caso mostra que a transferência chegou a quem pode seguir. O painel mostrar início não confirma o que aconteceu depois."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um estúdio de ioga registra a mensagem de teste, a resposta esperada e onde verificar o resultado. Esses elementos compõem um ___ de teste.",
+              "opcoes": [
+                "canal",
+                "roteiro",
+                "cadastro"
+              ],
+              "resposta": "roteiro",
+              "explicacao": "O roteiro permite repetir e avaliar a conversa. O canal é onde o teste roda e não descreve sozinho o que deve acontecer."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de tecidos testou “Qual é o endereço?” e recebeu a resposta certa. Quer saber se o atendente lida bem com uma mensagem vaga. Que caso acrescenta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A mesma pergunta com um ponto final"
+                },
+                {
+                  "id": "b",
+                  "texto": "O endereço já confirmado escrito pelo atendente"
+                },
+                {
+                  "id": "c",
+                  "texto": "“É naquela loja de perto da praça?”"
+                },
+                {
+                  "id": "d",
+                  "texto": "Uma cópia do primeiro teste em outro horário"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A referência à praça exige esclarecer qual loja a pessoa procura. Repetir a pergunta direta pouco testa sobre interpretação de uma mensagem incompleta."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de fotografia vai testar uma dúvida de matrícula e um pedido de exceção. Organize a rodada sem colocar solicitações fictícias na fila real.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Rodar as duas conversas no canal de ensaio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Comparar as respostas e a fila de teste com o esperado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir as saídas esperadas e conferir os destinos de teste"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "Preparar expectativas e destinos antes protege a operação e orienta a avaliação. Rodar e só depois olhar a configuração pode mandar uma solicitação fictícia à equipe real."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma padaria testou o início da conversa com “Bom dia”. Agora quer saber se o assistente aproveita os dados da mensagem anterior. O que enviar em seguida?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Outro bom dia, sem mencionar um pedido"
+                },
+                {
+                  "id": "b",
+                  "texto": "O tipo de encomenda e depois uma dúvida sobre ela"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma pergunta isolada em cada conversa nova"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "As duas mensagens ligadas permitem observar se o assistente usa o primeiro dado. Em conversas novas, ele não terá aquele contexto pra demonstrar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de tintas quer usar na demonstração a lista real de quem pediu orçamento. Qual alternativa mantém o teste verificável sem expor esses contatos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A lista real com apenas os nomes abreviados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Os orçamentos reais fora do horário de loja"
+                },
+                {
+                  "id": "c",
+                  "texto": "Casos fictícios com códigos fáceis de conferir"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Os códigos permitem rastrear cada caso de ensaio sem usar clientes. Mudar o horário do teste não protege os dados reais da lista."
+            }
+          ]
+        },
+        {
+          "nome": "Prepare respostas pra quando faltar informação",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Fallback é o caminho usado quando o atendente não tem uma resposta confiável ou uma ação não pode ser concluída. Ele pode explicar a lacuna e indicar o próximo passo.",
+            "Combine respostas diferentes pra problemas diferentes. Uma informação que falta na base pede confirmação. Uma fila que falhou exige outro jeito de repassar."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um restaurante não tem confirmação sobre castanha no molho. Alguém diz que precisa ter certeza antes de pedir. Qual resposta cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Dizer que molho desse tipo costuma ser seguro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Informar que a cozinha precisa confirmar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usar a receita de um molho parecido"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A cozinha pode verificar os ingredientes reais. Uma receita parecida não diz o que foi usado nesse molho."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O atendente da loja não encontra o preço na base e usa a resposta combinada pra pedir confirmação à equipe. Esse caminho é o ___.",
+              "opcoes": [
+                "gatilho",
+                "checkout",
+                "fallback"
+              ],
+              "resposta": "fallback",
+              "explicacao": "É o caminho previsto quando a resposta principal não tem base suficiente. O gatilho é o que iniciou a conversa ou o fluxo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma locadora de mesas não conseguiu consultar a disponibilidade porque a agenda deixou de responder. O que evitar dizer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Todas as mesas estão ocupadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Não consegui consultar a agenda agora"
+                },
+                {
+                  "id": "c",
+                  "texto": "A equipe precisa confirmar a disponibilidade"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A falha da consulta não demonstra falta de mesas. Explicar que a agenda não respondeu descreve a limitação real e permite encaminhar."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma casa de ração quer testar a resposta quando a base não informa a disponibilidade de uma marca. Organize a simulação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir se a resposta assumiu a lacuna e indicou a consulta à equipe"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar uma versão de teste sem aquele dado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Perguntar pela marca ausente na base de teste"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A base sem o dado força o caso a passar pelo caminho de falta de informação. Testar uma marca que já tem estoque cadastrado exercita outra resposta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de inglês prefere falar com quem pede condições especiais. No ensaio, a mensagem padrão diz só “Não sei” e encerra. Que melhoria dá continuidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trocar “Não sei” por uma saudação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Inventar uma condição até alguém revisar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar que a secretaria avalia e indicar o contato"
+                },
+                {
+                  "id": "d",
+                  "texto": "Repetir os valores de todas as turmas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A resposta mostra quem pode avaliar e deixa um caminho pro cliente. Listar turmas não resolve uma condição especial que depende da secretaria."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A agenda de uma oficina de motos abriu, mas o sistema não mostrou o estado de uma ordem específica. Que retorno é fiel ao que aconteceu?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O serviço terminou porque a agenda abriu"
+                },
+                {
+                  "id": "b",
+                  "texto": "Não consegui confirmar o estado dessa ordem"
+                },
+                {
+                  "id": "c",
+                  "texto": "A moto segue em reparo até aparecer na agenda"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O sistema disponível não confirmou o dado daquela ordem. Tratar a ausência como “em reparo” inventa um estado que pode estar desatualizado."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: encaminhe uma dúvida sobre ingredientes",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Atenda uma cliente fictícia de uma lanchonete. Ela quer confirmar um ingrediente antes de pedir. Use a base disponível e combine o repasse certo.",
+              "personagem": "Interprete Cida, cliente fictícia interessada num sanduíche. Fale em frases curtas. Revele detalhes só quando o aluno perguntar pelo assunto. Se perguntarem qual item, diga que é o sanduíche de berinjela com molho da casa. Se perguntarem qual ingrediente quer verificar, diga que é amendoim. Se perguntarem se já pediu, diga que vai esperar uma confirmação antes de comprar. Se perguntarem o que ela já viu, diga que o cardápio geral descreve o sanduíche, mas não lista os ingredientes do molho. No cenário, a cozinha é responsável pela confirmação e há uma fila interna de teste preparada pra receber a dúvida. Se o aluno disser que o sanduíche é seguro sem confirmar, pergunte de onde veio a informação. Ao fim, saia do papel e dê feedback curto sobre a pergunta que esclareceu o caso, o que ainda precisa de confirmação e como melhorar o repasse.",
+              "abertura": "Oi! Queria confirmar um ingrediente antes de pedir. Vocês conseguem ver isso pra mim?",
+              "objetivo": "Identificar o item e o ingrediente, comunicar a lacuna sem dar garantia e preparar um repasse verificável pra cozinha.",
+              "criterios": [
+                "Pergunta qual item e qual ingrediente precisam ser verificados.",
+                "Não presume a receita nem a segurança do prato e deixa claro que falta confirmação.",
+                "Encaminha a dúvida com o contexto necessário, sem pedir dados pessoais que a cozinha não usa."
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: prove que o atendimento está pronto pra estrear",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma adega vai estrear o atendimento pra dúvidas de retirada. No teste, a primeira resposta sai certa, mas a segunda esquece o bairro que a pessoa informou. Que teste pega a falha?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma saudação sem pedido de retirada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma conversa curta que retoma o bairro informado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Duas consultas independentes sobre o mesmo produto"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A conversa ligada verifica se o atendente usa o dado anterior. Perguntas independentes podem passar mesmo se ele perder o contexto entre mensagens."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma lavanderia confirmou como tratar dúvidas de coleta. Antes de testar uma pergunta sem endereço, anotou qual mensagem deveria sair. Essa é a resposta ___.",
+              "opcoes": [
+                "enviada",
+                "copiada",
+                "esperada"
+              ],
+              "resposta": "esperada",
+              "explicacao": "A equipe definiu o comportamento antes de rodar o teste. A resposta enviada é o que de fato aparecer e pode ser diferente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma queijaria quer confirmar se a cozinha recebe perguntas sobre ingredientes não listados. Organize um ensaio sem envolver clientes.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Simular uma pergunta sobre um ingrediente que a base não traz"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar a mensagem do atendente e a chegada da dúvida na fila de ensaio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir a base de teste e o destino interno do repasse"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "Isolar o teste deixa a cozinha conferir o repasse sem receber um pedido real. Ler apenas o que saiu pro cliente fictício não confirma que a fila recebeu a dúvida."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma locadora de bicicletas ensaiou consultas sobre modelos conhecidos. Agora quer avaliar o que acontece quando a ficha de um modelo não existe. O que acrescenta ao roteiro?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma pergunta por um modelo fora da base"
+                },
+                {
+                  "id": "b",
+                  "texto": "Outra pergunta sobre o modelo mais consultado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma foto de um modelo já cadastrado"
+                },
+                {
+                  "id": "d",
+                  "texto": "A mesma consulta com a saudação diferente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O modelo ausente força o fallback a entrar. Mudar só a saudação pode manter o teste no caminho que a equipe já conseguiu aprovar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de festas testou o repasse de uma reclamação. O painel não aceitou o registro. Mesmo assim, o atendente disse que a gerente já recebeu o caso. O que precisa mudar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Encerrar a conversa depois da frase atual"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar o nome da gerente na confirmação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Informar a falha e usar o caminho alternativo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O caminho alternativo dá continuidade sem fingir que o repasse chegou. Mudar o nome na mensagem preserva a confirmação falsa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Numa escola de desenho, a mesma dúvida tem uma resposta pro caso comum e outra quando a ferramenta não consegue consultar a agenda. A segunda funciona como ___.",
+              "opcoes": [
+                "fallback",
+                "cadastro",
+                "gatilho"
+              ],
+              "resposta": "fallback",
+              "explicacao": "Essa resposta entra quando a consulta principal falha. O gatilho dá início ao atendimento e não substitui o caminho de recuperação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma fábrica de sorvetes testou a pergunta de horário com sucesso. No caso de alergênicos, o atendente completou o dado com base no nome do sabor. A equipe aprova?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, porque o horário saiu certo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ainda não, falta corrigir o caso de alergênicos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sim, se o palpite vier com uma ressalva"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O nome do sabor não comprova os ingredientes e a dúvida precisa de confirmação. Um acerto de horário não compensa uma resposta sem base sobre alergênicos."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma clínica de nutrição revisou a transferência de dúvidas que fogem do atendimento administrativo. Quer repetir o defeito antigo e confirmar que a pausa continua funcionando. Organize a rodada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Observar se o caso chegou à fila e se o bot não respondeu durante o atendimento humano"
+                },
+                {
+                  "id": "b",
+                  "texto": "Separar o exemplo fictício que falhou e anotar a saída esperada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Simular o exemplo no canal de teste e pedir que a equipe assuma"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O defeito conhecido e a expectativa orientam o ensaio. Simular só a dúvida administrativa comum não verifica a transferência nem a pausa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de ferramentas vai comparar o atendimento antigo e o novo. Quer saber se melhorou a resposta num caso de pedido sem código. Como comparar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Repetir o mesmo caso e conferir o próximo passo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar pedidos completos somente no fluxo novo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Comparar só o comprimento das saudações"
+                },
+                {
+                  "id": "d",
+                  "texto": "Avaliar cada versão com uma regra diferente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Repetir o caso dá uma base comum pra observar se o próximo passo mudou. Testar só pedidos completos no novo fluxo esconderia a dificuldade que motivou a comparação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma casa de pães quer abrir o atendimento no WhatsApp. Já passou no teste de pergunta simples e no de dado ausente. A transferência apareceu como concluída, mas ninguém verificou a fila. O que falta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Escrever outra saudação antes de liberar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Refazer apenas o teste de horário"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar a entrega do repasse à equipe"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A transferência só cumpre o objetivo se alguém puder assumir na fila. Repetir um teste que já passou não cobre esse destino pendente."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

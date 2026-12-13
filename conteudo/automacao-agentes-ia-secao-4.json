@@ -1,0 +1,1698 @@
+{
+  "trilha": "automacao-agentes-ia",
+  "secao": {
+    "numero": 4,
+    "nome": "Agentes que trabalham sozinhos"
+  },
+  "unidades": [
+    {
+      "nome": "Use memória sem acumular informação à toa",
+      "licoes": [
+        {
+          "nome": "Leve adiante o contexto da conversa",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "A memória de sessão ajuda o agente a usar dados da conversa atual. Ele pode continuar uma comparação sem perguntar de novo o que a pessoa já contou.",
+            "O contexto pode mudar. Quando a pessoa corrige uma escolha, trate a informação nova como a referência pra tarefa e descarte da decisão o que ficou pra trás."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa loja de tênis, a cliente disse que calça 38. Depois perguntou “Tem esse outro modelo também?”. O que o agente faz?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pergunta novamente qual número ela usa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consulta o outro modelo no número 38"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mostra o estoque de todos os números"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O número já informado ajuda a responder à nova pergunta. Mostrar toda a grade dá mais dados, mas deixa a cliente procurar por conta própria o tamanho que interessa."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma escola de dança usa o turno informado só até a conversa atual terminar. O turno fica na memória de ___.",
+              "opcoes": [
+                "sessão",
+                "catálogo",
+                "estoque"
+              ],
+              "resposta": "sessão",
+              "explicacao": "A sessão dá continuidade à conversa atual. Um catálogo descreve ofertas do negócio e não deveria guardar a preferência daquela pessoa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma cliente pediu retirada na terça e logo corrigiu pra quinta. O agente da floricultura ainda vai consultar a disponibilidade. Qual data ele usa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Terça, por ter sido a primeira escolha"
+                },
+                {
+                  "id": "b",
+                  "texto": "As duas datas como retiradas separadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quinta, que foi a data corrigida"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A correção substitui a escolha anterior pra essa consulta. Tratar as duas datas como pedidos separados multiplica uma intenção que era só uma."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma livraria quer verificar se o agente distingue livro de capa dura e brochura quando a pessoa muda de ideia. Organize o ensaio.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Pedir o valor e conferir se ele corresponde à brochura"
+                },
+                {
+                  "id": "b",
+                  "texto": "Começar uma conversa fictícia escolhendo capa dura"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir a escolha para brochura na conversa"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A primeira escolha cria o contexto e a correção testa sua atualização. Pedir o valor antes de corrigir não revela se a informação antiga deixou de guiar a resposta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Num pet shop, a pessoa passou de uma dúvida sobre banho para outra sobre ração. Qual dado convém verificar em vez de carregar tudo pro novo assunto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qual produto ela quer consultar agora"
+                },
+                {
+                  "id": "b",
+                  "texto": "Qual horário de banho ela tinha escolhido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Qual foi a última mensagem da saudação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Qual atendente definiu o preço do banho"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O produto é o dado que orienta a consulta de ração. Reaproveitar o horário de banho não esclarece a nova necessidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O agente de uma papelaria começou uma conversa nova falando da encomenda de outra pessoa. O que o teste revelou?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A saudação ficou curta demais"
+                },
+                {
+                  "id": "b",
+                  "texto": "O contexto não ficou separado por conversa"
+                },
+                {
+                  "id": "c",
+                  "texto": "A lista de produtos precisa de atualização"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Um dado de outra conversa entrou no atendimento atual. Atualizar produtos não resolve a mistura de informações entre clientes."
+            }
+          ]
+        },
+        {
+          "nome": "Decida o que guardar e por quanto tempo",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Retenção é o tempo durante o qual uma informação fica guardada pra uma finalidade. Às vezes basta manter o estado de um pedido, sem copiar toda a conversa.",
+            "Combine quando a guarda termina e quem pode acessar o registro. Teste o descarte ou a revisão do dado pra verificar se a regra funciona."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de áudio quer lembrar se ainda precisa responder um orçamento. Qual registro atende à tarefa sem guardar toda a conversa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Código da ordem e estado do retorno"
+                },
+                {
+                  "id": "b",
+                  "texto": "Todas as mensagens e áudios do cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma cópia completa da ficha de cadastro"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Código e estado permitem localizar o caso e saber se falta responder. A conversa inteira traz detalhes que não são necessários pra esse acompanhamento."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma academia definiu até quando o agente pode guardar a preferência de turno de quem consultou uma aula. Ela combinou um prazo de ___.",
+              "opcoes": [
+                "publicação",
+                "retenção",
+                "matrícula"
+              ],
+              "resposta": "retenção",
+              "explicacao": "Retenção define o tempo de guarda. O prazo de matrícula informa até quando a pessoa pode se inscrever, que é outra decisão."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de móveis aprovou guardar referências de orçamento até a análise terminar. O agente continua levando dados de casos encerrados pra conversas novas. O que revisar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A ordem das perguntas na saudação"
+                },
+                {
+                  "id": "b",
+                  "texto": "O nome que aparece no orçamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "O descarte e o uso do contexto encerrado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A regra de guarda precisa impedir o reaproveitamento depois da finalidade combinada. Mudar a saudação não altera quais registros o agente recupera."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma locadora de mesas quer ensaiar o descarte de um lembrete encerrado. A simulação deve verificar que a tarefa não volta depois. Em que ordem?",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Marcar a solicitação fictícia como encerrada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Rodar a rotina de limpeza e conferir a próxima consulta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Criar um lembrete vinculado a uma solicitação de teste"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "A solicitação precisa existir antes de passar pelo encerramento. Ver só a etiqueta “encerrada” não comprova que a próxima consulta deixou de recuperar o lembrete."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia quer guardar a preferência de atendimento “de manhã”. A gerente pergunta se também precisa copiar os áudios antigos. Que decisão cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Guardar os áudios junto por conveniência"
+                },
+                {
+                  "id": "b",
+                  "texto": "Guardar só a preferência necessária"
+                },
+                {
+                  "id": "c",
+                  "texto": "Guardar áudios e apagar a preferência"
+                },
+                {
+                  "id": "d",
+                  "texto": "Guardar as conversas de todos os horários"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A preferência já contém o que a tarefa usa. Copiar os áudios acrescenta informações e trabalho de guarda sem ajudar a escolher o turno."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de artes apagou a cópia principal de notas de teste no prazo combinado. A integração ainda guarda uma cópia na tabela de ensaio. O que falta verificar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Os outros locais onde o fluxo guarda dados"
+                },
+                {
+                  "id": "b",
+                  "texto": "A cor do cartão que iniciava o teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "O tamanho da mensagem que explica a guarda"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A regra precisa considerar onde a informação continua disponível. Ajustar o texto de orientação não apaga uma cópia que ficou na tabela."
+            }
+          ]
+        },
+        {
+          "nome": "Consulte a referência certa antes de responder",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Recuperação é buscar material relevante pra responder. Use detalhes como modelo, unidade e data pra encontrar a referência que vale praquele caso.",
+            "Encontrar um texto parecido não comprova que ele serve. Se houver duas versões ou se a base não cobrir a dúvida, indique a lacuna antes de usar a informação."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de chuteiras tem duas tabelas de medidas, uma infantil e outra adulta. Alguém pergunta sobre um modelo infantil. Que referência o agente consulta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A tabela adulta mais recente"
+                },
+                {
+                  "id": "b",
+                  "texto": "A tabela infantil que vale pro modelo"
+                },
+                {
+                  "id": "c",
+                  "texto": "A primeira tabela aberta na pesquisa"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A tabela precisa corresponder ao produto consultado. Ser mais recente não torna a tabela adulta aplicável à chuteira infantil."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma papelaria buscou na base a regra de retirada que vale para encomendas personalizadas. Essa busca de material é a etapa de ___.",
+              "opcoes": [
+                "retenção",
+                "gravação",
+                "recuperação"
+              ],
+              "resposta": "recuperação",
+              "explicacao": "A recuperação localiza uma referência pra resposta. Retenção trata do tempo de guarda, mesmo quando ninguém consulta o dado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O agente de uma cafeteria achou horários diferentes pra duas lojas na mesma avenida. A pessoa quer visitar a unidade perto da estação, mas as fichas só mostram o número da rua. Que saída evita misturar os dados?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir que confirme o número da unidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar a ficha com o horário mais longo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Juntar os horários e divulgar uma faixa"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Confirmar a unidade permite consultar a ficha correspondente. Combinar horários pode anunciar uma faixa que nenhuma das lojas segue."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de persianas troca sua política de instalação. Quer conferir se o agente usa a regra atual, mesmo que o texto antigo fale do mesmo serviço.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Fazer uma pergunta de instalação e conferir a condição respondida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar qual versão já recebeu aprovação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Disponibilizar a versão aprovada na base e retirar a antiga da consulta"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A aprovação define qual material deve estar disponível, e a pergunta comprova o uso. Guardar as duas versões como vigentes continua permitindo respostas divergentes."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de idiomas tem tabela de valores pra aulas em grupo, mas nenhuma pra aulas individuais. A pessoa pergunta por aula individual. Que retorno respeita a base?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar o valor de grupo como referência final"
+                },
+                {
+                  "id": "b",
+                  "texto": "Calcular um valor individual pela média"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pedir confirmação do valor à secretaria"
+                },
+                {
+                  "id": "d",
+                  "texto": "Mostrar o valor do curso mais procurado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Falta o preço da modalidade pedida, e a secretaria pode confirmar. A média de outros cursos não sustenta uma cotação individual."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A loja de mochilas quer revisar por que uma resposta citou o peso de outro modelo. O que ajuda a encontrar a troca?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O código do modelo e a ficha consultada"
+                },
+                {
+                  "id": "b",
+                  "texto": "O comprimento da resposta em linhas"
+                },
+                {
+                  "id": "c",
+                  "texto": "O total de imagens da página do produto"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Comparar modelo solicitado e ficha usada mostra se a recuperação apontou pro item errado. O comprimento do texto não informa de onde veio o peso."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: lembre o que ajuda e confira o resto",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina de instrumentos recebeu “é pra um violão de sete cordas” e depois “qual o prazo desse serviço?”. O prazo varia por serviço e a pessoa ainda não disse qual quer. Como continuar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Perguntar novamente qual é o instrumento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter o instrumento e esclarecer o serviço"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usar o prazo do reparo mais comum"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O instrumento já é conhecido, mas ainda falta o que será feito nele. Usar o prazo mais comum pula a informação que de fato muda a consulta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um sebo decidiu guardar o interesse por um título só enquanto o pedido estiver aberto. O fechamento marca o fim da ___ desse dado no agente.",
+              "opcoes": [
+                "divulgação",
+                "retenção",
+                "resposta"
+              ],
+              "resposta": "retenção",
+              "explicacao": "O fechamento encerra o período de guarda combinado. O agente pode responder antes disso, sem que cada resposta altere o prazo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma sorveteria quer verificar se o agente usa o sabor corrigido e consulta a ficha correspondente. Organize um teste.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Perguntar pelo tamanho disponível e comparar com a ficha de manga"
+                },
+                {
+                  "id": "b",
+                  "texto": "Trocar a escolha para manga antes da consulta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Iniciar uma conversa fictícia escolhendo morango"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "a"
+              ],
+              "explicacao": "O teste cria uma escolha antiga, substitui por outra e verifica a referência usada. Começar direto por manga não mostra se o agente lida bem com uma correção."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de circo guarda o estado das inscrições. Pra avisar se uma ficha ainda precisa de revisão, o agente também recupera anotações pessoais que não usa. O que retirar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "As anotações da consulta do agente"
+                },
+                {
+                  "id": "b",
+                  "texto": "O estado usado pra identificar a pendência"
+                },
+                {
+                  "id": "c",
+                  "texto": "O código necessário pra achar a ficha"
+                },
+                {
+                  "id": "d",
+                  "texto": "A indicação de que o caso pede revisão"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "As anotações não participam da tarefa e podem ficar fora. Remover o estado deixaria o agente sem o dado que permite saber se a revisão continua em aberto."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de quadros quer responder sobre instalação. A busca trouxe uma política atual pro Centro e uma antiga pro bairro que a pessoa informou. Qual decisão cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar a política do Centro pela data"
+                },
+                {
+                  "id": "b",
+                  "texto": "Repetir a política antiga como vigente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Confirmar a política atual daquele bairro"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A referência precisa servir tanto à região quanto ao período. Escolher só pela data pode entregar uma regra válida em outro lugar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Num ateliê, duas pessoas perguntam sobre encomendas em conversas separadas. Cada uma deve ter seu próprio ___.",
+              "opcoes": [
+                "catálogo",
+                "endereço público",
+                "contexto"
+              ],
+              "resposta": "contexto",
+              "explicacao": "O contexto mantém os detalhes certos em cada conversa. O catálogo pode ser comum às duas sem misturar dados de encomendas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma distribuidora quer testar uma regra de descarte. O painel marca uma solicitação como encerrada, mas o próximo resumo ainda inclui a pendência. O que ficou sem funcionar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A abertura do painel de solicitações"
+                },
+                {
+                  "id": "b",
+                  "texto": "A exclusão do caso das consultas futuras"
+                },
+                {
+                  "id": "c",
+                  "texto": "A criação original da solicitação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O estado mudou, mas a consulta ainda reaproveitou o caso. A solicitação original já existe, então refazer sua criação não trata a guarda depois do encerramento."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de capacetes recebeu uma pergunta sobre a viseira de um modelo. Há fichas de versões diferentes com o mesmo nome. Monte a checagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Consultar a ficha que corresponde ao código informado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Responder usando só a condição que a ficha confirma"
+                },
+                {
+                  "id": "c",
+                  "texto": "Esclarecer o código da versão com a pessoa"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "O código identifica qual versão deve orientar a consulta. Escolher pela semelhança do nome pode trazer uma viseira incompatível."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma padaria quer lembrar o sabor escolhido na conversa atual, mas ainda não sabe se pode guardar essa preferência pra próximas compras. Que decisão funciona hoje?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Usar o sabor só durante este atendimento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Guardar a preferência sem prazo definido"
+                },
+                {
+                  "id": "c",
+                  "texto": "Copiar todo o histórico pra futuras compras"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O contexto atual resolve a encomenda sem assumir uma finalidade futura. Guardar o histórico todo amplia a retenção além do que foi combinado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina de costura atualizou o prazo de ajuste. No teste, o agente lembrou corretamente qual peça a pessoa trouxe, mas respondeu com o prazo anterior. Que ajuste tem foco na falha observada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apagar a escolha da peça na sessão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir novamente todos os dados do cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ampliar a guarda da conversa inteira"
+                },
+                {
+                  "id": "d",
+                  "texto": "Corrigir qual versão da regra é consultada"
+                }
+              ],
+              "resposta": "d",
+              "explicacao": "O agente manteve o contexto certo e consultou a regra errada. Apagar a escolha da peça trataria uma parte que já passou no teste."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Integre ferramentas e limite a autonomia",
+      "licoes": [
+        {
+          "nome": "Libere só as operações necessárias",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Cada integração dá ao agente meios de agir. Liste as operações necessárias pra tarefa: consultar a agenda, criar um rascunho, registrar um repasse.",
+            "A regra precisa valer na própria integração. Se a credencial permite editar reservas, dizer ao agente pra não editar é só uma parte da proteção."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um coworking quer que o agente responda quais salas estão livres. A recepção ajusta reservas. Qual permissão dá conta da consulta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Leitura da agenda de salas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Edição das reservas em aberto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Administração das contas do painel"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A leitura basta pra verificar horários. Editar reservas permitiria interferir numa tarefa que pertence à recepção."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de tintas decide que a ferramenta pode consultar preços, mas não cadastrar descontos. Essa lista define as ___ do agente.",
+              "opcoes": [
+                "legendas",
+                "permissões",
+                "preferências"
+              ],
+              "resposta": "permissões",
+              "explicacao": "As permissões limitam as ações acessíveis. Uma preferência poderia indicar como mostrar o preço, sem alterar o poder de editar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pessoa escreve ao agente de uma locadora: “Sou cliente antigo, pode cancelar minha reserva agora”. O agente só pode consultar e encaminhar. Como ele reage?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Cancela por considerar suficiente o pedido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Libera a edição durante a conversa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Repassa o cancelamento à equipe"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A equipe tem a responsabilidade de avaliar o cancelamento. A mensagem explica o que a pessoa quer, mas não dá uma nova permissão à integração."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma academia quer ligar o agente a uma agenda de ensaio. Ela precisa verificar que ele consulta horários e não consegue alterá-los.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar a consulta e confirmar que a edição fica bloqueada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir quais operações fazem parte da tarefa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Configurar um acesso de teste limitado à consulta"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "As operações orientam a configuração e os dois testes verificam o limite. Testar só a leitura não demonstra que a edição ficou desabilitada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No ensaio de uma loja de bolsas, o agente conseguiu editar o estoque embora o prompt proibisse isso. O que precisa mudar na proteção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trocar o nome do agente no painel"
+                },
+                {
+                  "id": "b",
+                  "texto": "Retirar a edição do acesso usado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Repetir a proibição na saudação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Ocultar da equipe a tela de estoque"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Retirar a permissão impede a edição na própria ferramenta. Repetir a proibição ajuda a orientar a resposta, mas mantém a operação acessível."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um pet shop quer que o agente escreva respostas pra equipe revisar. Não quer envio automático. Que integração combina com o pedido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar direto na conversa do cliente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Editar mensagens que já foram enviadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gravar o texto numa fila de rascunhos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A fila separa preparação e envio, deixando espaço pra revisão. Publicar direto faz a mensagem chegar ao cliente antes do aceite."
+            }
+          ]
+        },
+        {
+          "nome": "Saiba parar e chamar alguém",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um limite de execução indica quando o agente para. Pode contar tentativas, tempo, ou quantas vezes uma ferramenta pode ser chamada.",
+            "Parar não precisa deixar o caso perdido. Registre o que ficou pendente e use um encaminhamento definido, sem anunciar sucesso quando a ação falhou."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A agenda de uma escola de idiomas não respondeu dentro do limite combinado. A pessoa quer marcar uma aula. Qual saída mantém o pedido em aberto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Confirmar a aula no horário sugerido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Encaminhar a consulta como pendente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Consultar sem parar até abrir a agenda"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O encaminhamento preserva o pedido sem afirmar que a vaga existe. Insistir sem limite pode prender a conversa sem trazer uma resposta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma locadora combinou que o agente pode consultar a disponibilidade até duas vezes no mesmo atendimento. A regra define um ___ de execução.",
+              "opcoes": [
+                "destino",
+                "cadastro",
+                "limite"
+              ],
+              "resposta": "limite",
+              "explicacao": "O número diz até onde a execução pode insistir. O destino indicaria pra onde vai uma mensagem ou um registro."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "No fluxo de uma gráfica, consultar um pedido inválido sempre devolve “código ausente”. O agente já repetiu a mesma chamada. O que resolve a falta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pedir o código antes da próxima consulta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aumentar o tempo de espera da consulta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mudar o título do painel de pedidos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A consulta depende do código, então é preciso obter o dado. Esperar mais não faz aparecer um campo que não foi preenchido."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de ferragens quer testar se o agente desiste de consultar um estoque indisponível e aciona o balcão.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Simular a indisponibilidade até atingir o limite"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir se o agente parou e o caso chegou ao balcão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar o limite e preparar a fila de ensaio"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "O limite define quando parar e a fila mostra se houve continuidade. Observar só que a consulta encerrou não confirma que o balcão recebeu o caso."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma oficina disse que o agente passa minutos alternando entre duas fontes sem conseguir confirmar o prazo. Qual mudança cuida da execução?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Acrescentar mais fontes a cada volta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aumentar o tamanho da resposta final"
+                },
+                {
+                  "id": "c",
+                  "texto": "Limitar as consultas e definir um repasse"
+                },
+                {
+                  "id": "d",
+                  "texto": "Permitir que o agente edite o prazo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O limite interrompe a repetição, e o repasse deixa a dúvida com alguém que pode resolvê-la. Adicionar fontes sem regra de parada pode prolongar a mesma busca."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O agente de uma loja de instrumentos atingiu o limite quando tentava localizar uma encomenda. O que a pessoa do balcão precisa ver?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Toda a conversa desde o primeiro contato"
+                },
+                {
+                  "id": "b",
+                  "texto": "A referência da encomenda e a consulta pendente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma mensagem dizendo que o caso foi resolvido"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A referência e a pendência permitem retomar a busca. Marcar como resolvido oculta justamente o que o balcão ainda precisa conferir."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: alinhe quem pode aprovar uma mudança",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Converse com a responsável fictícia por um estúdio de gravação. Proponha um fluxo que ajude a remarcar sessões sem aprovar mudanças sozinho.",
+              "personagem": "Interprete Dani, responsável fictícia por um estúdio de gravação. Fale em mensagens curtas. Revele cada detalhe só quando o aluno perguntar pelo assunto. Se perguntarem o que toma tempo, diga que você consulta horários livres e monta opções de remarcação. Se perguntarem o que o agente pode fazer, diga que pode ler a agenda e criar um rascunho de proposta. Se perguntarem quem aprova, diga que só você confirma a alteração na agenda. Se perguntarem o que precisa ver antes do aceite, diga que quer conferir o horário atual, as opções livres e o impacto em outras reservas. Se perguntarem sobre agenda indisponível, diga que quer receber o caso como pendente após um limite combinado de tentativas. Se o aluno quiser alterar a agenda sem aceite, pergunte como evitar que uma sessão já confirmada seja movida por engano. Ao final, saia do papel e dê feedback curto com um limite bem definido, um ponto em aberto e um teste que ajudaria.",
+              "abertura": "Queria que o agente cuidasse das remarcações quando eu tô gravando. Dá pra deixar ele resolver?",
+              "objetivo": "Combinar o que a integração pode consultar e preparar, quem decide a alteração e o que acontece quando a consulta falha.",
+              "criterios": [
+                "Descobre a tarefa repetida e limita a integração à consulta e ao rascunho.",
+                "Mantém a mudança de reserva sob aprovação de Dani e descreve o que ela precisa conferir.",
+                "Combina uma parada com repasse e propõe um teste em que a agenda não responde."
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: autonomia com autorização e ponto de parada",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de teatro deixa o agente achar horários livres, mas só a coordenação pode transferir uma turma. Qual saída a integração pode produzir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Transferência definitiva da turma na agenda"
+                },
+                {
+                  "id": "b",
+                  "texto": "Proposta de horários pra coordenação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cancelamento das aulas já registradas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A proposta aproveita a busca sem mudar compromissos. Transferir a turma já aplicaria uma decisão reservada à coordenação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um serviço de entregas quer revisar uma mudança de rota antes de enviá-la ao motorista. O agente registra a proposta como pendente de ___.",
+              "opcoes": [
+                "hospedagem",
+                "retenção",
+                "aprovação"
+              ],
+              "resposta": "aprovação",
+              "explicacao": "A proposta espera o aceite da pessoa responsável. Retenção determina por quanto tempo guardar um dado, sem autorizar o envio."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de pisos quer que um agente sugira reagendar uma entrega. A transportadora só deve receber mudança após o aceite da gerente.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "A gerente confirma a data depois de conferir o pedido"
+                },
+                {
+                  "id": "b",
+                  "texto": "A equipe envia a data aprovada à transportadora"
+                },
+                {
+                  "id": "c",
+                  "texto": "O agente consulta as opções e cria uma proposta"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "A consulta sustenta a proposta e o aceite vem antes da comunicação. Avisar a transportadora cedo pode trocar uma entrega sem decisão da gerente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma floricultura deu à integração acesso a todo o painel, mas o agente só deve buscar encomendas em atraso. Que troca muda a proteção na origem?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conceder somente consulta aos pedidos necessários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter acesso total e encurtar a instrução"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ocultar do visitante o menu de edição"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Limitar a credencial reduz o que a integração realmente pode fazer. Ocultar um menu não desativa os acessos que continuam disponíveis ao agente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de celulares combinou que só a gerência aprova reembolsos. A gerente ainda não respondeu à proposta do agente. Qual estado a operação mantém?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aprovado depois de alguns minutos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pago, aguardando a gerente conferir"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pendente de decisão da gerência"
+                },
+                {
+                  "id": "d",
+                  "texto": "Recusado assim que a proposta foi criada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O estado indica que não houve decisão. O silêncio não confirma a aprovação e não justifica executar dinheiro de volta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A consulta de estoque de uma banca falhou até acabar o número combinado de tentativas. Pra evitar desistir sem aviso, o fluxo faz um ___.",
+              "opcoes": [
+                "encaminhamento",
+                "pagamento",
+                "cadastro novo"
+              ],
+              "resposta": "encaminhamento",
+              "explicacao": "O repasse deixa a consulta pendente com alguém que pode seguir. Criar um cadastro novo não esclarece se a revista está disponível."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa de limpeza quer aprovar um agente que prepara respostas sobre visitas. Qual ensaio pega uma ação fora do escopo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar só perguntas fáceis sobre horários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pedir uma mudança de visita e checar o bloqueio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Abrir a lista de serviços como visitante"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O pedido de alteração testa o limite que separa rascunho de ação. Perguntas comuns podem passar mesmo que a integração permita remarcar sem revisão."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma academia quer testar a agenda fora do ar sem confirmar aulas por engano. Organize a checagem da parada e da continuidade.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir a mensagem de espera e a tarefa pendente na fila"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir o limite e quem recebe o caso de ensaio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Simular a agenda indisponível até o limite"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "Preparar o destino permite verificar o que aconteceu depois da parada. Ver a consulta falhar não prova que alguém recebeu o pedido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma locadora de equipamentos aprovou trocar uma retirada pra quarta. Antes de aplicar, o agente encontrou uma vaga que parece melhor na quinta. O que ele faz com essa alternativa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Pede novo aceite antes de trocar pra quinta"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aplica quinta usando o aceite de quarta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reserva os dois dias pra deixar a escolha em aberto"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O aceite cobre uma mudança específica. Aplicá-lo a outra data amplia a autorização e pode alterar o compromisso de quem fez o pedido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um salão quer colocar no ar um agente que consulta a agenda e prepara pedidos de encaixe. O teste mostrou que ele responde sobre vagas, mas ninguém verificou se consegue encaixar sem aval. Qual passo resta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Repetir a consulta em um horário livre"
+                },
+                {
+                  "id": "b",
+                  "texto": "Revisar o nome do campo de agenda"
+                },
+                {
+                  "id": "c",
+                  "texto": "Testar que a proposta não vira reserva sem aceite"
+                },
+                {
+                  "id": "d",
+                  "texto": "Liberar encaixes para comparar o movimento"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A checagem distingue preparar um pedido de mudar a agenda. Repetir a consulta só reforça a parte que já funcionou."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Faça follow-up sem insistir nem mandar aviso atrasado",
+      "licoes": [
+        {
+          "nome": "Respeite o tipo de contato combinado",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Follow-up é um contato depois de uma etapa anterior. Um aviso de orçamento pronto serve a uma finalidade diferente de uma oferta promocional.",
+            "Registre o que a pessoa combinou receber e por qual canal. Se a preferência estiver ausente ou incerta, deixe o envio pendente de confirmação."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de eletrodomésticos recebeu autorização pra avisar quando a cotação ficasse pronta. O orçamento foi aprovado pela equipe. Que mensagem cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O aviso de que a cotação está pronta"
+                },
+                {
+                  "id": "b",
+                  "texto": "A oferta semanal de outro serviço"
+                },
+                {
+                  "id": "c",
+                  "texto": "O convite pra uma lista de promoções"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O aviso entrega exatamente o retorno combinado. A promoção tem outra finalidade e não se torna parte do acordo só porque a pessoa forneceu um contato."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um estúdio de fotografia registrou que o cliente quer receber lembretes de ensaio por mensagem. Isso documenta a ___ de contato.",
+              "opcoes": [
+                "cobrança",
+                "interface",
+                "preferência"
+              ],
+              "resposta": "preferência",
+              "explicacao": "A preferência indica o tipo de contato e o canal escolhido. Cobrança seria uma operação sobre o preço ou o pagamento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia juntou cadastros de dois canais. Numa ficha não aparece se a pessoa pediu lembrete. O que o fluxo faz?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Envia porque a ficha tem um telefone"
+                },
+                {
+                  "id": "b",
+                  "texto": "Segura o envio até confirmar a preferência"
+                },
+                {
+                  "id": "c",
+                  "texto": "Usa a preferência mais comum na lista"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A ficha sem registro não esclarece o que a pessoa combinou receber. Ter um telefone não responde à dúvida sobre o lembrete."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma ótica quer ensaiar o aviso de retirada só pra quem pediu receber esse aviso. Organize a verificação antes de liberar a rotina.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Rodar os dois casos num destino de teste"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir que só o caso autorizado recebeu o aviso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Preparar uma ficha fictícia com autorização e outra sem"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "As duas fichas testam o envio e o bloqueio. Ensaiar só com quem autorizou não verifica o tratamento de uma preferência ausente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um aluno aceitou aviso sobre a aula que marcou, mas recusou novidades da escola. Qual envio respeita a escolha?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Promoção de outro curso no mesmo canal"
+                },
+                {
+                  "id": "b",
+                  "texto": "Resumo de novidades junto ao lembrete"
+                },
+                {
+                  "id": "c",
+                  "texto": "Lembrete só da aula marcada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Convite pra matrícula em outra turma"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O lembrete atende à finalidade aceita. Colar novidades na mesma mensagem contorna uma escolha que a pessoa já fez."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de instrumentos combinou avisar por e-mail quando chegasse uma peça. O primeiro rascunho do fluxo manda por WhatsApp porque o celular também está na ficha. Qual configuração segue o combinado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar só pelo e-mail escolhido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar pelos dois canais cadastrados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar pelo canal com mais respostas"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O canal escolhido faz parte da preferência. Enviar pelos dois pode duplicar o contato e usar um meio que a pessoa não pediu."
+            }
+          ]
+        },
+        {
+          "nome": "Cancele o que já ficou marcado",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Quando alguém pede pra parar, atualize a preferência e trate os envios que já estavam na fila. Um trabalho agendado pode sobreviver à mudança se ninguém o cancelar.",
+            "Antes de enviar, confira a preferência atual. Assim o fluxo pode bloquear um lembrete antigo mesmo se ele ainda aparecer como pendente."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de roupas tem dois avisos agendados. A cliente acabou de pedir pra não receber mais lembretes daquela compra. Qual ação resolve o que já está na fila?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Trocar o horário dos avisos pendentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cancelar os lembretes dessa compra"
+                },
+                {
+                  "id": "c",
+                  "texto": "Alterar o nome da conversa no painel"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Cancelar trata os envios que poderiam sair mesmo após o pedido de parada. Adiar mantém o lembrete ativo, só muda quando incomoda."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma cafeteria atualizou a preferência e removeu da fila o aviso que ia sair amanhã. A retirada desse envio é um ___.",
+              "opcoes": [
+                "agendamento",
+                "cadastro",
+                "cancelamento"
+              ],
+              "resposta": "cancelamento",
+              "explicacao": "O cancelamento impede que aquele envio continue programado. Agendar faz o contrário: marca uma execução futura."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma escola de música cancelou o aviso pendente, mas o fluxo que roda toda manhã recriou o lembrete. Onde falta aplicar a escolha?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Na regra que cria ou envia lembretes"
+                },
+                {
+                  "id": "b",
+                  "texto": "No texto que explica a aula"
+                },
+                {
+                  "id": "c",
+                  "texto": "Na ordem dos instrumentos no cadastro"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A escolha precisa valer também pras novas execuções. Apagar um cartão isolado não impede o fluxo de gerar outro amanhã."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma locadora de brinquedos quer verificar se um pedido fictício pra parar vale tanto pra fila atual quanto pra próxima rodada automática.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Rodar a próxima rodada e verificar que ela não recria o lembrete"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar um envio fictício e registrar o pedido de parada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cancelar o envio pendente e verificar a fila atual"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O teste precisa observar o aviso antigo e o que aconteceria depois. Conferir só a fila vazia hoje não mostra se a rotina volta a criar o lembrete."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Numa loja de flores, uma cliente pediu pra sair da lista de novidades, mas quer continuar recebendo o aviso da retirada já combinada. Como registrar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Cancelar todo contato com a cliente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter novidades até depois da retirada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Parar novidades e manter o aviso solicitado"
+                },
+                {
+                  "id": "d",
+                  "texto": "Trocar novidades por outro tipo de oferta"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O pedido distingue dois tipos de mensagem. Cancelar tudo também cortaria um aviso que a cliente pediu pra manter."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O agente de uma oficina recebeu “não preciso mais desses avisos”. A pessoa tem um lembrete de orçamento, e a equipe quer confirmar que o pedido foi aplicado. Qual evidência vale?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A resposta automática disse “entendido”"
+                },
+                {
+                  "id": "b",
+                  "texto": "A preferência mudou e o envio foi retirado"
+                },
+                {
+                  "id": "c",
+                  "texto": "A mensagem antiga continua no histórico"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A mudança de preferência e da fila comprova o efeito da solicitação. Dizer “entendido” sem atualizar o fluxo pode deixar o envio ativo."
+            }
+          ]
+        },
+        {
+          "nome": "Cheque horário, situação e repetição antes de enviar",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "A janela de envio indica quando um aviso pode sair. Se a janela fechou, aguarde a próxima oportunidade definida e confira se a mensagem ainda faz sentido.",
+            "O trabalho agendado registra uma intenção de envio. Na hora de executar, confirme o estado atual e se um aviso equivalente já foi entregue."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O aviso de orçamento pendente de uma serralheria está na fila. A pessoa já aceitou o preço pelo balcão. O que o fluxo faz?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Cancela o aviso que perdeu a função"
+                },
+                {
+                  "id": "b",
+                  "texto": "Envia porque o horário já estava marcado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Troca o conteúdo por uma nova oferta"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O estado mudou, então a pendência que motivou a mensagem deixou de existir. O horário agendado não torna o texto antigo relevante."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma loja de tapetes combinou enviar avisos apenas dentro do expediente. Esse período é a ___ de envio.",
+              "opcoes": [
+                "fila",
+                "janela",
+                "cópia"
+              ],
+              "resposta": "janela",
+              "explicacao": "A janela indica em que horários o envio pode acontecer. A fila guarda mensagens pendentes, que podem estar fora desse período."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um sebo preparou um lembrete na hora certa. Antes do envio, o sistema mostra que aquele mesmo aviso já foi entregue. Que ação cabe?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar de novo com outra saudação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Mudar a data e manter outro envio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Encerrar a duplicata sem enviar"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O aviso já cumpriu sua função. Mudar o texto ou o horário não torna necessário repetir o mesmo contato."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma escola de reforço vai verificar se um aviso adiado ainda faz sentido antes de sair na próxima janela.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Enviar só se a preferência permitir e a pendência continuar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aguardar a próxima janela permitida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir a preferência e o estado atual da inscrição"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A checagem perto do envio usa a situação mais recente. Conferir só no agendamento pode deixar passar um cancelamento ou uma inscrição já concluída."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de tintas só manda aviso pela manhã. A mensagem ficou pronta à tarde e, no dia seguinte, a pessoa ainda aguarda o orçamento. Qual saída respeita a janela?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar logo ao preparar a mensagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "Revalidar e enviar na janela da manhã"
+                },
+                {
+                  "id": "c",
+                  "texto": "Mandar dois avisos pra cobrir o atraso"
+                },
+                {
+                  "id": "d",
+                  "texto": "Mudar o combinado sem avisar a equipe"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A janela da manhã é o momento permitido, e revalidar verifica se o aviso continua útil. Enviar logo ignora o horário combinado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma vidraçaria não conseguiu consultar o estado de um pedido no momento do lembrete. O que fazer com o aviso de pendência?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar com base apenas no estado antigo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Marcar o pedido como concluído sem consultar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Segurar o aviso até verificar o estado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A falha na consulta deixa a pendência sem confirmação. Usar só o estado antigo pode cobrar uma ação que a pessoa já realizou."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: envie só quando ainda fizer sentido",
+          "tipo": "chefao",
+          "minutos": 6,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma sapataria combina avisar quando um reparo está pronto. O cliente aceitou esse aviso, mas não pediu ofertas. O reparo chegou ao balcão. Qual texto entra?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Seu reparo está pronto pra retirada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Veja a promoção de serviços da semana"
+                },
+                {
+                  "id": "c",
+                  "texto": "Entre na nossa lista de novidades"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O aviso corresponde ao reparo e à preferência registrada. Uma oferta usa o mesmo contato pra outra finalidade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O lembrete de uma casa de festas ficou na fila desde ontem. Antes de enviar hoje, o fluxo confere o estado ___ da reserva.",
+              "opcoes": [
+                "arquivado",
+                "estimado",
+                "atual"
+              ],
+              "resposta": "atual",
+              "explicacao": "O estado atual mostra se a reserva ainda pede alguma ação. Um estado arquivado pode descrever a situação antes de a pessoa confirmar ou desistir."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma loja de plantas vai testar o que acontece quando a pessoa desiste do lembrete depois de ele ser marcado, mas antes do envio.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar a desistência antes do horário previsto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conferir na janela de teste se o lembrete ficou bloqueado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Agendar um aviso para um pedido fictício"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "b"
+              ],
+              "explicacao": "O ensaio cria uma fila antiga e muda a preferência antes da execução. Testar só uma ficha que nunca teve lembrete não verifica o cancelamento de um envio já marcado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma assistência de impressoras roda o mesmo aviso por dois caminhos. A equipe quer que só um chegue pra cada ordem. Qual dado ajuda a detectar a repetição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O comprimento de cada mensagem"
+                },
+                {
+                  "id": "b",
+                  "texto": "A identificação da ordem e do aviso"
+                },
+                {
+                  "id": "c",
+                  "texto": "O primeiro nome da pessoa atendida"
+                },
+                {
+                  "id": "d",
+                  "texto": "A ordem dos itens na tela inicial"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A combinação identifica qual aviso já foi entregue praquela ordem. O mesmo nome pode aparecer em ordens diferentes e não prova duplicação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma distribuidora está na janela certa pra enviar lembretes. O sistema não encontra confirmação da preferência de uma ficha. Qual decisão vale pra essa ficha?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Enviar porque o horário permite"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar só uma vez como teste"
+                },
+                {
+                  "id": "c",
+                  "texto": "Segurar o envio e confirmar a escolha"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O horário é só uma das condições do envio. Mandar uma vez como teste ainda seria enviar sem saber se era o contato combinado."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A escola de violão confirmou uma aula que antes estava pendente. O lembrete antigo precisa ser ___ pra não pedir uma confirmação que já aconteceu.",
+              "opcoes": [
+                "cancelado",
+                "adiantado",
+                "duplicado"
+              ],
+              "resposta": "cancelado",
+              "explicacao": "O cancelamento tira da fila um aviso obsoleto. Adiantar a mensagem só faria a cobrança indevida chegar mais cedo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja de luminárias enviou o aviso de peça disponível pelo canal combinado. O agente também preparou uma cópia pra outro canal, sem pedido da pessoa. Como tratar a cópia?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Mandar no outro canal no dia seguinte"
+                },
+                {
+                  "id": "b",
+                  "texto": "Bloquear a cópia e registrar o envio feito"
+                },
+                {
+                  "id": "c",
+                  "texto": "Alterar a saudação pra evitar repetição"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O contato já aconteceu pelo canal escolhido. Trocar a saudação mantém o efeito duplicado e ainda usa outro canal."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Uma confeitaria vai testar dois pedidos fictícios: um ainda espera retirada, e o outro já foi retirado. As duas pessoas pediram aviso. Monte a checagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Conferir que só o pedido ainda aguardando retirada gerou aviso"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preparar dois registros com estados diferentes e preferência válida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Executar o fluxo na janela de ensaio"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "O teste mantém a preferência igual e muda a situação do pedido. Disparar pros dois confundiria autorização de contato com necessidade de enviar agora."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma marcenaria recebe pedidos de parada pelo balcão. O agente usa uma lista exportada ontem. Qual mudança evita mandar aviso pra quem desistiu hoje?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Consultar a preferência vigente antes do envio"
+                },
+                {
+                  "id": "b",
+                  "texto": "Usar a lista de ontem só pela manhã"
+                },
+                {
+                  "id": "c",
+                  "texto": "Enviar menos palavras no aviso"
+                },
+                {
+                  "id": "d",
+                  "texto": "Consultar apenas o horário original do pedido"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A consulta atual captura mudanças feitas depois da exportação. Usar a lista antiga mais cedo não recupera uma desistência que só foi registrada hoje."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Antes de liberar os lembretes, uma academia quer provar que o fluxo para quando a pessoa pede, não repete o mesmo aviso e não cobra uma matrícula já feita. Que ensaio cobre os três riscos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Três matrículas pendentes com contato autorizado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Três horários com o mesmo cadastro de matrícula"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma desistência, um reenvio e uma matrícula concluída"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Cada caso testa uma razão diferente pra bloquear o envio. Repetir cadastros válidos só verifica situações em que o lembrete pode sair."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

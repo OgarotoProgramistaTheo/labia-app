@@ -1,0 +1,57 @@
+/* ===== Botões ===== */
+/* O principal mantém a borda que afunda (marca da Lábia). O secundário é calmo. */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 0 24px;
+  border-radius: var(--r-controle);
+  font: 600 1.0625rem/1.2 var(--corpo);
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  border: 1px solid transparent;
+  transition:
+    transform 0.15s var(--ease),
+    box-shadow 0.15s var(--ease),
+    background-color 0.15s var(--ease);
+}
+.btn-primario {
+  background: var(--laranja-acao);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--laranja-sombra);
+}
+.btn-primario:active {
+  transform: translateY(4px);
+  box-shadow: 0 0 0 var(--laranja-sombra);
+}
+.btn-secundario {
+  background: var(--branco);
+  color: var(--texto);
+  border-color: var(--linha);
+}
+.btn-secundario:active {
+  transform: scale(0.98);
+}
+.link-entrar {
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  color: var(--texto);
+  padding: 8px 12px;
+  border-radius: 8px;
+  transition: background-color 0.15s var(--ease);
+}
+@media (hover: hover) and (pointer: fine) {
+  .btn-primario:hover {
+    background: var(--laranja-acao-hover);
+  }
+  .btn-secundario:hover {
+    background: var(--elevado);
+  }
+  .link-entrar:hover {
+    background: var(--elevado);
+  }
+}

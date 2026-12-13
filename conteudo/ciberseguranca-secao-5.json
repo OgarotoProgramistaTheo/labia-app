@@ -1,0 +1,1602 @@
+{
+  "trilha": "ciberseguranca",
+  "secao": {
+    "numero": 5,
+    "nome": "Segurança como serviço"
+  },
+  "unidades": [
+    {
+      "nome": "Diagnóstico de segurança para pequenas empresas",
+      "licoes": [
+        {
+          "nome": "Transformando segurança em um serviço",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Pequenos negócios utilizam contas comerciais, sistemas de pagamento, bancos de dados e ferramentas digitais que precisam de proteção.",
+            "Uma consultoria de segurança ajuda a identificar riscos, organizar prioridades e recomendar medidas de proteção compatíveis com a realidade da empresa.",
+            "O Papo avisa: comece oferecendo orientações compatíveis com seu conhecimento. Serviços especializados exigem formação, experiência e autorização adequada."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é uma finalidade de uma consultoria defensiva de cibersegurança?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Garantir que uma empresa nunca sofrerá incidentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar riscos e recomendar medidas de proteção"
+                },
+                {
+                  "id": "c",
+                  "texto": "Substituir todos os sistemas utilizados pela empresa"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma consultoria ajuda a compreender e reduzir riscos. Não existe garantia de proteção absoluta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um serviço de segurança precisa respeitar os limites da ___ do profissional.",
+              "opcoes": [
+                "competência",
+                "publicidade",
+                "popularidade"
+              ],
+              "resposta": "competência",
+              "explicacao": "O profissional deve assumir somente atividades para as quais possui conhecimento e capacidade adequados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual serviço é mais compatível com alguém que está começando a estudar cibersegurança?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Investigar sozinho incidentes complexos em sistemas financeiros"
+                },
+                {
+                  "id": "b",
+                  "texto": "Certificar a conformidade jurídica completa de uma empresa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Preparar materiais educativos sobre senhas, backups e prevenção de golpes"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A orientação educativa permite aplicar conhecimentos fundamentais sem assumir responsabilidades técnicas superiores à experiência adquirida."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize este fluxo simplificado de prestação de uma consultoria defensiva.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar recomendações de proteção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conhecer as necessidades da empresa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Realizar o diagnóstico autorizado"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir o escopo e as responsabilidades"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "c",
+                "a"
+              ],
+              "explicacao": "Conheça o cliente, combine os limites do trabalho, realize a avaliação e apresente recomendações."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria deseja melhorar a proteção de suas contas comerciais. Qual proposta atende melhor à necessidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Orientação sobre credenciais, autenticação adicional e recuperação de contas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Substituição de todo o sistema de vendas sem diagnóstico"
+                },
+                {
+                  "id": "c",
+                  "texto": "Garantia contratual de que nenhuma conta será comprometida"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A proposta deve atender à necessidade identificada e apresentar benefícios possíveis, sem garantias irreais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma consultoria de segurança busca reduzir os ___ de uma organização.",
+              "opcoes": [
+                "clientes",
+                "riscos",
+                "serviços"
+              ],
+              "resposta": "riscos",
+              "explicacao": "O objetivo é ajudar a empresa a compreender e administrar suas exposições e possíveis consequências."
+            }
+          ]
+        },
+        {
+          "nome": "Autorização, escopo e ética profissional",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Escopo é a definição das atividades permitidas, dos sistemas envolvidos, das entregas e dos limites de um serviço.",
+            "Antes de avaliar sistemas de terceiros, obtenha autorização explícita do responsável e registre os limites da atuação.",
+            "Proteja as informações recebidas durante o trabalho. Não utilize dados, credenciais ou descobertas do cliente para outras finalidades."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual documento ou acordo deve estabelecer os limites de uma avaliação de segurança?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O calendário de publicações da empresa"
+                },
+                {
+                  "id": "b",
+                  "texto": "O portfólio comercial do profissional"
+                },
+                {
+                  "id": "c",
+                  "texto": "O escopo autorizado do serviço"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O escopo determina quais atividades podem ser realizadas e quais recursos estão incluídos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma avaliação técnica em sistemas de terceiros exige ___ do responsável.",
+              "opcoes": [
+                "autorização",
+                "popularidade",
+                "publicidade"
+              ],
+              "resposta": "autorização",
+              "explicacao": "A autorização estabelece a permissão para atuar dentro dos limites definidos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa autorizou somente uma revisão de suas práticas de backup. Você pode avaliar outros sistemas sem consultar o responsável?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sim, quando os sistemas pertencem à mesma empresa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Não. Atividades adicionais precisam de autorização apropriada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Sim, quando a avaliação não produz alterações visíveis"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A autorização possui limites. Uma atividade não incluída no escopo precisa ser previamente discutida."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a preparação de uma avaliação de segurança autorizada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar os limites e as entregas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar a necessidade apresentada pelo cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Iniciar somente as atividades autorizadas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Obter a aprovação do responsável"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Entenda a necessidade, defina os limites, obtenha aprovação e respeite o escopo durante a execução."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você produziu um relatório que contém informações confidenciais de uma empresa. Como utilizá-lo em seu portfólio?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Somente mediante autorização adequada, utilizando uma versão sem informações confidenciais"
+                },
+                {
+                  "id": "b",
+                  "texto": "Publicar o relatório completo porque foi produzido por você"
+                },
+                {
+                  "id": "c",
+                  "texto": "Remover apenas o logotipo da empresa e publicar o restante"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A autoria de um relatório não concede liberdade para divulgar informações confidenciais do cliente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A proteção de informações recebidas durante uma consultoria está relacionada à ___.",
+              "opcoes": [
+                "disponibilidade",
+                "precificação",
+                "confidencialidade"
+              ],
+              "resposta": "confidencialidade",
+              "explicacao": "Informações confidenciais devem permanecer acessíveis somente às pessoas autorizadas."
+            }
+          ]
+        },
+        {
+          "nome": "Construindo um diagnóstico inicial",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Um diagnóstico inicial pode começar com entrevistas, questionários e revisão autorizada das práticas de segurança existentes.",
+            "Avalie contas, permissões, atualizações, backups, proteção de dados e preparação para incidentes. A ANPD disponibiliza orientações para agentes de tratamento de pequeno porte.",
+            "Registre separadamente fatos confirmados, informações relatadas pelo cliente e pontos ainda não verificados. Uma suspeita não equivale a uma falha comprovada."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual pergunta é adequada em uma entrevista inicial de segurança?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Qual é a senha completa da sua conta administrativa?"
+                },
+                {
+                  "id": "b",
+                  "texto": "Sua empresa utiliza contas individuais e autenticação adicional?"
+                },
+                {
+                  "id": "c",
+                  "texto": "Você pode entregar uma cópia de todos os dados dos seus clientes?"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "É possível avaliar práticas de proteção sem solicitar credenciais ou informações pessoais desnecessárias."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma informação ainda não confirmada deve ser registrada como pendente de ___.",
+              "opcoes": [
+                "publicação",
+                "pagamento",
+                "verificação"
+              ],
+              "resposta": "verificação",
+              "explicacao": "Identificar informações não verificadas evita que hipóteses sejam apresentadas como fatos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um proprietário afirma que realiza backups, mas não sabe informar se consegue restaurá-los. Como registrar a situação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Existência de backups relatada, com recuperação ainda não verificada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Estratégia de recuperação completamente aprovada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ausência de backups comprovada"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O relato indica uma prática existente, mas não comprova que as cópias podem ser recuperadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize este diagnóstico baseado em entrevistas e documentos autorizados.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar as práticas relatadas com os critérios de avaliação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir os tópicos que serão avaliados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar conclusões e informações pendentes"
+                },
+                {
+                  "id": "d",
+                  "texto": "Reunir as informações necessárias"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Defina os critérios, reúna informações, avalie as práticas e documente as conclusões."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa informa que nunca sofreu um incidente de segurança. O que isso permite concluir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Todos os seus controles funcionam corretamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "A empresa não necessita de medidas preventivas"
+                },
+                {
+                  "id": "c",
+                  "texto": "A ausência de incidentes conhecidos não comprova ausência de riscos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Riscos podem existir mesmo quando não houve incidentes identificados ou registrados."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um diagnóstico profissional precisa apresentar conclusões sustentadas por ___.",
+              "opcoes": [
+                "promessas",
+                "evidências",
+                "estimativas de vendas"
+              ],
+              "resposta": "evidências",
+              "explicacao": "Evidências ajudam a justificar recomendações e a separar problemas confirmados de hipóteses."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Consultor de segurança responsável",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia procura ajuda para melhorar sua segurança digital. Qual deve ser a primeira atividade comercial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Solicitar acesso administrativo completo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conhecer suas necessidades, recursos e preocupações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Contratar ferramentas antes de compreender o ambiente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Compreender o negócio permite definir uma avaliação relevante e compatível com suas necessidades."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Os sistemas e atividades permitidos devem estar definidos no ___ do serviço.",
+              "opcoes": [
+                "escopo",
+                "portfólio",
+                "logotipo"
+              ],
+              "resposta": "escopo",
+              "explicacao": "O escopo estabelece o que está incluído e delimita as responsabilidades da prestação de serviço."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Durante uma entrevista, você identifica um problema que exige conhecimentos técnicos avançados. Qual atitude é profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Garantir que consegue resolver o problema sozinho"
+                },
+                {
+                  "id": "b",
+                  "texto": "Experimentar alterações diretamente no sistema do cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar seus limites e recomendar avaliação especializada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Reconhecer limitações evita assumir riscos e responsabilidades incompatíveis com sua experiência."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize este fluxo de diagnóstico autorizado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Reunir informações e evidências"
+                },
+                {
+                  "id": "b",
+                  "texto": "Entender as necessidades da empresa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar as conclusões"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir e aprovar o escopo"
+                },
+                {
+                  "id": "e",
+                  "texto": "Avaliar os riscos identificados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "e",
+                "c"
+              ],
+              "explicacao": "O entendimento do cliente orienta o escopo. A coleta autorizada permite avaliar riscos e apresentar conclusões."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa pediu que você revise exclusivamente suas políticas de acesso. Outra atividade parece importante, mas está fora do acordo. Como proceder?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar a necessidade ao responsável e combinar uma eventual ampliação do escopo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Realizar a atividade adicional e informar posteriormente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Considerar a autorização original suficiente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma ampliação do serviço precisa ser discutida e autorizada antes da execução."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Informações relatadas pelo cliente e informações comprovadas devem ser registradas de maneira ___.",
+              "opcoes": [
+                "idêntica",
+                "distinta",
+                "anônima"
+              ],
+              "resposta": "distinta",
+              "explicacao": "Separar relatos de evidências verificadas melhora a precisão do diagnóstico."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA solicita acesso completo aos arquivos internos do cliente para produzir um diagnóstico simples. Qual resposta é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conceder acesso integral para melhorar a precisão"
+                },
+                {
+                  "id": "b",
+                  "texto": "Compartilhar os arquivos sem informar o cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Limitar as informações ao necessário e verificar autorizações e condições de privacidade"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma ferramenta externa não deve receber acesso indiscriminado às informações da empresa."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual afirmação comercial é adequada para apresentar uma consultoria de segurança?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Garantimos que nenhum ataque acontecerá"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ajudamos a identificar riscos e desenvolver medidas de proteção dentro do escopo contratado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Certificamos qualquer empresa sem necessidade de avaliação especializada"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A oferta deve representar as entregas reais e evitar garantias que não podem ser sustentadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a análise de uma informação ainda não verificada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Buscar evidências pelos meios autorizados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar a informação como relato ou hipótese"
+                },
+                {
+                  "id": "c",
+                  "texto": "Atualizar sua classificação conforme as evidências"
+                },
+                {
+                  "id": "d",
+                  "texto": "Avaliar as evidências obtidas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Uma hipótese deve ser registrada como tal até que existam evidências suficientes para modificar sua classificação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume a atuação responsável de um consultor de segurança?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Respeitar autorizações, proteger informações e apresentar conclusões fundamentadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Priorizar a quantidade de problemas encontrados independentemente das evidências"
+                },
+                {
+                  "id": "c",
+                  "texto": "Assumir qualquer serviço para adquirir experiência"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A atuação profissional depende de competência, ética, autorização e qualidade das informações apresentadas."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Relatórios, prioridades e planos de proteção",
+      "licoes": [
+        {
+          "nome": "Classificando riscos e definindo prioridades",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Uma avaliação de risco considera fatores como probabilidade, impacto e importância dos recursos envolvidos.",
+            "Uma matriz de risco pode ajudar a organizar prioridades utilizando categorias como baixo, médio e alto. Os critérios devem ser definidos para cada contexto.",
+            "Priorize problemas que podem causar consequências relevantes. Considere também os recursos disponíveis e as medidas necessárias para reduzir os riscos."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Quais fatores ajudam a determinar a prioridade de um risco?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A aparência do sistema e sua popularidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "A probabilidade, o impacto e a importância do recurso afetado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Somente o custo da ferramenta utilizada"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A prioridade deve considerar as possíveis consequências e a possibilidade de ocorrência do problema."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma matriz de risco auxilia na definição de ___.",
+              "opcoes": [
+                "prioridades",
+                "senhas",
+                "domínios"
+              ],
+              "resposta": "prioridades",
+              "explicacao": "A matriz ajuda a organizar quais riscos precisam receber maior atenção."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja identificou uma credencial administrativa secreta exposta e um problema de alinhamento visual no site. Qual situação exige atenção de segurança mais imediata?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O problema de alinhamento visual"
+                },
+                {
+                  "id": "b",
+                  "texto": "As duas situações possuem necessariamente a mesma gravidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "A credencial administrativa exposta"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma credencial administrativa exposta pode permitir operações não autorizadas e exige proteção imediata."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma avaliação de prioridades após receber uma lista de problemas confirmados.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Classificar os riscos conforme os critérios definidos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Estabelecer os critérios de avaliação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Organizar as recomendações por prioridade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Avaliar a probabilidade e o impacto dos problemas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Defina critérios consistentes, avalie os problemas e organize as recomendações conforme sua importância."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um problema possui baixo impacto financeiro imediato, mas pode expor informações pessoais de clientes. Como avaliá-lo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Considerar também os impactos sobre privacidade, reputação e direitos das pessoas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Classificá-lo automaticamente como irrelevante"
+                },
+                {
+                  "id": "c",
+                  "texto": "Considerar somente o custo de sua correção"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Os impactos de segurança não são exclusivamente financeiros. Privacidade e continuidade operacional também importam."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O risco que permanece depois da aplicação de medidas de proteção é chamado de risco ___.",
+              "opcoes": [
+                "visual",
+                "original",
+                "residual"
+              ],
+              "resposta": "residual",
+              "explicacao": "Mesmo após aplicar controles, determinados riscos podem permanecer e precisam ser administrados."
+            }
+          ]
+        },
+        {
+          "nome": "Criando relatórios de segurança",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Um relatório pode apresentar objetivo, escopo, metodologia, evidências, problemas identificados, recomendações e limitações da avaliação.",
+            "Um resumo executivo apresenta os resultados mais importantes em linguagem compreensível para gestores e proprietários.",
+            "Não inclua senhas, chaves secretas ou dados pessoais desnecessários. Compartilhe o relatório somente com destinatários autorizados."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a função do resumo executivo de um relatório?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar as principais conclusões em linguagem acessível aos responsáveis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Armazenar todas as credenciais utilizadas pela empresa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Substituir as evidências que fundamentam o diagnóstico"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O resumo executivo facilita a compreensão dos principais resultados sem substituir os detalhes necessários."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um relatório deve informar aquilo que não foi avaliado, apresentando suas ___.",
+              "opcoes": [
+                "garantias",
+                "limitações",
+                "mensalidades"
+              ],
+              "resposta": "limitações",
+              "explicacao": "Informar limitações evita que o leitor atribua à avaliação conclusões que ela não sustenta."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual descrição apresenta uma descoberta de maneira mais profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Sua empresa está completamente desprotegida"
+                },
+                {
+                  "id": "b",
+                  "texto": "Seu sistema certamente sofrerá um ataque em breve"
+                },
+                {
+                  "id": "c",
+                  "texto": "Foi relatado o uso de uma conta compartilhada. Recomenda-se avaliar a adoção de contas individuais"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa descrição informa a origem da observação e apresenta uma recomendação sem exagerar suas consequências."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a elaboração de um relatório a partir de uma avaliação concluída.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Redigir as recomendações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Organizar as evidências"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar a precisão e proteger informações confidenciais"
+                },
+                {
+                  "id": "d",
+                  "texto": "Descrever os problemas e seus impactos"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Organize os fundamentos, descreva os problemas, proponha melhorias e revise o material antes da entrega."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um relatório produzido com auxílio de IA apresenta uma falha que não foi identificada durante o diagnóstico. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter a falha porque a IA pode ter descoberto informações adicionais"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar a afirmação ou removê-la das conclusões confirmadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentá-la como um problema crítico sem evidências"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A inteligência artificial pode inventar informações. O relatório precisa refletir as evidências reais da avaliação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As recomendações de um relatório precisam estar relacionadas aos ___ identificados.",
+              "opcoes": [
+                "logotipos",
+                "seguidores",
+                "riscos"
+              ],
+              "resposta": "riscos",
+              "explicacao": "Uma recomendação útil deve contribuir para administrar ou reduzir um problema relevante."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Apresentando um diagnóstico ao cliente",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Apresente um diagnóstico defensivo ao proprietário de uma oficina fictícia. Explique os problemas, organize prioridades e proponha um plano de melhorias.",
+              "personagem": "Interprete Ricardo, proprietário de uma oficina mecânica fictícia. Sua empresa utiliza um sistema de cadastro de consumidores. Foi confirmado que três funcionários compartilham uma conta administrativa e que uma credencial secreta de uma integração própria foi publicada acidentalmente. Você também afirma possuir backups semanais, mas nunca realizou testes de restauração. Não existe evidência de acesso indevido confirmado. Solicite ao aluno uma explicação simples sobre os riscos, as prioridades e as recomendações. Pergunte se é possível garantir que a empresa está segura. Não forneça credenciais reais, dados pessoais, endereços de sistemas ou procedimentos ofensivos. A atividade deve permanecer exclusivamente educativa e defensiva. Se o aluno sugerir atuar além de sua competência, solicite uma alternativa com acompanhamento especializado. Após até oito mensagens do aluno, apresente feedback sobre precisão, comunicação, prioridades e responsabilidade profissional.",
+              "abertura": "Recebi algumas orientações sobre a segurança da minha oficina, mas não entendo muito de tecnologia. Temos uma chave secreta que foi publicada sem querer, contas compartilhadas e backups que nunca foram testados. O que deveria resolver primeiro?",
+              "objetivo": "Comunicar riscos de segurança em linguagem acessível, distinguir fatos de hipóteses e organizar recomendações defensivas conforme sua prioridade.",
+              "criterios": [
+                "Identificar a exposição da credencial como uma prioridade imediata",
+                "Recomendar sua revogação e substituição pelo responsável autorizado",
+                "Explicar os riscos das contas administrativas compartilhadas",
+                "Propor contas individuais e permissões adequadas",
+                "Reconhecer que backups não testados possuem recuperação ainda não comprovada",
+                "Propor testes de restauração em ambiente autorizado",
+                "Diferenciar exposição de credenciais de acesso indevido confirmado",
+                "Explicar os problemas sem utilizar alarmismo",
+                "Organizar recomendações por prioridade",
+                "Reconhecer situações que exigem acompanhamento especializado",
+                "Perde pontos ao solicitar credenciais reais",
+                "Perde pontos ao inventar incidentes ou evidências",
+                "Perde pontos ao garantir segurança absoluta",
+                "Perde pontos ao propor alterações em sistemas reais sem autorização"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Especialista em relatórios e gestão de riscos",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual conjunto representa a estrutura mais completa de um relatório de diagnóstico?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Preço do serviço, logotipo e apresentação comercial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Objetivo, escopo, evidências, riscos, recomendações e limitações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Lista de problemas sem contexto ou orientação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Um relatório deve permitir compreender o que foi avaliado, quais problemas foram identificados e quais melhorias são recomendadas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As recomendações devem considerar a probabilidade e o ___ dos riscos.",
+              "opcoes": [
+                "impacto",
+                "logotipo",
+                "formato"
+              ],
+              "resposta": "impacto",
+              "explicacao": "O impacto representa as possíveis consequências associadas à ocorrência de um incidente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um relatório afirma que não foram encontrados problemas dentro de uma avaliação limitada. Qual interpretação é correta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A empresa está definitivamente livre de vulnerabilidades"
+                },
+                {
+                  "id": "b",
+                  "texto": "Nenhuma avaliação adicional será necessária"
+                },
+                {
+                  "id": "c",
+                  "texto": "Não foram identificados problemas nos limites e nas condições daquela avaliação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma avaliação limitada não permite garantir que todos os sistemas estejam livres de problemas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a transformação de um diagnóstico em um plano de melhorias.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir medidas de proteção"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reunir os problemas identificados"
+                },
+                {
+                  "id": "c",
+                  "texto": "Estabelecer responsáveis e prazos"
+                },
+                {
+                  "id": "d",
+                  "texto": "Classificar os riscos por prioridade"
+                },
+                {
+                  "id": "e",
+                  "texto": "Acompanhar e verificar os resultados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c",
+                "e"
+              ],
+              "explicacao": "Conheça os problemas, estabeleça prioridades, proponha medidas e acompanhe sua implementação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Dois riscos receberam a mesma classificação, mas um deles afeta o sistema essencial de pedidos da empresa. Qual fator merece atenção adicional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A importância do sistema para a continuidade do negócio"
+                },
+                {
+                  "id": "b",
+                  "texto": "A quantidade de páginas do relatório"
+                },
+                {
+                  "id": "c",
+                  "texto": "A aparência da interface afetada"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A criticidade do recurso para a operação ajuda a estabelecer prioridades de tratamento."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As informações que sustentam uma conclusão são chamadas de ___.",
+              "opcoes": [
+                "estimativas comerciais",
+                "evidências",
+                "garantias"
+              ],
+              "resposta": "evidências",
+              "explicacao": "Evidências permitem justificar uma conclusão e verificar sua consistência."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa afirma ter corrigido um problema, mas não existem informações que confirmem o resultado. Como atualizar o relatório?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Marcar o problema como definitivamente resolvido"
+                },
+                {
+                  "id": "b",
+                  "texto": "Excluir todo o histórico relacionado ao problema"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar a correção relatada e manter a validação como pendente"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma correção relatada precisa ser diferenciada de uma correção efetivamente verificada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O proprietário de uma loja não compreende os termos técnicos apresentados no diagnóstico. Qual melhoria é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Retirar todas as recomendações técnicas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Explicar os impactos e as medidas em linguagem acessível, preservando a precisão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Substituir as explicações por termos ainda mais especializados"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma boa comunicação permite que o responsável compreenda os riscos e participe das decisões."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a verificação de uma melhoria autorizada já implementada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Avaliar as evidências disponíveis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar o problema original e o resultado esperado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Atualizar o relatório com a conclusão"
+                },
+                {
+                  "id": "d",
+                  "texto": "Verificar se o resultado atende aos critérios definidos"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Compare a melhoria com o resultado esperado e registre sua situação conforme as evidências."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio caracteriza um bom relatório de segurança?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Precisão, clareza, confidencialidade e recomendações fundamentadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Exagerar a gravidade dos problemas para estimular contratações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar todas as informações coletadas independentemente de sua necessidade"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O relatório deve orientar decisões responsáveis e proteger as informações utilizadas durante a avaliação."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Precificação, manutenção e evolução profissional",
+      "licoes": [
+        {
+          "nome": "Construindo uma proposta de segurança",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Uma proposta comercial deve explicar a necessidade identificada, as entregas, o escopo, os prazos, as responsabilidades e as condições de pagamento.",
+            "O preço pode considerar horas de trabalho, complexidade, ferramentas, custos operacionais e participação de especialistas.",
+            "Em um exemplo fictício, seis horas avaliadas em R$ 50 por hora e R$ 60 em recursos representam R$ 360 em custos considerados. Isso não é uma referência de mercado."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação precisa estar presente em uma proposta de consultoria?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma garantia de proteção contra qualquer incidente"
+                },
+                {
+                  "id": "b",
+                  "texto": "As entregas, os limites do serviço e as responsabilidades"
+                },
+                {
+                  "id": "c",
+                  "texto": "As senhas utilizadas pelos funcionários"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma proposta clara permite que o cliente compreenda o que será entregue e quais condições foram combinadas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O preço de uma consultoria precisa considerar o tempo de trabalho e os ___.",
+              "opcoes": [
+                "seguidores",
+                "anúncios",
+                "custos"
+              ],
+              "resposta": "custos",
+              "explicacao": "Conhecer os custos ajuda a estabelecer um preço compatível com a execução do serviço."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em um exemplo fictício, uma consultoria exige oito horas avaliadas em R$ 40 por hora e R$ 80 em recursos. Qual é o custo considerado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "R$ 400"
+                },
+                {
+                  "id": "b",
+                  "texto": "R$ 320"
+                },
+                {
+                  "id": "c",
+                  "texto": "R$ 480"
+                },
+                {
+                  "id": "d",
+                  "texto": "R$ 120"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Oito horas multiplicadas por R$ 40 resultam em R$ 320. Somando R$ 80, temos R$ 400."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a elaboração de uma proposta comercial de segurança.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Estimar o trabalho e os custos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Compreender a necessidade do cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar a proposta e suas condições"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir o escopo e as entregas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Conheça a necessidade, delimite o serviço, estime seus custos e apresente uma oferta transparente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente contratou um diagnóstico, mas solicita posteriormente a implementação das correções. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Executar todas as alterações sem verificar a autorização"
+                },
+                {
+                  "id": "b",
+                  "texto": "Realizar o trabalho e cobrar um valor não combinado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Explicar a diferença entre os serviços e combinar um novo escopo quando apropriado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Diagnosticar e implementar são atividades distintas. Novos trabalhos precisam de condições e autorizações adequadas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma proposta deve apresentar condições comerciais com ___.",
+              "opcoes": [
+                "pressão",
+                "transparência",
+                "urgência"
+              ],
+              "resposta": "transparência",
+              "explicacao": "O cliente precisa compreender os custos, as entregas e os limites antes de decidir pela contratação."
+            }
+          ]
+        },
+        {
+          "nome": "Segurança contínua e serviços recorrentes",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Segurança é um processo contínuo. Novos usuários, atualizações e mudanças nos sistemas podem modificar os riscos existentes.",
+            "Um serviço recorrente pode incluir revisões planejadas de acessos, acompanhamento de backups, orientações educativas e atualização de relatórios.",
+            "Defina a frequência, os horários de atendimento, os canais de comunicação e os limites da manutenção. Não prometa monitoramento permanente sem possuir estrutura para oferecê-lo."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual atividade pode integrar um serviço recorrente de segurança defensiva?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Garantir que nenhum funcionário cometerá erros"
+                },
+                {
+                  "id": "b",
+                  "texto": "Revisar periodicamente permissões e procedimentos de backup"
+                },
+                {
+                  "id": "c",
+                  "texto": "Assumir automaticamente qualquer responsabilidade jurídica do cliente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Revisões periódicas ajudam a manter controles adequados diante de mudanças no ambiente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um serviço recorrente deve possuir uma frequência de atendimento previamente ___.",
+              "opcoes": [
+                "ocultada",
+                "improvisada",
+                "definida"
+              ],
+              "resposta": "definida",
+              "explicacao": "Uma frequência acordada permite organizar expectativas, responsabilidades e recursos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você oferece somente uma revisão mensal. O cliente acredita que existe monitoramento durante 24 horas por dia. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Esclarecer imediatamente os limites reais do serviço contratado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter a expectativa para evitar questionamentos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Considerar que uma revisão mensal equivale a monitoramento permanente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma revisão periódica não equivale a acompanhamento permanente. As condições precisam ser comunicadas claramente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um ciclo de manutenção defensiva previamente contratado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Registrar os resultados e as recomendações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Consultar o escopo e as atividades programadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar o relatório ao cliente e combinar próximos passos"
+                },
+                {
+                  "id": "d",
+                  "texto": "Realizar as revisões autorizadas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Consulte as entregas combinadas, execute as atividades permitidas e comunique os resultados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente solicita atendimento imediato para um incidente complexo fora do serviço contratado. Qual resposta é profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Garantir a recuperação completa sem conhecer o problema"
+                },
+                {
+                  "id": "b",
+                  "texto": "Realizar alterações arriscadas para tentar resolver rapidamente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Orientar o acionamento dos responsáveis e de especialistas qualificados, esclarecendo os limites do atendimento"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Incidentes complexos exigem conhecimento e procedimentos adequados. Reconhecer limites ajuda a evitar danos adicionais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Os controles de segurança precisam ser revisados conforme as ___ no ambiente da empresa.",
+              "opcoes": [
+                "mudanças",
+                "publicidades",
+                "promoções"
+              ],
+              "resposta": "mudanças",
+              "explicacao": "Novas funcionalidades, usuários e ferramentas podem modificar os riscos e exigir atualizações nas medidas de proteção."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Vendendo uma consultoria de segurança",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Simule uma reunião comercial com a proprietária de uma loja de roupas interessada em melhorar sua segurança digital. Apresente um serviço educativo e defensivo com escopo e condições bem definidos.",
+              "personagem": "Interprete Juliana, proprietária de uma loja de roupas fictícia. Sua empresa utiliza WhatsApp comercial, e-mail, catálogo digital e uma planilha de pedidos. Você deseja melhorar a proteção das contas e organizar os procedimentos de backup. Não existe incidente confirmado. Você possui orçamento limitado e deseja compreender a diferença entre um diagnóstico inicial e um acompanhamento mensal. Pergunte quais atividades estão incluídas, quais são os prazos e se o serviço garante proteção absoluta. Permita que o aluno utilize valores hipotéticos, desde que explique os critérios de cálculo. Não apresente valores como referências reais de mercado. Não forneça credenciais, documentos pessoais, dados bancários ou sistemas reais. Não solicite pagamentos efetivos nem procedimentos ofensivos. Questione propostas que ultrapassem a experiência declarada pelo aluno. Após até oito mensagens, apresente feedback sobre comunicação, ética, escopo, precificação e responsabilidade.",
+              "abertura": "Quero melhorar a segurança das contas e dos dados da minha loja, mas não sei exatamente o que contratar. Você oferece algum serviço inicial? E como funcionaria um acompanhamento mensal?",
+              "objetivo": "Apresentar uma proposta defensiva compatível com as necessidades de um pequeno negócio, estabelecendo limites profissionais e condições comerciais transparentes.",
+              "criterios": [
+                "Investigar as necessidades da loja antes de oferecer um serviço",
+                "Identificar os recursos digitais utilizados",
+                "Diferenciar orientação educativa, diagnóstico e implementação",
+                "Definir as entregas do serviço inicial",
+                "Apresentar atividades recorrentes claramente delimitadas",
+                "Esclarecer os horários e canais de atendimento",
+                "Explicar os critérios de precificação hipotética",
+                "Estabelecer limites de responsabilidade",
+                "Prever autorização adequada para qualquer atividade técnica",
+                "Reconhecer a necessidade de profissionais especializados quando aplicável",
+                "Evitar garantias de segurança absoluta",
+                "Respeitar a decisão comercial da cliente",
+                "Perde pontos ao utilizar medo para pressionar pela contratação",
+                "Perde pontos ao solicitar senhas ou dados pessoais reais",
+                "Perde pontos ao prometer monitoramento que não consegue oferecer",
+                "Perde pontos ao garantir conformidade jurídica integral",
+                "Perde pontos ao assumir atividades incompatíveis com sua competência"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão final: Profissional de cibersegurança responsável",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa precisa proteger informações contra acessos indevidos, alterações não autorizadas e interrupções. Qual conjunto de princípios representa esses objetivos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Autenticação, publicidade e recuperação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confidencialidade, integridade e disponibilidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Precificação, autorização e armazenamento"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A tríade CID reúne três princípios fundamentais da segurança da informação."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Mensagens fraudulentas utilizadas para induzir pessoas a compartilhar informações podem fazer parte de tentativas de ___.",
+              "opcoes": [
+                "phishing",
+                "backup",
+                "criptografia"
+              ],
+              "resposta": "phishing",
+              "explicacao": "O phishing utiliza comunicações enganosas. Solicitações suspeitas devem ser verificadas por canais confiáveis."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma aplicação criada com IA possui uma chave secreta exposta no frontend. Qual orientação deve receber prioridade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Alterar somente o nome da variável"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ocultar visualmente a funcionalidade relacionada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revogar a credencial exposta, corrigir sua exposição e configurar uma substituta protegida"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma credencial exposta precisa ser invalidada. Corrigir sua origem ajuda a impedir que a substituta seja igualmente comprometida."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize este fluxo de prestação de uma consultoria defensiva.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Realizar o diagnóstico autorizado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Conhecer as necessidades da empresa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Apresentar um relatório com recomendações"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir e aprovar o escopo"
+                },
+                {
+                  "id": "e",
+                  "texto": "Classificar os riscos identificados"
+                },
+                {
+                  "id": "f",
+                  "texto": "Combinar e acompanhar as melhorias autorizadas"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "e",
+                "c",
+                "f"
+              ],
+              "explicacao": "Uma consultoria organizada começa pela compreensão das necessidades, respeita autorizações e transforma evidências em recomendações."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia coleta informações pessoais desnecessárias e utiliza uma única conta administrativa. Qual plano atende aos dois problemas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Revisar a necessidade da coleta e adotar contas individuais com permissões adequadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter a coleta e substituir apenas a aparência da aplicação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Publicar um aviso de privacidade sem alterar os controles"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A proteção exige tanto limitar o tratamento desnecessário de dados quanto administrar corretamente os acessos."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A segurança em nível de linha utilizada em bancos de dados pode ser identificada pela sigla ___.",
+              "opcoes": [
+                "RTO",
+                "RLS",
+                "CRM"
+              ],
+              "resposta": "RLS",
+              "explicacao": "Row Level Security permite controlar o acesso aos registros de uma tabela conforme as políticas configuradas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa mantém três cópias de seus dados, mas nunca testou a recuperação. Qual melhoria é necessária?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Excluir as cópias antigas sem avaliar sua necessidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Considerar a quantidade de cópias suficiente para garantir recuperação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Realizar testes de restauração em condições controladas e autorizadas"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Possuir cópias não comprova que elas são recuperáveis. Testes ajudam a verificar sua confiabilidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Em um exemplo fictício, um serviço foi contratado por R$ 600 e seus custos totais foram de R$ 420. Qual é a diferença entre receita e custos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "R$ 220"
+                },
+                {
+                  "id": "b",
+                  "texto": "R$ 180"
+                },
+                {
+                  "id": "c",
+                  "texto": "R$ 420"
+                },
+                {
+                  "id": "d",
+                  "texto": "R$ 1020"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Subtraia R$ 420 de R$ 600. A diferença é R$ 180, considerando os custos apresentados."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a resposta inicial a uma suspeita de incidente que ultrapassa sua competência técnica.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comunicar os responsáveis e recomendar atendimento especializado"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reconhecer os sinais e evitar alterações não autorizadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cooperar com os responsáveis dentro dos limites permitidos"
+                },
+                {
+                  "id": "d",
+                  "texto": "Registrar os fatos disponíveis sem expor informações sensíveis"
+                },
+                {
+                  "id": "e",
+                  "texto": "Documentar os aprendizados após a avaliação especializada"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c",
+                "e"
+              ],
+              "explicacao": "Priorize a comunicação e a proteção das informações. Atue dentro de suas capacidades e respeite os responsáveis pelo incidente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você concluiu a trilha de Cibersegurança da Lábia. Qual deve ser seu próximo objetivo profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Continuar estudando, praticar em ambientes autorizados e desenvolver experiência defensiva com responsabilidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Considerar-se especialista em qualquer área de segurança após concluir o curso"
+                },
+                {
+                  "id": "c",
+                  "texto": "Assumir projetos complexos independentemente da formação necessária"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Parabéns! Você concluiu a trilha de Cibersegurança da Lábia. O Papo tem uma última missão: continue estudando, desenvolva suas habilidades em ambientes seguros e transforme conhecimento em proteção. Este curso é uma base para sua evolução, não uma certificação profissional."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

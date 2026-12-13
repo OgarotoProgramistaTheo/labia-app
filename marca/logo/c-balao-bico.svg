@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<title>Lábia - C balão com bico</title>
+<path d="M78 176 C70 206 56 226 34 238 C72 238 104 222 120 196 Z" fill="#FFC23D"/>
+<circle cx="136" cy="112" r="96" fill="#FF6B1A"/>
+<ellipse cx="104" cy="108" rx="30" ry="34" fill="#FFFFFF"/>
+<ellipse cx="168" cy="108" rx="30" ry="34" fill="#FFFFFF"/>
+<ellipse cx="114" cy="115" rx="13" ry="18" fill="#12161C"/>
+<ellipse cx="178" cy="115" rx="13" ry="18" fill="#12161C"/>
+<circle cx="109" cy="105" r="6" fill="#FFFFFF"/>
+<circle cx="173" cy="105" r="6" fill="#FFFFFF"/>
+</svg>

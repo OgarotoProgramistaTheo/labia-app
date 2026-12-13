@@ -1,0 +1,18 @@
+/* ===== Rodapé ===== */
+.rodape {
+  background: var(--noite);
+  color: #c9d1db;
+  padding: 40px 0;
+  font-size: 0.875rem;
+}
+.rodape .container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  align-items: center;
+}
+.rodape .logo-texto {
+  color: #fff;
+  font-size: 1.5rem;
+}

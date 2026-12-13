@@ -1,0 +1,1772 @@
+{
+  "trilha": "video-e-conteudo-com-ia",
+  "secao": {
+    "numero": 4,
+    "nome": "Edição"
+  },
+  "unidades": [
+    {
+      "nome": "Cortes, transições e ritmo",
+      "licoes": [
+        {
+          "nome": "Entendendo a edição de vídeo",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Editar um vídeo significa selecionar, organizar e transformar materiais audiovisuais para comunicar uma mensagem.",
+            "A timeline, ou linha do tempo, é o espaço em que você organiza vídeos, imagens, áudios e textos na sequência desejada.",
+            "O Papo avisa: editar não é colocar efeitos em tudo. É retirar o que atrapalha e destacar o que realmente importa."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a principal finalidade da edição de vídeo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Adicionar efeitos em todas as cenas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Organizar materiais audiovisuais para transmitir uma mensagem"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aumentar a duração de qualquer gravação"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A edição organiza os elementos para comunicar uma ideia. Os efeitos são recursos opcionais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O espaço utilizado para organizar vídeos e áudios em sequência é chamado de ___.",
+              "opcoes": [
+                "timeline",
+                "portfólio",
+                "renderização"
+              ],
+              "resposta": "timeline",
+              "explicacao": "A timeline permite visualizar e organizar os elementos ao longo do tempo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você gravou um tutorial com vários erros de fala. Qual é uma função da edição nesse projeto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Adicionar músicas para esconder os erros"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aumentar a duração das gravações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Selecionar os trechos corretos e organizar a explicação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Selecionar os melhores trechos permite construir uma explicação mais clara."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um fluxo básico de edição.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Organizar os materiais na timeline"
+                },
+                {
+                  "id": "b",
+                  "texto": "Importar os materiais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Realizar os ajustes necessários"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar o resultado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "c",
+                "d"
+              ],
+              "explicacao": "Importe os materiais, organize a sequência, realize a edição e revise o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Por que organizar os arquivos antes de começar a edição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Para facilitar a localização dos materiais e reduzir retrabalho"
+                },
+                {
+                  "id": "b",
+                  "texto": "Para melhorar automaticamente a resolução dos vídeos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Para eliminar a necessidade de revisar o projeto"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma organização adequada facilita o acesso aos materiais e torna o processo mais eficiente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A edição deve estar alinhada ao ___ principal do conteúdo.",
+              "opcoes": [
+                "equipamento",
+                "objetivo",
+                "algoritmo"
+              ],
+              "resposta": "objetivo",
+              "explicacao": "O objetivo orienta quais cenas, efeitos e informações devem permanecer no vídeo."
+            }
+          ]
+        },
+        {
+          "nome": "Cortes que melhoram a comunicação",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um corte permite separar ou remover trechos de uma gravação. Ele ajuda a eliminar erros, repetições e pausas desnecessárias.",
+            "Jump cut é um corte que cria um salto perceptível entre momentos de uma mesma cena ou enquadramento.",
+            "Um bom corte preserva o sentido da mensagem. Não remova partes de uma fala de maneira que altere aquilo que a pessoa realmente quis dizer."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual trecho pode ser removido de um tutorial sem prejudicar a explicação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma etapa necessária para concluir a tarefa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma informação importante sobre o funcionamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma pausa longa que não possui função na explicação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Pausas desnecessárias podem ser removidas desde que a compreensão seja preservada."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um corte que cria um salto perceptível em uma mesma cena pode ser chamado de jump ___.",
+              "opcoes": [
+                "frame",
+                "cut",
+                "sound"
+              ],
+              "resposta": "cut",
+              "explicacao": "Jump cut cria uma descontinuidade perceptível na sequência visual."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você removeu uma frase e a explicação passou a apresentar outro significado. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Revisar o corte e restaurar o contexto necessário"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter o corte porque o vídeo ficou mais curto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Adicionar uma transição para disfarçar a mudança"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A edição não deve distorcer o significado original de uma informação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a remoção de um erro de gravação.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Remover o trecho incorreto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar o início e o final do erro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reproduzir a sequência para verificar a continuidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Separar o trecho utilizando cortes"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Localize o erro, separe o trecho, remova-o e confira se a sequência continua compreensível."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é um possível problema de realizar cortes excessivos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aumentar obrigatoriamente o tamanho do arquivo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Prejudicar a compreensão e a naturalidade da comunicação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Impedir que o vídeo seja exportado"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Cortes muito frequentes podem dificultar o acompanhamento das informações."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Ao remover trechos de uma fala, preserve seu significado ___.",
+              "opcoes": [
+                "comercial",
+                "visual",
+                "original"
+              ],
+              "resposta": "original",
+              "explicacao": "A edição precisa respeitar o contexto e a mensagem que foram realmente apresentados."
+            }
+          ]
+        },
+        {
+          "nome": "Transições, ritmo e imagens de apoio",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Uma transição conecta duas cenas. O corte direto realiza essa mudança imediatamente. Outras transições podem suavizar ou estilizar a passagem.",
+            "B-roll é um material visual complementar utilizado para ilustrar aquilo que está sendo apresentado na gravação principal.",
+            "O ritmo depende da duração das cenas, das pausas, dos movimentos e do áudio. Escolha um ritmo adequado ao assunto, sem prejudicar a compreensão."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que é B-roll?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma trilha sonora utilizada na abertura"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um material visual complementar à gravação principal"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um formato específico de arquivo de vídeo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O B-roll complementa a mensagem principal com imagens que ajudam a ilustrar o assunto."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O recurso que conecta uma cena a outra pode ser chamado de ___.",
+              "opcoes": [
+                "transição",
+                "transcrição",
+                "exportação"
+              ],
+              "resposta": "transição",
+              "explicacao": "Uma transição define como acontece a passagem entre duas cenas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um vídeo apresenta os benefícios de um catálogo digital. Qual B-roll é mais relevante?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma paisagem sem relação com o assunto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma animação aleatória de objetos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma gravação mostrando a navegação pelo catálogo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A gravação complementa a explicação com uma demonstração relacionada ao conteúdo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a inserção de imagens de apoio em uma narração.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Posicionar o material nos momentos correspondentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar os assuntos apresentados na narração"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir se as imagens complementam a explicação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Selecionar imagens relacionadas aos assuntos"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Conheça a narração, selecione os materiais, posicione-os e revise sua relação com a fala."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação justifica uma edição com ritmo mais tranquilo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Um tutorial que apresenta informações complexas e exige atenção aos detalhes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Qualquer vídeo que possua poucas imagens"
+                },
+                {
+                  "id": "c",
+                  "texto": "Qualquer publicação realizada durante a noite"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Informações complexas podem exigir mais tempo de leitura, observação e compreensão."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As transições devem contribuir para a ___ entre as cenas.",
+              "opcoes": [
+                "precificação",
+                "monetização",
+                "continuidade"
+              ],
+              "resposta": "continuidade",
+              "explicacao": "Uma transição adequada ajuda o público a acompanhar a passagem de uma cena para outra."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Mestre dos cortes e do ritmo",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia deseja divulgar seu sistema de agendamento. Qual edição apresenta maior coerência?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma sequência de efeitos sem mostrar o sistema"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma narração longa acompanhada de imagens aleatórias"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma abertura direta, demonstrações do sistema e cortes que preservam a clareza"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Essa opção organiza os elementos para demonstrar a solução de maneira compreensível."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um corte direto realiza a mudança entre duas cenas de maneira ___.",
+              "opcoes": [
+                "imediata",
+                "gradual",
+                "sonora"
+              ],
+              "resposta": "imediata",
+              "explicacao": "O corte direto substitui uma cena pela próxima sem uma transição visual gradual."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Durante uma entrevista, você percebe que um corte alterou o contexto da resposta. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter porque o trecho ficou mais interessante"
+                },
+                {
+                  "id": "b",
+                  "texto": "Restaurar as informações necessárias para preservar o significado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Adicionar uma música para disfarçar a alteração"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A edição precisa respeitar a mensagem original e evitar interpretações enganosas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a montagem inicial de um vídeo a partir de materiais gravados.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Ajustar os cortes e o ritmo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Organizar os arquivos disponíveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar a sequência montada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Selecionar os melhores trechos"
+                },
+                {
+                  "id": "e",
+                  "texto": "Montar os trechos conforme o roteiro"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "e",
+                "a",
+                "c"
+              ],
+              "explicacao": "Organize os materiais, selecione os trechos, construa a sequência e refine a montagem."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um tutorial possui uma sequência de cortes rápidos que impede visualizar os passos demonstrados. Qual melhoria é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aumentar o tempo de exibição das etapas importantes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Adicionar mais efeitos entre as etapas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Retirar as demonstrações e manter somente a abertura"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O público precisa de tempo suficiente para acompanhar e compreender as etapas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O B-roll deve possuir relação com a mensagem ___.",
+              "opcoes": [
+                "financeira",
+                "automática",
+                "principal"
+              ],
+              "resposta": "principal",
+              "explicacao": "Imagens de apoio devem complementar a informação que está sendo comunicada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria quer apresentar seus produtos reais. Qual material visual é mais apropriado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Imagens geradas que mostram produtos inexistentes como se fossem reais"
+                },
+                {
+                  "id": "b",
+                  "texto": "Gravações próprias que representam fielmente os produtos disponíveis"
+                },
+                {
+                  "id": "c",
+                  "texto": "Vídeos de outras pizzarias apresentados como gravações próprias"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Materiais próprios e fiéis aos produtos ajudam a manter a precisão da comunicação comercial."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual afirmação sobre transições está correta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Transições complexas sempre melhoram um vídeo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Todo corte precisa de um efeito animado"
+                },
+                {
+                  "id": "c",
+                  "texto": "A escolha da transição depende da mensagem e do estilo do conteúdo"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Não existe uma transição ideal para todas as situações. O recurso deve atender à necessidade da cena."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a melhoria do ritmo de um vídeo já montado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Ajustar a duração dos trechos problemáticos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Assistir à montagem completa"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar a versão ajustada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Identificar pausas, repetições e cortes excessivos"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Analise a montagem, identifique problemas, realize ajustes e confira o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume uma boa montagem audiovisual?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar cortes, transições e imagens de apoio com propósito"
+                },
+                {
+                  "id": "b",
+                  "texto": "Eliminar todas as pausas independentemente do contexto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Priorizar a quantidade de efeitos acima da mensagem"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma montagem profissional utiliza os recursos de edição para melhorar a comunicação e preservar o sentido do conteúdo."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Legendas, design e efeitos visuais",
+      "licoes": [
+        {
+          "nome": "Criando legendas profissionais",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "As legendas ajudam o público a acompanhar a fala, inclusive quando o vídeo é assistido sem som.",
+            "Ferramentas de reconhecimento de fala podem gerar transcrições automáticas. Revise palavras, nomes, pontuação e sincronização.",
+            "O Papo avisa: uma legenda bonita que ninguém consegue ler não cumpre sua função."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual tecnologia permite transformar automaticamente uma fala em texto?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Text-to-video"
+                },
+                {
+                  "id": "b",
+                  "texto": "Speech-to-text"
+                },
+                {
+                  "id": "c",
+                  "texto": "Text-to-speech"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Speech-to-text utiliza o áudio como entrada para produzir uma transcrição textual."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma legenda precisa aparecer no momento correspondente à ___.",
+              "opcoes": [
+                "fala",
+                "exportação",
+                "publicação"
+              ],
+              "resposta": "fala",
+              "explicacao": "A sincronização permite que o público acompanhe o texto junto à informação sonora."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma legenda desaparece antes que o público consiga terminar a leitura. Qual ajuste é adequado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Diminuir ainda mais o tempo de exibição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Adicionar mais palavras ao mesmo trecho"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reorganizar a divisão e o tempo de exibição do texto"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O texto precisa permanecer tempo suficiente para ser lido sem perder a sincronização com o conteúdo."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de legendas automáticas em um vídeo com cortes finalizados.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Corrigir os erros da transcrição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Gerar a transcrição do áudio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar o resultado completo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Ajustar o estilo e a sincronização"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Gere a transcrição, corrija as palavras, ajuste sua apresentação e revise o vídeo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prática melhora a legibilidade das legendas?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar contraste adequado e tamanho de texto compatível com a tela"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar várias fontes em uma mesma frase"
+                },
+                {
+                  "id": "c",
+                  "texto": "Posicionar o texto sobre os elementos mais importantes da cena"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Contraste e tamanho adequados facilitam a leitura sem comprometer os elementos visuais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A transcrição automática precisa passar por uma ___ antes da publicação.",
+              "opcoes": [
+                "contratação",
+                "revisão",
+                "monetização"
+              ],
+              "resposta": "revisão",
+              "explicacao": "Sistemas de reconhecimento de fala podem cometer erros que precisam ser corrigidos."
+            }
+          ]
+        },
+        {
+          "nome": "Hierarquia visual e identidade da marca",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Hierarquia visual é a organização dos elementos para indicar quais informações possuem maior importância.",
+            "Tamanho, contraste, posição e espaçamento ajudam a direcionar a atenção para títulos, produtos e mensagens principais.",
+            "Utilize cores e fontes coerentes com a identidade da marca. Considere também as áreas da tela que podem ser cobertas pela interface da plataforma."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a função da hierarquia visual?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Organizar a importância percebida das informações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter todos os elementos com o mesmo destaque"
+                },
+                {
+                  "id": "c",
+                  "texto": "Determinar exclusivamente a resolução do vídeo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A hierarquia visual ajuda o público a identificar primeiro as informações mais importantes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A diferença visual entre um texto e seu fundo é chamada de ___.",
+              "opcoes": [
+                "sincronização",
+                "duração",
+                "contraste"
+              ],
+              "resposta": "contraste",
+              "explicacao": "Um contraste adequado facilita a distinção entre elementos e melhora a legibilidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma marca utiliza uma identidade visual definida. Como preparar os textos de seus vídeos?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Escolher fontes e cores completamente diferentes em cada publicação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar elementos coerentes com a identidade e manter a legibilidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Utilizar todas as cores disponíveis em cada cena"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A consistência visual facilita o reconhecimento da marca e ajuda a organizar a comunicação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize o planejamento visual dos textos de um vídeo.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Posicionar os textos na composição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar as informações mais importantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conferir contraste e legibilidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir tamanhos, fontes e cores"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Defina a importância das informações, escolha os estilos, organize os textos e revise sua apresentação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O botão de interação de uma rede social cobre parte da legenda do vídeo. Qual correção faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aumentar o texto na mesma posição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Remover informações importantes da legenda"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reposicionar o texto em uma área visível"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A interface da plataforma pode ocupar partes da tela. A composição deve preservar a visibilidade das informações."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O uso consistente de cores, fontes e elementos gráficos ajuda a preservar a ___ visual.",
+              "opcoes": [
+                "identidade",
+                "resolução",
+                "compressão"
+              ],
+              "resposta": "identidade",
+              "explicacao": "A identidade visual estabelece características que tornam uma marca reconhecível."
+            }
+          ]
+        },
+        {
+          "nome": "Animações, keyframes e efeitos",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Um keyframe, ou quadro-chave, registra o valor de uma propriedade em determinado momento da timeline.",
+            "Utilizando keyframes, você pode criar mudanças de posição, escala, rotação e transparência ao longo do tempo.",
+            "Animações devem destacar informações ou explicar ideias. Evite movimentos excessivos e efeitos que dificultem a leitura ou causem desconforto visual."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a função de um keyframe na edição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Armazenar exclusivamente informações sonoras"
+                },
+                {
+                  "id": "b",
+                  "texto": "Determinar o formato final do arquivo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar o valor de uma propriedade em um momento específico"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Keyframes permitem definir mudanças nas propriedades de um elemento ao longo do tempo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A propriedade que controla o tamanho relativo de um elemento é chamada de ___.",
+              "opcoes": [
+                "escala",
+                "narração",
+                "transcrição"
+              ],
+              "resposta": "escala",
+              "explicacao": "A escala determina o tamanho relativo de um elemento em relação à sua dimensão original."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você quer fazer um título surgir gradualmente na tela. Qual propriedade pode ser animada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A taxa de amostragem do áudio"
+                },
+                {
+                  "id": "b",
+                  "texto": "A opacidade do texto"
+                },
+                {
+                  "id": "c",
+                  "texto": "O formato do arquivo exportado"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A opacidade controla a visibilidade do elemento. Sua alteração gradual permite criar um surgimento suave."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma animação simples de posição utilizando dois keyframes.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir o keyframe da posição final"
+                },
+                {
+                  "id": "b",
+                  "texto": "Selecionar o elemento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reproduzir e revisar a animação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Definir o keyframe da posição inicial"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Selecione o elemento, determine suas posições inicial e final e confira o movimento produzido."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual utilização de animação contribui para um vídeo comercial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Destacar suavemente o botão apresentado durante uma demonstração"
+                },
+                {
+                  "id": "b",
+                  "texto": "Fazer todos os textos piscarem continuamente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Movimentar todos os elementos sem relação com a mensagem"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma animação direcionada pode ajudar o público a identificar a informação relevante."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A intensidade dos efeitos deve respeitar a clareza e o conforto ___.",
+              "opcoes": [
+                "financeiro",
+                "comercial",
+                "visual"
+              ],
+              "resposta": "visual",
+              "explicacao": "Efeitos intensos ou excessivos podem dificultar a compreensão e gerar desconforto."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Designer audiovisual",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um vídeo comercial possui textos pequenos, pouco contraste e várias animações simultâneas. Qual ajuste deve ser priorizado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Adicionar novas transições"
+                },
+                {
+                  "id": "b",
+                  "texto": "Melhorar a legibilidade e reduzir elementos que disputam atenção"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aumentar a velocidade de todas as animações"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Organizar a hierarquia e melhorar a leitura torna a mensagem mais compreensível."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O nome dado a um quadro que registra uma propriedade em determinado momento é ___.",
+              "opcoes": [
+                "keyframe",
+                "B-roll",
+                "storyboard"
+              ],
+              "resposta": "keyframe",
+              "explicacao": "Um keyframe permite estabelecer valores que podem ser utilizados para construir animações."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ferramenta de IA gerou legendas com o nome incorreto de um produto. Qual é a melhor solução?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter porque o erro foi produzido automaticamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Remover todas as informações sobre o produto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir a transcrição e conferir a sincronização"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A revisão humana permite corrigir erros sem comprometer a função das legendas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a preparação das legendas de um vídeo comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Aplicar o estilo visual da marca"
+                },
+                {
+                  "id": "b",
+                  "texto": "Gerar a transcrição"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir palavras e pontuação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar a apresentação na tela de destino"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Primeiro garanta a precisão do texto. Depois trabalhe sua aparência e confira a experiência de leitura."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você deseja destacar uma informação importante sem interromper a demonstração. Qual recurso é adequado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma animação discreta que direciona a atenção para a informação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma sequência de efeitos que ocupa toda a tela"
+                },
+                {
+                  "id": "c",
+                  "texto": "Um texto que cobre completamente a demonstração"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma animação discreta pode destacar informações sem impedir a visualização do conteúdo principal."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A organização que define quais elementos devem receber maior atenção é chamada de hierarquia ___.",
+              "opcoes": [
+                "financeira",
+                "visual",
+                "sonora"
+              ],
+              "resposta": "visual",
+              "explicacao": "A hierarquia visual orienta a percepção do público dentro da composição."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um editor utiliza uma fonte decorativa que dificulta a leitura das legendas. Qual melhoria é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Diminuir o tempo de exibição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Adicionar mais elementos decorativos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolher uma fonte mais legível e preservar a identidade visual"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A identidade visual deve funcionar em conjunto com a legibilidade, não competir com ela."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual prática ajuda a melhorar a acessibilidade de um vídeo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar legendas corretas, contraste adequado e tempo suficiente de leitura"
+                },
+                {
+                  "id": "b",
+                  "texto": "Utilizar cores semelhantes para todas as informações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Exibir as informações importantes durante intervalos muito curtos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Esses cuidados ajudam diferentes públicos a acompanhar as informações apresentadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de um título animado após definir sua mensagem.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Definir a animação e seus keyframes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher fonte, cor e posicionamento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar o movimento e o tempo de leitura"
+                },
+                {
+                  "id": "d",
+                  "texto": "Inserir o título na timeline"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Defina a aparência, posicione o elemento, construa o movimento e confira se a leitura permanece adequada."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio deve orientar os recursos gráficos de um vídeo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Utilizar o maior número possível de elementos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Combinar identidade visual, legibilidade, acessibilidade e propósito"
+                },
+                {
+                  "id": "c",
+                  "texto": "Priorizar efeitos complexos em todas as cenas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Recursos gráficos profissionais ajudam a transmitir a mensagem sem criar obstáculos para o público."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Áudio, inteligência artificial e exportação",
+      "licoes": [
+        {
+          "nome": "Trilhas sonoras e efeitos de áudio",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "A trilha sonora ajuda a construir a atmosfera de um vídeo. Efeitos sonoros podem destacar ações, movimentos e acontecimentos.",
+            "A narração precisa permanecer compreensível. Ajuste os volumes para evitar que músicas e efeitos dificultem a escuta.",
+            "Antes de utilizar uma música ou efeito sonoro, confira as permissões e condições de uso, especialmente em projetos comerciais."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é uma função da trilha sonora?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Substituir obrigatoriamente a narração"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ajudar a construir a atmosfera do conteúdo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Determinar a resolução das imagens"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A música contribui para a atmosfera e o ritmo, mas deve respeitar a mensagem principal."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O ajuste dos níveis de diferentes elementos sonoros faz parte da ___ de áudio.",
+              "opcoes": [
+                "mixagem",
+                "transcrição",
+                "renderização"
+              ],
+              "resposta": "mixagem",
+              "explicacao": "A mixagem organiza os níveis e a relação entre vozes, músicas e efeitos sonoros."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "A música de fundo está dificultando a compreensão da narração. Qual ajuste é adequado?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aumentar o volume de todos os elementos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Adicionar efeitos sonoros nos momentos de fala"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reduzir o volume da música e equilibrar os níveis de áudio"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A música deve complementar a mensagem, permitindo que o público compreenda claramente a narração."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a preparação do áudio de um vídeo narrado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Equilibrar os níveis de volume"
+                },
+                {
+                  "id": "b",
+                  "texto": "Organizar a narração principal"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar o áudio completo"
+                },
+                {
+                  "id": "d",
+                  "texto": "Adicionar músicas e efeitos autorizados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Organize a voz, acrescente os elementos complementares, ajuste os volumes e revise o resultado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você encontrou uma música na internet e deseja utilizá-la em um anúncio para um cliente. O que deve verificar?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Se possui as permissões necessárias para aquele uso comercial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Somente se a música possui muitas visualizações"
+                },
+                {
+                  "id": "c",
+                  "texto": "Somente se o arquivo pode ser baixado"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Encontrar uma música disponível na internet não significa possuir autorização para utilizá-la comercialmente."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Os efeitos sonoros devem complementar as ações sem prejudicar a ___ da mensagem.",
+              "opcoes": [
+                "exportação",
+                "contratação",
+                "compreensão"
+              ],
+              "resposta": "compreensão",
+              "explicacao": "O áudio deve ajudar a comunicar informações, não criar distrações desnecessárias."
+            }
+          ]
+        },
+        {
+          "nome": "Utilizando IA para acelerar a edição",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Ferramentas de edição assistida por IA podem auxiliar na transcrição, redução de ruídos, remoção de fundos e identificação de trechos relevantes.",
+            "Esses recursos podem reduzir tarefas repetitivas, mas também podem remover informações importantes ou produzir resultados incorretos.",
+            "Preserve os arquivos originais e compare os resultados antes e depois dos ajustes automáticos. Verifique também as condições de privacidade da ferramenta."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual atividade pode ser auxiliada por inteligência artificial durante a edição?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Garantir que o vídeo obtenha determinado número de vendas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Confirmar automaticamente todos os direitos de utilização dos materiais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Gerar transcrições e auxiliar na redução de ruídos"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A IA pode auxiliar em tarefas técnicas, mas não garante resultados comerciais ou autorizações de uso."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de aplicar alterações automáticas, preserve os arquivos ___.",
+              "opcoes": [
+                "originais",
+                "promocionais",
+                "publicados"
+              ],
+              "resposta": "originais",
+              "explicacao": "Manter os arquivos originais permite recuperar informações e corrigir alterações inadequadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma ferramenta de redução de ruído removeu partes importantes da voz. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter o resultado porque o ruído diminuiu"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ajustar o processamento ou recuperar o áudio original"
+                },
+                {
+                  "id": "c",
+                  "texto": "Adicionar música para esconder as palavras removidas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A redução de ruído precisa preservar a informação principal. Um áudio mais limpo não deve perder trechos importantes."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a aplicação responsável de uma melhoria automática de áudio.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Aplicar o recurso de melhoria"
+                },
+                {
+                  "id": "b",
+                  "texto": "Preservar o arquivo original"
+                },
+                {
+                  "id": "c",
+                  "texto": "Aprovar somente se a qualidade for adequada"
+                },
+                {
+                  "id": "d",
+                  "texto": "Comparar o áudio original e o processado"
+                }
+              ],
+              "resposta": [
+                "b",
+                "a",
+                "d",
+                "c"
+              ],
+              "explicacao": "Preserve o original, aplique o processamento, compare os resultados e aprove a versão que atende ao objetivo."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA sugere remover uma pausa importante de um vídeo educativo. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter a pausa se ela for necessária para compreender o assunto"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aceitar todos os cortes automáticos"
+                },
+                {
+                  "id": "c",
+                  "texto": "Remover também a explicação relacionada"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A IA pode interpretar pausas úteis como trechos desnecessários. A decisão precisa considerar o contexto."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A edição assistida por IA deve manter uma etapa de supervisão ___.",
+              "opcoes": [
+                "financeira",
+                "automática",
+                "humana"
+              ],
+              "resposta": "humana",
+              "explicacao": "A revisão humana ajuda a preservar a qualidade, a precisão e a finalidade do conteúdo."
+            }
+          ]
+        },
+        {
+          "nome": "Exportação e controle de qualidade",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Exportar significa gerar um arquivo de vídeo a partir do projeto editado. MP4 é um exemplo comum de formato de arquivo audiovisual.",
+            "A resolução indica as dimensões da imagem em pixels. FPS significa quadros por segundo. O bitrate representa a quantidade de dados utilizada por unidade de tempo.",
+            "Escolha configurações compatíveis com o destino do vídeo. Revise o arquivo exportado, pois problemas podem aparecer mesmo quando o projeto parece correto no editor."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que significa FPS em um vídeo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Quantidade de quadros exibidos por segundo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Quantidade de arquivos armazenados por projeto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Quantidade de efeitos utilizados em cada cena"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "FPS representa a quantidade de quadros por segundo de uma sequência de vídeo."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "As dimensões de uma imagem em pixels representam sua ___.",
+              "opcoes": [
+                "narração",
+                "resolução",
+                "transição"
+              ],
+              "resposta": "resolução",
+              "explicacao": "A resolução informa as dimensões espaciais da imagem em pixels."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual resolução corresponde a uma composição vertical de proporção 9:16?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "1920 x 1080 pixels"
+                },
+                {
+                  "id": "b",
+                  "texto": "1080 x 1080 pixels"
+                },
+                {
+                  "id": "c",
+                  "texto": "1080 x 1920 pixels"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A resolução de 1080 x 1920 possui largura menor que a altura e corresponde à proporção 9:16."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a exportação de um vídeo com edição finalizada.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Exportar o arquivo"
+                },
+                {
+                  "id": "b",
+                  "texto": "Verificar os requisitos do destino"
+                },
+                {
+                  "id": "c",
+                  "texto": "Assistir ao arquivo exportado"
+                },
+                {
+                  "id": "d",
+                  "texto": "Selecionar as configurações compatíveis"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Confira os requisitos, escolha as configurações, exporte e revise o arquivo final."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Mantendo o mesmo codec e outras condições semelhantes, qual é um possível efeito de aumentar o bitrate?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Transformar automaticamente o vídeo em formato vertical"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aumentar o tamanho do arquivo e potencialmente preservar mais detalhes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Corrigir automaticamente os erros das legendas"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Um bitrate maior utiliza mais dados por unidade de tempo. Isso pode preservar detalhes, mas não corrige problemas do conteúdo original."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Depois de exportar um vídeo, é importante revisar o arquivo ___.",
+              "opcoes": [
+                "original",
+                "temporário",
+                "gerado"
+              ],
+              "resposta": "gerado",
+              "explicacao": "A revisão do arquivo gerado permite identificar problemas de reprodução, qualidade, áudio ou sincronização."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Editor audiovisual profissional",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente solicita um vídeo vertical para apresentar seus produtos. Qual configuração representa a proporção desejada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "1920 x 1080 pixels"
+                },
+                {
+                  "id": "b",
+                  "texto": "1080 x 1920 pixels"
+                },
+                {
+                  "id": "c",
+                  "texto": "1080 x 1080 pixels"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A configuração de 1080 x 1920 representa uma composição vertical na proporção 9:16."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A quantidade de dados utilizada por unidade de tempo em um fluxo de vídeo é chamada de ___.",
+              "opcoes": [
+                "bitrate",
+                "keyframe",
+                "timeline"
+              ],
+              "resposta": "bitrate",
+              "explicacao": "O bitrate influencia a quantidade de dados utilizada na representação do conteúdo audiovisual."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você exportou um vídeo e percebeu que a narração está fora de sincronia com as cenas. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Entregar porque o problema não aparecia na edição"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aumentar a resolução do arquivo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Investigar o problema, corrigir a sincronização e exportar novamente"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O arquivo final precisa funcionar corretamente. A aprovação da timeline não substitui sua revisão."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize este fluxo completo de edição audiovisual.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Adicionar legendas e recursos gráficos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Organizar os materiais e consultar o roteiro"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ajustar trilhas, narração e efeitos sonoros"
+                },
+                {
+                  "id": "d",
+                  "texto": "Montar e ajustar os cortes"
+                },
+                {
+                  "id": "e",
+                  "texto": "Revisar a edição completa"
+                },
+                {
+                  "id": "f",
+                  "texto": "Exportar e conferir o arquivo final"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c",
+                "e",
+                "f"
+              ],
+              "explicacao": "Neste fluxo, a montagem principal orienta a inserção de textos e áudios. Depois, revise a edição e confira o arquivo exportado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um cliente envia gravações que contêm informações confidenciais. Você deseja utilizar uma ferramenta de IA para editá-las. Qual cuidado é necessário?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Verificar as autorizações e condições de privacidade antes de compartilhar os arquivos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Enviar todos os materiais porque a ferramenta é automatizada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Considerar que a finalidade comercial elimina a necessidade de autorização"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "O uso de ferramentas externas deve respeitar a confidencialidade, as permissões e as condições de tratamento dos materiais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de utilizar músicas em um vídeo comercial, verifique suas condições de ___.",
+              "opcoes": [
+                "resolução",
+                "sincronização",
+                "licenciamento"
+              ],
+              "resposta": "licenciamento",
+              "explicacao": "O licenciamento determina quais formas de utilização são permitidas para determinado material."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um vídeo possui boa qualidade visual, mas apresenta áudio distorcido. Qual conclusão é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O vídeo está pronto porque sua resolução é alta"
+                },
+                {
+                  "id": "b",
+                  "texto": "O áudio precisa ser corrigido antes da entrega"
+                },
+                {
+                  "id": "c",
+                  "texto": "O problema será resolvido automaticamente ao publicar"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A qualidade audiovisual depende tanto das imagens quanto do áudio. Uma boa resolução não corrige distorções sonoras."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma IA selecionou automaticamente trechos de uma entrevista, mas retirou informações essenciais. Qual atitude é profissional?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Publicar os trechos porque foram selecionados por IA"
+                },
+                {
+                  "id": "b",
+                  "texto": "Aumentar a velocidade dos trechos restantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Revisar a seleção e restaurar o contexto necessário"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A automação precisa preservar a precisão da informação e o significado das falas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a aprovação final de uma edição comercial.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar a versão exportada para avaliação"
+                },
+                {
+                  "id": "b",
+                  "texto": "Comparar a edição com os requisitos do projeto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar a aprovação e entregar os arquivos combinados"
+                },
+                {
+                  "id": "d",
+                  "texto": "Revisar qualidade visual, sonora e textual"
+                },
+                {
+                  "id": "e",
+                  "texto": "Corrigir os problemas identificados e conferir o arquivo final"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "e",
+                "a",
+                "c"
+              ],
+              "explicacao": "Confira os requisitos, revise a qualidade, corrija os problemas e obtenha a aprovação antes da entrega definitiva."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume uma edição audiovisual profissional com auxílio de IA?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Combinar clareza, ritmo, qualidade técnica, criatividade e revisão humana"
+                },
+                {
+                  "id": "b",
+                  "texto": "Automatizar todas as decisões e publicar sem revisão"
+                },
+                {
+                  "id": "c",
+                  "texto": "Priorizar efeitos visuais acima da mensagem e da precisão"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Parabéns! O Papo avisa: agora você sabe transformar materiais audiovisuais em vídeos organizados e profissionais. Na próxima seção, vai aprender a utilizar essas habilidades para produzir conteúdo comercial, anúncios e serviços de criação audiovisual."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

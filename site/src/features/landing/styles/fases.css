@@ -1,0 +1,616 @@
+/* ===== Rolagem: cada bloco entra subindo quando aparece ===== */
+.mov .revela {
+  opacity: 0;
+  transform: translateY(40px);
+  transition:
+    opacity 0.8s var(--ease),
+    transform 0.8s var(--ease);
+  transition-delay: calc(var(--i, 0) * 80ms);
+}
+.mov .revela.visivel {
+  opacity: 1;
+  transform: none;
+}
+.mov .trilha-card.revela {
+  transform: translateY(32px) scale(0.96);
+}
+.mov .trilha-card.revela.visivel {
+  transform: none;
+}
+
+/* Fase 2: as bolinhas da trilha do app vão aparecendo, e a atual fica chamando */
+.mov .app .no {
+  opacity: 0;
+  transform: scale(0.5);
+}
+.mov .visivel .app .no {
+  animation: popa 0.5s var(--ease) both;
+}
+.mov .visivel .app .no:nth-child(1) {
+  animation-delay: 0.35s;
+}
+.mov .visivel .app .no:nth-child(2) {
+  animation-delay: 0.5s;
+}
+.mov .visivel .app .no:nth-child(3) {
+  animation-delay: 0.65s;
+}
+.mov .visivel .app .no:nth-child(4) {
+  animation-delay: 0.8s;
+}
+@keyframes popa {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  60% {
+    opacity: 1;
+    transform: scale(1.12);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+.no.atual {
+  position: relative;
+}
+.no.atual::after {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  border-radius: 50%;
+  border: 4px solid var(--laranja);
+  opacity: 0;
+}
+.mov .visivel .no.atual::after {
+  animation: pulso 2s ease-out 1.4s infinite;
+}
+@keyframes pulso {
+  0% {
+    transform: scale(0.9);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.3);
+    opacity: 0;
+  }
+}
+
+/* Fase 4: a seta empurra de criar pra vender */
+.mov .visivel .seta {
+  animation: desce 1.1s ease-in-out 0.6s 3;
+}
+@keyframes desce {
+  0%,
+  100% {
+    transform: none;
+  }
+  50% {
+    transform: translateY(8px);
+  }
+}
+
+/* Fase 5: o Papo aparece de lado e cobra */
+.mov .cobranca svg {
+  opacity: 0;
+  transform: translateY(40px) rotate(-12deg);
+}
+.mov .cobranca.visivel svg {
+  animation: espia 0.8s var(--ease) 0.1s both;
+}
+@keyframes espia {
+  0% {
+    opacity: 0;
+    transform: translateY(40px) rotate(-12deg);
+  }
+  60% {
+    opacity: 1;
+    transform: translateY(-6px) rotate(4deg);
+  }
+  100% {
+    opacity: 1;
+    transform: none;
+  }
+}
+.mov .cobranca .fala {
+  opacity: 0;
+  transform: scale(0.9);
+  transform-origin: 0 100%;
+  transition:
+    opacity 0.4s var(--ease) 0.7s,
+    transform 0.4s var(--ease) 0.7s;
+}
+.mov .cobranca.visivel .fala {
+  opacity: 1;
+  transform: none;
+}
+.mov .visivel .stat.fogo svg {
+  animation: chama 1.4s ease-in-out infinite;
+  transform-origin: 50% 90%;
+}
+@keyframes chama {
+  0%,
+  100% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(5deg) scale(1.1);
+  }
+}
+
+/* Chefão: o Papo comemora */
+.mov .chefao-card.visivel > svg {
+  animation: comemora 1s var(--ease) 0.5s 2;
+}
+@keyframes comemora {
+  0%,
+  100% {
+    transform: none;
+  }
+  30% {
+    transform: translateY(-28px) rotate(-6deg);
+  }
+  55% {
+    transform: translateY(0) scale(1.06, 0.94);
+  }
+  75% {
+    transform: translateY(-6px) rotate(3deg);
+  }
+}
+
+/* Fase 1: trilhas (cartões calmos, a cor fica só no pontinho da categoria) */
+.trilhas {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr));
+  gap: 16px;
+}
+.trilha-card {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr);
+  gap: 4px 12px;
+  align-items: start;
+  background: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: var(--r-card);
+  padding: 16px;
+}
+.tile {
+  grid-row: span 3;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: var(--elevado);
+  color: var(--texto-2);
+}
+.tile svg {
+  width: 20px;
+  height: 20px;
+}
+.trilha-card h4 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+.trilha-card p {
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  color: var(--texto-2);
+}
+.tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--texto-3);
+}
+.tag::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.tag.vender::before {
+  background: var(--laranja);
+}
+.tag.criar::before {
+  background: var(--azul);
+}
+.tag.proteger::before {
+  background: var(--amarelo-sombra);
+}
+
+/* Mock do app: o momento de cor da página (superfície escura = "isso é o app") */
+.app {
+  background: var(--noite);
+  border-radius: var(--r-painel);
+  padding: 24px 20px;
+  border: 1px solid var(--borda-escura);
+  color: #fff;
+  box-shadow: 0 8px 24px rgba(18, 22, 28, 0.12);
+}
+.app-topo {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 0.9375rem;
+  margin-bottom: 16px;
+  font-variant-numeric: tabular-nums;
+}
+.app-topo span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.app-topo svg {
+  width: 20px;
+  height: 20px;
+}
+.unidade {
+  background: var(--laranja);
+  box-shadow: 0 4px 0 var(--laranja-sombra);
+  border-radius: var(--r-controle);
+  padding: 12px 16px;
+  margin-bottom: 28px;
+  color: var(--noite);
+}
+.unidade small {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+.unidade strong {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+.nos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 8px;
+}
+.no {
+  width: 60px;
+  height: 56px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+.no svg {
+  width: 24px;
+  height: 24px;
+}
+.no.feito {
+  background: var(--amarelo);
+  box-shadow: 0 6px 0 var(--amarelo-sombra);
+  color: #5a3d00;
+  margin-left: -72px;
+}
+.no.atual {
+  background: var(--laranja);
+  box-shadow: 0 6px 0 var(--laranja-sombra);
+  color: #fff;
+  margin-left: 40px;
+}
+.no.bloq {
+  background: var(--borda-escura);
+  box-shadow: 0 6px 0 var(--card-escuro);
+  color: #5b6573;
+}
+.no.bloq:nth-child(3) {
+  margin-left: -32px;
+}
+.no.bloq:nth-child(4) {
+  margin-left: 60px;
+}
+
+/* Fase 3: treino com cliente de IA */
+.treino-cab {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.treino-cab svg {
+  width: 40px;
+  height: 40px;
+  flex: none;
+}
+.treino-cab strong {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.25rem;
+  display: block;
+  line-height: 1.1;
+}
+.pill {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: var(--r-tag);
+  background: #3a2414;
+  color: var(--laranja-claro);
+}
+.conversa {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.quem {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--texto-escuro-2);
+}
+.quem.voce {
+  align-self: flex-end;
+}
+.balao {
+  max-width: 84%;
+  padding: 8px 12px;
+  border-radius: var(--r-controle);
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: #fff;
+  margin-bottom: 4px;
+}
+.balao.cliente {
+  align-self: flex-start;
+  background: var(--card-escuro);
+  border: 1px solid var(--borda-escura);
+  border-bottom-left-radius: 4px;
+}
+.balao.voce {
+  align-self: flex-end;
+  background: var(--azul-sombra);
+  border-bottom-right-radius: 4px;
+}
+.resultado {
+  margin-top: 8px;
+  background: var(--card-escuro);
+  border: 1px solid var(--borda-escura);
+  border-radius: var(--r-controle);
+  padding: 16px;
+}
+.resultado-linha {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+.resultado-linha span {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--texto-escuro-2);
+}
+.resultado-linha strong {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.75rem;
+  line-height: 1;
+  color: var(--verde);
+  font-variant-numeric: tabular-nums;
+}
+.barra {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--borda-escura);
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+.barra i {
+  display: block;
+  height: 100%;
+  width: 85%;
+  background: var(--verde);
+  border-radius: 4px;
+  transform-origin: left;
+}
+.resultado p {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #d5dbe3;
+}
+/* A conversa "acontece" uma vez quando aparece na tela; sem JS, já fica tudo visível */
+.js .demo .quem,
+.js .demo .balao,
+.js .demo .resultado {
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity 0.4s var(--ease),
+    transform 0.4s var(--ease);
+}
+.js .demo .barra i {
+  transform: scaleX(0);
+  transition: transform 0.8s var(--ease) 2.6s;
+}
+.js .demo.rodando .quem,
+.js .demo.rodando .balao,
+.js .demo.rodando .resultado {
+  opacity: 1;
+  transform: none;
+}
+.js .demo.rodando .barra i {
+  transform: scaleX(1);
+}
+.demo.rodando .d1 {
+  transition-delay: 0.5s;
+}
+.demo.rodando .d2 {
+  transition-delay: 1.1s;
+}
+.demo.rodando .d3 {
+  transition-delay: 1.7s;
+}
+.demo.rodando .d4 {
+  transition-delay: 2.2s;
+}
+
+/* Fase 4: criar e vender */
+.ponte {
+  display: grid;
+  gap: 12px;
+}
+.grupo {
+  background: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: var(--r-card);
+  padding: 16px 20px 20px;
+}
+.grupo h4 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.375rem;
+  margin-bottom: 12px;
+}
+.grupo ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.grupo li {
+  font-size: 0.875rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 8px;
+  background: var(--elevado);
+  color: var(--texto);
+}
+.grupo.criar h4 {
+  color: var(--azul-texto);
+}
+.grupo.vender h4 {
+  color: var(--laranja-texto);
+}
+.seta {
+  justify-self: center;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  color: var(--texto-3);
+}
+.seta svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Fase 5: no corre */
+.motiva {
+  display: grid;
+  gap: 20px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.stat {
+  background: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: var(--r-card);
+  padding: 16px 8px;
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+}
+.stat svg {
+  width: 24px;
+  height: 24px;
+}
+.stat .num {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: 1.75rem;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.stat small {
+  font-size: 0.8125rem;
+  line-height: 1.3;
+  color: var(--texto-2);
+}
+.cobranca {
+  display: flex;
+  align-items: flex-end;
+  gap: 12px;
+}
+.cobranca svg {
+  width: 84px;
+  flex: none;
+}
+.cobranca .fala {
+  position: relative;
+  background: var(--branco);
+  border: 1px solid var(--linha);
+  border-radius: var(--r-card);
+  box-shadow: 0 8px 24px rgba(18, 22, 28, 0.06);
+  padding: 12px 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  margin-bottom: 24px;
+}
+.cobranca .fala::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  bottom: 16px;
+  width: 16px;
+  height: 16px;
+  background: var(--branco);
+  border-left: 1px solid var(--linha);
+  border-bottom: 1px solid var(--linha);
+  transform: rotate(45deg);
+}
+
+/* Última fase: o chefão (chamada final) */
+.chefao-card {
+  background: var(--noite);
+  border-radius: var(--r-palco);
+  padding: 56px;
+  color: #fff;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+}
+.chefao-card .rotulo {
+  color: var(--texto-escuro-2);
+}
+.chefao-card h2,
+.chefao-card h3 {
+  font-family: var(--display);
+  font-weight: 600;
+  font-size: clamp(2rem, 1.4rem + 2.4vw, 3.25rem);
+  line-height: 1.06;
+  letter-spacing: -0.015em;
+  margin: 8px 0 12px;
+  max-width: 16ch;
+  text-wrap: balance;
+}
+.chefao-card p:not(.rotulo) {
+  font-size: 1.125rem;
+  color: #d5dbe3;
+  max-width: 40ch;
+}
+.chefao-card svg {
+  width: clamp(120px, 16vw, 188px);
+}
+.chefao-card .btn-primario {
+  box-shadow: 0 4px 0 #000;
+}
+.chefao-card :focus-visible {
+  outline-color: var(--amarelo);
+}

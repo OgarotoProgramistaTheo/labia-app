@@ -1,0 +1,23 @@
+/* ===== Marca (logo fica como está) ===== */
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+.marca svg {
+  width: 40px;
+  height: 40px;
+}
+.logo-texto {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1.75rem;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  color: var(--texto);
+}
+.logo-texto b {
+  color: var(--laranja);
+  font-weight: 700;
+}

@@ -1,0 +1,27 @@
+// Publicação do site na Cloudflare (Workers com arquivos estáticos).
+// Publicar: npm run build && npx wrangler deploy
+// Local: npx wrangler dev --port 8787 (o Vite repassa /api pra ele; ver vite.config.ts e .dev.vars).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "labia",
+  "compatibility_date": "2026-12-01",
+  // Servidor: login e ponte pro banco. Só roda em /api/*.
+  "main": "./src/servidor/worker.ts",
+  "assets": {
+    "directory": "./dist",
+    // Rotas do React (/entrar, /trilhas...) caem no index.html.
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"],
+  },
+  // Limite de pedidos por minuto: geral por pessoa, e pedido de link por IP.
+  "ratelimits": [
+    { "name": "LIMITE", "namespace_id": "1001", "simple": { "limit": 120, "period": 60 } },
+    { "name": "LIMITE_LINK", "namespace_id": "1002", "simple": { "limit": 5, "period": 60 } },
+  ],
+  // Valores públicos (a chave publicável do Supabase é feita pra ficar exposta).
+  "vars": {
+    "SUPABASE_URL": "https://SEU-PROJETO.supabase.co",
+    "SUPABASE_PUBLISHABLE_KEY": "SUA-CHAVE-PUBLICAVEL",
+    "ORIGENS": "https://labia.labia-app.workers.dev",
+  },
+}

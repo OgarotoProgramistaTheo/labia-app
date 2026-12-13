@@ -1,0 +1,1675 @@
+{
+  "trilha": "prospeccao",
+  "secao": {
+    "numero": 1,
+    "nome": "Fundamentos"
+  },
+  "unidades": [
+    {
+      "nome": "Clientes frios, mornos e quentes",
+      "licoes": [
+        {
+          "nome": "O que é prospectar?",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Prospectar é identificar possíveis clientes para um produto ou serviço. É o processo de encontrar oportunidades comerciais antes de começar uma venda.",
+            "Lead é um potencial cliente identificado. Ele ainda não é necessariamente um comprador e pode nem conhecer seu trabalho.",
+            "O Papo avisa: encontrar uma empresa não significa encontrar uma oportunidade. Você precisa avaliar se sua solução faz sentido para aquele negócio."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é o principal objetivo da prospecção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Apresentar propostas para clientes existentes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar potenciais clientes e oportunidades comerciais"
+                },
+                {
+                  "id": "c",
+                  "texto": "Negociar condições de pagamento"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A prospecção identifica oportunidades. Propostas e negociações normalmente acontecem em etapas posteriores."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um potencial cliente identificado pode ser chamado de ___.",
+              "opcoes": [
+                "lead",
+                "fornecedor",
+                "assinante"
+              ],
+              "resposta": "lead",
+              "explicacao": "Um lead é um potencial cliente. Ele não precisa ter realizado uma compra."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você cria sistemas de agendamento. Qual atividade representa prospecção?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Corrigir um erro no sistema de um cliente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Receber o pagamento de um projeto"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar salões que podem precisar organizar seus horários"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Identificar empresas que podem se beneficiar da sua solução é uma atividade de prospecção."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma prospecção que começa pela definição do serviço.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Avaliar quais negócios possuem potencial"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir qual serviço você oferece"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pesquisar negócios relacionados ao serviço"
+                },
+                {
+                  "id": "d",
+                  "texto": "Organizar os potenciais clientes identificados"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a",
+                "d"
+              ],
+              "explicacao": "Defina sua solução, encontre negócios relacionados, avalie sua adequação e organize as oportunidades."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a diferença entre um lead e um cliente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O lead é um potencial comprador e o cliente já contratou ou comprou"
+                },
+                {
+                  "id": "b",
+                  "texto": "O lead compra serviços digitais e o cliente compra produtos físicos"
+                },
+                {
+                  "id": "c",
+                  "texto": "O lead sempre possui interesse imediato na contratação"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Um lead representa uma possibilidade comercial. Um cliente já realizou uma contratação ou compra."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A prospecção busca oportunidades antes da etapa de ___.",
+              "opcoes": [
+                "pesquisa",
+                "organização",
+                "fechamento"
+              ],
+              "resposta": "fechamento",
+              "explicacao": "A prospecção inicia o processo comercial. O fechamento acontece quando existe uma decisão de contratação."
+            }
+          ]
+        },
+        {
+          "nome": "A temperatura dos leads",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um lead frio ainda não demonstrou interesse relevante na sua solução. Ele pode nem conhecer seu trabalho.",
+            "Um lead morno demonstrou alguma curiosidade, mas ainda não apresentou sinais claros de intenção de contratar.",
+            "Um lead quente apresenta sinais mais fortes de interesse comercial. Essa classificação ajuda a organizar oportunidades, mas não garante uma venda."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você identificou uma academia que nunca teve contato com seu serviço. Como classificaria esse lead inicialmente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Quente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Morno"
+                },
+                {
+                  "id": "c",
+                  "texto": "Frio"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Sem sinais de interesse ou relacionamento anterior, o lead pode ser classificado inicialmente como frio."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um lead que demonstra curiosidade, mas ainda não pretende contratar, pode ser considerado ___.",
+              "opcoes": [
+                "quente",
+                "morno",
+                "convertido"
+              ],
+              "resposta": "morno",
+              "explicacao": "O lead morno demonstra algum interesse, mas ainda não apresenta uma intenção clara de compra."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação apresenta um sinal mais forte de um lead quente?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma loja solicita uma proposta e pergunta quando o projeto pode começar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma loja curte uma publicação sobre tecnologia"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma loja possui um perfil comercial ativo"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Solicitar uma proposta e perguntar sobre o início do projeto são sinais mais concretos de intenção comercial."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize estes sinais do menor para o maior interesse comercial demonstrado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Solicitou uma proposta personalizada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ainda não demonstrou interesse"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pediu informações gerais sobre o serviço"
+                }
+              ],
+              "resposta": [
+                "b",
+                "c",
+                "a"
+              ],
+              "explicacao": "A ausência de interesse indica um lead frio. A curiosidade indica aproximação. Solicitar uma proposta representa um sinal mais forte."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria pede um orçamento, mas depois informa que desistiu do projeto. O que fazer com a classificação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Manter como quente porque solicitou um orçamento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Atualizar o status conforme a decisão informada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Classificar como cliente porque recebeu uma proposta"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O interesse pode mudar. A classificação precisa acompanhar as informações mais recentes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A temperatura de um lead representa sinais de ___ comercial.",
+              "opcoes": [
+                "faturamento",
+                "capacidade técnica",
+                "interesse"
+              ],
+              "resposta": "interesse",
+              "explicacao": "A temperatura ajuda a representar o interesse demonstrado, mas não confirma orçamento ou contratação."
+            }
+          ]
+        },
+        {
+          "nome": "Como identificar oportunidades reais",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um lead pode demonstrar interesse e ainda não ser adequado para seu serviço. Temperatura e qualificação são conceitos diferentes.",
+            "Qualificar um lead significa avaliar se existe uma necessidade, se sua solução consegue atendê-la e se há condições para uma possível contratação.",
+            "Use informações verificáveis. Não presuma que uma empresa possui dinheiro, problemas ou intenção de compra apenas pela aparência."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa demonstra interesse em contratar um aplicativo complexo que você ainda não consegue desenvolver. Como avaliar esse lead?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "É adequado porque demonstra bastante interesse"
+                },
+                {
+                  "id": "b",
+                  "texto": "Possui interesse, mas pode não ser adequado à sua capacidade atual"
+                },
+                {
+                  "id": "c",
+                  "texto": "É necessariamente um lead frio"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Interesse não garante compatibilidade. Você também precisa avaliar se consegue entregar a solução."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Avaliar se um potencial cliente combina com sua solução é uma etapa de ___.",
+              "opcoes": [
+                "qualificação",
+                "fidelização",
+                "formalização"
+              ],
+              "resposta": "qualificação",
+              "explicacao": "A qualificação ajuda a identificar quais oportunidades são compatíveis com seu serviço."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia não possui site. O que essa informação permite concluir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ela certamente está perdendo clientes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ela possui orçamento para contratar um site"
+                },
+                {
+                  "id": "c",
+                  "texto": "Existe uma possibilidade que ainda precisa ser investigada"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A ausência de um site é um sinal observável, mas não comprova necessidade ou disponibilidade financeira."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma avaliação inicial baseada em evidências.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Identificar possíveis necessidades"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar o resultado da avaliação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pesquisar informações verificáveis sobre o negócio"
+                },
+                {
+                  "id": "d",
+                  "texto": "Comparar as necessidades com sua solução"
+                }
+              ],
+              "resposta": [
+                "c",
+                "a",
+                "d",
+                "b"
+              ],
+              "explicacao": "Utilize informações reais para identificar possibilidades, avaliar a compatibilidade e registrar sua conclusão."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação ajuda a qualificar um possível cliente de automação?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A existência de tarefas repetitivas que podem ser automatizadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "A quantidade de cores utilizadas no logotipo"
+                },
+                {
+                  "id": "c",
+                  "texto": "A idade do perfil comercial nas redes sociais"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Tarefas repetitivas podem indicar uma necessidade relacionada à automação. Os outros dados não demonstram essa compatibilidade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um lead quente não representa uma venda ___.",
+              "opcoes": [
+                "possível",
+                "garantida",
+                "futura"
+              ],
+              "resposta": "garantida",
+              "explicacao": "Mesmo demonstrando interesse, o cliente pode mudar de ideia ou encontrar outras limitações."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Identificando bons leads",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual negócio apresenta sinais mais fortes de interesse em contratar um site?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma oficina que curtiu uma publicação sobre sites"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma loja que solicitou uma proposta para lançar seu catálogo"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma academia que ainda não conhece seu trabalho"
+                },
+                {
+                  "id": "d",
+                  "texto": "Um salão que começou a seguir seu perfil"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Solicitar uma proposta para uma necessidade específica demonstra uma intenção comercial mais concreta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A classificação de um lead pode mudar conforme surgem novas ___.",
+              "opcoes": [
+                "informações",
+                "identidades",
+                "mensalidades"
+              ],
+              "resposta": "informações",
+              "explicacao": "Novos sinais de interesse, mudanças de prioridade ou recusas podem alterar a classificação."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa deseja contratar uma automação, mas você não trabalha com esse serviço. Qual análise é correta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O interesse torna a contratação automaticamente viável"
+                },
+                {
+                  "id": "b",
+                  "texto": "A empresa deve ser considerada um lead frio"
+                },
+                {
+                  "id": "c",
+                  "texto": "Existe interesse, mas falta compatibilidade com sua oferta"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A temperatura representa interesse. A qualificação considera também a compatibilidade entre necessidade e solução."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma análise inicial de oportunidades.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Classificar os sinais de interesse"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar potenciais clientes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir o serviço oferecido"
+                },
+                {
+                  "id": "d",
+                  "texto": "Avaliar a compatibilidade com o serviço"
+                },
+                {
+                  "id": "e",
+                  "texto": "Registrar as oportunidades"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a",
+                "e"
+              ],
+              "explicacao": "Defina sua oferta, encontre negócios, avalie a compatibilidade e organize as informações de interesse."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica pede informações gerais sobre seu serviço, mas não possui um projeto definido. Qual classificação inicial faz mais sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Lead morno"
+                },
+                {
+                  "id": "b",
+                  "texto": "Cliente contratado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Lead quente com contratação confirmada"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A clínica demonstra curiosidade, mas ainda não apresentou uma intenção clara de contratar."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Identificar uma empresa não significa confirmar sua ___ de comprar.",
+              "opcoes": [
+                "estrutura",
+                "especialidade",
+                "intenção"
+              ],
+              "resposta": "intenção",
+              "explicacao": "Encontrar um negócio é apenas o início da avaliação comercial."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja possui muitos seguidores nas redes sociais. O que você pode concluir?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ela possui orçamento disponível para qualquer serviço digital"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ela possui uma audiência, mas suas necessidades ainda precisam ser avaliadas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ela certamente precisa de um sistema de vendas online"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Uma audiência numerosa não comprova necessidade, orçamento ou intenção de compra."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um lead frio solicita espontaneamente uma demonstração do seu produto. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Atualizar sua classificação conforme o novo sinal de interesse"
+                },
+                {
+                  "id": "b",
+                  "texto": "Manter a classificação original permanentemente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar uma venda realizada"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A solicitação demonstra uma mudança de interesse. Entretanto, ainda não representa uma contratação."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a atualização de um lead após receber novas informações.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Atualizar o registro"
+                },
+                {
+                  "id": "b",
+                  "texto": "Comparar a informação com o cenário anterior"
+                },
+                {
+                  "id": "c",
+                  "texto": "Receber a nova informação"
+                },
+                {
+                  "id": "d",
+                  "texto": "Reavaliar a classificação"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a"
+              ],
+              "explicacao": "Novas informações devem ser interpretadas antes de modificar o status registrado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio resume uma boa prospecção inicial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Considerar qualquer empresa uma oportunidade de venda imediata"
+                },
+                {
+                  "id": "b",
+                  "texto": "Priorizar apenas empresas que possuem muitos seguidores"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar oportunidades, avaliar compatibilidade e reconhecer sinais de interesse"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma prospecção organizada combina pesquisa, qualificação e avaliação do interesse."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Escolhendo um nicho de mercado",
+      "licoes": [
+        {
+          "nome": "O que é um nicho?",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Um nicho é um segmento específico do mercado. Barbearias, oficinas mecânicas e clínicas odontológicas são exemplos.",
+            "Escolher um nicho ajuda você a conhecer melhor as dificuldades, a linguagem e a rotina de determinados negócios.",
+            "O Papo avisa: tentar atender todo mundo logo no começo pode dificultar a construção de uma oferta clara."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual alternativa representa um nicho de mercado mais específico?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Empresas de todos os segmentos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Barbearias independentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Todos os usuários da internet"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Barbearias independentes representam um grupo mais específico de negócios com características relacionadas."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um segmento específico do mercado pode ser chamado de ___.",
+              "opcoes": [
+                "lead",
+                "portfólio",
+                "nicho"
+              ],
+              "resposta": "nicho",
+              "explicacao": "Um nicho delimita o grupo de negócios ou pessoas que você pretende atender."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é uma vantagem de trabalhar inicialmente com um nicho?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Compreender melhor necessidades semelhantes"
+                },
+                {
+                  "id": "b",
+                  "texto": "Eliminar a necessidade de pesquisar clientes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Garantir que todos os negócios comprem"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "A especialização ajuda a compreender padrões, mas cada negócio ainda precisa ser avaliado individualmente."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize os segmentos do mais amplo para o mais específico.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Barbearias"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pequenos negócios"
+                },
+                {
+                  "id": "c",
+                  "texto": "Barbearias com atendimento por agendamento"
+                },
+                {
+                  "id": "d",
+                  "texto": "Negócios de beleza e cuidados pessoais"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "Cada etapa reduz o tamanho do público e acrescenta características mais específicas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você desenvolve cardápios digitais. Qual nicho possui relação mais direta com seu serviço?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Escritórios de contabilidade"
+                },
+                {
+                  "id": "b",
+                  "texto": "Oficinas mecânicas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Restaurantes e pizzarias"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Restaurantes e pizzarias utilizam cardápios, o que cria uma relação direta com a solução oferecida."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Conhecer um nicho ajuda a adaptar sua ___ às necessidades dos negócios.",
+              "opcoes": [
+                "senha",
+                "oferta",
+                "hospedagem"
+              ],
+              "resposta": "oferta",
+              "explicacao": "Entender um segmento facilita a criação de serviços relevantes para suas necessidades."
+            }
+          ]
+        },
+        {
+          "nome": "Encontrando um nicho compatível",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "Não existe um nicho universalmente perfeito. A escolha depende das suas habilidades, da solução oferecida e das necessidades do mercado.",
+            "Avalie se você consegue entregar um serviço útil, se existem potenciais clientes acessíveis e se a contratação pode fazer sentido para eles.",
+            "Uma boa escolha precisa considerar também a dificuldade de execução. Sistemas que envolvem dados sensíveis podem exigir cuidados técnicos adicionais."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você sabe desenvolver sites institucionais, mas ainda não domina sistemas complexos. Qual oportunidade está mais alinhada às suas habilidades?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma clínica que solicita um sistema completo de prontuários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Uma empresa que precisa de uma plataforma financeira personalizada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma oficina que precisa apresentar serviços, localização e contato"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "O site institucional da oficina é compatível com as habilidades apresentadas. Os outros projetos exigem conhecimentos adicionais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A escolha de um nicho deve considerar a sua capacidade de ___ a solução.",
+              "opcoes": [
+                "entregar",
+                "anunciar",
+                "demonstrar"
+              ],
+              "resposta": "entregar",
+              "explicacao": "Divulgar e demonstrar um serviço não basta. Você precisa conseguir realizar o trabalho com qualidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Um nicho parece possuir grande potencial financeiro, mas você não conhece suas necessidades. Qual é o melhor próximo passo?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Criar uma oferta definitiva imediatamente"
+                },
+                {
+                  "id": "b",
+                  "texto": "Pesquisar o segmento e avaliar as necessidades existentes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir preços elevados com base no potencial percebido"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A pesquisa ajuda a verificar se o potencial percebido corresponde a oportunidades que você consegue atender."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a escolha de um nicho começando por suas habilidades.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar necessidades com suas capacidades"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher um segmento para validar"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar os serviços que consegue entregar"
+                },
+                {
+                  "id": "d",
+                  "texto": "Pesquisar segmentos relacionados"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "Conhecer suas capacidades permite pesquisar segmentos relevantes antes de escolher um nicho para validar."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual característica torna um nicho interessante para determinado serviço?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A existência de necessidades que o serviço consegue atender"
+                },
+                {
+                  "id": "b",
+                  "texto": "A existência de empresas com nomes semelhantes"
+                },
+                {
+                  "id": "c",
+                  "texto": "A popularidade do segmento nas redes sociais"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Um nicho precisa apresentar compatibilidade com a solução. Popularidade, por si só, não garante demanda."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Antes de assumir que um nicho é lucrativo, é necessário ___ essa hipótese.",
+              "opcoes": [
+                "divulgar",
+                "automatizar",
+                "validar"
+              ],
+              "resposta": "validar",
+              "explicacao": "Validar significa buscar evidências reais de necessidade, interesse e viabilidade comercial."
+            }
+          ]
+        },
+        {
+          "nome": "Validando seu nicho na prática",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Validar um nicho significa testar se existe uma necessidade real e se sua solução pode atender a essa necessidade.",
+            "Pesquise informações públicas, converse com pessoas interessadas e apresente demonstrações identificadas como exemplos.",
+            "Registre os resultados. Se descobrir que suas hipóteses estavam erradas, ajuste sua oferta ou avalie outro segmento."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual atividade ajuda a validar um nicho de sistemas de agendamento?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Conversar com profissionais sobre como organizam seus horários"
+                },
+                {
+                  "id": "b",
+                  "texto": "Criar vários logotipos para possíveis clientes"
+                },
+                {
+                  "id": "c",
+                  "texto": "Presumir que todos os negócios possuem dificuldades com agendamento"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Conversas com profissionais ajudam a descobrir necessidades reais em vez de depender apenas de suposições."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma hipótese comercial precisa ser comparada com ___ reais.",
+              "opcoes": [
+                "promessas",
+                "descontos",
+                "evidências"
+              ],
+              "resposta": "evidências",
+              "explicacao": "Evidências permitem verificar se sua interpretação do mercado corresponde à realidade."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você pesquisou barbearias e descobriu que várias já utilizam sistemas de agendamento. Qual atitude faz sentido?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Concluir que nenhuma barbearia poderá contratar seus serviços"
+                },
+                {
+                  "id": "b",
+                  "texto": "Investigar necessidades ainda não atendidas ou avaliar outro segmento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Oferecer substituições independentemente da satisfação dos clientes"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A existência de soluções atuais pode indicar que você precisa ajustar sua oferta, mas não comprova ausência total de oportunidades."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize um ciclo de validação de nicho.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Analisar os resultados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ajustar ou manter a hipótese"
+                },
+                {
+                  "id": "c",
+                  "texto": "Definir uma hipótese sobre uma necessidade"
+                },
+                {
+                  "id": "d",
+                  "texto": "Buscar evidências para testar a hipótese"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "Crie uma hipótese, teste com informações reais, analise os resultados e faça os ajustes necessários."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma pizzaria gostou da demonstração do seu cardápio digital. O que esse resultado comprova?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Todas as pizzarias possuem interesse na solução"
+                },
+                {
+                  "id": "b",
+                  "texto": "Seu serviço já possui rentabilidade comprovada"
+                },
+                {
+                  "id": "c",
+                  "texto": "Existe um sinal positivo de interesse que pode ser investigado"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Uma reação positiva é uma evidência inicial. Ela não comprova demanda generalizada ou rentabilidade."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "A validação ajuda a reduzir decisões baseadas apenas em ___.",
+              "opcoes": [
+                "resultados",
+                "suposições",
+                "observações"
+              ],
+              "resposta": "suposições",
+              "explicacao": "Pesquisar e testar permite tomar decisões com informações mais confiáveis."
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: Escolhendo seu mercado",
+          "tipo": "chefao",
+          "minutos": 7,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você desenvolve catálogos digitais. Qual segmento possui maior compatibilidade inicial com essa oferta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Lojas de roupas que precisam apresentar produtos"
+                },
+                {
+                  "id": "b",
+                  "texto": "Clínicas que precisam armazenar prontuários"
+                },
+                {
+                  "id": "c",
+                  "texto": "Academias que precisam controlar a entrada de alunos"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Lojas de roupas podem utilizar catálogos para apresentar seus produtos. As outras necessidades exigem soluções diferentes."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Escolher um nicho permite concentrar seus esforços em um ___ específico.",
+              "opcoes": [
+                "contrato",
+                "sistema",
+                "segmento"
+              ],
+              "resposta": "segmento",
+              "explicacao": "Um nicho representa uma parte delimitada do mercado."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual situação apresenta uma hipótese que ainda precisa ser validada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma oficina informou que deseja melhorar seu site"
+                },
+                {
+                  "id": "b",
+                  "texto": "Acreditar que todas as oficinas precisam de automação porque trabalham com atendimento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma oficina confirmou que recebe solicitações pelo WhatsApp"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Generalizar uma necessidade para todo o segmento é uma hipótese, não uma conclusão comprovada."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a definição e validação de um nicho.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Escolher um segmento promissor"
+                },
+                {
+                  "id": "b",
+                  "texto": "Analisar os resultados da validação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Identificar suas habilidades"
+                },
+                {
+                  "id": "d",
+                  "texto": "Pesquisar necessidades do mercado"
+                },
+                {
+                  "id": "e",
+                  "texto": "Testar a oferta com potenciais clientes interessados"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "e",
+                "b"
+              ],
+              "explicacao": "A escolha deve combinar capacidades, pesquisa de mercado e validação prática."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você ainda está aprendendo programação. Qual critério merece atenção especial ao escolher um nicho?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Selecionar somente empresas com grandes estruturas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher projetos com o maior número de funcionalidades"
+                },
+                {
+                  "id": "c",
+                  "texto": "Avaliar se consegue executar os projetos com segurança e qualidade"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "A capacidade de entrega deve ser considerada antes de assumir compromissos comerciais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um resultado positivo isolado não comprova toda a ___ do mercado.",
+              "opcoes": [
+                "demanda",
+                "identidade",
+                "estrutura"
+              ],
+              "resposta": "demanda",
+              "explicacao": "Uma experiência positiva é útil, mas são necessárias outras evidências para compreender um segmento."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Durante sua pesquisa, os negócios demonstram interesse em serviços diferentes daqueles que você oferece. O que fazer?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Prometer os novos serviços mesmo sem saber executá-los"
+                },
+                {
+                  "id": "b",
+                  "texto": "Reavaliar a oferta ou procurar um segmento mais compatível"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ignorar as informações e manter a estratégia original"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "A validação serve justamente para identificar incompatibilidades e orientar mudanças."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a diferença entre estudar um nicho e estudar um cliente específico?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O nicho revela padrões do segmento, enquanto o cliente possui necessidades individuais"
+                },
+                {
+                  "id": "b",
+                  "texto": "O estudo do nicho elimina a necessidade de conhecer cada cliente"
+                },
+                {
+                  "id": "c",
+                  "texto": "Conhecer um cliente permite definir todas as necessidades do segmento"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Padrões de mercado orientam a pesquisa, mas não substituem a avaliação individual de cada negócio."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize sua reação após uma validação com resultados abaixo do esperado.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Testar novamente a hipótese ajustada"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar possíveis causas"
+                },
+                {
+                  "id": "c",
+                  "texto": "Analisar os resultados obtidos"
+                },
+                {
+                  "id": "d",
+                  "texto": "Ajustar a oferta ou o público"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a"
+              ],
+              "explicacao": "Analise o que aconteceu, identifique possíveis motivos, faça ajustes e verifique seus efeitos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual princípio representa uma escolha profissional de nicho?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Escolher exclusivamente pelo faturamento aparente das empresas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Escolher o segmento mais popular do momento"
+                },
+                {
+                  "id": "c",
+                  "texto": "Combinar necessidades reais, capacidade de entrega e validação"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um nicho adequado precisa fazer sentido tanto para os potenciais clientes quanto para quem oferece a solução."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "nome": "Definindo o cliente ideal",
+      "licoes": [
+        {
+          "nome": "Conhecendo o ICP",
+          "tipo": "normal",
+          "minutos": 4,
+          "cards": [
+            "ICP significa perfil de cliente ideal. A sigla vem do inglês Ideal Customer Profile. Ele descreve os tipos de clientes que possuem maior compatibilidade com sua oferta.",
+            "Se você cria sites com agendamento, seu ICP pode incluir barbearias que atendem com horários marcados e precisam melhorar a organização.",
+            "O ICP funciona como um filtro. Ele ajuda a decidir quais oportunidades merecem uma avaliação mais aprofundada."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "O que significa ICP?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Indicador de conversão de propostas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Perfil de cliente ideal"
+                },
+                {
+                  "id": "c",
+                  "texto": "Índice de crescimento de projetos"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "ICP é a sigla utilizada para descrever o perfil de cliente ideal para determinada solução."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O ICP ajuda a identificar clientes com maior ___ com sua oferta.",
+              "opcoes": [
+                "popularidade",
+                "urgência",
+                "compatibilidade"
+              ],
+              "resposta": "compatibilidade",
+              "explicacao": "O perfil ideal reúne características relacionadas às necessidades que seu serviço consegue atender."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você oferece automações para perguntas frequentes. Qual perfil está mais alinhado ao seu serviço?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Lojas que recebem perguntas repetidas e desejam melhorar o atendimento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Empresas interessadas exclusivamente em identidade visual"
+                },
+                {
+                  "id": "c",
+                  "texto": "Negócios que procuram um sistema de folha de pagamento"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Perguntas repetitivas e interesse em melhorar o atendimento indicam necessidades relacionadas à automação oferecida."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a criação de um perfil de cliente ideal.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Descrever características dos negócios compatíveis"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir a solução oferecida"
+                },
+                {
+                  "id": "c",
+                  "texto": "Registrar os critérios do ICP"
+                },
+                {
+                  "id": "d",
+                  "texto": "Identificar os problemas que a solução resolve"
+                }
+              ],
+              "resposta": [
+                "b",
+                "d",
+                "a",
+                "c"
+              ],
+              "explicacao": "O ICP deve nascer da solução, dos problemas atendidos e das características dos negócios relacionados."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual é a diferença entre nicho e ICP?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O nicho representa clientes que já compraram"
+                },
+                {
+                  "id": "b",
+                  "texto": "O ICP representa qualquer empresa encontrada em uma pesquisa"
+                },
+                {
+                  "id": "c",
+                  "texto": "O nicho delimita um segmento e o ICP descreve as características do cliente ideal"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Dentro de um mesmo nicho podem existir negócios com diferentes níveis de compatibilidade com sua oferta."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O ICP funciona como um ___ para avaliar potenciais clientes.",
+              "opcoes": [
+                "contrato",
+                "filtro",
+                "pagamento"
+              ],
+              "resposta": "filtro",
+              "explicacao": "Um filtro ajuda a separar oportunidades compatíveis daquelas que não correspondem à solução."
+            }
+          ]
+        },
+        {
+          "nome": "Critérios para qualificar um cliente",
+          "tipo": "normal",
+          "minutos": 5,
+          "cards": [
+            "Avalie quatro fatores importantes: necessidade, capacidade de entrega, momento da contratação e condições comerciais.",
+            "Você pode utilizar critérios como segmento, estrutura do negócio e problemas observáveis. Confirme informações que ainda não conhece durante uma conversa autorizada.",
+            "Não confunda um contato disponível com permissão para enviar publicidade. Respeite as preferências de comunicação e as regras de cada plataforma."
+          ],
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual conjunto de informações ajuda a qualificar uma oportunidade comercial?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Número de seguidores, quantidade de fotos e frequência de publicações"
+                },
+                {
+                  "id": "b",
+                  "texto": "Nome da empresa, cores da marca e idade do perfil"
+                },
+                {
+                  "id": "c",
+                  "texto": "Necessidade, compatibilidade da solução, momento e condições comerciais"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Esses fatores ajudam a avaliar se uma contratação pode fazer sentido e se você consegue atender ao negócio."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Uma informação que você ainda não confirmou deve ser tratada como uma ___.",
+              "opcoes": [
+                "hipótese",
+                "garantia",
+                "contratação"
+              ],
+              "resposta": "hipótese",
+              "explicacao": "Informações não verificadas não devem ser registradas como fatos."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma academia precisa de um sistema, mas pretende investir somente no próximo semestre. Qual fator influencia essa oportunidade?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "A identidade visual do negócio"
+                },
+                {
+                  "id": "b",
+                  "texto": "O momento da contratação"
+                },
+                {
+                  "id": "c",
+                  "texto": "A quantidade de equipamentos disponíveis"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Existe uma possível necessidade, mas o cliente informou que possui outras prioridades neste momento."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma qualificação inicial utilizando critérios previamente definidos.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Comparar os dados com o perfil ideal"
+                },
+                {
+                  "id": "b",
+                  "texto": "Registrar a avaliação"
+                },
+                {
+                  "id": "c",
+                  "texto": "Consultar os critérios do ICP"
+                },
+                {
+                  "id": "d",
+                  "texto": "Reunir informações verificáveis do negócio"
+                }
+              ],
+              "resposta": [
+                "c",
+                "d",
+                "a",
+                "b"
+              ],
+              "explicacao": "Conhecer os critérios antes da pesquisa permite avaliar os negócios de maneira mais consistente."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma loja possui um número comercial disponível na internet. O que isso significa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ela autorizou mensagens promocionais ilimitadas"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ela demonstrou interesse em contratar seus serviços"
+                },
+                {
+                  "id": "c",
+                  "texto": "Existe um canal de contato, mas isso não comprova interesse ou autorização para publicidade"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Um contato público não representa consentimento automático para receber mensagens comerciais."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um bom perfil de cliente deve utilizar critérios claros e ___.",
+              "opcoes": [
+                "verificáveis",
+                "genéricos",
+                "imutáveis"
+              ],
+              "resposta": "verificáveis",
+              "explicacao": "Critérios verificáveis reduzem decisões baseadas apenas em impressões pessoais."
+            }
+          ]
+        },
+        {
+          "nome": "Treino: Qualificando seu primeiro lead",
+          "tipo": "treino_ia",
+          "minutos": 5,
+          "exercicios": [
+            {
+              "tipo": "conversa_ia",
+              "enunciado": "Você oferece sites institucionais e sistemas simples de agendamento. Converse com um proprietário de barbearia que solicitou informações sobre seu serviço. Descubra se ele possui compatibilidade com sua oferta.",
+              "personagem": "Interprete Lucas, proprietário de uma pequena barbearia fictícia. Você entrou em contato espontaneamente porque deseja melhorar a organização dos horários. Atualmente utiliza WhatsApp e uma agenda de papel. Em alguns momentos, precisa conferir manualmente os horários disponíveis. Você ainda não definiu um orçamento e pretende avaliar possibilidades antes de contratar. Prefere uma solução simples e não deseja um aplicativo complexo. Fale de maneira informal, educada e objetiva. Revele as informações conforme o aluno fizer perguntas. Não invente valores, dados pessoais ou estatísticas. Não ensine o aluno durante a conversa. Não aceite automaticamente uma contratação. Após até oito mensagens do aluno, encerre e apresente um feedback curto, explicando os acertos e como corrigir cada erro relevante.",
+              "abertura": "Oi! Queria saber como funciona esse sistema de agendamento que você oferece. Hoje eu marco tudo pelo WhatsApp.",
+              "objetivo": "Identificar a necessidade do negócio, compreender seu momento de compra, avaliar a compatibilidade com o serviço oferecido e classificar a oportunidade sem presumir uma contratação.",
+              "criterios": [
+                "Investigar como os agendamentos funcionam atualmente",
+                "Identificar uma necessidade concreta",
+                "Compreender o nível de interesse do cliente",
+                "Investigar o momento da possível contratação",
+                "Reconhecer que o orçamento ainda não foi definido",
+                "Avaliar se a solução oferecida atende à necessidade",
+                "Diferenciar interesse de contratação confirmada",
+                "Respeitar a liberdade de decisão do cliente",
+                "Perde pontos ao presumir informações não fornecidas",
+                "Perde pontos ao oferecer funcionalidades desnecessárias",
+                "Perde pontos ao inventar resultados financeiros",
+                "Perde pontos ao pressionar o cliente para contratar"
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Chefão: O cliente ideal",
+          "tipo": "chefao",
+          "minutos": 8,
+          "exercicios": [
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você oferece sites com agendamento. Qual negócio apresenta maior compatibilidade inicial com seu ICP?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Uma loja que procura um sistema de controle de estoque"
+                },
+                {
+                  "id": "b",
+                  "texto": "Um salão que deseja organizar seus horários e procura uma solução simples"
+                },
+                {
+                  "id": "c",
+                  "texto": "Uma pizzaria que deseja automatizar entregas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Uma oficina que procura um sistema financeiro completo"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "O salão possui uma necessidade diretamente relacionada ao serviço de agendamento oferecido."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "O perfil de cliente ideal deve ser atualizado conforme novos ___ são obtidos.",
+              "opcoes": [
+                "contratos",
+                "descontos",
+                "aprendizados"
+              ],
+              "resposta": "aprendizados",
+              "explicacao": "Novas experiências e evidências podem revelar características que tornam um cliente mais ou menos compatível."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma barbearia corresponde ao seu ICP, mas informa que não deseja contratar nenhum serviço. Como classificá-la?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Compatível com o perfil, mas sem oportunidade comercial ativa"
+                },
+                {
+                  "id": "b",
+                  "texto": "Lead quente porque corresponde ao ICP"
+                },
+                {
+                  "id": "c",
+                  "texto": "Cliente em negociação porque possui uma necessidade possível"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Compatibilidade não significa interesse. Uma recusa precisa ser respeitada independentemente do perfil."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize uma estratégia inicial de prospecção orientada pelo ICP.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Avaliar os negócios encontrados"
+                },
+                {
+                  "id": "b",
+                  "texto": "Definir os critérios do cliente ideal"
+                },
+                {
+                  "id": "c",
+                  "texto": "Escolher uma solução e um nicho"
+                },
+                {
+                  "id": "d",
+                  "texto": "Registrar as oportunidades qualificadas"
+                },
+                {
+                  "id": "e",
+                  "texto": "Pesquisar negócios relacionados"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "e",
+                "a",
+                "d"
+              ],
+              "explicacao": "A definição da solução e do público orienta a pesquisa, a qualificação e a organização das oportunidades."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma clínica solicita um sistema que envolve informações sensíveis de pacientes. Você nunca desenvolveu esse tipo de sistema. Qual atitude é adequada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Aceitar porque a clínica demonstra intenção de contratar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Garantir a segurança utilizando apenas ferramentas de IA"
+                },
+                {
+                  "id": "c",
+                  "texto": "Avaliar os requisitos técnicos e de segurança antes de assumir o compromisso"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Projetos com informações sensíveis exigem conhecimentos e cuidados específicos. Interesse comercial não substitui capacidade técnica."
+            },
+            {
+              "tipo": "completar",
+              "enunciado": "Um lead qualificado apresenta características compatíveis com a solução, mas ainda precisa decidir sobre a ___.",
+              "opcoes": [
+                "contratação",
+                "divulgação",
+                "programação"
+              ],
+              "resposta": "contratação",
+              "explicacao": "A qualificação identifica potencial. A contratação depende de uma decisão e de condições acordadas."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Uma empresa possui boa avaliação online e muitos seguidores, mas você desconhece suas necessidades. Qual conclusão é correta?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Ela possui orçamento suficiente para contratar"
+                },
+                {
+                  "id": "b",
+                  "texto": "Ainda faltam informações para confirmar sua compatibilidade com a oferta"
+                },
+                {
+                  "id": "c",
+                  "texto": "Ela deve ser classificada como lead quente"
+                }
+              ],
+              "resposta": "b",
+              "explicacao": "Avaliações e seguidores podem fornecer contexto, mas não comprovam necessidade, orçamento ou intenção de compra."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Qual informação deve ser registrada como confirmada?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "O proprietário informou que deseja melhorar seu processo de agendamento"
+                },
+                {
+                  "id": "b",
+                  "texto": "Você acredita que a empresa possui um orçamento elevado"
+                },
+                {
+                  "id": "c",
+                  "texto": "Você imagina que o negócio perde vários clientes diariamente"
+                }
+              ],
+              "resposta": "a",
+              "explicacao": "Uma necessidade informada pelo próprio responsável pode ser registrada como declarada. Suposições precisam ser verificadas."
+            },
+            {
+              "tipo": "ordenar",
+              "enunciado": "Organize a revisão do seu perfil de cliente ideal.",
+              "itens": [
+                {
+                  "id": "a",
+                  "texto": "Atualizar os critérios do ICP"
+                },
+                {
+                  "id": "b",
+                  "texto": "Identificar padrões de compatibilidade"
+                },
+                {
+                  "id": "c",
+                  "texto": "Reunir informações das oportunidades avaliadas"
+                },
+                {
+                  "id": "d",
+                  "texto": "Verificar se os padrões sustentam mudanças nos critérios"
+                }
+              ],
+              "resposta": [
+                "c",
+                "b",
+                "d",
+                "a"
+              ],
+              "explicacao": "A revisão do ICP precisa utilizar informações reais e verificar padrões antes de alterar os critérios."
+            },
+            {
+              "tipo": "multipla_escolha",
+              "enunciado": "Você concluiu os fundamentos da prospecção. Qual estratégia deve orientar sua próxima etapa?",
+              "opcoes": [
+                {
+                  "id": "a",
+                  "texto": "Encontrar o maior número de contatos sem avaliar sua relevância"
+                },
+                {
+                  "id": "b",
+                  "texto": "Priorizar empresas apenas pela aparência financeira"
+                },
+                {
+                  "id": "c",
+                  "texto": "Pesquisar negócios compatíveis, qualificar oportunidades e respeitar seus limites"
+                }
+              ],
+              "resposta": "c",
+              "explicacao": "Parabéns! O Papo tem uma missão para você: encontrar oportunidades com inteligência. Uma boa prospecção depende mais da relevância e da qualidade da pesquisa do que da quantidade de contatos."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

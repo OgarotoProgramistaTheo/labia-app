@@ -1,0 +1,44 @@
+/*
+ * Entrada única de estilos. A ORDEM DOS IMPORTS É A ORDEM DA CASCATA: não reordene sem testar a página.
+ *
+ * Camadas:
+ *  - theme/utilities: Tailwind (sem o preflight dele; nosso reset fica em base.css)
+ *  - base: reset da Lábia
+ *  - sem camada: estilos da marca e das telas (ganham das camadas, como sempre ganharam)
+ */
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+/* Fontes servidas pelo próprio app (sem Google Fonts): funciona offline no PWA e no app nativo */
+@import '@fontsource/fredoka/latin-600.css';
+@import '@fontsource/fredoka/latin-700.css';
+@import '@fontsource/nunito-sans/latin-400.css';
+@import '@fontsource/nunito-sans/latin-600.css';
+
+@import './tokens.css';
+@import './theme.css';
+@import './base.css';
+@import './splash.css';
+@import '../components/ui/botoes.css';
+@import '../components/brand/marca.css';
+@import '../layouts/cabecalho.css';
+@import '../features/landing/styles/abertura.css';
+@import '../features/landing/styles/trilha.css';
+@import '../features/landing/styles/fases.css';
+@import '../layouts/rodape.css';
+@import '../features/landing/styles/cenas.css';
+@import '../features/landing/styles/onde.css';
+@import '../features/landing/styles/perguntas.css';
+@import '../features/landing/styles/final.css';
+@import '../features/landing/styles/pausa.css';
+@import './paginas.css';
+@import '../features/legal/legal.css';
+@import '../features/licao/licao.css';
+@import '../features/trilha/trilha-app.css';
+@import '../features/planos/planos.css';
+@import '../layouts/casca.css';
+@import '../features/aprender/aprender.css';
+@import './tema-claro.css';
+@import './responsivo.css';
+@import './movimento-reduzido.css';

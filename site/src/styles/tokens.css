@@ -1,0 +1,44 @@
+/* Tokens da marca (cores, tipo, forma, movimento). Fonte da verdade visual: 00-ideia-base.md */
+:root {
+  /* marca */
+  --laranja: #ff6b1a;
+  --laranja-acao: #cc4a0a;
+  --laranja-acao-hover: #b8430a;
+  --laranja-sombra: #8f3305;
+  --laranja-claro: #ff9a55;
+  --laranja-texto: #c2410c;
+  --azul: #2f7bff;
+  --azul-sombra: #1c5cd6;
+  --azul-texto: #1c5cd6;
+  --amarelo: #ffc23d;
+  --amarelo-sombra: #e0a21a;
+  --verde: #3dd68c;
+  --vermelho: #ff4d5e;
+  /* neutros quentes (papel) e três papéis de texto */
+  --papel: #fff7ee;
+  --branco: #ffffff;
+  --elevado: #f6efe6;
+  --texto: #12161c;
+  --texto-2: #4b5563;
+  --texto-3: #5e554a;
+  --linha: #eadfd2;
+  /* superfícies do app (escuro) */
+  --noite: #12161c;
+  --card-escuro: #1c222b;
+  --borda-escura: #2a323d;
+  --texto-escuro-2: #9aa4b2;
+  --app-texto: #f2f4f7;
+  /* tipo */
+  --display: 'Fredoka', ui-rounded, system-ui, sans-serif;
+  --corpo: 'Nunito Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  /* forma, espaço e movimento */
+  --r-tag: 6px;
+  --r-controle: 12px;
+  --r-card: 16px;
+  --r-painel: 20px;
+  --r-palco: 24px;
+  --largura: 1120px;
+  --no: 56px;
+  --trilho: 96px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
